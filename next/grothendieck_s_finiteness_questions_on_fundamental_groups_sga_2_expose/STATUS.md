@@ -1,6 +1,6 @@
 # Grothendieck's finiteness questions on fundamental groups (SGA 2, Exposé XIII, 3.1, and the Montpellier notes, cote 29)
 
-State on 01 December 2026, 19:03 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `c128bd747f0108182bdf6e80060f992d444c4114487518ba3ce768ada83923bf`.
+State on 01 December 2026, 19:24 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `c128bd747f0108182bdf6e80060f992d444c4114487518ba3ce768ada83923bf`.
 
 ## Abstract
 

@@ -1,6 +1,6 @@
 # Grothendieck smoothness and forgetting a marked point in the Charney–Lee category
 
-State on 01 December 2026, 19:03 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `d99b30675313c2b6d13ce4a822bb7384742c77acd2342863244b31ce9c048c0c`.
+State on 01 December 2026, 19:24 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `d99b30675313c2b6d13ce4a822bb7384742c77acd2342863244b31ce9c048c0c`.
 
 ## Abstract
 

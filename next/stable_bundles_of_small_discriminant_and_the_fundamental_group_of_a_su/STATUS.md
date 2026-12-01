@@ -1,6 +1,6 @@
 # Stable bundles of small discriminant and the fundamental group of a surface
 
-State on 01 December 2026, 19:03 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f0d8569f28db9ceac5a2e4e87136487a0a778631506f121e4e379239b928c74a`.
+State on 01 December 2026, 19:24 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f0d8569f28db9ceac5a2e4e87136487a0a778631506f121e4e379239b928c74a`.
 
 ## Abstract
 
