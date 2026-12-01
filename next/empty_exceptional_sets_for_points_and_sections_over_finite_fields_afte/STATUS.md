@@ -1,6 +1,6 @@
 # Empty exceptional sets for points and sections over finite fields, after Grothendieck, Saïdi and Tamagawa
 
-State on 01 December 2026, 19:34 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `e4d51d663ec1ecbefa5b06cb5893fd8ccb5d16112319edc628e14489a6f6a56c`.
+State on 01 December 2026, 19:49 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `e4d51d663ec1ecbefa5b06cb5893fd8ccb5d16112319edc628e14489a6f6a56c`.
 
 ## Abstract
 

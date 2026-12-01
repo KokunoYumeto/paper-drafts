@@ -1,6 +1,6 @@
 # Radical identity testing is in coRP
 
-State on 01 December 2026, 19:34 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `6c292848994fc358607f79a171acc6bda6fc420a0d5f5579f6c126a7d3125fd5`.
+State on 01 December 2026, 19:49 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `6c292848994fc358607f79a171acc6bda6fc420a0d5f5579f6c126a7d3125fd5`.
 
 ## Abstract
 

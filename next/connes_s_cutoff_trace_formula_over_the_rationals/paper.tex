@@ -980,12 +980,12 @@ there. Hence for $c\geq c_0(\rho,J)$ each $\Phi_\pm$ separately obeys the
 bound \eqref{eq:leakage-step3} with twice the right side. With
 $x=\rho t$, the polynomial $t^k\Phi_\pm(\rho t)$ of degree less than
 $J+k$ has the coefficient $M_j^\pm\rho^{-j-1}$ at $t^{k-j-1}$. The
-coefficients of a polynomial of degree $d$ are at most $25^d$ times its
-$L^2$ norm on $[1,2]$: its supremum there is at most $d+1$ times that norm,
-by the expansion in Legendre polynomials; with $t=(3+x)/2$, the absolute
-values of the coefficients in $x$ of a polynomial of degree $d$ bounded by
-$1$ on $[-1,1]$ have sum at most $(1+\sqrt2)^d$, the value for the Chebyshev
-polynomial at $i$, and the powers of $x=2t-3$ contribute a factor $5^d$. Hence
+coefficients of a polynomial $p$ of degree $d$ are at most $25^d\|p\|_{L^2(1,2)}$. Indeed, expand $p$ in the orthonormal
+shifted Legendre basis $\sqrt{2j+1}P_j(2t-3)$, $j\leq d$. All roots of $P_j(2t-3)$ lie in $(1,2)$, so its coefficients alternate in
+sign, and the sum of their absolute values is $|P_j(-5)|=P_j(5)\leq(5+\sqrt{24})^j<10^j$, by Laplace's integral
+$P_j(x)=\pi^{-1}\int_0^\pi(x+\sqrt{x^2-1}\cos\theta)^j\,d\theta$, $x>1$. By the Cauchy--Schwarz inequality every coefficient of $p$
+is at most $(\sum_{j\leq d}(2j+1)100^j)^{1/2}\|p\|_{L^2(1,2)}\leq(d+1)10^d\|p\|_{L^2(1,2)}\leq20^d\|p\|_{L^2(1,2)}$ for $d\geq1$; degree zero
+is immediate. Hence
 \[
  |M_j^\pm|\leq C_{\rho,J}m+C_k\,\rho\,(50\rho)^J\lambda ,
 \]
@@ -1019,12 +1019,10 @@ holomorphic newforms.
 \end{remark}
 
 \begin{remark}\label{rem:moebius}
-There is an arithmetic route to what is needed below. M\"obius inversion of the theta map, with
-the bound $\sum_{n\leq N}\mu(n)\chi(n)n^{-1/2-i\tau}=O_{\chi,K,B}(\sqrt N(\log N)^{-B})$ for
-$|\tau|\leq N^K$ \citep[Lemma~3.9(ii), pp.~46--47]{mstt2023}, which rests on the known zero-free region, gives $\|G_\Lambda^{-1}\|=O_{\chi,B}(c(\log c)^{-2B})$ for
-the Gram matrix of the theta images, for every $B$. It suffices for Theorem~\ref{thm:main-dirichlet}, with
-$O(L^{-B})$ in place of the powers of $\Lambda$ in Sections~6 and~10. What is lost is the Euler product (Section~\ref{sec:periodic} has none), the uniformity in the conductor
-in Proposition~\ref{prop:theta-control}, and the powers.
+The run in which the theorem was found took an arithmetic route instead of Theorem~\ref{thm:leakage}: M\"obius inversion of the
+theta map, with the bound $\sum_{n\leq N}\mu(n)\chi(n)n^{-1/2-i\tau}=O_{\chi,K,B}(\sqrt N(\log N)^{-B})$ for $|\tau|\leq N^K$
+\citep[Lemma~3.9(ii), pp.~46--47]{mstt2023}, which rests on the known zero-free region, was to bound the inverse of the Gram matrix of the
+theta images by a power of $\log c$. The operator estimate which this needs is not proved here, and nothing in this paper uses it.
 \end{remark}
 
 \begin{proposition}[Theta control]\label{prop:theta-control}
@@ -3017,8 +3015,8 @@ three projections of $L^2(-L,L)$: onto the span of the functions
 $e^{\bar zt}$, $z=\rho-\frac12$, for all nontrivial zeros with $|\Im\rho|\leq2\pi\Lambda^2/5$
 (``packet''); onto the same span with the pair replaced by a double zero at
 $\frac12+i\gamma_0$ (``on the line''); and without the pair (``none''). The zeros were found by Newton's
-method and counted: for $\Lambda=28$ there are $832$ on the line and $28$ pairs off it with $0<\Im\rho\leq985.2$,
-which is their number, $888$, by the main term $888.3$. The last column is the limit, with the
+method: for $\Lambda=28$ there are $832$ on the line and $28$ pairs off it with $0<\Im\rho\leq985.2$, $888$ in all, in agreement with
+the main term $888.3$ of their number; this is a consistency check, not a proof that no zero was missed. The last column is the limit, with the
 harmonic measure of $\rho_0$, of half-width $0.3085$.
 \begin{center}
 \small
@@ -3137,7 +3135,8 @@ bound, the uniform mass bound and the assembly by Claude Opus~5.5 (Anthropic) at
 high. Claude Opus~5.5 at effort max then cut the present paper out of the
 run's longer text, read every proof, and wrote the first part of Section~\ref{sec:numerics} and its
 programs from the definitions of Section~\ref{sec:introduction}. The run's proof used an estimate of the
-inverse Gram matrix by M\"obius sums and the zero-free region of Vinogradov and Korobov. A second instance of
+inverse Gram matrix by M\"obius sums and the zero-free region of Vinogradov and Korobov; Remark~\ref{rem:moebius} describes that route
+and, since 1 December, says that its operator estimate is not proved here. A second instance of
 Claude Opus~5.5 at effort max, asked for an independent reading, read every proof, recomputed the numerical
 comparison by another method, found Theorem~\ref{thm:leakage} and Proposition~\ref{prop:theta-control},
 which replace that estimate, and wrote Section~\ref{sec:periodic} and the computation with zeros off the
@@ -3146,7 +3145,10 @@ quotients in fifty to seventy digits by a program of its own; a third instance r
 Proposition~\ref{prop:theta-control} without having seen the other readings and tested the inequality by
 another program. The first instance added part (iii) of Corollary~\ref{cor:davenport-heilbronn} and
 Remark~\ref{rem:mass-necessary}, the latter from another run of GPT-6 Astra (ChatGPT Pro mode), and it found Theorem~\ref{thm:operator-form} and
-Corollary~\ref{cor:absorption}; Corollary~\ref{cor:eigenvalues} is by the second instance. A fourth instance read these three and their proofs without the other readings. No human has checked this text, and
+Corollary~\ref{cor:absorption}; Corollary~\ref{cor:eigenvalues} is by the second instance. A fourth instance read these three and their proofs without the other readings. Two readers in a run of GPT-6 Astra (OpenAI,
+ChatGPT Pro mode) refereed this text on 1 December; they found no mathematical error, and their three requests on it (Remark~\ref{rem:moebius},
+the bound on the coefficients of a polynomial in the proof of Theorem~\ref{thm:leakage}, and the zero count in Section~\ref{sec:numerics})
+are taken in. No human has checked this text, and
 nothing in it is formalized. Every statement with its check events is recorded at
 \url{\recordurl}. To the extent that any rights exist in this text, they are dedicated to the
 public domain under CC0~1.0.
