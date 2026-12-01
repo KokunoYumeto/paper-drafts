@@ -15,6 +15,8 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 | [Algebraic natural bundles and the finite-jet question in Grothendieck's archive](next/algebraic_natural_bundles_and_the_finite_jet_question_in_grothendieck) | 10 |
 | [Counterexamples to the positivity and saturation hypotheses of GCT VI](next/counterexamples_to_the_positivity_and_saturation_hypotheses_of_gct_vi) | 27 |
 | [Connes's cutoff trace formula over the rationals](next/connes_s_cutoff_trace_formula_over_the_rationals) | 39 |
+| [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields) | 17 |
+| [Stable bundles of small discriminant and the fundamental group of a surface](next/stable_bundles_of_small_discriminant_and_the_fundamental_group_of_a_su) | 13 |
 | [Boundary K-theory of semilocal adele spaces, after Connes and Consani](next/boundary_k_theory_of_semilocal_adele_spaces_after_connes_and_consani) | 32 |
 | [Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dedekind zeta functions, after Koiran](next/hilbert_s_nullstellensatz_is_in_am_from_a_zero_free_half_plane_of_dede) | 16 |
 | [The profinite Grothendieck-Teichmüller monoid is a group, on a question of Lochak and Schneps](next/the_profinite_grothendieck_teichmuller_monoid_is_a_group_on_a_question) | 10 |
@@ -29,7 +31,6 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 | [Windowed Weil forms and pair-correlation tests, after Mori and Wiktorowicz](next/windowed_weil_forms_and_pair_correlation_tests_after_mori_and_wiktorow) | 13 |
 | [Grothendieck's finiteness questions on fundamental groups (SGA 2, Exposé XIII, 3.1, and the Montpellier notes, cote 29)](next/grothendieck_s_finiteness_questions_on_fundamental_groups_sga_2_expose) | 24 |
 | [Descent of proper families, abelian schemes and p-divisible groups along proper morphisms (on a remark in SGA 7, Exposé IX)](next/descent_of_proper_families_abelian_schemes_and_p_divisible_groups_alon) | 19 |
-| [Stable bundles of small discriminant and the fundamental group of a surface](next/stable_bundles_of_small_discriminant_and_the_fundamental_group_of_a_su) | 13 |
 | [Grothendieck's elementary operations do not generate all profinite automorphisms](next/grothendieck_s_elementary_operations_do_not_generate_all_profinite_aut) | 11 |
 
 ## Further papers
@@ -39,6 +40,10 @@ Texts of 1 December 2026 that are not prepared for posting yet.
 | Paper | Pages |
 |---|---|
 | [A leakage inequality for Hankel transforms (note)](further/a_leakage_inequality_for_hankel_transforms_note) | 5 |
-| [Connes's cutoff for imaginary quadratic fields and holomorphic newforms](further/connes_s_cutoff_for_imaginary_quadratic_fields_and_holomorphic_newform) | 13 |
-| [Connes's cutoff for L-functions of low degree](further/connes_s_cutoff_for_l_functions_of_low_degree) | 16 |
 | [Linearization (note)](further/linearization_note) | 3 |
+
+## Superseded
+
+- [connes_s_cutoff_for_imaginary_quadratic_fields_and_holomorphic_newform](further/connes_s_cutoff_for_imaginary_quadratic_fields_and_holomorphic_newform): Superseded on 1 December 2026: its theorem is a case of [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields).
+- [connes_s_cutoff_for_l_functions_of_degree_at_most_three_being_correcte](further/connes_s_cutoff_for_l_functions_of_degree_at_most_three_being_correcte): Superseded on 1 December 2026 by [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields). This text has an error: when only one of the two residues is different from zero it imposes two constraints where one belongs, and Theorem 1.2 is false for such a datum, for instance for (1 - 5^(-s)) zeta(s); the new text takes each constraint for its own residue.
+- [connes_s_cutoff_for_l_functions_of_low_degree](further/connes_s_cutoff_for_l_functions_of_low_degree): Superseded on 1 December 2026 by [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields), which contains it.

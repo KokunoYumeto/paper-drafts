@@ -1,6 +1,6 @@
 # Grothendieck's elementary operations do not generate all profinite automorphisms
 
-State on 01 December 2026, 16:25 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `cdfd1f3bfddb1295026e3ab8e30d706d0d85a281a2455a1c7843ade0c7e32336`.
+State on 01 December 2026, 16:37 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `cdfd1f3bfddb1295026e3ab8e30d706d0d85a281a2455a1c7843ade0c7e32336`.
 
 ## Abstract
 

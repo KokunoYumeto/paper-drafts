@@ -1,4 +1,3 @@
-# Connes's cutoff for imaginary quadratic fields and holomorphic newforms
+# Superseded
 
-State on 01 December 2026, 16:25 UTC: text of a session of Claude Opus 5.5 at effort max, 1 December 2026; not prepared for posting yet. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `4a8eeabfddf090225445cf182faa6e53d9b6c2e65d136cb8a15acea798e50223`.
-
+Superseded on 1 December 2026: its theorem is a case of [Connes's cutoff trace formula over number fields](../../next/connes_s_cutoff_trace_formula_over_number_fields).

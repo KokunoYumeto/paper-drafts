@@ -1,6 +1,6 @@
 # Windowed Weil forms and pair-correlation tests, after Mori and Wiktorowicz
 
-State on 01 December 2026, 16:25 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `a62c1f3545795c0a6299c25983e4220851049f58bd45c35388903ad2f9ff6422`.
+State on 01 December 2026, 16:37 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `a62c1f3545795c0a6299c25983e4220851049f58bd45c35388903ad2f9ff6422`.
 
 ## Abstract
 
