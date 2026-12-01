@@ -13,6 +13,7 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 | [Thakur's descent bound and the minimum field of a geometric isogeny class](next/thakur_s_descent_bound_and_the_minimum_field_of_a_geometric_isogeny_cl) | 14 |
 | [Grothendieck's SGA 2 questions on local cohomology and homotopical depth](next/grothendieck_s_sga_2_questions_on_local_cohomology_and_homotopical_dep) | 9 |
 | [Algebraic natural bundles and the finite-jet question in Grothendieck's archive](next/algebraic_natural_bundles_and_the_finite_jet_question_in_grothendieck) | 10 |
+| [Lidskii's trace formula in Grothendieck's archive and the Fuglede–Kadison determinant](next/lidskii_s_trace_formula_in_grothendieck_s_archive_and_the_fuglede_kadi) | 14 |
 | [Counterexamples to the positivity and saturation hypotheses of GCT VI](next/counterexamples_to_the_positivity_and_saturation_hypotheses_of_gct_vi) | 27 |
 | [Connes's cutoff trace formula over the rationals](next/connes_s_cutoff_trace_formula_over_the_rationals) | 43 |
 | [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields) | 22 |

@@ -1,6 +1,6 @@
 # The divisor Tate conjecture on simply connected surfaces, after Yuan
 
-State on 01 December 2026, 17:46 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `df64b8f064107b3da6f8641b533ada61296775a598b82b7cbe75c3ef552155df`.
+State on 01 December 2026, 17:53 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `df64b8f064107b3da6f8641b533ada61296775a598b82b7cbe75c3ef552155df`.
 
 ## Abstract
 

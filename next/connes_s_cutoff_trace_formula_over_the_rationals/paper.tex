@@ -1964,8 +1964,8 @@ The same proof gives more than the limit of a trace.
 \begin{theorem}[The defect as an operator]\label{thm:operator-form}
 Let $a\in C_c^\infty(\R)$. Let $I$ be a compact interval with $\operatorname{supp}a$ in its interior whose endpoints are not
 ordinates of zeros on the critical line, $P_{0,L}$ the projection onto the span of the window jets
-$1_{[-L,L]}t^je^{-i\gamma t}$, $0\leq j<m_\gamma$, of the zeros $\frac12+i\gamma$ with $\gamma\in I$, and $K_\pm$ the orthogonal complements of the
-closures $M_\pm$ of the theta images at the two endpoints, as in the last proof; $(\tau_rf)(t)=f(t-r)$. Then
+$1_{[-L,L]}t^je^{-i\gamma t}$, $0\leq j<m_\gamma$, of the zeros $\frac12+i\gamma$ with $\gamma\in I$, and $K_+$, $K_-$ the orthogonal complements, in
+$L^2(-\infty,0]$ and in $L^2[0,\infty)$, of the closures $M_+$, $M_-$ of the theta images at the upper and at the lower endpoint, as in the last proof; $(\tau_rf)(t)=f(t-r)$. Then
 \begin{equation}\label{eq:operator-form}
  \bigl\|C_a^*\bigl(D_L-P_{0,L}-\tau_LP_{K_+}\tau_{-L}-\tau_{-L}P_{K_-}\tau_L\bigr)C_a\bigr\|_1\longrightarrow0 .
 \end{equation}
@@ -2040,6 +2040,9 @@ The nearest operators in the literature are the compressions $D(\lambda,k)=(1-\P
 where $\Pi(\lambda,k)$ is the projection onto the first $k$ prolate vectors, the restrictions of the functions $E_1\psi$ with the two constraints to the window; for $k$ near the largest value the space is, up to this restriction, that of $Q_{1,\Lambda}$.
 Their low eigenvalues, computed there, stay near the zeros and depend on $k$, except when $L\gamma$ is a multiple of $\pi$, where the boundary condition does not see the plane wave of the zero. The truncated operators of \citet{ccm2025},
 whose spectra agree numerically with the lowest zeros to a great accuracy, use the ground state of the Weil form. Here nothing is assumed, and the approach is slow, since a window of length $2L$ resolves frequencies up to $1/L$.
+
+The same proof gives the numbers $f(\gamma)$, for every bounded real Borel function $f$ of compact support which is continuous at the ordinates, in the place of $\tau1_{[a,b]}(\tau)$. With the tightness theorem of the next section functions without compact support are possible; the Fredholm determinants which one obtains in this way,
+among them functions of $s$ with all their zeros on the critical line which converge to $s(s-1)\pi^{-s/2}\Gamma(\frac s2)\zeta(s)$, are the subject of \citet[Theorems~1.5 and~1.6]{cutofffields2026}.
 
 \paragraph{Limit of this argument.}
 All frequency intervals and their real pole sets were fixed before
@@ -3143,7 +3146,7 @@ quotients in fifty to seventy digits by a program of its own; a third instance r
 Proposition~\ref{prop:theta-control} without having seen the other readings and tested the inequality by
 another program. The first instance added part (iii) of Corollary~\ref{cor:davenport-heilbronn} and
 Remark~\ref{rem:mass-necessary}, the latter from another run of GPT-6 Astra (ChatGPT Pro mode), and it found Theorem~\ref{thm:operator-form} and
-Corollary~\ref{cor:absorption}; Corollary~\ref{cor:eigenvalues} is by the second instance. No human has checked this text, and
+Corollary~\ref{cor:absorption}; Corollary~\ref{cor:eigenvalues} is by the second instance. A fourth instance read these three and their proofs without the other readings. No human has checked this text, and
 nothing in it is formalized. Every statement with its check events is recorded at
 \url{\recordurl}. To the extent that any rights exist in this text, they are dedicated to the
 public domain under CC0~1.0.

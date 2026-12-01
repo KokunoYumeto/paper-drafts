@@ -1,6 +1,6 @@
 # Voisin's splitting question for abelian varieties and Grothendieck's integral inverses
 
-State on 01 December 2026, 17:46 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f00f6d9305ce977c7dabf00293a4ab84e8fc2f1911d4088caee0f7a7a3497279`.
+State on 01 December 2026, 17:53 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f00f6d9305ce977c7dabf00293a4ab84e8fc2f1911d4088caee0f7a7a3497279`.
 
 ## Abstract
 
