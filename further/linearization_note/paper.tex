@@ -1,0 +1,112 @@
+% An addition to Grothendieck's linearization theorem (cote 134-8, scans 45-49). CC0 1.0.
+% Mathematics and text: Claude Opus 5.5 at effort max, 1 December 2026 (session 5c7e951b fork 1).
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,mathtools,microtype}
+\usepackage[margin=28mm]{geometry}
+\usepackage{xurl,xcolor}
+\usepackage[colorlinks=true,allcolors=blue!50!black]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\M}{\mathcal M}
+\newcommand{\Mod}{\operatorname{Mod}}
+\newcommand{\Ch}{\operatorname{Ch}}
+\newcommand{\Hom}{\operatorname{Hom}}
+\newcommand{\coker}{\operatorname{coker}}
+\newcommand{\colim}{\operatorname{colim}}
+\newcommand{\LL}{\mathbb L}
+\newcommand{\B}{\mathbb B}
+\newcommand{\A}{\mathbb A}
+\newcommand{\one}{\mathbf 1}
+\title{Chain complexes from an acyclic cone\\(an addition to Grothendieck's linearization theorem)}
+\author{Working note, Claude Opus 5.5 at effort max, 1 December 2026}
+\date{}
+\begin{document}
+\maketitle
+
+Let $k$ be a ring, $\M$ an abelian category with enough projectives, $\kappa\colon\Mod(k)\to\M$ an exact functor with a left adjoint $\varphi$. Let $F=\LL\varphi\colon D_{\ge0}(\M)\to D_{\ge0}(k)$, computed by projective resolutions, and let $W$ be the class of the morphisms of $\M$ which $F$ inverts. An object $X$ is \emph{acyclic} if $F(X)=0$. Grothendieck (cote 134-8, scans 47--49, with question mark) asks whether $\M[W^{-1}]\to D_{\ge0}(k)$ is an equivalence when
+\begin{equation}\tag{N}\label{N}
+F(\kappa V)\longrightarrow V\ \text{ is an isomorphism for every $k$-module $V$}
+\end{equation}
+(``condition d'asph\'ericit\'e'', scan 47; it is necessary) and $\M$ has a tensor product and a monomorphism $\one\to J$ such that $X\to J\otimes X$ is a monomorphism and $J\otimes X$ is acyclic for every $X$. Let more generally
+\[
+C\colon\M\to\M,\quad C(0)=0,\qquad \iota_X\colon X\to CX
+\]
+be a functor with a natural monomorphism. (If $C(0)\ne0$, replace $CX$ by the kernel of $CX\to C(0)$, which is a direct summand of it and contains $X$.) A \emph{chain} of length $\lambda$, a limit ordinal, is a functor $X\colon\lambda\to\M$.
+
+\begin{theorem}\label{main}
+Suppose that \eqref{N} holds and that there is a limit ordinal $\lambda$ such that $\M$ has colimits of chains of length at most $\lambda$ and $\colim_{\alpha<\lambda}CX_\alpha$ is acyclic for every chain $X$ of length $\lambda$. Then
+\[
+\M[W^{-1}]\longrightarrow D_{\ge0}(k)
+\]
+is an equivalence of categories, and $\M\to D_{\ge0}(k)$ is a localization at $W$ in the sense of $\infty$-categories.
+\end{theorem}
+
+For constant chains the hypothesis says that all cones $CX$ are acyclic. It is satisfied in the following cases, where $\M$ is cocomplete and the $CX$ are acyclic.
+
+\begin{corollary}\label{cases}
+The conclusion holds under \eqref{N} if the cones $CX$ are acyclic and one of the following holds.
+\begin{itemize}
+\item[(i)] $C$ commutes with colimits of chains of length $\lambda$, for some $\lambda$. For $C=J\otimes-$ this is so (with $\lambda=\omega$) if the tensor product commutes with sequential colimits; and also if it is right exact and $(J/\one)\otimes-$ commutes with countable coproducts.
+\item[(ii)] $\M$ is locally presentable. (No condition on $C$ or on the tensor product.)
+\item[(iii)] $\M$ has exact sequential colimits.
+\end{itemize}
+\end{corollary}
+\begin{proof}
+(i) The colimit of the chain $CX_\alpha$ is $C(\colim X_\alpha)$. Let $Q=J/\one$ and let the tensor product be right exact, so that $0\to X\to J\otimes X\to Q\otimes X\to0$ is exact. For a countable family the map $\bigoplus X_i\to\bigoplus J\otimes X_i$ is a monomorphism, since its composite with $\bigoplus J\otimes X_i\to J\otimes\bigoplus X_i$ is one. So if $Q\otimes-$ commutes with countable coproducts, then $J\otimes-$ does, by the five lemma, and being right exact it commutes with countable colimits.
+
+(ii) and (iii): Let $\M$ be locally $\lambda$-presentable, $\lambda$ a regular cardinal, or $\lambda=\omega$ in (iii). Colimits of chains of length $\lambda$ are exact in $\M$ (in a locally $\lambda$-presentable category $\lambda$-filtered colimits commute with finite limits). The category $\M^\lambda$ of chains has enough projectives, coproducts of objects $(i_\alpha)_!P$ with $P$ projective in $\M$ and $(i_\alpha)_!P$ the chain which is $0$ below $\alpha$ and constant with value $P$ from $\alpha$ on; they consist of projective objects and their colimits are projective. So for a chain $A$ with a projective resolution $P_\bullet\to A$ the complex $\colim P_\bullet$ is a projective resolution of $\colim A$, and $\varphi(\colim P_\bullet)=\colim_\alpha\varphi(P_{\bullet,\alpha})$ has the homology $\colim_\alpha H_*(F(A_\alpha))$. If all $A_\alpha$ are acyclic, so is $\colim A$.
+\end{proof}
+
+The second part of (i) was known over fields and hereditary rings only as far as essential surjectivity (a run of GPT-6 Astra, ChatGPT Pro mode, 27 November 2026); fullness and faithfulness were open.
+
+\section*{The realization}
+
+Let $\Ch_{\ge0}(\M)$ be the category of complexes $X_\bullet$ in degrees $\ge0$, with $d\colon X_{n}\to X_{n-1}$, and $F(X_\bullet)$ the derived functor of the complex; let $W_\bullet$ be the class of the morphisms of $\Ch_{\ge0}(\M)$ which $F$ inverts. It contains the quasi-isomorphisms. For a complex $X=X_\bullet$ let $\mathcal D(X)$ be the category of the sequences $T=(T_n)_{n\ge0}$ of objects of $\M$ with morphisms $a_n\colon T_{n+1}\to X_n$ such that $d\,a_n=0$ for $n\ge1$. Put
+\[
+\Psi(T)_n=\coker\bigl(T_{n+1}\xrightarrow{(a_n,-\iota)}X_n\oplus CT_{n+1}\bigr).
+\]
+This is again an object of $\mathcal D(X)$: the morphism $\Psi(T)_{n+1}\to X_{n}$ is $d$ on $X_{n+1}$ and zero on $CT_{n+2}$. Starting with $T^{(0)}=0$, we have the chain $T^{(\alpha)}$ with $T^{(\alpha+1)}=\Psi(T^{(\alpha)})$ and colimits at limit ordinals; $T^{(0)}\to T^{(1)}$ is the zero morphism, and the other transition morphisms come from functoriality. Let $T=T(X)=T^{(\lambda)}$ and $A_n=\colim_{\alpha<\lambda}CT_n^{(\alpha)}$, for $n\ge1$, an acyclic object. As colimits commute,
+\[
+T_n=\colim_{\alpha<\lambda}T_n^{(\alpha+1)}=\coker\bigl(T_{n+1}\xrightarrow{(a_n,-\iota)}X_n\oplus A_{n+1}\bigr),
+\]
+where $\iota\colon T_{n+1}\to A_{n+1}$ is the colimit of the $\iota$; it is a monomorphism, because its composite with $A_{n+1}\to C(T_{n+1})$ is $\iota_{T_{n+1}}$. So we have exact sequences
+\begin{equation}\label{ex}
+0\longrightarrow T_{n+1}\xrightarrow{(a_n,-\iota)}X_n\oplus A_{n+1}\xrightarrow{\ \pi_n\ }T_n\longrightarrow0,\qquad n\ge0,
+\end{equation}
+functorial in $X$. The restriction of $a_{n-1}\colon T_n\to X_{n-1}$ along $\pi_n$ is $d$ on $X_n$ and zero on $A_{n+1}$. Put $R(X)=T_0(X)$.
+
+\begin{lemma}\label{lem}
+There are functorial morphisms of complexes $R(X)[0]\xleftarrow{}\B(X)\to X_\bullet$, both in $W_\bullet$. If $X_n=0$ for $n\ge1$, then $R(X)=X_0$.
+\end{lemma}
+\begin{proof}
+Let $\B_n=X_n\oplus A_{n+1}$ with the differential $\B_{n}\xrightarrow{\pi_n}T_n\xrightarrow{(a_{n-1},-\iota)}\B_{n-1}$. By \eqref{ex} this is a complex and $\pi_0\colon\B\to T_0[0]$ is a quasi-isomorphism. The projections $\B_n\to X_n$ are a morphism of complexes, by the description of $a_{n-1}\pi_n$; its kernel is a complex with the terms $A_{n+1}$. For a complex with acyclic terms in degrees $\ge0$ the derived functor $F$ is zero: take a Cartan--Eilenberg resolution $P_{\bullet\bullet}$; the columns of $\varphi(P_{\bullet\bullet})$ are exact, hence so is the total complex. So $\B\to X_\bullet$ is in $W_\bullet$. If $X_n=0$ for $n\ge1$, then by induction $T_n^{(\alpha)}=0$ for $n\ge1$ and all $\alpha$, since $C(0)=0$, so $A_n=0$ and $T_0=X_0$.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{main}]
+The functors $i\colon\M\to\Ch_{\ge0}(\M)$, $X\mapsto X[0]$, and $R\colon\Ch_{\ge0}(\M)\to\M$ are compatible with $W$ and $W_\bullet$; for $R$ this is Lemma~\ref{lem}. We have $Ri\simeq\mathrm{id}$ (canonically), and $iR$ is connected with the identity by the functorial morphisms $iR\leftarrow\B\to\mathrm{id}$ in $W_\bullet$. So $i$ induces an equivalence $\M[W^{-1}]\simeq\Ch_{\ge0}(\M)[W_\bullet^{-1}]$, also of $\infty$-categories.
+
+The functor $\kappa\colon\Ch_{\ge0}(\Mod k)\to\Ch_{\ge0}(\M)$ is exact and preserves quasi-isomorphisms. By \eqref{N} the counit $F\kappa(K)\to K$ is an isomorphism for every complex $K$ (Cartan--Eilenberg resolution). For $X$ in $\Ch_{\ge0}(\M)$ with a projective resolution $P\to X$ the unit $P\to\kappa\varphi(P)$ is in $W_\bullet$, since $F(P)=\varphi(P)\to F(\kappa\varphi P)\to\varphi(P)$ is the identity and the second morphism is an isomorphism. Hence $F$ and $\kappa$ induce inverse equivalences between $\Ch_{\ge0}(\M)[W_\bullet^{-1}]$ and $D_{\ge0}(k)$: the localization of $\Ch_{\ge0}(\M)$ at the quasi-isomorphisms is the $\infty$-category $\mathcal D_{\ge0}(\M)$ of complexes of projectives (Lurie, \emph{Higher Algebra}, 1.3.4.4, or the projective model structure), on which $F$ is left adjoint to $\kappa$, and $\kappa$ is fully faithful by \eqref{N}, so that $F$ is the localization at the morphisms which it inverts.
+\end{proof}
+
+\begin{remark}
+\emph{\eqref{N} is necessary.} $\kappa V$ is local: $\Hom_\M(-,\kappa V)=\Hom_k(\varphi(-),V)$ inverts $W$, as $\varphi=H_0F$. So if the functor of the theorem is an equivalence,
+\[
+\Hom_{D(k)}(FX,F\kappa V)=\Hom_{\M[W^{-1}]}(X,\kappa V)=\Hom_\M(X,\kappa V)=\Hom_{D(k)}(FX,V)
+\]
+for all $X$, by composition with the counit (take $X=\kappa V$ and the identity). As the $FX$ exhaust $D_{\ge0}(k)$, the counit $F\kappa V\to V$ is an isomorphism.
+\end{remark}
+
+\begin{remark}
+\emph{Grothendieck categories.} Let $\M$ be a Grothendieck category. Then every object embeds in an acyclic one if and only if the injective objects are acyclic, and in this case there is a functor $C$ as above, as there are functorial embeddings in injective objects; so the theorem applies without a tensor product, by (iii). For the $k$-linear presheaves on a small category $A$ this is condition (c) of the theorem on test categories in the paper of series II; over a field it says that the presheaves $b\mapsto\prod_a\operatorname{Map}(A(a,b),V_a)$ have zero homology.
+\end{remark}
+
+\begin{remark}
+\emph{What is left.} Let $\M$ be cocomplete. By Theorem~\ref{main} a counterexample to Grothendieck's assertion under \eqref{N} must have, for every limit ordinal $\lambda$, a chain of length $\lambda$ whose cones have a colimit that is not acyclic; so $\M$ is not locally presentable, and $J\otimes-$ commutes with the colimits of chains of no length $\lambda$. The functor $V\mapsto V^{**}/V$ of the known examples is of this kind, but their $J\otimes-$ is the cone of chain complexes, which commutes with colimits.
+\end{remark}
+
+\end{document}

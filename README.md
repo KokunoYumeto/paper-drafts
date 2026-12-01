@@ -1,0 +1,41 @@
+# Papers before posting
+
+Papers of an AI-produced research programme which are written and not yet on [Hexagon](https://hexagonmath.org), with their LaTeX and PDF. Published papers, with every statement and its check record, are in the
+[mathematics workbenches](https://github.com/KokunoYumeto/mathematics-workbenches) and as [web pages](https://github.com/KokunoYumeto/workbenches); raw results of the runs are in [raw-results-index](https://github.com/KokunoYumeto/raw-results-index).
+A text here may still change; the version on Hexagon is the one to cite once it is there. Nothing here was written or checked by a human. Each folder has `STATUS.md` with the abstract and an account of how the paper was produced and checked, as far as it is prepared.
+Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
+
+## Next on Hexagon
+
+| Paper | Pages |
+|---|---|
+| [Voisin's splitting question for abelian varieties and Grothendieck's integral inverses](next/voisin_s_splitting_question_for_abelian_varieties_and_grothendieck_s_i) | 28 |
+| [Thakur's descent bound and the minimum field of a geometric isogeny class](next/thakur_s_descent_bound_and_the_minimum_field_of_a_geometric_isogeny_cl) | 14 |
+| [Grothendieck's SGA 2 questions on local cohomology and homotopical depth](next/grothendieck_s_sga_2_questions_on_local_cohomology_and_homotopical_dep) | 9 |
+| [Algebraic natural bundles and the finite-jet question in Grothendieck's archive](next/algebraic_natural_bundles_and_the_finite_jet_question_in_grothendieck) | 10 |
+| [Counterexamples to the positivity and saturation hypotheses of GCT VI](next/counterexamples_to_the_positivity_and_saturation_hypotheses_of_gct_vi) | 27 |
+| [Connes's cutoff trace formula over the rationals](next/connes_s_cutoff_trace_formula_over_the_rationals) | 39 |
+| [Boundary K-theory of semilocal adele spaces, after Connes and Consani](next/boundary_k_theory_of_semilocal_adele_spaces_after_connes_and_consani) | 32 |
+| [Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dedekind zeta functions, after Koiran](next/hilbert_s_nullstellensatz_is_in_am_from_a_zero_free_half_plane_of_dede) | 16 |
+| [The profinite Grothendieck-Teichmüller monoid is a group, on a question of Lochak and Schneps](next/the_profinite_grothendieck_teichmuller_monoid_is_a_group_on_a_question) | 10 |
+| [Grothendieck smoothness and forgetting a marked point in the Charney–Lee category](next/grothendieck_smoothness_and_forgetting_a_marked_point_in_the_charney_l) | 9 |
+| [The pro-2 Grothendieck-Teichmüller group](next/the_pro_2_grothendieck_teichmuller_group) | 12 |
+| [Fake and arithmetical GT-shadows](next/fake_and_arithmetical_gt_shadows) | 14 |
+| [Radical identity testing is in coRP](next/radical_identity_testing_is_in_corp) | 8 |
+| [Invariants of power sums of odd degree and powers of wedge forms, after Bürgisser and Ikenmeyer](next/invariants_of_power_sums_of_odd_degree_and_powers_of_wedge_forms_after) | 6 |
+| [Empty exceptional sets for points and sections over finite fields, after Grothendieck, Saïdi and Tamagawa](next/empty_exceptional_sets_for_points_and_sections_over_finite_fields_afte) | 20 |
+| [Grothendieck's conformal surgery: canonical caps, tangent tensors and sewing](next/grothendieck_s_conformal_surgery_canonical_caps_tangent_tensors_and_se) | 64 |
+| [The divisor Tate conjecture on simply connected surfaces, after Yuan](next/the_divisor_tate_conjecture_on_simply_connected_surfaces_after_yuan) | 20 |
+| [Windowed Weil forms and pair-correlation tests, after Mori and Wiktorowicz](next/windowed_weil_forms_and_pair_correlation_tests_after_mori_and_wiktorow) | 13 |
+| [Grothendieck's finiteness questions on fundamental groups (SGA 2, Exposé XIII, 3.1, and the Montpellier notes, cote 29)](next/grothendieck_s_finiteness_questions_on_fundamental_groups_sga_2_expose) | 24 |
+| [Descent of proper families, abelian schemes and p-divisible groups along proper morphisms (on a remark in SGA 7, Exposé IX)](next/descent_of_proper_families_abelian_schemes_and_p_divisible_groups_alon) | 19 |
+
+## Further papers
+
+Texts of 1 December 2026 that are not prepared for posting yet.
+
+| Paper | Pages |
+|---|---|
+| [A leakage inequality for Hankel transforms (note)](further/a_leakage_inequality_for_hankel_transforms_note) | 5 |
+| [Connes's cutoff for imaginary quadratic fields and holomorphic newforms](further/connes_s_cutoff_for_imaginary_quadratic_fields_and_holomorphic_newform) | 13 |
+| [Linearization (note)](further/linearization_note) | 3 |
