@@ -1,6 +1,6 @@
 # Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dedekind zeta functions, after Koiran
 
-State on 01 December 2026, 17:53 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `35eea3f4628d66999993410611545ab768d6bdbc21c2b9a5a17f06cc129e6732`.
+State on 01 December 2026, 17:54 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `35eea3f4628d66999993410611545ab768d6bdbc21c2b9a5a17f06cc129e6732`.
 
 ## Abstract
 
