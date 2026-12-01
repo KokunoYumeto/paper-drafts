@@ -1,6 +1,6 @@
 # Algebraic natural bundles and the finite-jet question in Grothendieck's archive
 
-State on 01 December 2026, 18:22 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `956b31424e26f3ce9c070e1942cd95c278c4639c590a1841d67a2a29f6d96581`.
+State on 01 December 2026, 19:03 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `956b31424e26f3ce9c070e1942cd95c278c4639c590a1841d67a2a29f6d96581`.
 
 ## Abstract
 

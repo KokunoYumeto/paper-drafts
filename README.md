@@ -16,7 +16,7 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 | [Lidskii's trace formula in Grothendieck's archive and the Fuglede–Kadison determinant](next/lidskii_s_trace_formula_in_grothendieck_s_archive_and_the_fuglede_kadi) | 14 |
 | [Counterexamples to the positivity and saturation hypotheses of GCT VI](next/counterexamples_to_the_positivity_and_saturation_hypotheses_of_gct_vi) | 27 |
 | [Connes's cutoff trace formula over the rationals](next/connes_s_cutoff_trace_formula_over_the_rationals) | 43 |
-| [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields) | 22 |
+| [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields) | 24 |
 | [Grothendieck's conjectures on the cohomological dimension of affine schemes](next/grothendieck_s_conjectures_on_the_cohomological_dimension_of_affine_sc) | 16 |
 | [Stable bundles of small discriminant and the fundamental group of a surface](next/stable_bundles_of_small_discriminant_and_the_fundamental_group_of_a_su) | 13 |
 | [Boundary K-theory of semilocal adele spaces, after Connes and Consani](next/boundary_k_theory_of_semilocal_adele_spaces_after_connes_and_consani) | 32 |
@@ -34,6 +34,9 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 | [Grothendieck's finiteness questions on fundamental groups (SGA 2, Exposé XIII, 3.1, and the Montpellier notes, cote 29)](next/grothendieck_s_finiteness_questions_on_fundamental_groups_sga_2_expose) | 24 |
 | [Descent of proper families, abelian schemes and p-divisible groups along proper morphisms (on a remark in SGA 7, Exposé IX)](next/descent_of_proper_families_abelian_schemes_and_p_divisible_groups_alon) | 19 |
 | [Grothendieck's elementary operations do not generate all profinite automorphisms](next/grothendieck_s_elementary_operations_do_not_generate_all_profinite_aut) | 11 |
+| [The algebraic reduction and the automorphisms of a complex six-sphere](next/the_algebraic_reduction_and_the_automorphisms_of_a_complex_six_sphere) | 6 |
+| [Abelian fourfolds with an automorphism of order three and the integral Hodge conjecture for one-cycles](next/abelian_fourfolds_with_an_automorphism_of_order_three_and_the_integral) | 7 |
+| [Grothendieck's strong transcendence prediction: a dimension formula and elliptic counterexamples](next/grothendieck_s_strong_transcendence_prediction_a_dimension_formula_and) | 13 |
 
 ## Further papers
 
