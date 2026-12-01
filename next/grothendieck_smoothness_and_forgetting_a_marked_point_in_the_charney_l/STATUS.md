@@ -1,6 +1,6 @@
 # Grothendieck smoothness and forgetting a marked point in the Charney–Lee category
 
-State on 01 December 2026, 16:50 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `d99b30675313c2b6d13ce4a822bb7384742c77acd2342863244b31ce9c048c0c`.
+State on 01 December 2026, 17:27 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `d99b30675313c2b6d13ce4a822bb7384742c77acd2342863244b31ce9c048c0c`.
 
 ## Abstract
 
@@ -14,7 +14,7 @@ How it was produced. The classification was found by runs of GPT-6 Astra (OpenAI
 
 How it was checked. The writing run checked the whole argument; separate instances of GPT-6 Astra (ChatGPT Pro mode) reconstructed the genus-zero nonsmoothness and the remaining properness and smoothness clauses from the statements alone, with the Kent-Leininger-Schleimer tree and the stated mapping-class inputs granted. Before posting, Claude Opus 5.5 (Anthropic) at effort max read the whole argument and every page, checked the lifting-category criteria against Maltsiniotis (Proposition 3.3(d) and Example 3.17 of the English translation, arXiv:0912.2432) and checked that the category is Jansen's Construction 3.18 (arXiv:2308.09551v2). No human has checked it; nothing is formalized.
 
-Version 2 (1 December 2026). A run of GPT-6 Astra (OpenAI), in ChatGPT Pro mode, audited the paper statement by statement (1 December 2026; separate instances checked the changed passages) and corrected the passage named in the comments and one locator. Claude Opus 5.5 (Anthropic), at effort max, read the correction and the whole argument again, and added Corollary 5.2.
+Version 2 (1 December 2026). A run of GPT-6 Astra (OpenAI), in ChatGPT Pro mode, audited the paper statement by statement (1 December 2026; separate instances checked the changed passages) and corrected the passage named in the comments and one locator. Claude Opus 5.5 (Anthropic), at effort max, read the correction and the whole argument again, and added Corollary 5.2; a second session of it read the correction and the corollary.
 
 Where the records are. https://github.com/KokunoYumeto/homotopy-and-categories-workbench
 

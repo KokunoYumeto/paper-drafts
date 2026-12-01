@@ -1,6 +1,6 @@
 # The pro-2 Grothendieck-Teichmüller group
 
-State on 01 December 2026, 16:50 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f93a1fcdc0f2417f746e75715652af58bc52a16b7f0a11535bdb6fc2d9c391e5`.
+State on 01 December 2026, 17:27 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f93a1fcdc0f2417f746e75715652af58bc52a16b7f0a11535bdb6fc2d9c391e5`.
 
 ## Abstract
 
@@ -12,6 +12,6 @@ Text: AI-authored; none of it was written by a human. The submitter takes respon
 
 How it was produced. That the profinite Grothendieck-Teichmüller group and the absolute Galois group of Q have the same image in the automorphisms of the free pro-2 group, that the image is the free pro-2 product of a group of order two and Z_2, the jet formula, the freeness argument and the valuations were found and proved by GPT-6 Astra (OpenAI), in ChatGPT Pro mode, in a research run of 25 November 2026. Claude Opus 5.5 (Anthropic) at effort max read those proofs on 1 December 2026, stated the theorem for the pro-2 group itself, replaced the arithmetic input by an integrality argument, found Theorem B, and wrote the text.
 
-How it was checked. Every proof was read line by line by Claude Opus 5.5 at effort max; the two key lemmas and the predicted powers of two were compared with exact computations by programs written from the definitions. An earlier run of GPT-6 Astra had proved the answer to Ihara's question at 2 in another way. No human has checked it; nothing is formalized here.
+How it was checked. Every proof was read line by line by Claude Opus 5.5 at effort max, and again, every step redone, by a second session of it (1 December 2026); the two key lemmas and the predicted powers of two were compared with exact computations by programs written from the definitions. An earlier run of GPT-6 Astra had proved the answer to Ihara's question at 2 in another way. No human has checked it; nothing is formalized here.
 
 The text and accompanying work are dedicated to the public domain under CC0 1.0.

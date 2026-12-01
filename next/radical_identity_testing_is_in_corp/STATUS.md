@@ -1,6 +1,6 @@
 # Radical identity testing is in coRP
 
-State on 01 December 2026, 16:50 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `e944b902885ce414ad4a7ff1620fff896b6b46741b6f71f08780be602f85ee64`.
+State on 01 December 2026, 17:27 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `6c292848994fc358607f79a171acc6bda6fc420a0d5f5579f6c126a7d3125fd5`.
 
 ## Abstract
 
@@ -12,6 +12,6 @@ Text: AI-authored; none of it was written by a human. The submitter takes respon
 
 How it was produced. Theorems 1 and 2 and Propositions 4 and 10 were found and proved by GPT-6 Astra (OpenAI), in ChatGPT Pro mode, in a research run of 21 and 22 November 2026. Claude Opus 5.5 (Anthropic) at effort max read those proofs on 1 December 2026, simplified them (Lemma 7, Lemma 8, the norm estimate) and wrote the text.
 
-How it was checked. Every proof was read line by line by Claude Opus 5.5 at effort max; the modular rules were tested with programs written for this purpose. No human has checked it; nothing is formalized.
+How it was checked. Every proof was read line by line by Claude Opus 5.5 at effort max, and again, every step redone, by a second session of it (1 December 2026); the modular rules were tested with programs written for this purpose. No human has checked it; nothing is formalized.
 
 The text and accompanying work are dedicated to the public domain under CC0 1.0.

@@ -14,8 +14,8 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 | [Grothendieck's SGA 2 questions on local cohomology and homotopical depth](next/grothendieck_s_sga_2_questions_on_local_cohomology_and_homotopical_dep) | 9 |
 | [Algebraic natural bundles and the finite-jet question in Grothendieck's archive](next/algebraic_natural_bundles_and_the_finite_jet_question_in_grothendieck) | 10 |
 | [Counterexamples to the positivity and saturation hypotheses of GCT VI](next/counterexamples_to_the_positivity_and_saturation_hypotheses_of_gct_vi) | 27 |
-| [Connes's cutoff trace formula over the rationals](next/connes_s_cutoff_trace_formula_over_the_rationals) | 41 |
-| [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields) | 17 |
+| [Connes's cutoff trace formula over the rationals](next/connes_s_cutoff_trace_formula_over_the_rationals) | 43 |
+| [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields) | 20 |
 | [Stable bundles of small discriminant and the fundamental group of a surface](next/stable_bundles_of_small_discriminant_and_the_fundamental_group_of_a_su) | 13 |
 | [Boundary K-theory of semilocal adele spaces, after Connes and Consani](next/boundary_k_theory_of_semilocal_adele_spaces_after_connes_and_consani) | 32 |
 | [Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dedekind zeta functions, after Koiran](next/hilbert_s_nullstellensatz_is_in_am_from_a_zero_free_half_plane_of_dede) | 16 |

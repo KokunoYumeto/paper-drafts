@@ -1390,7 +1390,7 @@ with its length vector. It does not assert that one of its cap domains
 determines that vector. The projective connection of a hyperbolic
 three-string vertex, including its dependence on all three lengths,
 is explicit in F\i rat's work
-\cite[equations~(3.5)--(3.6), p.~12]{Firat2021}. We use that formula
+\cite[equation~(3.11), p.~14]{Firat2021}. We use that formula
 as a known input in Section~\ref{sec-cap-jets}; its elementary
 coefficient comparison gives a concrete counterexample to the
 tentative independence claim. Ghosh and Gupta's grafting theorem
@@ -1656,7 +1656,7 @@ In the coordinate $z$ its projective connection is
              +\frac{A_\infty-A_0-A_1}{z(z-1)}.
 \end{equation}
 For positive lengths this is F\i rat's formula
-\cite[equations~(3.5)--(3.6), p.~12]{Firat2021}.
+\cite[equation~(3.11), p.~14]{Firat2021}.
 The same expression allows cusps. To justify this form directly,
 Lemma~\ref{lem-cap-local-model} gives the prescribed double-pole
 coefficients. A rational projective connection on the sphere with
@@ -1667,6 +1667,10 @@ points; its divisor would have degree at least $-3$, whereas a
 quadratic differential on the sphere has degree $-4$, so it must
 vanish. This argument also explains why there are no accessory
 parameters in the three-puncture case.
+
+For positive lengths the formula for $b$ below is already explicit in
+\cite[equation~(1.3a), p.~4]{Firat2021}. The coefficient comparison also
+gives $c$, and it allows zero lengths at the other ends.
 
 \begin{proposition}[The first two normalized cap coefficients]
 \label{prop-cap-coefficients}
@@ -3477,6 +3481,8 @@ inequalities used in the examples.
 Theorem~\ref{thm-cap-rigidity} from its statement and the cap
 definition; a targeted proof check was made by Claude Opus~5.5 at effort high on 23~November. The coefficient identities
 were checked by exact symbolic computation (\emph{Cap-coordinate coefficient check}) and recomputed by Claude Opus~5.5 at effort max on 30~November.
+On 1~December GPT-6 Astra (OpenAI), ChatGPT Pro mode, checked the published text of this part again; it found the locator of F\i rat's formula for the
+projective connection wrong and the coefficient $b$ already in his paper. Both are corrected here, after F\i rat's equations were opened.
 
 \emph{Part~III.} Checked on 30~November by separate reconstructions of the main statements by the writing model. Claude Opus~5.5 at effort max followed every proof and recomputed with a program of its own the differential equation, the Wronskian, the lifted phase at the cusp, the radius, its monotonicity and endpoints, the two integral forms of the phase derivative and the modulus of the developing map on the seams.
 

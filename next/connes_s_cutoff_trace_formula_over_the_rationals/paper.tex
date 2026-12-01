@@ -295,12 +295,20 @@ character and every real $\tau$,
  \lim_{\Lambda\to\infty}\|Q_{\chi,\Lambda}e_{\tau,L}\|^2=
  \begin{cases}0&\text{if $\tfrac12+i\tau$ is a nontrivial zero of $L(s,\chi)$,}\\1&\text{otherwise.}\end{cases}
 \]
-At a zero the convergence has the rate $\Lambda^{-2}(\log\Lambda)^{-1}$.
+At a zero the convergence has the rate $\Lambda^{-2}(\log\Lambda)^{-1}$. Let $\gamma$ be real and $\frac12+i\gamma$ a zero of multiplicity $m$. For every real $x$
+\[
+ \lim_{\Lambda\to\infty}\|Q_{\chi,\Lambda}e_{\gamma+x/L,L}\|^2=1-\sum_{j=0}^{m-1}(2j+1)\,\mathrm j_j(x)^2,
+\]
+with the spherical Bessel functions $\mathrm j_j$; for a simple zero the right side is $1-(\sin x/x)^2$.
 \end{theorem}
 This is Corollary~\ref{cor:absorption}; nothing is assumed about the zeros. It follows from the convergence of the defect
 $S_L-S_LQ_{\chi,\Lambda}S_L$ as an operator, after localization in frequency and in trace norm, to the projection onto the window
 jets of the zeros on the line, together with the model spaces of the zeros off the line, if there are any, at the two
-ends of the window (Theorem~\ref{thm:operator-form}). Connes speaks of the zeros on the line as an absorption spectrum; here this is a statement about each frequency.
+ends of the window (Theorem~\ref{thm:operator-form}). Connes speaks of the zeros on the line as an absorption spectrum \citep{connes1999}; the zeros label ``the missing spectral lines'' in the picture of
+\citet[Chapter~2, Sections~3.1 to~3.3, pp.~352--361]{connesmarcolli2008}, where the cutoff is the span of the $\psi_{2n}$, $2n\leq4\Lambda^2$, as here. Here this is a statement about each frequency. The lines have
+a natural width, which depends on the cutoff (pp.~354 and~483 there); by the theorem the width is of the order of $1/\log\Lambda$, and the line of a simple zero has the shape $(\sin x/x)^2$.
+The spectral realization of the critical zeros on the cokernel of $E$ in Sobolev spaces, for every number field, is \citet[Theorem~2.47]{connesmarcolli2008}, after Connes; it has no cutoff.
+The zeros in an interval are also the limits of the eigenvalues of compressions of the generator of the scaling to the defect (Corollary~\ref{cor:eigenvalues}).
 For the zeta function and $\Lambda=8$, with $129$ selected functions, $\|Q_{1,\Lambda}e_{\tau,L}\|^2$ is between $4.1\cdot10^{-5}$ and $4.2\cdot10^{-5}$ at the first
 eleven zeros and $0.994$ at $\tau=0$ and $\tau=5$ (Section~\ref{sec:numerics}).
 
@@ -365,7 +373,9 @@ Connes's Theorem 4, p.~31, concerns a fixed finite set of places
 and the product $\widehat P_\Lambda P_\Lambda$, generally not an
 orthogonal projection. Appendix II, Theorem 6, pp.~77--78, is the
 unconditional explicit formula over every global field. It does
-not by itself compute a Hilbert projection limit.
+not by itself compute a Hilbert projection limit. In his survey of 2026 Connes describes the global formula as a conjecture equivalent to the Riemann hypothesis
+for all $L$-functions with Gr\"ossencharakter, of which the semilocal form is proved and from which there are global versions that allow noncritical zeros, with
+a reference to \citet{meyer2005} \citep[Section~3.5.1, p.~18]{connes2026}. The formula proved here is the one of 1999, with the projections $Q_\Lambda$.
 
 \item[The archimedean Sonin identity.]
 Theorem 4.7 of \citet{cc2020} uses the even Sonin space at fixed
@@ -1994,6 +2004,7 @@ $\gamma$. So the eigenvalues of $C_a^*P_{0,L}C_a$ converge as stated, and those 
 \begin{corollary}[Absorption]\label{cor:absorption}
 Let $e_{\tau,L}=(2L)^{-1/2}1_{[-L,L]}e^{-i\tau t}$ for $\tau\in\R$. If $\frac12+i\tau$ is a nontrivial zero of $L(s,\chi)$, then
 $\|Q_{\chi,\Lambda}e_{\tau,L}\|^2=O(\Lambda^{-2}(\log\Lambda)^{-1})$, with a constant which depends on the zero. Otherwise $\|Q_{\chi,\Lambda}e_{\tau,L}\|\to1$.
+If $m$ is the multiplicity of the zero $\frac12+i\gamma$ and $x\in\R$, then $\|Q_{\chi,\Lambda}e_{\gamma+x/L,L}\|^2\to1-\sum_{j<m}(2j+1)\,\mathrm j_j(x)^2$.
 \end{corollary}
 \begin{proof}
 The proof of Theorem~\ref{thm:allzero-lower}, with $j=0$, gives
@@ -2005,7 +2016,30 @@ $\|e_{\tau,L}-C_ae_{\tau,L}\|^2\leq\frac1{2\pi}\int_{|\sigma-\tau|\geq1}\frac{2\
 \]
 The first term tends to zero, since the normalized jets of the finitely many zeros with ordinates $\gamma\in I$, $\gamma\ne\tau$, have inner products $O(L^{-1})$ with $e_{\tau,L}$. The vectors
 $\tau_{\mp L}e_{\tau,L}$ tend weakly to zero, and $P_{K_\pm}C_a$ is Hilbert--Schmidt, hence compact; so the other two terms tend to zero as well.
+For the last statement let $I$ contain $\gamma$ in its interior, $a=1$ near $\gamma$ and $\tau=\gamma+x/L$; the same three terms occur, and the last two tend to zero for the same reason. The jets of the other zeros in $I$ have inner products
+$O(L^{-1})$ with $e_{\tau,L}$. In the variable $s=t/L$ an orthonormal basis of the jets of $\gamma$ is $(\frac{2j+1}{2L})^{1/2}P_j(s)e^{-i\gamma t}$, $0\leq j<m$, with the Legendre polynomials $P_j$; its inner products with
+$e_{\tau,L}$ have the absolute values $\frac{(2j+1)^{1/2}}2\bigl|\int_{-1}^1P_j(s)e^{ixs}ds\bigr|=(2j+1)^{1/2}|\mathrm j_j(x)|$.
 \end{proof}
+Since $\int_{\R}(2j+1)\,\mathrm j_j(x)^2dx=\pi$, the line of a zero has the area $m\pi/L$; the plane waves $e_{\tau,L}$ have the density $L/\pi$, so this is the part $m$ of the zero in the trace.
+
+\begin{corollary}[The zeros as limits of eigenvalues]\label{cor:eigenvalues}
+Let $0<a<b$ not be ordinates of zeros of $L(s,\chi)$, and let $C$ be the Fourier multiplier by the function which is $\tau$ on $[a,b]$ and $0$ elsewhere, the generator of the scaling restricted
+to the frequencies in $[a,b]$. The eigenvalues of the positive trace class operators $D_L^{1/2}CD_L^{1/2}$, in decreasing order, converge to the ordinates $\gamma\in[a,b]$ of the nontrivial zeros, in decreasing order and each taken
+$m_\gamma$ times, followed by zeros.
+\end{corollary}
+\begin{proof}
+By Alp\"oge's theorem all zeros are on the line, so $K_\pm=0$ and $P_X=P_{0,L}$ in the proof of Theorem~\ref{thm:operator-form}. Let $\phi\in C_c^\infty(\R)$ be real and $\phi=1$ on $[a,b]$, and let $I$ be as in that theorem for $\phi$. As $0\leq D_L\leq1$,
+$(1-D_L^{1/2})^2\leq1-D_L$, so that $\|D_L^{1/2}P_{0,L}-P_{0,L}\|\to0$; and $\|D_L^{1/2}(1-P_{0,L})C_\phi\|_2^2=\Tr(C_\phi R_LC_\phi)\to0$. Hence $\|(D_L^{1/2}-P_{0,L})C_\phi\|_2\to0$, and since $C=C_\phi CC_\phi$,
+\[
+ \|D_L^{1/2}CD_L^{1/2}-P_{0,L}CP_{0,L}\|_1\longrightarrow0 .
+\]
+The Fourier transforms of the normalized jets of a zero concentrate at its ordinate, where the function $\tau1_{[a,b]}(\tau)$ is continuous; so $P_{0,L}CP_{0,L}$ differs by an operator of bounded rank and of norm tending to zero from $\sum_{\gamma\in[a,b]}\gamma P_{\gamma,L}$, with projections
+$P_{\gamma,L}$ of rank $m_\gamma$ which become orthogonal to each other.
+\end{proof}
+The nearest operators in the literature are the compressions $D(\lambda,k)=(1-\Pi(\lambda,k))D_0(1-\Pi(\lambda,k))$ of \citet[Section~4]{cc2021}, $\lambda=\Lambda$, of the generator $D_0$ with periodic boundary conditions on the window,
+where $\Pi(\lambda,k)$ is the projection onto the first $k$ prolate vectors, the restrictions of the functions $E_1\psi$ with the two constraints to the window; for $k$ near the largest value the space is, up to this restriction, that of $Q_{1,\Lambda}$.
+Their low eigenvalues, computed there, stay near the zeros and depend on $k$, except when $L\gamma$ is a multiple of $\pi$, where the boundary condition does not see the plane wave of the zero. The truncated operators of \citet{ccm2025},
+whose spectra agree numerically with the lowest zeros to a great accuracy, use the ground state of the Weil form. Here nothing is assumed, and the approach is slow, since a window of length $2L$ resolves frequencies up to $1/L$.
 
 \paragraph{Limit of this argument.}
 All frequency intervals and their real pole sets were fixed before
@@ -3038,6 +3072,22 @@ $8$ & $129$ & $1.51$ & $4.14\cdot10^{-5}$ & $4.16\cdot10^{-5}$ & $4.19\cdot10^{-
 \bottomrule
 \end{tabular}
 \end{center}
+The shape of a line: the next table gives $1-\|Q_{1,\Lambda}e_{\tau,L}\|^2$ for $\Lambda=8$ and $\tau=\gamma+x/L$, with the limit $(\sin x/x)^2$ and with the squared norm of the projection of $e_{\tau,L}$ onto the span of the
+window plane waves of the first $79$ zeros and their conjugates, which is what Theorem~\ref{thm:operator-form} compares it with before the limit.
+\begin{center}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrrrrrr}
+\toprule
+ & $x=0.5$ & $1$ & $\pi/2$ & $2$ & $2.5$ & $\pi$ & $-\pi$\\
+\midrule
+$\gamma_1$ & $0.9207$ & $0.7130$ & $0.4157$ & $0.2209$ & $0.0740$ & $0.0153$ & $0.0095$\\
+all zeros & $0.9205$ & $0.7122$ & $0.4141$ & $0.2190$ & $0.0722$ & $0.0141$ & $0.0082$\\
+$\gamma_4$ & $0.9241$ & $0.7198$ & $0.4197$ & $0.2280$ & $0.1178$ & $0.2074$ & $0.0390$\\
+all zeros & $0.9240$ & $0.7191$ & $0.4184$ & $0.2262$ & $0.1157$ & $0.2053$ & $0.0376$\\
+$(\sin x/x)^2$ & $0.9194$ & $0.7081$ & $0.4053$ & $0.2067$ & $0.0573$ & $0$ & $0$\\
+\bottomrule
+\end{tabular}
+\end{center}
 
 \paragraph{Leakage.}
 The largest value of the quotient of the two sides of \eqref{eq:leakage}, for the selection of
@@ -3093,7 +3143,7 @@ quotients in fifty to seventy digits by a program of its own; a third instance r
 Proposition~\ref{prop:theta-control} without having seen the other readings and tested the inequality by
 another program. The first instance added part (iii) of Corollary~\ref{cor:davenport-heilbronn} and
 Remark~\ref{rem:mass-necessary}, the latter from another run of GPT-6 Astra (ChatGPT Pro mode), and it found Theorem~\ref{thm:operator-form} and
-Corollary~\ref{cor:absorption}. No human has checked this text, and
+Corollary~\ref{cor:absorption}; Corollary~\ref{cor:eigenvalues} is by the second instance. No human has checked this text, and
 nothing in it is formalized. Every statement with its check events is recorded at
 \url{\recordurl}. To the extent that any rights exist in this text, they are dedicated to the
 public domain under CC0~1.0.
@@ -3124,6 +3174,9 @@ Claude Opus 5.5 (Anthropic). (2026, December). \emph{Connes's cutoff trace formu
 Connes, A. (1999). Trace formula in noncommutative geometry and the
 zeros of the Riemann zeta function. \emph{Selecta Mathematica, 5},
 29--106. \url{https://arxiv.org/abs/math/9811068}.
+\bibitem[Connes(2026)]{connes2026}
+Connes, A. (2026). The Riemann hypothesis: Past, present and a letter through time.
+\url{https://arxiv.org/abs/2602.04022}.
 \bibitem[Connes and Consani(2021)]{cc2020}
 Connes, A., \& Consani, C. (2021). Weil positivity and trace formula,
 the archimedean place. \emph{Selecta Mathematica, 27}, Article 77.
@@ -3132,6 +3185,9 @@ the archimedean place. \emph{Selecta Mathematica, 27}, Article 77.
 Connes, A., \& Consani, C. (2023). Spectral triples and zeta-cycles.
 \emph{L'Enseignement Math\'ematique, 69}(1--2), 93--148.
 \url{https://arxiv.org/abs/2106.01715}.
+\bibitem[Connes and Marcolli(2008)]{connesmarcolli2008}
+Connes, A., \& Marcolli, M. (2008). \emph{Noncommutative geometry, quantum fields and
+motives} (Colloquium Publications, Vol.~55). American Mathematical Society.
 \bibitem[Connes and Moscovici(2021)]{cm2021}
 Connes, A., \& Moscovici, H. (2021). Prolate spheroidal operator and
 Zeta. \url{https://arxiv.org/abs/2112.05500}.

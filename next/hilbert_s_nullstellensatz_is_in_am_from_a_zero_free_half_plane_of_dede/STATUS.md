@@ -1,6 +1,6 @@
 # Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dedekind zeta functions, after Koiran
 
-State on 01 December 2026, 16:50 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `0a1f328752189bee171d7b57e25dea995ff6eaac52f584a2d94a963eb25e6de0`.
+State on 01 December 2026, 17:27 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `35eea3f4628d66999993410611545ab768d6bdbc21c2b9a5a17f06cc129e6732`.
 
 ## Abstract
 
@@ -22,4 +22,4 @@ Where the records are. https://github.com/KokunoYumeto/mathematics-workbenches
 
 The text and accompanying work are dedicated to the public domain under CC0 1.0.
 
-Theorem E. The reductions for the null cone and for the intersection of orbit closures were found by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in a research run of 21 November 2026 that is not published. Claude Opus 5.5 (Anthropic) at effort max read their proofs on 1 December 2026, added the problem of closed orbits and the moment polytope, wrote Section 6, and compared the equivalences with known answers by a program in Sage: binary quartics under SL_2 (24 pairs, 30 orbits) and three-qubit states (four classes, 64 spectra each), without a disagreement. Section 6 has been read by its author model only.
+Theorem E. The reductions for the null cone and for the intersection of orbit closures were found by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in a research run of 21 November 2026 that is not published. Claude Opus 5.5 (Anthropic) at effort max read their proofs on 1 December 2026, added the problem of closed orbits and the moment polytope, wrote Section 6, and compared the equivalences with known answers by a program in Sage: binary quartics under SL_2 (24 pairs, 30 orbits) and three-qubit states (four classes, 64 spectra each), without a disagreement. Section 6 was read, every step redone, by a second session (1 December 2026).
