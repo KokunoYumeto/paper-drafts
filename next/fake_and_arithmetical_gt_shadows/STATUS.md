@@ -1,6 +1,6 @@
 # Fake and arithmetical GT-shadows
 
-State on 01 December 2026, 15:50 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `bdf07266f64d41c0facf43eec8238c12a1eec865fab735e2c642971eac71bd07`.
+State on 01 December 2026, 16:06 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `bdf07266f64d41c0facf43eec8238c12a1eec865fab735e2c642971eac71bd07`.
 
 ## Abstract
 

@@ -1,6 +1,6 @@
 # Boundary K-theory of semilocal adele spaces, after Connes and Consani
 
-State on 01 December 2026, 15:50 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `5a8e0f1a594c495cb76f00a98a888c89320dacb641d468c825db2d9cc3fb0fee`.
+State on 01 December 2026, 16:06 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `5a8e0f1a594c495cb76f00a98a888c89320dacb641d468c825db2d9cc3fb0fee`.
 
 ## Abstract
 

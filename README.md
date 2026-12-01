@@ -29,6 +29,8 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 | [Windowed Weil forms and pair-correlation tests, after Mori and Wiktorowicz](next/windowed_weil_forms_and_pair_correlation_tests_after_mori_and_wiktorow) | 13 |
 | [Grothendieck's finiteness questions on fundamental groups (SGA 2, Exposé XIII, 3.1, and the Montpellier notes, cote 29)](next/grothendieck_s_finiteness_questions_on_fundamental_groups_sga_2_expose) | 24 |
 | [Descent of proper families, abelian schemes and p-divisible groups along proper morphisms (on a remark in SGA 7, Exposé IX)](next/descent_of_proper_families_abelian_schemes_and_p_divisible_groups_alon) | 19 |
+| [Stable bundles of small discriminant and the fundamental group of a surface](next/stable_bundles_of_small_discriminant_and_the_fundamental_group_of_a_su) | 13 |
+| [Grothendieck's elementary operations do not generate all profinite automorphisms](next/grothendieck_s_elementary_operations_do_not_generate_all_profinite_aut) | 11 |
 
 ## Further papers
 
@@ -38,4 +40,5 @@ Texts of 1 December 2026 that are not prepared for posting yet.
 |---|---|
 | [A leakage inequality for Hankel transforms (note)](further/a_leakage_inequality_for_hankel_transforms_note) | 5 |
 | [Connes's cutoff for imaginary quadratic fields and holomorphic newforms](further/connes_s_cutoff_for_imaginary_quadratic_fields_and_holomorphic_newform) | 13 |
+| [Connes's cutoff for L-functions of degree at most three (being corrected: poles on one side only)](further/connes_s_cutoff_for_l_functions_of_degree_at_most_three_being_correcte) | 14 |
 | [Linearization (note)](further/linearization_note) | 3 |
