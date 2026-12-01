@@ -1,6 +1,6 @@
 # The pro-2 Grothendieck-Teichmüller group
 
-State on 01 December 2026, 20:54 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f93a1fcdc0f2417f746e75715652af58bc52a16b7f0a11535bdb6fc2d9c391e5`.
+State on 01 December 2026, 21:25 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f93a1fcdc0f2417f746e75715652af58bc52a16b7f0a11535bdb6fc2d9c391e5`.
 
 ## Abstract
 

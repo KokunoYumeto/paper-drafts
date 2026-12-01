@@ -42,6 +42,8 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 | [Grothendieck's collar question: hyperbolic metrics need not increase (now Part V of hexagon:2612.00005)](next/grothendieck_s_collar_question_hyperbolic_metrics_need_not_increase_no) | 1 |
 | [A noncongruence pair in Grothendieck's triangulation programme](next/a_noncongruence_pair_in_grothendieck_s_triangulation_programme) | 11 |
 | [Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample](next/grothendieck_s_henselian_comparison_question_closed_points_proper_comp) | 19 |
+| [Small finite models of the complex projective plane after Ben-Bassat](next/small_finite_models_of_the_complex_projective_plane_after_ben_bassat) | 13 |
+| [A short proof of Deligne's bound for Frobenius eigenvalues, after Alpöge](next/a_short_proof_of_deligne_s_bound_for_frobenius_eigenvalues_after_alpog) | 15 |
 
 ## Further papers
 
