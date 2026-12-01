@@ -1,6 +1,6 @@
 # Lidskii's trace formula in Grothendieck's archive and the Fuglede–Kadison determinant
 
-State on 01 December 2026, 17:58 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `e8bd3b2c4ad2f78b2f8b3d66487e1ef1beb368304b484f1d1c72d04fa8037d83`.
+State on 01 December 2026, 18:07 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `e8bd3b2c4ad2f78b2f8b3d66487e1ef1beb368304b484f1d1c72d04fa8037d83`.
 
 ## Abstract
 
