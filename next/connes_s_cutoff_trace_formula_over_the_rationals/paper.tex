@@ -41,7 +41,9 @@ or separation of the zeros is used. Summed over characters, the limit is Weil's
 distribution on every Bruhat test of the id\`ele class group of $\Q$ if and only if
 the Riemann hypothesis holds for zeta and every Dirichlet $L$-function. By
 Alp\"oge's theorem it does, so Connes's global trace formula over $\Q$ holds for
-these projections. The proof combines a leakage inequality for the selected prolate
+these projections. The defect converges as an operator too, localized in frequency and in trace norm; for every
+real $\tau$ the plane wave $e^{-i\tau t}$ on the window is asymptotically in the range of the projection, unless
+$\frac12+i\tau$ is a zero, and then it is asymptotically orthogonal to it. The proof combines a leakage inequality for the selected prolate
 functions, Hardy model spaces at the two ends of the window, and a contour estimate
 which is uniform in clusters of zeros. It uses no arithmetic beyond the functional
 equation and absolute convergence far to the right, and holds for Dirichlet series with
@@ -284,6 +286,23 @@ hypothesis. The limit is $\sum_\rho m_\rho H(\rho-\frac12)$ for every $h$ if and
 if all these zeros are on the line, and then the series is one Dirichlet $L$-function times a
 Dirichlet polynomial, by a theorem of \citet{saiasweingartner2009}; for the function of
 \citet{davenportheilbronn1936} the limit exists and is different (Corollary~\ref{cor:davenport-heilbronn}).
+
+The zeros on the critical line are visible in the projections one by one.
+\begin{theorem}[Absorption]\label{thm:intro-absorption}
+For $\tau\in\R$ put $e_{\tau,L}(t)=(2L)^{-1/2}1_{[-L,L]}(t)e^{-i\tau t}$, $L=\log\Lambda$. For every primitive Dirichlet
+character and every real $\tau$,
+\[
+ \lim_{\Lambda\to\infty}\|Q_{\chi,\Lambda}e_{\tau,L}\|^2=
+ \begin{cases}0&\text{if $\tfrac12+i\tau$ is a nontrivial zero of $L(s,\chi)$,}\\1&\text{otherwise.}\end{cases}
+\]
+At a zero the convergence has the rate $\Lambda^{-2}(\log\Lambda)^{-1}$.
+\end{theorem}
+This is Corollary~\ref{cor:absorption}; nothing is assumed about the zeros. It follows from the convergence of the defect
+$S_L-S_LQ_{\chi,\Lambda}S_L$ as an operator, after localization in frequency and in trace norm, to the projection onto the window
+jets of the zeros on the line, together with the model spaces of the zeros off the line, if there are any, at the two
+ends of the window (Theorem~\ref{thm:operator-form}). Connes speaks of the zeros on the line as an absorption spectrum; here this is a statement about each frequency.
+For the zeta function and $\Lambda=8$, with $129$ selected functions, $\|Q_{1,\Lambda}e_{\tau,L}\|^2$ is between $4.1\cdot10^{-5}$ and $4.2\cdot10^{-5}$ at the first
+eleven zeros and $0.994$ at $\tau=0$ and $\tau=5$ (Section~\ref{sec:numerics}).
 
 \subsection{Proof overview}
 The prolate boundary is a genuine difficulty. Landau's transition
@@ -1931,6 +1950,63 @@ to one on any given compact set bounds its masses uniformly; uniform
 approximation by smooth tests then gives vague convergence.
 \end{proof}
 
+The same proof gives more than the limit of a trace.
+\begin{theorem}[The defect as an operator]\label{thm:operator-form}
+Let $a\in C_c^\infty(\R)$. Let $I$ be a compact interval with $\operatorname{supp}a$ in its interior whose endpoints are not
+ordinates of zeros on the critical line, $P_{0,L}$ the projection onto the span of the window jets
+$1_{[-L,L]}t^je^{-i\gamma t}$, $0\leq j<m_\gamma$, of the zeros $\frac12+i\gamma$ with $\gamma\in I$, and $K_\pm$ the orthogonal complements of the
+closures $M_\pm$ of the theta images at the two endpoints, as in the last proof; $(\tau_rf)(t)=f(t-r)$. Then
+\begin{equation}\label{eq:operator-form}
+ \bigl\|C_a^*\bigl(D_L-P_{0,L}-\tau_LP_{K_+}\tau_{-L}-\tau_{-L}P_{K_-}\tau_L\bigr)C_a\bigr\|_1\longrightarrow0 .
+\end{equation}
+All nontrivial zeros are on the critical line if and only if $\|C_a^*(D_L-P_{0,L})C_a\|_1\to0$ for every $a$. In that case, which is the
+actual one by Alp\"oge's theorem, the eigenvalues of the trace class operators $C_a^*D_LC_a$, in decreasing order, converge to the
+numbers $|a(\gamma)|^2$, each taken $m_\gamma$ times, followed by zeros.
+\end{theorem}
+\begin{proof}
+Let $X$ consist of the zeros on the line with ordinate in $I$ and of finitely many zeros off the line, and let $P_X$ be the projection onto the span of
+their window vectors as in Theorem~\ref{thm:allzero-lower}. By the proof of that theorem $\|Q_{\chi,\Lambda}P_X\|\to0$, hence
+$\|D_LP_X-P_X\|\to0$, and
+\[
+ D_L=P_X+R_L+o(1),\qquad R_L=(1-P_X)D_L(1-P_X)\geq0,
+\]
+where the error has a rank at most $2\dim P_X$, so that it is small in trace norm too. By Theorem~\ref{thm:rational-local-limit} and
+Theorem~\ref{thm:finite-packet}, applied to $|a|^2$,
+\[
+ \|C_a^*R_LC_a\|_1=\Tr(C_a^*R_LC_a)\longrightarrow\varepsilon(X):=\sum_{\rho\notin X}m_\rho\int|a|^2d\mu_{\alpha_\rho,\gamma_\rho}.
+\]
+The vectors of the zeros on the line, normalized, and those of the zeros to the right and to the left of it, moved to their ends of the window,
+converge to independent families, and the inner products between vectors of different kinds tend to zero. So $P_X$ differs by
+an operator of bounded rank and of norm tending to zero from
+\[
+ P_{0,L}+\tau_LP_{K_{+,X}}\tau_{-L}+\tau_{-L}P_{K_{-,X}}\tau_L ,
+\]
+where
+$K_{\pm,X}\subset K_\pm$ are the finite model spaces. Moreover
+$\|C_a^*(P_{K_\pm}-P_{K_{\pm,X}})C_a\|_1$ is the sum of the integrals in $\varepsilon(X)$ over the zeros off the line and not in $X$ on that side. Hence the limes superior of the left side of
+\eqref{eq:operator-form} is at most $2\varepsilon(X)$, and $\varepsilon(X)\to0$ as $X$ grows; the zeros on the line outside $I$ contribute nothing to it.
+
+If all zeros are on the line, $K_\pm=0$. Conversely, if $\|C_a^*(D_L-P_{0,L})C_a\|_1\to0$ for every $a$, the limits of the traces agree, and $\sum_{\alpha_\rho\ne0}m_\rho\int|a|^2d\mu_{\alpha_\rho,\gamma_\rho}=0$.
+The normalized vectors $e_{\gamma,L}$, and an orthonormal basis of the jets of one zero, become orthonormal for different zeros, and $\|C_af-a(\gamma)f\|\to0$ for them, because their Fourier transforms concentrate at
+$\gamma$. So the eigenvalues of $C_a^*P_{0,L}C_a$ converge as stated, and those of $C_a^*D_LC_a$ with them.
+\end{proof}
+
+\begin{corollary}[Absorption]\label{cor:absorption}
+Let $e_{\tau,L}=(2L)^{-1/2}1_{[-L,L]}e^{-i\tau t}$ for $\tau\in\R$. If $\frac12+i\tau$ is a nontrivial zero of $L(s,\chi)$, then
+$\|Q_{\chi,\Lambda}e_{\tau,L}\|^2=O(\Lambda^{-2}(\log\Lambda)^{-1})$, with a constant which depends on the zero. Otherwise $\|Q_{\chi,\Lambda}e_{\tau,L}\|\to1$.
+\end{corollary}
+\begin{proof}
+The proof of Theorem~\ref{thm:allzero-lower}, with $j=0$, gives
+$|\int_{-L}^LE_\chi\psi(t)e^{i\gamma t}dt|\leq C\Lambda^{-1}\|E_\chi\psi\|$ for a zero $\frac12+i\gamma$ and all selected $\psi$, with the two constraints if $\chi=1$. As
+$E_\chi\psi$ runs over the range of $Q_{\chi,\Lambda}$, this is the first statement. Let $\frac12+i\tau$ not be a zero, $a\in C_c^\infty(\R)$ with $0\leq a\leq1$ and $a=1$ on $[\tau-1,\tau+1]$. Then
+$\|e_{\tau,L}-C_ae_{\tau,L}\|^2\leq\frac1{2\pi}\int_{|\sigma-\tau|\geq1}\frac{2\sin^2L(\sigma-\tau)}{L(\sigma-\tau)^2}d\sigma=O(L^{-1})$. By \eqref{eq:operator-form}
+\[
+ 1-\|Q_{\chi,\Lambda}e_{\tau,L}\|^2=\langle D_Le_{\tau,L},e_{\tau,L}\rangle=\|P_{0,L}e_{\tau,L}\|^2+\|P_{K_+}C_a\tau_{-L}e_{\tau,L}\|^2+\|P_{K_-}C_a\tau_Le_{\tau,L}\|^2+o(1).
+\]
+The first term tends to zero, since the normalized jets of the finitely many zeros with ordinates $\gamma\in I$, $\gamma\ne\tau$, have inner products $O(L^{-1})$ with $e_{\tau,L}$. The vectors
+$\tau_{\mp L}e_{\tau,L}$ tend weakly to zero, and $P_{K_\pm}C_a$ is Hilbert--Schmidt, hence compact; so the other two terms tend to zero as well.
+\end{proof}
+
 \paragraph{Limit of this argument.}
 All frequency intervals and their real pole sets were fixed before
 letting $\Lambda$ grow.  The constants in the smooth part of
@@ -2775,6 +2851,8 @@ Theorem~\ref{thm:unconditional-frequency-tightness}, are unchanged.
 bounded partial sums, and the theta control.
 \end{proof}
 
+Theorem~\ref{thm:operator-form} and Corollary~\ref{cor:absorption} hold under the same hypotheses, with the same proofs.
+
 \begin{corollary}\label{cor:davenport-heilbronn}
 Let $\omega$ be as in \eqref{eq:periodic-hypotheses}. The following are equivalent.
 \begin{enumerate}[label=(\roman*)]
@@ -2942,6 +3020,25 @@ $L(s,\omega)=(1+2^{-s})L(s,\chi_{-3})$, the zeros off the line are exactly $i\pi
 Gaussians of width $w=0.4$, $0.8$, $1.6$ about the first of them, $4.532$, $\mathrm{Def}=0.4427$, $0.6721$, $0.9687$; the packet gives $0.4416$, $0.6698$, $0.9641$,
 the same ordinates on the line $0.5700$, $0.8010$, $1.0496$, and the limit is $0.4679$, $0.6597$, $0.9104$.
 
+\paragraph{Absorption.}
+For the zeta function, with the even $\psi_n$, $n\leq4\Lambda^2$, and the two constraints, the theta images were summed from their definition
+and orthonormalized. The table gives $\|Q_{1,\Lambda}e_{\tau,L}\|^2$ at zeros ($\gamma_1=14.135$, $\gamma_5=32.935$, $\gamma_{10}=49.774$) and elsewhere; $17.58$, $31.68$ and $48.89$ are
+the midpoints of $(\gamma_1,\gamma_2)$, $(\gamma_4,\gamma_5)$ and $(\gamma_9,\gamma_{10})$, whose distances are $6.89$, $2.51$ and $1.77$, while the window resolves
+$\pi/L$.
+\begin{center}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrrrrrrrrrr}
+\toprule
+$\Lambda$ & functions & $\pi/L$ & $\gamma_1$ & $\gamma_5$ & $\gamma_{10}$ & $0$ & $5$ & $10$ & $17.58$ & $31.68$ & $48.89$\\
+\midrule
+$3$ & $19$ & $2.86$ & $1.38\cdot10^{-3}$ & $1.88\cdot10^{-3}$ & $3.75\cdot10^{-3}$ & $0.980$ & $0.980$ & $0.938$ & $0.932$ & $0.080$ & $0.008$\\
+$4$ & $33$ & $2.27$ & $4.26\cdot10^{-4}$ & $4.64\cdot10^{-4}$ & $5.42\cdot10^{-4}$ & $0.989$ & $0.989$ & $0.975$ & $0.891$ & $0.248$ & $0.044$\\
+$6$ & $73$ & $1.75$ & $1.01\cdot10^{-4}$ & $1.02\cdot10^{-4}$ & $1.05\cdot10^{-4}$ & $0.995$ & $0.992$ & $0.976$ & $0.989$ & $0.644$ & $0.157$\\
+$8$ & $129$ & $1.51$ & $4.14\cdot10^{-5}$ & $4.16\cdot10^{-5}$ & $4.19\cdot10^{-5}$ & $0.994$ & $0.994$ & $0.985$ & $0.973$ & $0.885$ & $0.315$\\
+\bottomrule
+\end{tabular}
+\end{center}
+
 \paragraph{Leakage.}
 The largest value of the quotient of the two sides of \eqref{eq:leakage}, for the selection of
 Lemma~\ref{lem:raw-estimates}, is the largest eigenvalue of a matrix of the size of the selected space:
@@ -2968,13 +3065,12 @@ The characters are fixed. The limit concerns every compactly supported smooth te
 but gives no uniform estimate when the conductor, or a set of finite places, grows
 with the cutoff (only the theta control of Proposition~\ref{prop:theta-control} is
 uniform in the conductor); such an estimate would be needed to compare the present
-projections with a growing semilocal construction. The theorem also says nothing about a single
-eigenvector: the ground state of the localized Weil form, its simplicity and its
-approximation by prolate functions are questions about the operator, and the scalar
-trace formula gives no bound for them. Finally the positivity of the harmonic zero
+projections with a growing semilocal construction. Theorem~\ref{thm:operator-form} concerns the defect in a fixed
+frequency window; the ground state of the localized Weil form, its simplicity and its
+approximation by prolate functions are questions about a whole form, and nothing here
+gives a bound for them. Finally the positivity of the harmonic zero
 measure permits repeated zeros; simplicity is a separate question. The corresponding
-limits at a complex place, for holomorphic newforms, for Artin functions of degree
-two and three and for $\mathrm{GL}_n$ over $\Q$ are the subject of two papers in preparation.
+theorems over every number field, and for the $L$-functions of $\mathrm{GL}_n$, are in \citet{cutofffields2026}.
 
 \section*{Note on method}
 The theorems and proofs were found and written by GPT-6 Astra (OpenAI, ChatGPT Pro
@@ -2996,7 +3092,8 @@ line. The first instance then read the whole again and recomputed the rows $\kap
 quotients in fifty to seventy digits by a program of its own; a third instance read Theorem~\ref{thm:leakage} and
 Proposition~\ref{prop:theta-control} without having seen the other readings and tested the inequality by
 another program. The first instance added part (iii) of Corollary~\ref{cor:davenport-heilbronn} and
-Remark~\ref{rem:mass-necessary}, the latter from another run of GPT-6 Astra (ChatGPT Pro mode). No human has checked this text, and
+Remark~\ref{rem:mass-necessary}, the latter from another run of GPT-6 Astra (ChatGPT Pro mode), and it found Theorem~\ref{thm:operator-form} and
+Corollary~\ref{cor:absorption}. No human has checked this text, and
 nothing in it is formalized. Every statement with its check events is recorded at
 \url{\recordurl}. To the extent that any rights exist in this text, they are dedicated to the
 public domain under CC0~1.0.
@@ -3020,6 +3117,9 @@ Fourier interpolation with zeros of zeta and $L$-functions.
 Burnol, J.-F. (2001). An adelic causality problem related to abelian
 $L$-functions. \emph{Journal of Number Theory, 87}(2), 253--269.
 \url{https://arxiv.org/abs/math/0001013}.
+\bibitem[Connes's cutoff over number fields(2026)]{cutofffields2026}
+Claude Opus 5.5 (Anthropic). (2026, December). \emph{Connes's cutoff trace formula over number fields}.
+\url{\recordurl}.
 \bibitem[Connes(1999)]{connes1999}
 Connes, A. (1999). Trace formula in noncommutative geometry and the
 zeros of the Riemann zeta function. \emph{Selecta Mathematica, 5},
