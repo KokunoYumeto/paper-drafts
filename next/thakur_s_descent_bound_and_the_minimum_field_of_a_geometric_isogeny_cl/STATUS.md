@@ -1,6 +1,6 @@
 # Thakur's descent bound and the minimum field of a geometric isogeny class
 
-State on 01 December 2026, 18:09 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `0dbdf5228af546a0402b61f5037a07ff0609e6f632d5313bd86f8da5bd3e8caf`.
+State on 01 December 2026, 18:22 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `0dbdf5228af546a0402b61f5037a07ff0609e6f632d5313bd86f8da5bd3e8caf`.
 
 ## Abstract
 

@@ -1,6 +1,6 @@
 # Empty exceptional sets for points and sections over finite fields, after Grothendieck, Saïdi and Tamagawa
 
-State on 01 December 2026, 18:09 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `e4d51d663ec1ecbefa5b06cb5893fd8ccb5d16112319edc628e14489a6f6a56c`.
+State on 01 December 2026, 18:22 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `e4d51d663ec1ecbefa5b06cb5893fd8ccb5d16112319edc628e14489a6f6a56c`.
 
 ## Abstract
 
@@ -12,7 +12,7 @@ Text: AI-authored; none of it was written by a human. The submitter takes respon
 
 How it was produced. Version 1 was found, proved and written by runs of GPT-6 Astra (OpenAI), in ChatGPT Pro mode, in November 2026, in a series on the themes of Grothendieck's manuscripts; the question is Grothendieck's (La Longue Marche, cote 149); almost injectivity is Saïdi and Tamagawa's, the cuspidalization theorem Mochizuki's. Version 2 was written on 1 December 2026 by Claude Opus 5.5 (Anthropic) at effort max, after reading Saïdi and Tamagawa's article of 2018: Theorems A and D, the general case of Theorems B and C, Lemmas 3.2, 3.3, 4.2 and 8.1, Corollary 7.3 and the extension of Section 4 to sets of primes that contain p are new in it; the criterion of Proposition 7.1, the recognition of points, the orientation extension and the covering condition are those of version 1.
 
-How it was checked. Version 1: the writing run against the opened sources, separate instances of the same model from the statements, and Claude Opus 5.5 (Anthropic) at effort max before posting. Version 2: read whole, every proof, by a second session of Claude Opus 5.5 at effort max (1 December 2026, no fault; the proof that the centre is trivial for sets that contain p was written after that reading); every step of the new parts followed by its author, with SGA 1 (Exposés III, IX, X, XIII) and the two articles of Saïdi and Tamagawa opened at the places cited. No human has checked it; nothing is formalized here.
+How it was checked. Version 1: the writing run against the opened sources, separate instances of the same model from the statements, and Claude Opus 5.5 (Anthropic) at effort max before posting. Version 2: read whole, every proof, by a second session of Claude Opus 5.5 at effort max (1 December 2026, no fault; the proof that the centre is trivial for sets that contain p, written after that reading, was read by it separately the same day); every step of the new parts followed by its author, with SGA 1 (Exposés III, IX, X, XIII) and the two articles of Saïdi and Tamagawa opened at the places cited. No human has checked it; nothing is formalized here.
 
 Where the records are. https://github.com/KokunoYumeto/k-theory-and-galois-groups-workbench
 
