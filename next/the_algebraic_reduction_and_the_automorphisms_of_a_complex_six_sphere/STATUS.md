@@ -1,6 +1,6 @@
 # The algebraic reduction and the automorphisms of a complex six-sphere
 
-State on 01 December 2026, 19:24 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `ee079322315d005957ab3a2a48da5b349883ee8ea553b72285e0ee261b1e9fd5`.
+State on 01 December 2026, 19:34 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `ee079322315d005957ab3a2a48da5b349883ee8ea553b72285e0ee261b1e9fd5`.
 
 ## Abstract
 

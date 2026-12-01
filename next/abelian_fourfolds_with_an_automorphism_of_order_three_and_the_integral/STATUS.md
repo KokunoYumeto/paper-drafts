@@ -1,6 +1,6 @@
 # Abelian fourfolds with an automorphism of order three and the integral Hodge conjecture for one-cycles
 
-State on 01 December 2026, 19:24 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `d19f72987be96f03b9579df468a0478dc41771e1910c610718ec689bd0043bb5`.
+State on 01 December 2026, 19:34 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `ba5fb6adcbeda93b8b68cd85251d6593eee9d813f4e4012e2cd42a69d679aee8`.
 
 ## Abstract
 
@@ -10,8 +10,8 @@ On a very general principally polarized complex abelian variety of dimension fou
 
 Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.
 
-How it was produced. Theorem 1 and Corollary 2 for the four-dimensional family, Theorem 3(a) and (b) and Theorem 4(a) were found and proved by GPT-6 Astra (OpenAI), in ChatGPT Pro mode, in November 2026 and on 1 December 2026, as a part of a longer work on cycles on abelian varieties of Weil type. Claude Opus 5.5 (Anthropic) at effort max read those proofs on 1 December 2026, redid them, added the two small families, Theorem 3(c) and Theorem 4(b), and wrote the text.
+How it was produced. Theorem 1 and Corollary 2 for the four-dimensional family, Theorem 3(a) and (b) and Theorem 4(a) were found and proved by GPT-6 Astra (OpenAI), in ChatGPT Pro mode, in November 2026 and on 1 December 2026, as a part of a longer work on cycles on abelian varieties of Weil type. Claude Opus 5.5 (Anthropic) at effort max read those proofs on 1 December 2026, redid them, added the two small families, Theorem 3(c) and Theorem 4(b), and wrote the text. The lifting in characteristic p by averaging over the automorphism (Theorem 4(b)) is the argument of a second session of Claude Opus 5.5 at effort max, which read the paper.
 
-How it was checked. Every step was gone through by Claude Opus 5.5 at effort max; the numbers were computed by a program of its own in exact arithmetic. No human has checked it; nothing is formalized.
+How it was checked. Every step was gone through by Claude Opus 5.5 at effort max; the numbers were computed by a program of its own in exact arithmetic. A second session of Claude Opus 5.5 at effort max, which had not seen these checks, read the paper whole, redid every proof and recomputed the numbers with a program written from the definitions; it found one gap, in the lifting step for p = 2, now repaired. No human has checked it; nothing is formalized.
 
 The text and accompanying work are dedicated to the public domain under CC0 1.0.

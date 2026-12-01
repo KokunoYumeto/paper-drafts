@@ -1,6 +1,6 @@
 # Grothendieck's strong transcendence prediction: a dimension formula and elliptic counterexamples
 
-State on 01 December 2026, 19:24 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f5dfbec4d57e9e489c6fdab5af4c020d3366872a390c0ff2c8b1b4ddb03f4151`.
+State on 01 December 2026, 19:34 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f5dfbec4d57e9e489c6fdab5af4c020d3366872a390c0ff2c8b1b4ddb03f4151`.
 
 ## Abstract
 
