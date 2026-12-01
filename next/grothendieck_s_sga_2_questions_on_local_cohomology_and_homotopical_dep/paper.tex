@@ -290,7 +290,9 @@ $n$ vanish exactly when $\pi_j(L)=0$ for $1\leq j\leq n-2$.
 \section{The finite torsion example}
 
 Here the obstruction is calculated from a list of triangles, without
-using a classification of compact surfaces.
+using a classification of compact surfaces. The complex is the classical
+six-vertex triangulation of $\mathbf{RP}^2$; the identical facet list
+appears in \citet[slides~3 and~6]{Balagopalan2018}.
 
 \begin{lemma}[The six-vertex complex]
 \label{lemma-six-vertex-torsion-complex}
@@ -476,9 +478,12 @@ ring $A$ and an ideal $I$, whether one always has finite generation of
 $\Hom_A(A/I,H^q_I(M))$. Grothendieck also allows the proposed restriction that $A$ be a
 quotient of a regular ring. The example below already has a regular
 base ring. Hartshorne's original counterexample uses
-a power-series coefficient ring \citep[\S3, pp.~149--151]{Hartshorne1970}.
+$A_0=k[x,y][[u,v]]$, $J=(u,v)$ and $M=A_0/(xu+yv)$
+\citep[\S3, pp.~149--151]{Hartshorne1970}.
 The following variant has polynomial coefficients, and its monomial
-calculation proves the required form directly.
+calculation proves the required form directly. A related monomial and
+\v{C}ech socle calculation for the complete local version appears in
+\citet[Example~5.1, pp.~8--9 of the author version]{HochsterYao2013}.
 
 \begin{proposition}[A polynomial form of Hartshorne's example]
 \label{proposition-polynomial-hartshorne-obstruction}
@@ -622,13 +627,22 @@ Version~2 (2 December 2026) adds the entry for Hamm and L\^e, whom version~1 nam
 a reference; their paper was not opened, and the numbers of their example and theorem
 are those of the editorial note in SGA~2. Claude Opus~5.5 at effort max searched the web, the arXiv listings of
 November 2026 and all works on Hexagon for this version on 1~December 2026 and found
-nothing newer on these questions; no statement or proof is changed. No human has checked
+nothing newer on these questions. It also adds the credits to Balagopalan and to Hochster
+and Yao and the exact form of Hartshorne's original example, found by GPT-6 Astra
+(ChatGPT Pro mode), which checked the paper on 1~December 2026 and found no error in its
+statements and proofs; it opened these three sources. No statement or proof is changed. No human has checked
 the paper. The supporting programs and check records are available
 through \url{\workbenchurl}; the permanent records are at
 \url{\recordurl}. Our text is dedicated to the public domain under
 CC0~1.0. The cited authors retain their own rights.
 
 \begin{thebibliography}{}
+
+\bibitem[Balagopalan, 2018]{Balagopalan2018}
+Balagopalan, S. (2018).
+\newblock {\em Small Triangulations of Projective Spaces}.
+\newblock Lecture slides, 18 June 2018, slides~3 and~6.
+\newblock \url{https://www.maths.tcd.ie/~hmigca-18/slides/SoniaCGA.pdf}.
 
 \bibitem[Eyral, 2000]{Eyral2000}
 Eyral, C. (2000).
@@ -667,6 +681,14 @@ Hartshorne, R. (1970).
 Hatcher, A. (2002).
 \newblock {\em Algebraic Topology}.
 \newblock Cambridge University Press.
+
+\bibitem[Hochster and Yao, 2013]{HochsterYao2013}
+Hochster, M. and Yao, Y. (2013).
+\newblock Local cohomology with support in a parameter ideal.
+\newblock {\em Journal of Pure and Applied Algebra}, 217(4):664--671.
+\newblock \url{https://doi.org/10.1016/j.jpaa.2012.08.008}.
+\newblock Author version dated 15 July 2011:
+\url{https://math.gsu.edu/yyao/eprint/cohomology.pdf}.
 
 \bibitem[Petersen, 2022]{Petersen2022}
 Petersen, D. (2022).

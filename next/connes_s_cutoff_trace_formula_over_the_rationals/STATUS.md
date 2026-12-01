@@ -1,6 +1,6 @@
 # Connes's cutoff trace formula over the rationals
 
-State on 01 December 2026, 16:19 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `3b2a236f31969208491c14896dcd894657262c5f73bd5be0ff1f2166e7351efa`.
+State on 01 December 2026, 16:25 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `3b2a236f31969208491c14896dcd894657262c5f73bd5be0ff1f2166e7351efa`.
 
 ## Abstract
 

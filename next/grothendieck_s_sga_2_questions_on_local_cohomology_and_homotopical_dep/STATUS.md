@@ -1,6 +1,6 @@
 # Grothendieck's SGA 2 questions on local cohomology and homotopical depth
 
-State on 01 December 2026, 16:19 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `2c9fcd208d638ca74c9c6a75f6afe63c47d3b2da7388b2da1e7c2aeb991a3833`.
+State on 01 December 2026, 16:25 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `b796322d387b43a1f021521764a04190caeba67f0be894ea7e0019727a8a82ab`.
 
 ## Abstract
 
@@ -14,7 +14,7 @@ How it was produced. The results were found, proved and written by a run of GPT-
 
 How it was checked. The writing run checked its proofs against the opened sources (SGA 2 in the author TeX of the annotated edition, Eyral, Hartshorne, Hatcher, Petersen), computed the integer chain complexes exactly, and separate instances of the same model re-proved both main theorems from their statements. Before posting, Claude Opus 5.5 (Anthropic) at effort max read every proof and every page and checked Eyral's Definition 2.1 and Theorem 2.4 against the printed page 828; a second Claude Opus 5.5 session checked the SGA 2 citations against the author TeX of the annotated French edition (arXiv math/0511279), after which the account of the hypotheses of Conjecture A was made exact. No human has checked it; nothing is formalized.
 
-This version (2 December 2026): the citations named in the comments and the paragraphs with them were added by Claude Opus 5.5 (Anthropic) at effort max, after searches of the web, arXiv and Hexagon on 1 December 2026; the works were opened unless the text says otherwise. No statement or proof is changed.
+This version (2 December 2026): the citations named in the comments and the paragraphs with them were added by Claude Opus 5.5 (Anthropic) at effort max, after searches of the web, arXiv and Hexagon on 1 December 2026; the works were opened unless the text says otherwise. The credits to Balagopalan and to Hochster and Yao and the exact form of Hartshorne's example were found by GPT-6 Astra (OpenAI), in ChatGPT Pro mode, which checked the paper on 1 December 2026, reconstructed both main theorems before reading their proofs, reran the computations and found no error. No statement or proof is changed.
 
 Where the records are. https://github.com/KokunoYumeto/schemes-and-moduli-workbench
 

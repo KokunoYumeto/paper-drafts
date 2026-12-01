@@ -143,11 +143,11 @@ $\operatorname{sec}_X:X(K)\to\operatorname{Sect}(\Pi_X^\Sigma/G_K)/\Delta_X^\Sig
 
 The second alternative of Theorem~\ref{thm-charp-dichotomy} does occur.
 \begin{maintheorem}\label{thm-charp-second}
-Let $C$ be a proper hyperbolic curve over a finite field $k$ of characteristic $p$, let $\Sigma$ be a nonempty set of primes not containing $p$, and let $\ell\notin\Sigma$ be a prime
+Let $C$ be a proper hyperbolic curve over a finite field $k$ of characteristic $p$, let $\Sigma$ be a set of primes containing a prime different from $p$, and let $\ell\notin\Sigma$ be a prime
 such that a nontrivial subgroup of the $\ell$-Sylow subgroup of $G_k$ acts on $\Delta_C^\Sigma$ through inner automorphisms. Then $F_C=\bar k$, and after a finite extension of $k$ every closed point whose degree is divisible by
 $\ell$ is exceptional. For $\Sigma=\{r\}$ this holds for every $\ell\ne r$.
 \end{maintheorem}
-In particular, if $E_C=\varnothing$ and $p\notin\Sigma$, then for every prime $\ell\notin\Sigma$ the $\ell$-Sylow subgroup of $G_k$ acts faithfully on $\Delta_C^\Sigma$ by outer automorphisms. We do not know whether the
+In particular, if $E_C=\varnothing$, then for every prime $\ell\notin\Sigma$ the $\ell$-Sylow subgroup of $G_k$ acts faithfully on $\Delta_C^\Sigma$ by outer automorphisms. We do not know whether the
 converse holds.
 
 \subsection{Earlier results and the contribution here}
@@ -1016,12 +1016,12 @@ are rational over $L'$ and distinct. Its image in $\Pi_{X'}^\Sigma$ is a decompo
 \section{The second alternative}
 \label{sec-charp-second}
 \begin{lemma}\label{lem-charp-centre}
-If $p\notin\Sigma\ne\varnothing$, the centre of $\Delta_C^\Sigma$ is trivial, for every proper hyperbolic curve $C$ over a field of characteristic $p$.
+If $\Sigma$ contains a prime $r\ne p$, the centre of $\Delta_C^\Sigma$ is trivial, for every proper hyperbolic curve $C$ over a field of characteristic $p$.
 \end{lemma}
 \begin{proof}
-This is well known; here is a proof. Let $z\ne1$ be central in $\Delta=\Delta_C^\Sigma$, and let $N$ be an open normal subgroup with $z\notin N$. The group $H=N\langle z\rangle$ is open and normal, and it is the group $\Delta_{C'}^\Sigma$ of a proper curve $C'$ of genus $g'\geq2$. The image of $z$ in $H/N$ is not trivial and
-$H/N$ is cyclic, so $z$ has a nontrivial image in $H^{\mathrm{ab}}=\prod_{\ell\in\Sigma}\Z_\ell^{2g'}$; let $v\ne0$ be its component at some $\ell\in\Sigma$. In the pro-$\ell$ completion of a surface group the quotient of the second by the third term of the lower central series is $\bigwedge^2\Z_\ell^{2g'}/\Z_\ell\omega$, where $\omega$ is the symplectic form.
-Since $z$ is central, $v\wedge x\in\Z_\ell\omega$ for every $x$. The form $v\wedge x$ has rank at most two and $c\,\omega$, for $c\ne0$, has rank $2g'\geq4$, so $v\wedge x=0$ for all $x$, and $v=0$, a contradiction.
+This is well known; here is a proof. Let $z\ne1$ be central in $\Delta=\Delta_C^\Sigma$, and let $N$ be an open normal subgroup of $\Delta$ with $z\notin N$. Let $D\to C_{\bar k}$ be the cover that belongs to $N$, of genus $g_D\geq2$; here $\bar k$ is an algebraic closure. The image of $z$ in
+$\Delta/N$ generates a cyclic group $\langle\bar z\rangle\ne1$, which acts freely on $D$, so that $2g_D-2=|\langle\bar z\rangle|\,(2g_{D/\langle\bar z\rangle}-2)$ and $g_{D/\langle\bar z\rangle}<g_D$. Every finite $\Sigma$-quotient of $\pi_1(D)$ is a quotient of $N$ (intersect its finitely many conjugates under $\Delta/N$), so $N^{\mathrm{ab}}\otimes\Q_r$
+is $H_1(D,\Q_r)$, of dimension $2g_D$, and $\bar z$ acts on it through conjugation by $z$, that is, trivially. But the invariants of $\langle\bar z\rangle$ in $H_1(D,\Q_r)$ have dimension $2g_{D/\langle\bar z\rangle}$, a contradiction.
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{thm-charp-second}]
@@ -1142,7 +1142,7 @@ an isomorphism that transports a section already known to come
 from a point, and it obtains nonempty point sets on all
 corresponding covers from that premise.
 
-Between Theorem~\ref{thm-charp-finite} and Theorem~\ref{thm-charp-second} there is a gap. For $p\notin\Sigma$, injectivity of all the maps $\operatorname{sec}_{C_L}$ implies that, for every prime $\ell\notin\Sigma$, the $\ell$-Sylow subgroup of $G_k$ acts faithfully on
+Between Theorem~\ref{thm-charp-finite} and Theorem~\ref{thm-charp-second} there is a gap. Injectivity of all the maps $\operatorname{sec}_{C_L}$ implies that, for every prime $\ell\notin\Sigma$, the $\ell$-Sylow subgroup of $G_k$ acts faithfully on
 $\Delta_C^\Sigma$ by outer automorphisms, and it follows if $G_k$ does not act faithfully on the torsion of $J_C$ at the primes outside $\Sigma$. By Theorem~\ref{thm-charp-dichotomy}, to prove injectivity for a given $\Sigma$ it is enough to bound the exponent of one prime in the degrees of the exceptional points.
 Likewise, the relative configuration sequence proved
 here completes the cusp kernel at one prime; it makes no
