@@ -40,5 +40,5 @@ Texts of 1 December 2026 that are not prepared for posting yet.
 |---|---|
 | [A leakage inequality for Hankel transforms (note)](further/a_leakage_inequality_for_hankel_transforms_note) | 5 |
 | [Connes's cutoff for imaginary quadratic fields and holomorphic newforms](further/connes_s_cutoff_for_imaginary_quadratic_fields_and_holomorphic_newform) | 13 |
-| [Connes's cutoff for L-functions of degree at most three (being corrected: poles on one side only)](further/connes_s_cutoff_for_l_functions_of_degree_at_most_three_being_correcte) | 14 |
+| [Connes's cutoff for L-functions of low degree](further/connes_s_cutoff_for_l_functions_of_low_degree) | 16 |
 | [Linearization (note)](further/linearization_note) | 3 |

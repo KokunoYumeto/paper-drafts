@@ -1,6 +1,6 @@
 # Grothendieck's SGA 2 questions on local cohomology and homotopical depth
 
-State on 01 December 2026, 16:06 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `2c9fcd208d638ca74c9c6a75f6afe63c47d3b2da7388b2da1e7c2aeb991a3833`.
+State on 01 December 2026, 16:19 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `2c9fcd208d638ca74c9c6a75f6afe63c47d3b2da7388b2da1e7c2aeb991a3833`.
 
 ## Abstract
 
