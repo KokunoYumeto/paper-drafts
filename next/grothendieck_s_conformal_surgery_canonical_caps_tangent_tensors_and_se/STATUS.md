@@ -1,6 +1,6 @@
 # Grothendieck's conformal surgery: canonical caps, tangent tensors and sewing
 
-State on 01 December 2026, 19:49 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `3a7b70e18e713d69c91672059711dab73aa0ddf8271ffe426410c984f2635477`.
+State on 01 December 2026, 20:54 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `3a7b70e18e713d69c91672059711dab73aa0ddf8271ffe426410c984f2635477`.
 
 ## Abstract
 

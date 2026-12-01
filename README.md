@@ -37,6 +37,11 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 | [The algebraic reduction and the automorphisms of a complex six-sphere](next/the_algebraic_reduction_and_the_automorphisms_of_a_complex_six_sphere) | 6 |
 | [Abelian fourfolds with an automorphism of order three and the integral Hodge conjecture for one-cycles](next/abelian_fourfolds_with_an_automorphism_of_order_three_and_the_integral) | 7 |
 | [Grothendieck's strong transcendence prediction: a dimension formula and elliptic counterexamples](next/grothendieck_s_strong_transcendence_prediction_a_dimension_formula_and) | 13 |
+| [The radius domain and geodesic-gluing image in Grothendieck's conformal surgery (now Part I of hexagon:2612.00005)](next/the_radius_domain_and_geodesic_gluing_image_in_grothendieck_s_conforma) | 2 |
+| [Toric sewing and isotopy in Grothendieck's conformal surgery (now Part IV of hexagon:2612.00005)](next/toric_sewing_and_isotopy_in_grothendieck_s_conformal_surgery_now_part) | 1 |
+| [Grothendieck's collar question: hyperbolic metrics need not increase (now Part V of hexagon:2612.00005)](next/grothendieck_s_collar_question_hyperbolic_metrics_need_not_increase_no) | 1 |
+| [A noncongruence pair in Grothendieck's triangulation programme](next/a_noncongruence_pair_in_grothendieck_s_triangulation_programme) | 11 |
+| [Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample](next/grothendieck_s_henselian_comparison_question_closed_points_proper_comp) | 19 |
 
 ## Further papers
 
