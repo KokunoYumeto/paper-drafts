@@ -1,6 +1,6 @@
 # Connes's cutoff trace formula over number fields
 
-State on 01 December 2026, 18:07 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `463fcf03ffb2db0455eb8335e5bd93c406cbdc47b6ee85e533e9be8a182d06f9`.
+State on 01 December 2026, 18:09 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `463fcf03ffb2db0455eb8335e5bd93c406cbdc47b6ee85e533e9be8a182d06f9`.
 
 ## Abstract
 

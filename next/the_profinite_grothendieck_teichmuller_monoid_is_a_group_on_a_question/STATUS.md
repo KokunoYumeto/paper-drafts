@@ -1,6 +1,6 @@
 # The profinite Grothendieck-Teichmüller monoid is a group, on a question of Lochak and Schneps
 
-State on 01 December 2026, 18:07 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `1201fa5d5d60636c429f9862c688d62ddbe56caca681f0e42f7d8011c47638fc`.
+State on 01 December 2026, 18:09 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `1201fa5d5d60636c429f9862c688d62ddbe56caca681f0e42f7d8011c47638fc`.
 
 ## Abstract
 
