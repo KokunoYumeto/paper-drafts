@@ -1,6 +1,6 @@
 # The radius domain and geodesic-gluing image in Grothendieck's conformal surgery (now Part I of hexagon:2612.00005)
 
-State on 02 December 2026, 19:17 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `a7f184a9b7a52eee28d6bc8c6994a2cf6b528c4f4c474209b1e78a48737a83cd`.
+State on 02 December 2026, 20:04 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `a7f184a9b7a52eee28d6bc8c6994a2cf6b528c4f4c474209b1e78a48737a83cd`.
 
 ## Abstract
 

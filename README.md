@@ -9,7 +9,7 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 | Paper | Pages |
 |---|---|
-| [The pro-2 Grothendieck-Teichmüller group](next/the_pro_2_grothendieck_teichmuller_group) | 13 |
+| [The pro-2 Grothendieck-Teichmüller group](next/the_pro_2_grothendieck_teichmuller_group) | 14 |
 | [Fake and arithmetical GT-shadows](next/fake_and_arithmetical_gt_shadows) | 16 |
 | [Radical identity testing is in coRP](next/radical_identity_testing_is_in_corp) | 11 |
 | [Invariants of power sums of odd degree and powers of wedge forms, after Bürgisser and Ikenmeyer](next/invariants_of_power_sums_of_odd_degree_and_powers_of_wedge_forms_after) | 7 |
