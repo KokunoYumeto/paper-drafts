@@ -1,4 +1,4 @@
-% Hexagon note hexagon:2611.00789, version 3, 3 Dec 2026 (prepared 1 Dec 2026); based on version 2 (internal version 6), 24 Nov 2026. CC0 1.0.
+% Hexagon note hexagon:2611.00789, version 3, 2 Dec 2026 (prepared 1 Dec; reviewed by GPT-6 Astra, ChatGPT Pro mode, 2 Dec 2026); based on version 2 (internal version 6), 24 Nov 2026. CC0 1.0.
 % Proof: GPT-6 Astra (ChatGPT Pro mode), run HODGE_SIGN, 21 Nov 2026, writing out a sketch of L. Alpoge.
 % Text (versions 5 and 6): Claude Fable 5.2 at effort max, using the text of version 4 by Claude Opus 5.5 at effort max.
 % Checks of the proof: Claude Opus 5.5 at effort high; Claude Fable 5.2 at effort max (independent re-proof).
@@ -31,7 +31,7 @@
 
 \title{A short proof of Deligne's bound for Frobenius eigenvalues,\\ after Alp\"oge}
 \author{}
-\date{Version 3, 3 December 2026 \quad (first version: 21 November 2026) \quad CC0 1.0}
+\date{Version 3, 2 December 2026 \quad (first version: 21 November 2026) \quad CC0 1.0}
 
 \begin{document}
 \maketitle
@@ -86,6 +86,7 @@ Both statements are theorems of Deligne. Part (b) for the constant sheaf on a sm
 from the assertions made there about integrality and independence of $\ell$, which we do not treat. Part (a) is the
 statement about absolute values contained in \cite[Th\'eor\`eme 3.3.1]{WeilII} for a scheme over a finite field. That
 theorem concerns a morphism $f:X\to S$ and a mixed sheaf, and says that $R^if_!\F$ is mixed of weights at most $w+i$.
+The corresponding assertion for a fixed embedding and real weights, still for an $\iota$-mixed sheaf, is stated in \cite[\S3.3.10, p.~207]{WeilII}.
 For absolute values the relative statement follows from (a), applied to the fibres of $f$, because the stalks of
 $R^if_!\F$ are the groups $H^i_c$ of the fibres. Part (a) asks only for a bound at each closed point, for the one
 embedding $\iota$, and does not assume that $\F$ is mixed. We do not claim this as a gain in generality. By results
@@ -107,7 +108,7 @@ semisimplicity of Frobenius.
 
 \paragraph{The source.}
 The note \cite{Alpoge} of L.~Alp\"oge mentions a proof of the theorems of Weil and Deligne that uses only a sign,
-based on an identity $qN=M^k+R$, and sketches it in a footnote \cite[p.~2 and footnote 3]{Alpoge}. In the sketch $N$
+based on an identity $qN=M^k+R$, and sketches it in a footnote \cite[pp.~2--3, footnote 3]{Alpoge}. In the sketch $N$
 is a weighted count of the zeros of the form $x_1x_2+\dots+x_{k-1}x_k$, written as a sum over additive characters, and
 $M^k$ is the term of the trivial character. An argument with a hyperplane section gives the contribution of middle
 cohomology a definite sign, one degree away from that of $M^k$. The remainder $R$ has square-root size, by Parseval's
@@ -378,8 +379,8 @@ Frobenius acting by $r$. The group $H^2_c(Y,\Ql)(-1)$ is identified with $H^4_c(
 \begin{remark}
 The space $K$ is the analogue, for compact supports on an affine variety, of the part of the cohomology of a
 hyperplane section that the Gysin map kills. In Grothendieck's notes on the standard conjectures in the Montpellier
-archive this part is his \emph{partie \'evanescente} $E^{n-1}$ (cote 16, scan 40, in the transcription
-\cite{Archive}). The comparison plays no role in the proof.
+archive this part is his \emph{partie \'evanescente} $E^{n-1}$ (cote 16, scan 40; see the original scan
+\cite{Archive16} and the transcription \cite{Archive}). The comparison plays no role in the proof.
 \end{remark}
 
 \section{Hypersurfaces with the weak Lefschetz property}\label{sec:lefschetz}
@@ -643,6 +644,24 @@ value one on the whole space, such as $(-1)^{D-1}$ in Proposition~\ref{prop:rema
 trace bound directly.
 \end{remark}
 
+\paragraph{Finite signed spectra.}
+The published research intake \cite[Section~1, finding F24]{GCTNSRH} records a related signed variant; the following is a quantitative finite-spectrum specialization. Let $s\ge1$ and
+\[
+ M_n=\sum_{j=1}^s c_j\alpha_j^n,
+ \qquad \alpha_j\in\mathbf C^\times\text{ distinct},
+ \quad c_j\in\mathbf R\smallsetminus\{0\}.
+\]
+Suppose that, for an unbounded set of even integers $k$, there are finite sums
+$E_{k,n}=\sum_t b_{k,t}\beta_{k,t}^n$ with $b_{k,t}\ge0$ and $\beta_{k,t}\ne0$, constants $C_k>0$, and real numbers $\eta_k$ with $\eta_k/k\to0$, such that, for one fixed $A>0$,
+\[
+ |M_n^k+E_{k,n}|\le C_k A^{kn}\exp(\eta_k n)
+ \qquad\text{for every }n\ge1.
+\]
+Then $|\alpha_j|\le A$ for every $j$.
+Indeed, put $R=\max_j|\alpha_j|$. The $k$-th power of the part of $M_n$ with roots of modulus $R$ has a nonzero finite spectrum: otherwise that part would vanish for every $n$, contrary to the Vandermonde determinant. After equal product roots are combined, its coefficients are real and their sum is $(\sum_{|\alpha_j|=R}c_j)^k\ge0$, so at least one is strictly positive. Its root has modulus $R^k$ and its coefficient cannot be cancelled by a lower-radius product or by $E_{k,n}$. The pole argument of Lemma~\ref{lem:tensor}, applied to this combined finite sum, gives $R^k\le A^k\exp(\eta_k)$; letting $k$ tend to infinity proves the assertion.
+
+Visibility and real coefficients matter. Passing to the subsequence $M_{2n}$ can hide the roots of $M_n=R^n-(-R)^n$, so powered roots must first be combined and only their nonzero coefficients are visible. With the nonreal coefficient $M_n=iR^n$, taking $k\equiv2\pmod4$ and $E_{k,n}=R^{kn}$ makes the sum zero for all $n$, independently of $R$. These examples prevent extending the criterion to hidden roots or arbitrary complex coefficients. The main proof uses the positive multiplicities of an actual module, which remain visible after every finite extension of the ground field.
+
 \begin{remark}[Twists, and the Gauss sum]\label{rem:twist}
 Theorem~\ref{thm:main} turns a bound on the stalks into a bound on the cohomology. Twisting shows that the bound is
 sharp, and that the hypothesis on the stalks carries all the information. Let $q$ be odd, let $\psi$ be a nontrivial
@@ -650,7 +669,7 @@ additive character of $\Fq$ with values in $\Ql$, and let $\mathcal L$ be the pu
 Artin--Schreier sheaf of $\psi$ on $\A^1$. It is lisse of rank one, and its local trace at a point $x$ with values
 in $\mathbf F_{q^n}$ is the root of unity $\psi(\Tr_{\mathbf F_{q^n}/\Fq}(x^2))$, so $\mathcal L$ is pure of weight
 $0$ for every embedding. Its compactly supported cohomology is a line $G_\psi$, in degree $1$
-\cite[Sommes trig., \S4]{SGA4h}, and by the trace formula $F$ acts on $G_\psi$ by $\gamma_\psi=-g$, where
+\cite[Sommes trig., (3.5.4)--(3.5.5), pp.~191--192; Proposition 4.2, p.~196]{SGA4h}, and by the trace formula $F$ acts on $G_\psi$ by $\gamma_\psi=-g$, where
 $g=\sum_{x\in\Fq}\psi(x^2)$ is the quadratic Gauss sum. Theorem~\ref{thm:middle}, with $d=1$, $C=1$ and $w=0$, gives
 $|\iota g|\le q^{1/2}$. Since $|\iota g|^2=q$ by the classical direct computation, the bound of
 Theorem~\ref{thm:main} is attained here. The example is also the simplest test of the proof: for this sheaf the sums
@@ -748,7 +767,7 @@ products, exterior powers and duals, are those of the semisimple case $\Phi=c$. 
 used here cannot give the positivity $\Tr(u^\dagger u)>0$ for nonzero algebraic correspondences $u$. That
 positivity implies that the algebra of correspondences is semisimple. The question recorded in the transcription
 at cote 16, scan 49 is how $C(X)$, together with the index relation $I(X\times X)$, implies semisimplicity of the
-ring of correspondence classes and hence the existence of algebraic left and right inverses \cite{Archive}.
+ring of correspondence classes and hence the existence of algebraic left and right inverses (original scan \cite{Archive16}; transcription \cite{Archive}).
 \end{remark}
 
 \section*{Provenance and checks}
@@ -808,7 +827,8 @@ The prompt, the output of the run and the checks of the proof are public at
 
 \smallskip
 This text was written by Claude (Claude Fable 5.2 at effort max), using an earlier text by Claude Opus 5.5 at effort
-max. It is dedicated to the public domain (CC0 1.0). Version 3: an audit of the published text by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026 corrected the scope of the Deligne and Lafforgue citations, the claim that commutation is necessary (Remark~\ref{rem:sign}), the continuity condition for twists and the description of cote 16, scan 49, and supplied the full explicit Gauss-remainder formula with its proof (Remark~\ref{rem:twist}). Claude Opus~5.5 (Anthropic) at effort max checked the new proof step by step, the counterexample to necessity, and Corollaire VII.8 of \cite{Lafforgue} at pp.~201--202. The main theorem and its proof are unchanged.
+max. It is dedicated to the public domain (CC0 1.0). Version 3: an audit of the published text by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026 corrected the scope of the Deligne and Lafforgue citations, the necessity claim for commutation, the continuity condition for twists and the description of cote 16, scan 49, and supplied the full explicit Gauss-remainder formula and proof. Claude Opus~5.5 (Anthropic) at effort max checked the new proof step by step, the counterexample to necessity, and Corollaire VII.8 of \cite{Lafforgue} at pp.~201--202, on 1 and 2 December 2026; these checks are in the records of this work. The main theorem and its proof are unchanged.
+A review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 2 December 2026, checked the main proof and the sign and Gauss-remainder arguments, sharpened the source locators, compared the archival passages with the scans, reproduced the determinant and matrix calculations with new exact implementations, and stated the related finite signed-spectrum criterion with its precise scope.
 
 \begin{thebibliography}{99}
 \bibitem{Alpoge} L.~Alp\"oge, note on the Riemann hypothesis, 20 November 2026, \url{https://alpo.ge/remark.pdf}.
@@ -834,6 +854,11 @@ Weil, Publ. Math. IH\'ES 65 (1987), 131--210.
 \bibitem{Stacks} The Stacks Project, \url{https://stacks.math.columbia.edu/tag/00OY}.
 \bibitem{Archive} Transcription of A.~Grothendieck's papers in the Montpellier archive,
 \url{https://github.com/KokunoYumeto/grothendieck-montpellier-archive}.
+\bibitem{Archive16} A.~Grothendieck, Formalisme alg\'ebrique des correspondances et alg\`ebres de Poincar\'e--Hodge,
+Universit\'e de Montpellier, cote 16, \url{https://grothendieck.umontpellier.fr/16.pdf}.
+Locators are PDF scan numbers, including the cover; scans 40 and 49 have archival footer numbers 39 and 48.
+\bibitem{GCTNSRH} GCT\_NSRH research intake, checkpoint 03, 21 November 2026, Section~1, finding F24,
+\url{https://github.com/KokunoYumeto/grothendieck-montpellier-archive/blob/ae80d3c85be3f159306576e0911a4a28364ea0e0/research/grh_20261120/intakes/GCT_NSRH/INTAKE_GCT_NSRH_cp03_20261121.md}.
 \bibitem{Zhang} D.~Zhang, On an elementary proof of Weil II, 22 November 2026,
 \href{https://arxiv.org/abs/2611.30749}{arXiv:2611.30749}.
 \end{thebibliography}

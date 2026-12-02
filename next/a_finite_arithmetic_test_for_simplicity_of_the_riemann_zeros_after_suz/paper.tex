@@ -1,4 +1,4 @@
-% Hexagon note, 24 Nov 2026; version 2, 4 Dec 2026. CC0 1.0.
+% Hexagon note, 24 Nov 2026; version 2, 2 Dec 2026. CC0 1.0.
 % Mathematics: GPT-6 Astra (ChatGPT Pro mode). Text, proofs as written here, and the enclosure program:
 % Claude Opus 5.5 at effort high (checker and writer).
 \documentclass[11pt,a4paper]{article}
@@ -30,7 +30,7 @@
 
 \title{A finite arithmetic test for simplicity of the Riemann zeros,\\ after Suzuki}
 \author{}
-\date{Version 2, 4 December 2026 (first version: 24 November 2026) \quad CC0 1.0}
+\date{Version 2, 2 December 2026 (first version: 24 November 2026) \quad CC0 1.0}
 
 \begin{document}
 \maketitle
@@ -90,13 +90,13 @@ $C_N=P_NCP_N$. For $k\ge1$ put
  S_k=-2k\,[z^{2k}]\log\frac{\Xi(z)}{\Xi(0)}=2\sum_{\gamma>0}\frac{m_\gamma}{\gamma^{2k}},\qquad
  D_{N,k}=S_k-\tr C_N^{2k},\qquad H_{N,k}=\Bigl(\frac2{D_{N,k}}\Bigr)^{1/(2k)} .
 \]
-The middle equality is the Hadamard product (Section~\ref{sec:proof1}). Both terms of $D_{N,k}$ are computable from
+The statements below are unconditional by Alp\"oge's theorem; their proofs use its conclusion that all zeros of $\Xi$ are real. The middle equality is the Hadamard product (Section~\ref{sec:proof1}). Both terms of $D_{N,k}$ are computable from
 arithmetic data: $S_k$ from the Taylor series of $\xi$ at $1/2$, and $\tr C_N^{2k}$ from two $d_N\times d_N$
 matrices whose entries are given by the explicit formula with the prime powers below $e^{2N}$
 (Section~\ref{sec:arith}).
 
 \begin{theorem}\label{thm:main}
-Assume the Riemann hypothesis (a theorem, \cite{alpoge}). For all $N,k\ge1$ and $T>0$,
+For all $N,k\ge1$ and $T>0$,
 \[
  D_{N,k}>2\sum_{\gamma>0}\frac{m_\gamma-1}{\gamma^{2k}}\ \ge\ \frac{2E(T)}{T^{2k}} .
 \]
@@ -117,7 +117,7 @@ matrices $(G_N)_{ij}=Q(b_j,b_i)$ and $(H_N)_{ij}=\langle C\,\widehat b_j,\wideha
 $\widehat b$ denotes the sampling vector, and let $\ind_+$ denote the number of positive eigenvalues.
 
 \begin{theorem}\label{thm:integer}
-Assume the Riemann hypothesis. Let $T>0$ with $\Xi(T)\ne0$, and $\iota_N(T)=\ind_+(TH_N-G_N)$. Then $\iota_N(T)$ is
+Let $T>0$ with $\Xi(T)\ne0$, and $\iota_N(T)=\ind_+(TH_N-G_N)$. Then $\iota_N(T)$ is
 nondecreasing in $N$, at most the number of distinct ordinates in $(0,T]$, and equal to it for all large $N$. Hence
 the zeros with $0<\Im\rho\le T$ are all simple if and only if $\iota_N(T)\ge n(T)$ for some $N$.
 \end{theorem}
@@ -178,9 +178,9 @@ matrix each distinct zero on the line contributes a positive semidefinite form o
 its multiplicity, and each pair of zeros off the line contributes a pull-back of a form of signature $(1,1)$ \cite[Proposition~4.1, p.~6]{alpoge-furman}, the
 latter observation being Bombieri's \cite[§1.3, p.~3]{alpoge-furman}. A rank--trace inequality \cite[Lemma~3.2,
 p.~5]{alpoge-furman} and Montgomery's second moment then give the proportions \cite[§1.2, (1.2),
-p.~2]{alpoge-furman}. Their matrices are not compressions of an operator with the zeros as spectrum, no trace powers
-enter, and their bounds are inequalities for proportions; nothing there states an exact count at a fixed height or
-the defect of Theorem~\ref{thm:main}. Lamzouri \cite{lamzouri} gave a second proof of the same proportions with a
+p.~2]{alpoge-furman}. Their construction restricts Weil's form to modulated windows and uses its trace and Hilbert--Schmidt second
+moment to obtain asymptotic proportion bounds. It does not construct Suzuki's inverse-operator compressions or state
+an exact count at a fixed height or the defect of Theorem~\ref{thm:main}. Lamzouri \cite{lamzouri} gave a second proof of the same proportions with a
 single Hilbert-space inequality. Mori \cite{mori} bounds the smallest
 eigenvalue of the windowed Weil form from below under the Riemann hypothesis alone, and shows that such bounds force a
 proportion of distinct zeros; our defect controls the multiplicity excess itself, not a proportion. Groskin
@@ -193,6 +193,12 @@ certify both the Riemann hypothesis and simplicity up to $3\cdot10^{12}$
 \cite[Theorem~1 and \S2, p.~2 of the arXiv version]{platt-trudgian}; each sign change accounts for at least one
 zero and together they exhaust the count with multiplicity. The certificate here is small, and its interest is that
 it uses no zero ordinates.
+
+In subsequent work, Suzuki gives a local explicit formula with reciprocal reproducing-kernel diagonal weights
+and proves that, along the ordered positive spectrum for phase $\pi$, these weights converge to the zeta-zero
+multiplicities \cite[Theorem~1.1, p.~3; Proposition~2.3, p.~7]{suzuki-local}; its Riemann-hypothesis input is supplied
+here by Alp\"oge's theorem. The present comparison uses trace defects of the earlier inverse-operator compressions
+to obtain an exact fixed-height criterion and finite arithmetic certificates.
 
 \paragraph{Scope.}
 Theorems~\ref{thm:main} and \ref{thm:integer} are exact equivalences; they give no estimate of $D_{N,k}$ at large
@@ -492,10 +498,14 @@ with the falling factorial $(d)_k=d(d-1)\cdots(d-k+1)$, and let $j_*(-a)\in[1,\i
 $J_{d,a}$ has a nonreal zero ($\infty$ if there is none).
 
 \begin{proposition}\label{prop:heat}
-Assume the Riemann hypothesis. Then $\lim_{a\downarrow0}a\,j_*(-a)=\gamma_*^2/2$, the limit being $+\infty$ when all
+One has $\lim_{a\downarrow0}a\,j_*(-a)=\gamma_*^2/2$, the limit being $+\infty$ when all
 zeros are simple. With Theorem~\ref{thm:main} this reads
-$\lim_{a\downarrow0}a\,j_*(-a)=\frac12(\sup_{N,k}H_{N,k})^2$, and Proposition~\ref{prop:const} gives the value
-$>4766.003712$.
+$\lim_{a\downarrow0}a\,j_*(-a)=\frac12(\sup_{N,k}H_{N,k})^2$. The arithmetic certificate of this paper gives the lower
+bound $4766.003712$; using the Platt--Trudgian simplicity certificate \cite[Theorem~1 and \S2]{platt-trudgian} gives the
+stronger unconditional bound
+\[
+ \lim_{a\downarrow0}a\,j_*(-a)>4.5\cdot10^{24}.
+\]
 \end{proposition}
 
 The proof occupies the rest of this section. Write $x_*=2\gamma_*$, so that $\gamma_*^2/2=x_*^2/8$, and let
@@ -552,9 +562,9 @@ with principal part $(-4w)^rD^{2r}/r!$.
 \emph{Local form.} Let $K(a,w)=\sum_kK_k(a)w^k$ be holomorphic for $a$ near $0$ and $w$ in a disk about $0$ that
 contains $w_0$, and suppose that its interpolation $\mathcal J_K(a,\epsilon,w)=\sum_kK_k(a)w^k\prod_{j<k}(1-j\epsilon)$
 is holomorphic in $(a,\epsilon,w)$ there and entire in $\epsilon$ (for $G$ this was shown above; for a polynomial it is
-clear). Suppose that, for each $r$, the coefficient of $a^r$ in $K$
+clear). Suppose that, for every integer $r$ with $0\le 2r\le m$, the coefficient of $a^r$ in $K$
 vanishes at $w_0$ to order at least $m-2r$, with coefficient of $(w-w_0)^{m-2r}$ equal to
-$A_0(-4w_0)^r\,m!/(r!(m-2r)!)$, $A_0\ne0$. Apply the interpolation $\mathcal J_K$ (the same multipliers applied to the
+$A_0(-4w_0)^r\,m!/(r!(m-2r)!)$, $A_0\ne0$. No condition is needed for $2r>m$: after the scaling below, those terms start above order $q^m$ by holomorphicity. Apply the interpolation $\mathcal J_K$ (the same multipliers applied to the
 Taylor coefficients of $K$ in $w$) and substitute $a=\gamma q^2$, $\epsilon=q^2$, $w=w_0+qu$. A term
 $a^r\epsilon^s$ lowers the vanishing order by at most $2s$ and carries $q^{2r+2s}$, so no power below $q^m$ occurs, and
 at $q^m$ only the principal parts contribute:
@@ -598,7 +608,9 @@ $d\le\gamma_0/a$, $d\sin^2\theta\le4\kappa^2\gamma_0=\frac14$. By the operator c
 in degree at most $d$; applied to $P_a(D)z^d$, which has only real zeros by the head, it shows that $F_a(D)z^d$, and so
 $J_{d,a}$, has only real zeros for every $d\le\gamma_0/a$ and all small $a$. Hence
 $\liminf_{a\downarrow0}a\,j_*(-a)\ge\gamma_0$. Letting $\gamma_0\uparrow x_*^2/8$, or $\gamma_0\to\infty$ when
-$x_*=\infty$, and combining with the upper bound proves Proposition~\ref{prop:heat}.\qed
+$x_*=\infty$, and combining with the upper bound proves the limit in Proposition~\ref{prop:heat}.
+The Platt--Trudgian certificate through $3\cdot10^{12}$ gives $\gamma_*>3\cdot10^{12}$, as explained in the context
+paragraph above. Thus $\gamma_*^2/2>4.5\cdot10^{24}$, also when $\gamma_*=+\infty$, proving the last assertion.\qed
 
 \section{What remains open}
 
@@ -627,7 +639,8 @@ records are at \expandafter\url\expandafter{\workbenchurl} \cite{wb}. Version~2:
 direction of Suzuki's eigenvalue convergence, the description of Alp\"oge and Furman's finite-window contributions and two
 citation locators, supplied the argument that every Gram matrix $G_N$ is positive definite, and repaired the
 earlier-result credits. Claude Opus~5.5 (Anthropic) at effort max checked each correction at its source, and the new
-argument step by step, on 2 December 2026. No numbered statement is changed.
+argument step by step, on 2 December 2026. Those editorial corrections did not alter numbered statements.
+On 2 December 2026, GPT-6 Astra (OpenAI), ChatGPT Pro mode, reviewed this version, made three statements unconditional using Alp\"oge's theorem, corrected the second-moment attribution and the local heat-flow index range, added the later Suzuki reference and the stronger certified heat-limit constant, and corrected the version date.
 
 \begin{thebibliography}{99}\small
 \bibitem{alpoge} L.~Alp\"oge, announcement of the proof of the Riemann hypothesis and of the generalized Riemann
@@ -666,7 +679,10 @@ from distinct zeros, Zenodo 24281606, version 1 (2026).
 London Math. Soc.} 53 (2021), 792--797; arXiv:2004.09765v1, whose page numbers are used.
 \bibitem{rodgers-tao} B.~Rodgers and T.~Tao, The de Bruijn--Newman constant is non-negative, \emph{Forum Math. Pi} 8
 (2020), e6; arXiv:1801.05914v5, §1.
-\bibitem{suzuki} M.~Suzuki, Spectral convergence associated with Weil's quadratic form, arXiv:2610.32704 (2026).
+\bibitem{suzuki} M.~Suzuki, Spectral convergence associated with Weil's quadratic form, arXiv:2610.32704v1 (2026).
+\bibitem{suzuki-local} M.~Suzuki, The local Weil explicit formula and related structures, arXiv:2611.33001v1
+(24 November 2026), Theorem~1.1, p.~3, and Proposition~2.3, p.~7.
+\url{https://arxiv.org/abs/2611.33001v1}.
 \bibitem{wb} WB-0009. Permanent record:\newline \expandafter\url\expandafter{\recordurl};\newline programs and
 check records:\newline \expandafter\url\expandafter{\workbenchurl}.
 \end{thebibliography}

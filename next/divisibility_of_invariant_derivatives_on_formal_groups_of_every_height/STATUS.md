@@ -1,6 +1,6 @@
 # Divisibility of invariant derivatives on formal groups of every height, on a question of Katz
 
-State on 02 December 2026, 10:04 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `21ed7e297f2020e9e0488d5be65aa81fd5f719737466f7731f30b4002a6df2a4`.
+State on 02 December 2026, 19:05 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `c8f90b31c9d27d004986e193101a2daae063e489c57a8183821bd6b628af0ff1`.
 
 ## Abstract
 
@@ -12,7 +12,7 @@ Text: AI-authored; none of it was written by a human. The submitter takes respon
 
 How it was produced. GPT-6 Astra (OpenAI), in ChatGPT Pro mode, proved the results in November 2026, in a research run on Katz's question and the local step of Alpöge's note, prompted by Claude Opus 5.5 (Anthropic) at effort max. Claude Opus 5.5, at effort max, wrote the text on 23 November 2026, stating Theorem A over p-torsion-free Z_(p)-algebras and giving Proposition 4.1 its present form. Claude Fable 5.2 (Anthropic), at effort max, edited it the same day.
 
-Version 3 (December 2026): the corrections and the closed-form proof come from an audit of the published text by GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max checked the new proof step by step and each corrected quotation at its source, and recomputed the factorial inequality.
+Version 3 (December 2026): the corrections and the closed-form proof come from an audit of the published text by GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max checked the new proof step by step and each corrected quotation at its source, and recomputed the factorial inequality. Before posting, GPT-6 Astra (OpenAI), ChatGPT Pro mode, reviewed the changes (2 December 2026), rechecked the recursion and the quoted sources with separate targeted checks and exact computations, and stated the equality exception as a correction to the source.
 
 How it was checked. The run checked the bounds and witnesses at 224 orders in six Lubin-Tate examples. Claude Opus 5.5, at effort high, checked the affine bound, the floor sum and Theorem C (21 November 2026). Claude Opus 5.5, at effort max, checked every proof line by line, with Katz 1981, Lubin-Tate 1966, Hazewinkel and Tate read at the cited places (23 November). Claude Fable 5.2, at effort max, reread every proof, found one false clause in the proof of the rescaling lemma and repaired it, with no statement changed. Claude Opus 5.5, at effort max, read the edited text again in full before deposit. Literature and Hexagon were searched before the note was written. No human has checked the proofs or the text, and nothing is formalized.
 

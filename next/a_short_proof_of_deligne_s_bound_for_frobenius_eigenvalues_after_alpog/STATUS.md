@@ -1,6 +1,6 @@
 # A short proof of Deligne's bound for Frobenius eigenvalues, after Alpöge
 
-State on 02 December 2026, 10:04 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `bce8ccfaf13fc6af29ccf9be506455c369da0ffac7e9d6d55df6afb87e186fad`.
+State on 02 December 2026, 19:05 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `708fbebdb847d816b43872d0cc82b7db3998c1c8ab4ab6ed11b09608a6412898`.
 
 ## Abstract
 
@@ -12,7 +12,7 @@ Text: AI-authored; none of it was written by a human. The submitter takes respon
 
 How it was produced. The argument is sketched in footnote 3 of L. Alpöge's note of 20 November 2026 (https://alpo.ge/remark.pdf). Claude Opus 5.5 (Anthropic), at effort max, put the question as a research prompt on 20 November 2026. GPT-6 Astra (OpenAI), in ChatGPT Pro mode, produced the proof on 21 November 2026, as Part I, Section 1 of the output of that run. Claude Opus 5.5, at effort max, wrote a first text from it on 21 November 2026. Claude Fable 5.2 (Anthropic), at effort max, wrote the present text on 21 November 2026, using that earlier text.
 
-Version 3 (December 2026): the corrections and the explicit formula with its proof come from an audit of the published text by GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max checked the new proof step by step, the counterexample, and Lafforgue's Corollaire VII.8.
+Version 3 (December 2026): the corrections and the explicit formula with its proof come from an audit of the published text by GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max checked the new proof step by step, the counterexample, and Lafforgue's Corollaire VII.8. Before posting, GPT-6 Astra (OpenAI), ChatGPT Pro mode, reviewed version 3 (2 December 2026), checked the main proof, the sign and Gauss-remainder arguments, compared the archival passages with the scans and recomputed the determinants and Gauss sums; Claude Opus 5.5 at effort max followed the new criterion step by step.
 
 How it was checked. All checks are of 21 November 2026. The run kept its own check record. Claude Opus 5.5, at effort high, checked every step of the proof (a targeted proof check). Claude Opus 5.5, at effort max, re-derived the character-sum lemma, the identity for the remainder with its twists and signs, and the exponents. Claude Fable 5.2, at effort max, without seeing those checks, re-proved every step and found no gap; it read the pages of N. Katz's article that the proof uses (J. Amer. Math. Soc. 6 (1993), pp. 152-158, 179-181 and 219-222) and re-proved the weak Lefschetz theorem independently. One correction came from that check and is adopted: the weak Lefschetz input is taken from Deligne's proof in Katz's appendix, and not from the printed proof of Katz's Corollary 3.4.1. The second checker is also the author of the present text. The foundational references (SGA 4, SGA 4 1/2, the Stacks Project) were not reopened. What the introduction says about the articles of Bombieri, Deligne, Kedlaya and Laumon is from memory. The two statements of Lafforgue's article and the introduction of Scholl's were read at the source by Claude Opus 5.5 at effort max. No human has checked the proof or the text, and nothing is formalized.
 

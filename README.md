@@ -11,8 +11,8 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 |---|---|
 | [The pro-2 Grothendieck-Teichmüller group](next/the_pro_2_grothendieck_teichmuller_group) | 13 |
 | [Fake and arithmetical GT-shadows](next/fake_and_arithmetical_gt_shadows) | 14 |
-| [Radical identity testing is in coRP](next/radical_identity_testing_is_in_corp) | 8 |
-| [Invariants of power sums of odd degree and powers of wedge forms, after Bürgisser and Ikenmeyer](next/invariants_of_power_sums_of_odd_degree_and_powers_of_wedge_forms_after) | 6 |
+| [Radical identity testing is in coRP](next/radical_identity_testing_is_in_corp) | 11 |
+| [Invariants of power sums of odd degree and powers of wedge forms, after Bürgisser and Ikenmeyer](next/invariants_of_power_sums_of_odd_degree_and_powers_of_wedge_forms_after) | 7 |
 | [Grothendieck's conformal surgery: canonical caps, tangent tensors and sewing](next/grothendieck_s_conformal_surgery_canonical_caps_tangent_tensors_and_se) | 64 |
 | [Grothendieck's finiteness questions on fundamental groups (SGA 2, Exposé XIII, 3.1, and the Montpellier notes, cote 29)](next/grothendieck_s_finiteness_questions_on_fundamental_groups_sga_2_expose) | 24 |
 | [Descent of proper families, abelian schemes and p-divisible groups along proper morphisms (on a remark in SGA 7, Exposé IX)](next/descent_of_proper_families_abelian_schemes_and_p_divisible_groups_alon) | 19 |
@@ -24,9 +24,9 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 | [A noncongruence pair in Grothendieck's triangulation programme](next/a_noncongruence_pair_in_grothendieck_s_triangulation_programme) | 11 |
 | [Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample](next/grothendieck_s_henselian_comparison_question_closed_points_proper_comp) | 19 |
 | [Small finite models of the complex projective plane after Ben-Bassat](next/small_finite_models_of_the_complex_projective_plane_after_ben_bassat) | 13 |
-| [A short proof of Deligne's bound for Frobenius eigenvalues, after Alpöge](next/a_short_proof_of_deligne_s_bound_for_frobenius_eigenvalues_after_alpog) | 15 |
+| [A short proof of Deligne's bound for Frobenius eigenvalues, after Alpöge](next/a_short_proof_of_deligne_s_bound_for_frobenius_eigenvalues_after_alpog) | 17 |
 | [Divisibility of invariant derivatives on formal groups of every height, on a question of Katz](next/divisibility_of_invariant_derivatives_on_formal_groups_of_every_height) | 13 |
-| [A finite arithmetic test for simplicity of the Riemann zeros, after Suzuki](next/a_finite_arithmetic_test_for_simplicity_of_the_riemann_zeros_after_suz) | 12 |
+| [A finite arithmetic test for simplicity of the Riemann zeros, after Suzuki](next/a_finite_arithmetic_test_for_simplicity_of_the_riemann_zeros_after_suz) | 13 |
 
 ## Further papers
 

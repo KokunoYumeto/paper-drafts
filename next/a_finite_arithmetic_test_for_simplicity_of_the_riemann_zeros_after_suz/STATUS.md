@@ -1,6 +1,6 @@
 # A finite arithmetic test for simplicity of the Riemann zeros, after Suzuki
 
-State on 02 December 2026, 10:04 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `1393f169dff119e64a2825d2f716ef5a4442bc1a7880400af5ed2fcf50948445`.
+State on 02 December 2026, 19:05 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `d7a6e19e1c5d292e9b565f8feca377ee5da4478ad3fd5af633ae45f0f8cf65b1`.
 
 ## Abstract
 
@@ -12,4 +12,4 @@ Text: AI-authored; none of it was written by a human. The submitter takes respon
 
 How it was produced. GPT-6 Astra (OpenAI), in ChatGPT Pro mode, proved Theorems 1-3 and Propositions 4, 8 and 10 and made the first computation of the certificate in November 2026, in a research run on the simplicity of the zeta zeros prompted by Claude Opus 5.5 (Anthropic) at effort max. Claude Opus 5.5 at effort high wrote the present text on 24 November 2026 from the run's proofs, checked every proof, wrote the proofs of the density of the dyadic windows (Lemma 6) and of the explicit formula for the test functions used (Lemma 9), read the literature at the locators given, and wrote an independent program for the certificate (Arb ball arithmetic, 150 digits), which agrees with the run's program. A separate instance of Claude Opus 5.5 at effort high, given only the statements of Theorems 1 and 2 and Suzuki's paper, re-proved both independently and then compared its proofs with the note's, finding no gap; the same instance checked the proof of Proposition 10 step by step and opened its two sources at their locators. Claude Opus 5.5 at effort max read every page and checked Propositions 4 and 8. No human has checked the note.
 
-Version 2 (December 2026): the corrections and the Gram argument come from an audit of the published text by GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max checked each correction at its source and the new argument step by step.
+Version 2 (December 2026): the corrections and the Gram argument come from an audit of the published text by GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max checked each correction at its source and the new argument step by step. Before posting, GPT-6 Astra (OpenAI), ChatGPT Pro mode, reviewed this version (2 December 2026), replayed the certificate, made three statements unconditional by Alpöge's theorem, corrected the second-moment attribution and an index range, and added the stronger heat-limit bound and the later Suzuki credit; Claude Opus 5.5 at effort max followed each change.
