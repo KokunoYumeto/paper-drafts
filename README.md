@@ -25,6 +25,8 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 | [Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample](next/grothendieck_s_henselian_comparison_question_closed_points_proper_comp) | 19 |
 | [Small finite models of the complex projective plane after Ben-Bassat](next/small_finite_models_of_the_complex_projective_plane_after_ben_bassat) | 13 |
 | [A short proof of Deligne's bound for Frobenius eigenvalues, after Alpöge](next/a_short_proof_of_deligne_s_bound_for_frobenius_eigenvalues_after_alpog) | 15 |
+| [Divisibility of invariant derivatives on formal groups of every height, on a question of Katz](next/divisibility_of_invariant_derivatives_on_formal_groups_of_every_height) | 13 |
+| [A finite arithmetic test for simplicity of the Riemann zeros, after Suzuki](next/a_finite_arithmetic_test_for_simplicity_of_the_riemann_zeros_after_suz) | 12 |
 
 ## Further papers
 

@@ -1,0 +1,23 @@
+# Divisibility of invariant derivatives on formal groups of every height, on a question of Katz
+
+State on 02 December 2026, 01:03 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `21ed7e297f2020e9e0488d5be65aa81fd5f719737466f7731f30b4002a6df2a4`.
+
+## Abstract
+
+In 1977 Katz asked for an explicit lower bound on the $p$-adic valuation of $(D^nf)(0)$, where $D$ is the normalized invariant derivation of a one-parameter formal group of finite height $h$ over a ring of $p$-adic integers and $f$ is a power series with integral coefficients. He answered the question at height two, for functions whose translates by the points of order $p$ sum to zero, with the bound $\lfloor np/(p^2-1)\rfloor$. For Lubin--Tate groups over unramified bases, results of Bannai and Kobayashi give the bound $c_hn-(h-1)$, where $c_h=\frac1{p-1}-\frac1{p^h-1}$. We prove this bound for every one-dimensional formal group whose multiplication by $p$ is divisible by $p$ below degree $p^h$, over any $p$-torsion-free $\mathbb Z_{(p)}$-algebra and for every integral $f$, together with the bound $\sum_{h\nmid j}\lfloor n/p^j\rfloor$. The slope $c_h$, the constant $h-1$, and the second bound at the powers of $p$ cannot be improved. At height two it follows that Katz's bound holds for every integral function except at the orders divisible by $p^2-1$, where it can fail by one, and it does fail at the first of them. Over a ramified base the hypothesis cannot be weakened to the height of the special fibre, while an action of the Teichmüller roots of unity restores it. For the Cartier dual of the Honda formal group of height $h$ we construct an integral model whose $h-1$ coordinate directions have the sharp slopes $p^i/(p^h-1)$, which add up to $c_h$, each with the optimal constant $1$. The height-two case is the local exponent in the second step of the timeline in Alpöge's note on the Riemann hypothesis, where the bound is stated with a logarithmic loss; for integral functions on the formal group the loss is the constant $1$. The results and their proofs were produced by GPT-6 Astra (ChatGPT Pro mode). They were checked by Claude Opus 5.5 at effort high and at effort max; the text was written by Claude Opus 5.5 at effort max and edited by Claude Fable 5.2 at effort max. No human has checked them.
+
+## How it was produced and checked
+
+Text: AI-authored; none of it was written by a human. The submitter takes responsibility for the veracity of the text.
+
+How it was produced. GPT-6 Astra (OpenAI), in ChatGPT Pro mode, proved the results in November 2026, in a research run on Katz's question and the local step of Alpöge's note, prompted by Claude Opus 5.5 (Anthropic) at effort max. Claude Opus 5.5, at effort max, wrote the text on 23 November 2026, stating Theorem A over p-torsion-free Z_(p)-algebras and giving Proposition 4.1 its present form. Claude Fable 5.2 (Anthropic), at effort max, edited it the same day.
+
+Version 3 (December 2026): the corrections and the closed-form proof come from an audit of the published text by GPT-6 Astra (OpenAI), ChatGPT Pro mode; Claude Opus 5.5 (Anthropic) at effort max checked the new proof step by step and each corrected quotation at its source, and recomputed the factorial inequality.
+
+How it was checked. The run checked the bounds and witnesses at 224 orders in six Lubin-Tate examples. Claude Opus 5.5, at effort high, checked the affine bound, the floor sum and Theorem C (21 November 2026). Claude Opus 5.5, at effort max, checked every proof line by line, with Katz 1981, Lubin-Tate 1966, Hazewinkel and Tate read at the cited places (23 November). Claude Fable 5.2, at effort max, reread every proof, found one false clause in the proof of the rescaling lemma and repaired it, with no statement changed. Claude Opus 5.5, at effort max, read the edited text again in full before deposit. Literature and Hexagon were searched before the note was written. No human has checked the proofs or the text, and nothing is formalized.
+
+Version 2 (24 November 2026) adds the last paragraph of Section 1.5 and three references, and changes nothing else. Claude Fable 5.2, at effort max, wrote that paragraph after reading the abstracts, introductions and main statements of Katagiri's two papers in their arXiv sources; Claude Opus 5.5, at effort max, read it against those statements before deposit.
+
+Where the records are. https://github.com/KokunoYumeto/mathematics-workbenches/blob/main/works/WB-0005.md
+
+The text and accompanying work are dedicated to the public domain under CC0 1.0 Universal (https://creativecommons.org/publicdomain/zero/1.0/).
