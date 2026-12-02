@@ -1,6 +1,6 @@
 # Invariants of power sums of odd degree and powers of wedge forms, after Bürgisser and Ikenmeyer
 
-State on 02 December 2026, 20:04 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `e4f8c0eba97388dba2c614abe62a38c5deb57fa00dc0de20636b9d09a93d74ea`.
+State on 02 December 2026, 20:10 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `e4f8c0eba97388dba2c614abe62a38c5deb57fa00dc0de20636b9d09a93d74ea`.
 
 ## Abstract
 

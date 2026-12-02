@@ -1,6 +1,6 @@
 # A finite arithmetic test for simplicity of the Riemann zeros, after Suzuki
 
-State on 02 December 2026, 20:04 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `d7a6e19e1c5d292e9b565f8feca377ee5da4478ad3fd5af633ae45f0f8cf65b1`.
+State on 02 December 2026, 20:10 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `d7a6e19e1c5d292e9b565f8feca377ee5da4478ad3fd5af633ae45f0f8cf65b1`.
 
 ## Abstract
 
