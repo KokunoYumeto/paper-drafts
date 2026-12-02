@@ -1,6 +1,6 @@
 # A noncongruence pair in Grothendieck's triangulation programme
 
-State on 01 December 2026, 21:25 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `d2669707513e1d2b5504da4a71e581cba1818f3b867b478eca49fa27aed772df`.
+State on 02 December 2026, 00:40 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `d2669707513e1d2b5504da4a71e581cba1818f3b867b478eca49fa27aed772df`.
 
 ## Abstract
 
