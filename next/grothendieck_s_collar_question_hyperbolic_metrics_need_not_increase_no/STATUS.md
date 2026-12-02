@@ -1,6 +1,6 @@
 # Grothendieck's collar question: hyperbolic metrics need not increase (now Part V of hexagon:2612.00005)
 
-State on 02 December 2026, 01:03 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `06ab45f8ef03ae943c115771e22ec1c88ff82ffde4197ab0238175913a28dba1`.
+State on 02 December 2026, 01:48 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `06ab45f8ef03ae943c115771e22ec1c88ff82ffde4197ab0238175913a28dba1`.
 
 ## Abstract
 

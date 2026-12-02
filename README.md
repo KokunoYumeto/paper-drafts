@@ -43,7 +43,7 @@ Prepared here, now on Hexagon: cite the Hexagon version.
 
 | Paper | Hexagon |
 |---|---|
-| [Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dedekind zeta functions, after Koiran](next/hilbert_s_nullstellensatz_is_in_am_from_a_zero_free_half_plane_of_dede) | [hexagon:2611.01018](https://hexagonmath.org/2611.01018) (version 3) |
+| [Hilbert's Nullstellensatz is in AM from a zero-free half-plane of Dedekind zeta functions, after Koiran](next/hilbert_s_nullstellensatz_is_in_am_from_a_zero_free_half_plane_of_dede) | [hexagon:2611.01018](https://hexagonmath.org/2611.01018) (version 2) |
 | [The profinite Grothendieck-Teichmüller monoid is a group, on a question of Lochak and Schneps](next/the_profinite_grothendieck_teichmuller_monoid_is_a_group_on_a_question) | [hexagon:2611.01024](https://hexagonmath.org/2611.01024) (version 2) |
 | [Counterexamples to the positivity and saturation hypotheses of GCT VI](next/counterexamples_to_the_positivity_and_saturation_hypotheses_of_gct_vi) | [hexagon:2611.01046](https://hexagonmath.org/2611.01046) (version 2) |
 | [Voisin's splitting question for abelian varieties and Grothendieck's integral inverses](next/voisin_s_splitting_question_for_abelian_varieties_and_grothendieck_s_i) | [hexagon:2611.01067](https://hexagonmath.org/2611.01067) (version 3) |
