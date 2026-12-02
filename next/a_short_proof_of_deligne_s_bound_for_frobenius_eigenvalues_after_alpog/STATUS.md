@@ -1,6 +1,6 @@
 # A short proof of Deligne's bound for Frobenius eigenvalues, after Alpöge
 
-State on 02 December 2026, 09:42 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `bce8ccfaf13fc6af29ccf9be506455c369da0ffac7e9d6d55df6afb87e186fad`.
+State on 02 December 2026, 10:04 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `bce8ccfaf13fc6af29ccf9be506455c369da0ffac7e9d6d55df6afb87e186fad`.
 
 ## Abstract
 
