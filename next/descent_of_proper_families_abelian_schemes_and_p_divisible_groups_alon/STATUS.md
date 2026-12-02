@@ -1,6 +1,6 @@
 # Descent of proper families, abelian schemes and p-divisible groups along proper morphisms (on a remark in SGA 7, Exposé IX)
 
-State on 02 December 2026, 01:48 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `dce1b0b4373c62a1143020056a8499c3e2c4a947b7eb7d8009209b0182e30f10`.
+State on 02 December 2026, 09:42 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `dce1b0b4373c62a1143020056a8499c3e2c4a947b7eb7d8009209b0182e30f10`.
 
 ## Abstract
 

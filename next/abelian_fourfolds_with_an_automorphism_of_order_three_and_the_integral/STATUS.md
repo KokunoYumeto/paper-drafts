@@ -1,6 +1,6 @@
 # Abelian fourfolds with an automorphism of order three and the integral Hodge conjecture for one-cycles
 
-State on 02 December 2026, 01:48 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `ba5fb6adcbeda93b8b68cd85251d6593eee9d813f4e4012e2cd42a69d679aee8`.
+State on 02 December 2026, 09:42 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `ba5fb6adcbeda93b8b68cd85251d6593eee9d813f4e4012e2cd42a69d679aee8`.
 
 ## Abstract
 

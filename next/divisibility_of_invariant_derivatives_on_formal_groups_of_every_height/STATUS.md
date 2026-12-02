@@ -1,6 +1,6 @@
 # Divisibility of invariant derivatives on formal groups of every height, on a question of Katz
 
-State on 02 December 2026, 01:48 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `21ed7e297f2020e9e0488d5be65aa81fd5f719737466f7731f30b4002a6df2a4`.
+State on 02 December 2026, 09:42 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `21ed7e297f2020e9e0488d5be65aa81fd5f719737466f7731f30b4002a6df2a4`.
 
 ## Abstract
 
