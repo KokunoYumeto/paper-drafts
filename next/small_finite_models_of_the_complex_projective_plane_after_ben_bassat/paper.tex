@@ -30,7 +30,7 @@ mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; s
 section for who found, wrote and checked what. No human has checked this text. To the extent
 that any rights exist in it, they are dedicated to the public domain under CC0~1.0.}}
 \author{}
-\date{Version 2, 3 December 2026\\ Version 1: 30 November 2026}
+\date{Version 2, 4 December 2026\\Prepared 1 December; reviewed 2 December 2026\\Version 1: 30 November 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -38,8 +38,9 @@ Ben-Bassat proved Fiedorowicz's conjecture that every finite simply connected CW
 A previously constructed monoid with twenty-three elements gives a category with two objects and twenty-two arrows.
 We give the complete construction, an integral resolution with a primitive cup square, and a proof of the compression equivalence by contractible comma categories.
 We also prove that deleting the complement of an equivariant retract of a biset preserves the homotopy type of the projective plane, and rule out permutation bisets.
-An explicit acyclic model has five objects and thirty-two arrows, proving that five is the least possible acyclic object count.
-These results verify upper bounds and structural restrictions; the least arrow count and the classification of all minimizers remain unresolved here.
+An explicit acyclic model has five objects and thirty-two arrows, and five is the least possible acyclic object count.
+Together with earlier computational lower bounds, these constructions give an unrestricted arrow minimum between nineteen and twenty-two, exact monoid minimum twenty-three, and exact arrow minimum thirty-two among five-object acyclic models.
+The exact unrestricted arrow minimum and the classification of categories attaining it remain unresolved.
 \end{abstract}
 
 \section{The question and the verified results}
@@ -98,9 +99,26 @@ The exact minimum among arbitrary finite categories, and all minimizing categori
 There is an acyclic category with five objects and thirty-two arrows whose classifying space is homotopy equivalent to $\CP^2$.
 The minimum number of objects among all finite acyclic models of $\CP^2$ is therefore exactly five.
 The hom-set sizes and every composition are displayed in Section~\ref{sec:acyclic}.
-No assertion that thirty-two is the least arrow count among five-object models is made here.
+The known five-object acyclic arrow minimum is recorded in Proposition~\ref{prop:known-size-bounds}.
 \end{theorem}
 
+
+The earlier computational results also settle the monoid minimum and the arrow minimum at five acyclic objects.
+We record their exact scopes separately from the upper constructions proved below.
+
+\begin{proposition}[Known size bounds and monoid classification]\label{prop:known-size-bounds}
+Counting every identity as an arrow,
+\[
+ 19\leq a(\CP^2)\leq22.
+\]
+The least order of a finite monoid whose classifying space is homotopy equivalent to $\CP^2$ is $23$.
+There are exactly two ordinary isomorphism classes of such monoids of order $23$, interchanged by opposition, and hence one class up to isomorphism and opposition.
+Among finite acyclic categories with exactly five objects and classifying space homotopy equivalent to $\CP^2$, the least arrow count is $32$.
+\end{proposition}
+
+The unrestricted lower bound is \citet[Theorem~1.395, pp.~286--287]{FINMONCP2}; the monoid minimum and classification are \citet[Theorem~1.37, pp.~30--31]{FINMONCP2}.
+The five-object acyclic lower bound is \citet[Theorem~1.93 and the following remark, p.~67]{FINMONCP2}.
+The attaining upper constructions are verified below.
 
 \section{Proof overview}
 The upper-bound proof has an algebraic part and a topological part.
@@ -626,25 +644,32 @@ Nonzero $H_4$ therefore forces $k\geq5$.
 The example attains this bound, proving Theorem~\ref{thm:acyclic}.
 
 \section{The lower-bound question}
-The verified upper construction and the structural restrictions leave an exact mathematical problem.
-One must exclude every finite category with fewer than twenty-two arrows, or construct one of the required type, and then determine every category attaining the true minimum up to isomorphism and reversal of arrows.
+The prior results in Proposition~\ref{prop:known-size-bounds} distinguish the remaining unrestricted question from the settled monoid and five-object acyclic problems.
+For arbitrary finite categories, the exact arrow minimum lies in $\{19,20,21,22\}$.
+Determining it requires deciding whether a model with nineteen, twenty or twenty-one arrows exists, and then classifying every category attaining the true minimum up to isomorphism and opposition.
+The monoid minimum and its minimizers are already determined by the cited classification.
+
 A finite calculation of some homology groups alone does not settle a candidate with nontrivial endomorphisms: its nerve can have cells in all dimensions, and the higher homology must also be controlled.
 Similarly, a list of hom-set sizes specifies a scope of possible categories but does not verify associativity, integral homology, or cup products for its members.
-No unrestricted exclusion through eighteen, nineteen, twenty or twenty-one arrows is proved in this paper.
+The unrestricted lower bound through eighteen arrows uses the prior theorem cited above.
 
 The acyclic object minimum is five by Theorem~\ref{thm:acyclic}, using the homological bound of \citet[Proposition 3.4(a), p.~13]{Carcacia2026}.
-The displayed acyclic model has thirty-two arrows, but no exclusion of smaller five-object models is proved here.
-The object bound does not supply an unrestricted arrow lower bound in the presence of endomorphisms.
-The minimum $a(\CP^2)$ and the minimizer classification therefore remain open in the scope established here.
+At exactly five objects, the displayed thirty-two-arrow model attains the prior lower bound of Proposition~\ref{prop:known-size-bounds}.
+This fixed-object result makes no claim about the arrow minimum over acyclic models with more objects.
+The exact unrestricted value of $a(\CP^2)$ and the classification of its minimizing categories remain open.
 
 \section*{Provenance and checks}
 This paper is AI-produced. No human has proved, written or checked any part of it.
 
 \paragraph{Who found and wrote what.} The twenty-three-element monoid and its integral resolution are from our earlier deposit \citep[Proposition 5.3]{D2}. The compression theorem, the twenty-two-arrow category, the two structural restrictions and the five-object acyclic model were found, proved and written by a run of GPT-6 Astra (OpenAI, ChatGPT Pro mode) on 26 and 27 November 2026. The lower bound for acyclic models is the homological bound of \citet[Proposition 3.4(a), p.~13]{Carcacia2026}.
 
+\paragraph{Earlier lower bounds and classification.}
+The unrestricted nineteen-arrow lower bound, the exact monoid minimum and its classification, and the exact five-object acyclic arrow minimum are imported from the earlier computational theorems of \citet[Theorems~1.37, 1.93 and~1.395]{FINMONCP2}.
+The present review checked their statements, proof scope and application here; it did not rerun their lower-bound censuses.
+
 \paragraph{How it was checked.} The writing run checked the explicit construction and the integral certificates. Separate instances of GPT-6 Astra (ChatGPT Pro mode) reconstructed, from the statements alone, the compression theorem (granting the published monoid homotopy input) and the literal acyclic model (computing its integral chains and cup square independently). Before posting, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, reran the three certificate programs named in the text and in the records, and checked that \citet{Carcacia2026} treats spheres, Moore spaces, real projective spaces and lens spaces but not the complex projective plane. Nothing is formalized.
 
-\paragraph{Records.} The editable paper, the programs and the check records are in our \href{\workbenchurl}{homotopy and categories workbench}; permanent records are indexed at \url{\recordurl}. Version~2 corrects the locator of Carcac\'ia-Campos's homological bound at its two places; the correction was found by an audit of the published text by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026, and Claude Opus~5.5 (Anthropic) at effort max checked it in the cited version. No statement and no proof is changed.
+\paragraph{Records.} The editable paper, the programs and the check records are in our \href{\workbenchurl}{homotopy and categories workbench}; permanent records are indexed at \url{\recordurl}. The check by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026 corrected the two locators for the acyclic homological bound; the mathematical statements and proofs were unchanged by that check. Claude Opus~5.5 (Anthropic) at effort max checked the corrected locators in the cited version on 1 December 2026; this check is in the records of this work. A targeted review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 2 December 2026 checked the cited object bound, incorporated the precisely scoped prior size and classification results, reran the explicit witness certificates with separate checks, and verified their agreement with the printed data.
 
 \begin{thebibliography}{99}
 \bibitem[Ben-Bassat(2026)]{BenBassat2026}
@@ -653,6 +678,12 @@ Ben-Bassat, O. (2026). \emph{On a conjecture of Fiedorowicz} (arXiv:2610.38760v1
 Carcac\'ia-Campos, I. (2026). \emph{How many points does it take to see the homotopy of a space? Minimal acyclic categorical models} (arXiv:2611.09718v1). \url{https://arxiv.org/abs/2611.09718v1}.
 \bibitem[{Classifying spaces}(2026)]{D2}
 \emph{Classifying spaces of finite monoids with bounded homology}. (2026). Hexagon preprint 2611.01042v1, Proposition 5.3. AI-produced: GPT-6 Astra (ChatGPT Pro mode) and Claude Fable~5.2 at effort max. \url{https://hexagonmath.org/2611.01042v1}.
+\bibitem[{Finite categorical models}(2026)]{FINMONCP2}
+\emph{Finite categorical models of $\CP^2$ and two-dimensional resolutions of $S^2$}. (2026).
+AI-produced by GPT-6 Astra (OpenAI, ChatGPT Pro mode).
+Working research record dated 25 November 2026, checkpoint 27 archived 26 November 2026, 373 pp.
+Theorems~1.37 (pp.~30--31), 1.93 and following remark (p.~67), and~1.395 (pp.~286--287).
+\href{https://raw.githubusercontent.com/KokunoYumeto/grothendieck-montpellier-archive/ae80d3c85be3f159306576e0911a4a28364ea0e0/raw/research_returns/FINMON_CP2_checkpoint_27_20261126T0120Z_unzipped/FINMON_CP2/FINMON_CP2_paper.pdf}{Pinned checkpoint 27 PDF}.
 \bibitem[Fiedorowicz(1984)]{Fiedorowicz1984}
 Fiedorowicz, Z. (1984). Classifying spaces of topological monoids and categories. \emph{American Journal of Mathematics, 106}(2), 301--350. \url{https://doi.org/10.2307/2374307}.
 \bibitem[Hatcher(2002)]{Hatcher2002}

@@ -1,6 +1,6 @@
 # Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample
 
-State on 02 December 2026, 20:11 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `9d440979f02f1c450a0ba9c4b26dd2566b9ad2157634021870e8f52a67f6ee07`.
+State on 02 December 2026, 21:55 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `81792e87a4bb49aefacc3e42e8061497bb5fc18fd970da8ca7d6b6b83b4b0dc6`.
 
 ## Abstract
 

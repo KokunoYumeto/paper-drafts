@@ -31,7 +31,7 @@ mode) and checked before posting by Claude Opus~5.5 (Anthropic) at effort max; s
 who proved, wrote and checked what. No human has checked this text. To the extent that any rights exist in it,
 they are dedicated to the public domain under CC0~1.0.}}
 \author{}
-\date{Version 2, 3 December 2026\\ Version 1: 30 November 2026}
+\date{Version 2, 3 December 2026\\Prepared 1 December; reviewed 2 December 2026\\Version 1: 30 November 2026}
 \begin{document}
 \maketitle
 \begin{abstract}
@@ -360,7 +360,20 @@ Its entries satisfy $z_{11}z_{22}+z_{12}z_{21}=0$. Conversely $c,d,\Delta_A$ are
 
 
 \subsection{Isogeny to the conjugate without real descent}
-The curve of the next proposition is, over $\Qb$, a member of a known family of $\Q$-curves. Ellenberg considers the curves $y^2=x^3+2(1+i)Ax^2+(B+iA^2)x$ over $\Q(i)$, with a two-isogeny to the Galois conjugate, and attributes them to Darmon \cite[\S4, equation (4.7) and p.~16]{Ellenberg}. For $A=1$, $B=-2$ the substitution $(x,y)\mapsto(x/u^2,y/u^3)$ with $u^2=1/(1+i)$ turns the equation into the one below, because $2(1+i)u^2=2$ and $(-2+i)u^4=\tfrac12+i$. We use the curve for the obstruction to Hodge splittings; the proof checks the model and its invariants.
+The curve below is geometrically isomorphic to a member of the known
+$\Q$-curve family displayed by Ellenberg, who attributes its antecedent to
+Darmon \cite[\S4, equation (4.7), p.~15, and the conjugate two-isogeny
+on p.~16]{Ellenberg}. Write the family as
+$Y^2=X^3+2(1+i)AX^2+(B+iA^2)X$.
+For $A=1$, $B=-2$, choose $u\in\Qb$ with $u^2=1/(1+i)$
+and put $x=u^2X$, $y=u^3Y$. The new equation is
+$y^2=x^3+2(1+i)u^2x^2+(-2+i)u^4x
+=x^3+2x^2+(\tfrac12+i)x$,
+which is the model $E_7$ below. This uses the displayed family and its
+two-isogeny at a nonsingular specialization, without a hypothesis about
+a large-exponent Fermat solution. We use this known construction for the
+Hodge-splitting obstruction; the proof checks the precise model and its
+invariants.
 
 \begin{proposition}\label{prop-period-nonreal}
 The elliptic curve
@@ -404,9 +417,9 @@ Even for a non-CM elliptic curve over $\Q$, this paper does not prove that the f
 The algebraic criterion $v=u$ says that the common quotient with the conjugate motive has central Hodge cocharacter. Determining that quotient in concrete classes of motives is a separate motivic problem. Theorem~\ref{thm-period-dimensions} gives a complete answer once that group is known; it does not identify it for every motive.
 
 \section*{Method and records}
-The mathematics and text are AI-produced. The originating work used GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026. The present revision and proof checks used the same model in the same mode, on 30 November 2026. The independent re-proofs in the present revision are by the same model. On 23 November 2026, Claude Opus 5.5 (Anthropic), at effort high, checked the dimension argument and independently re-proved the rational elliptic counterexample; these are historical checks with those specific scopes. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, recomputed the elliptic examples, compared the list in \S1 with the manuscript page, and opened the cited places of Andr\'e, Bost--Charles, Brown--Dupont, Bakker--Tsimerman and the Stacks Project. No human has checked this paper. Our text is dedicated to the public domain under CC0 1.0.
+The mathematics and text are AI-produced. The originating work used GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026. The first version and its proof checks used the same model in the same mode, on 30 November 2026. The independent re-proofs in that version are by the same model. On 23 November 2026, Claude Opus 5.5 (Anthropic), at effort high, checked the dimension argument and independently re-proved the rational elliptic counterexample; these are historical checks with those specific scopes. Before posting, on 30 November 2026, Claude Opus~5.5 (Anthropic) at effort max read every proof and every page, recomputed the elliptic examples, compared the list in \S1 with the manuscript page, and opened the cited places of Andr\'e, Bost--Charles, Brown--Dupont, Bakker--Tsimerman and the Stacks Project. No human has checked this paper. Our text is dedicated to the public domain under CC0 1.0.
 
-The programs and detailed check records are in \href{\workbenchurl}{the algebraic cycles and motives workbench}. The program \emph{Period matrix check} verifies the displayed rational identities; no theorem here relies on an unprinted computation. The index of the records is at \url{\recordurl}. The paper contains its complete proofs. Version~2 credits Ellenberg and Darmon in \S5.1; the family was pointed out by an audit of the published text by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026, and Claude Opus~5.5 (Anthropic) at effort max opened Ellenberg's preprint and redid the comparison. No statement and no proof is changed.
+The programs and detailed check records are in \href{\workbenchurl}{the algebraic cycles and motives workbench}. The program \emph{Period matrix check} verifies the displayed rational identities; no theorem here relies on an unprinted computation. The index of the records is at \url{\recordurl}. The paper contains its complete proofs. A check by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 1 December 2026 added the earlier Q-curve-family credit and its explicit scaling comparison; all numbered statements and existing proofs were retained. Claude Opus~5.5 (Anthropic) at effort max opened Ellenberg's preprint and redid the comparison on 1 December 2026; this check is in the records of this work. A targeted review by GPT-6 Astra (OpenAI), ChatGPT Pro mode, on 2 December 2026 made the source and target coordinates in the Ellenberg normalization explicit, checked the cited family and the connected elliptic argument, and reran exact invariant and matrix calculations; the numbered statements and their proofs are unchanged.
 
 \begin{thebibliography}{99}
 \bibitem{Grothendieck} A. Grothendieck, \emph{Montpellier mathematical archive}, cote 18, scan 011, handwritten p.~10. Fonds Grothendieck, Universit\'e de Montpellier.

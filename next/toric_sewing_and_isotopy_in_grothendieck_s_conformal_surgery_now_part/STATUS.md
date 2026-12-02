@@ -1,6 +1,6 @@
 # Toric sewing and isotopy in Grothendieck's conformal surgery (now Part IV of hexagon:2612.00005)
 
-State on 02 December 2026, 20:11 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `1cf404df99a9113b0a14332392af22822feb93286c0a013587f70f0a728db4db`.
+State on 02 December 2026, 21:55 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `1cf404df99a9113b0a14332392af22822feb93286c0a013587f70f0a728db4db`.
 
 ## Abstract
 
