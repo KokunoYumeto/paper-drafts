@@ -1,6 +1,6 @@
 # Small finite models of the complex projective plane after Ben-Bassat
 
-State on 02 December 2026, 21:55 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `6357912134fb74d0801d7640bf0809838cf0a83924096e7c3643fac69820b281`.
+State on 03 December 2026, 00:18 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `6357912134fb74d0801d7640bf0809838cf0a83924096e7c3643fac69820b281`.
 
 ## Abstract
 
