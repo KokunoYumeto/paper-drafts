@@ -9,13 +9,16 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 | Paper | Pages |
 |---|---|
-| [Grothendieck's conformal surgery: canonical caps, tangent tensors and sewing](next/grothendieck_s_conformal_surgery_canonical_caps_tangent_tensors_and_se) | 64 |
 | [Grothendieck's finiteness questions on fundamental groups (SGA 2, Exposé XIII, 3.1, and the Montpellier notes, cote 29)](next/grothendieck_s_finiteness_questions_on_fundamental_groups_sga_2_expose) | 24 |
 | [Abelian fourfolds with an automorphism of order three and the integral Hodge conjecture for one-cycles](next/abelian_fourfolds_with_an_automorphism_of_order_three_and_the_integral) | 7 |
-| [The radius domain and geodesic-gluing image in Grothendieck's conformal surgery (now Part I of hexagon:2612.00005)](next/the_radius_domain_and_geodesic_gluing_image_in_grothendieck_s_conforma) | 2 |
-| [Toric sewing and isotopy in Grothendieck's conformal surgery (now Part IV of hexagon:2612.00005)](next/toric_sewing_and_isotopy_in_grothendieck_s_conformal_surgery_now_part) | 1 |
-| [Grothendieck's collar question: hyperbolic metrics need not increase (now Part V of hexagon:2612.00005)](next/grothendieck_s_collar_question_hyperbolic_metrics_need_not_increase_no) | 1 |
-| [A noncongruence pair in Grothendieck's triangulation programme](next/a_noncongruence_pair_in_grothendieck_s_triangulation_programme) | 11 |
+| [Grothendieck's elementary operations: continuum index and the tetrahedral action](next/grothendieck_s_elementary_operations_continuum_index_and_the_tetrahedr) | 17 |
+| [Noncongruence towers of simultaneous triangulations, after Grothendieck](next/noncongruence_towers_of_simultaneous_triangulations_after_grothendieck) | 22 |
+| [Grothendieck's regular affine figures over rings: faithful parameters and supporting subspaces](next/grothendieck_s_regular_affine_figures_over_rings_faithful_parameters_a) | 36 |
+| [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) | 66 |
+| [Grothendieck's finite cartographic sets: normalized cells, recognition, and isotopy](next/grothendieck_s_finite_cartographic_sets_normalized_cells_recognition_a) | 23 |
+| [Grothendieck's convolution programme: coset gradings, torsion lifts, and sharp two-point concentration](next/grothendieck_s_convolution_programme_coset_gradings_torsion_lifts_and) | 25 |
+| [Contact enumeration in alternating arrangements: Boolean intervals and Grothendieck's relative-position surfaces](next/contact_enumeration_in_alternating_arrangements_boolean_intervals_and) | 38 |
+| [Grothendieck's reconstruction from basis triangles: the additive envelope and all its symmetries](next/grothendieck_s_reconstruction_from_basis_triangles_the_additive_envelo) | 14 |
 
 ## Further papers
 
@@ -48,6 +51,8 @@ Prepared here, now on Hexagon: cite the Hexagon version.
 | [Grothendieck's strong transcendence prediction: a dimension formula and elliptic counterexamples](next/grothendieck_s_strong_transcendence_prediction_a_dimension_formula_and) | [hexagon:2612.00002](https://hexagonmath.org/2612.00002) (version 2) |
 | [The divisor Tate conjecture on simply connected surfaces, after Yuan](next/the_divisor_tate_conjecture_on_simply_connected_surfaces_after_yuan) | [hexagon:2612.00004](https://hexagonmath.org/2612.00004) (version 3) |
 | [Grothendieck's elementary operations do not generate all profinite automorphisms](next/grothendieck_s_elementary_operations_do_not_generate_all_profinite_aut) | [hexagon:2612.00006](https://hexagonmath.org/2612.00006) (version 2) |
+| [The radius domain and geodesic-gluing image in Grothendieck's conformal surgery](next/the_radius_domain_and_geodesic_gluing_image_in_grothendieck_s_conforma) | [hexagon:2612.00008](https://hexagonmath.org/2612.00008) |
+| [A noncongruence pair in Grothendieck's triangulation programme](next/a_noncongruence_pair_in_grothendieck_s_triangulation_programme) | [hexagon:2612.00009](https://hexagonmath.org/2612.00009) |
 | [Empty exceptional sets for points and sections over finite fields, after Grothendieck, Saïdi and Tamagawa](next/empty_exceptional_sets_for_points_and_sections_over_finite_fields_afte) | [hexagon:2612.00014](https://hexagonmath.org/2612.00014) (version 3) |
 | [Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample](next/grothendieck_s_henselian_comparison_question_closed_points_proper_comp) | [hexagon:2612.00026](https://hexagonmath.org/2612.00026) (version 2) |
 | [Windowed Weil forms and pair-correlation tests, after Mori and Wiktorowicz](next/windowed_weil_forms_and_pair_correlation_tests_after_mori_and_wiktorow) | [hexagon:2612.00031](https://hexagonmath.org/2612.00031) (version 3) |
@@ -65,6 +70,11 @@ Prepared here, now on Hexagon: cite the Hexagon version.
 
 ## Superseded
 
+- [a_noncongruence_pair_in_grothendieck_s_triangulation_programme](next/a_noncongruence_pair_in_grothendieck_s_triangulation_programme): Superseded on 4 December 2026 by [Noncongruence towers of simultaneous triangulations, after Grothendieck](next/noncongruence_towers_of_simultaneous_triangulations_after_grothendieck), which goes to Hexagon as version 2 of hexagon:2612.00009.
+- [grothendieck_s_conformal_surgery_canonical_caps_tangent_tensors_and_se](next/grothendieck_s_conformal_surgery_canonical_caps_tangent_tensors_and_se): Superseded on 4 December 2026 by [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain), which goes to Hexagon as version 2 of hexagon:2612.00005.
+- [the_radius_domain_and_geodesic_gluing_image_in_grothendieck_s_conforma](next/the_radius_domain_and_geodesic_gluing_image_in_grothendieck_s_conforma): Not posted (4 December 2026): this pointer version is not needed. Its complete arguments are in [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) (version 2 of hexagon:2612.00005); hexagon:2612.00008 stays as posted.
+- [toric_sewing_and_isotopy_in_grothendieck_s_conformal_surgery_now_part](next/toric_sewing_and_isotopy_in_grothendieck_s_conformal_surgery_now_part): Not posted (4 December 2026): this pointer version is not needed. Its complete arguments are in [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) (version 2 of hexagon:2612.00005); hexagon:2612.00028 stays as posted.
+- [grothendieck_s_collar_question_hyperbolic_metrics_need_not_increase_no](next/grothendieck_s_collar_question_hyperbolic_metrics_need_not_increase_no): Not posted (4 December 2026): this pointer version is not needed. Its complete arguments are in [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) (version 2 of hexagon:2612.00005); hexagon:2612.00007 stays as posted.
 - [connes_s_cutoff_for_imaginary_quadratic_fields_and_holomorphic_newform](further/connes_s_cutoff_for_imaginary_quadratic_fields_and_holomorphic_newform): Superseded on 1 December 2026: its theorem is a case of [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields).
 - [connes_s_cutoff_for_l_functions_of_degree_at_most_three_being_correcte](further/connes_s_cutoff_for_l_functions_of_degree_at_most_three_being_correcte): Superseded on 1 December 2026 by [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields). This text has an error: when only one of the two residues is different from zero it imposes two constraints where one belongs, and Theorem 1.2 is false for such a datum, for instance for (1 - 5^(-s)) zeta(s); the new text takes each constraint for its own residue.
 - [connes_s_cutoff_for_l_functions_of_low_degree](further/connes_s_cutoff_for_l_functions_of_low_degree): Superseded on 1 December 2026 by [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields), which contains it.
