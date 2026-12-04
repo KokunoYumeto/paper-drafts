@@ -9,14 +9,12 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 | Paper | Pages |
 |---|---|
-| [Grothendieck's finiteness questions on fundamental groups (SGA 2, Exposé XIII, 3.1, and the Montpellier notes, cote 29)](next/grothendieck_s_finiteness_questions_on_fundamental_groups_sga_2_expose) | 24 |
-| [Abelian fourfolds with an automorphism of order three and the integral Hodge conjecture for one-cycles](next/abelian_fourfolds_with_an_automorphism_of_order_three_and_the_integral) | 7 |
+| [Grothendieck's finiteness questions on fundamental groups (SGA 2, Exposé XIII, 3.1, and the Montpellier notes, cote 29)](next/grothendieck_s_finiteness_questions_on_fundamental_groups_sga_2_expose) | 25 |
 | [Grothendieck's elementary operations: continuum index and the tetrahedral action](next/grothendieck_s_elementary_operations_continuum_index_and_the_tetrahedr) | 17 |
 | [Noncongruence towers of simultaneous triangulations, after Grothendieck](next/noncongruence_towers_of_simultaneous_triangulations_after_grothendieck) | 22 |
 | [Grothendieck's regular affine figures over rings: faithful parameters and supporting subspaces](next/grothendieck_s_regular_affine_figures_over_rings_faithful_parameters_a) | 36 |
 | [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) | 66 |
 | [Grothendieck's finite cartographic sets: normalized cells, recognition, and isotopy](next/grothendieck_s_finite_cartographic_sets_normalized_cells_recognition_a) | 23 |
-| [Grothendieck's convolution programme: coset gradings, torsion lifts, and sharp two-point concentration](next/grothendieck_s_convolution_programme_coset_gradings_torsion_lifts_and) | 25 |
 | [Contact enumeration in alternating arrangements: Boolean intervals and Grothendieck's relative-position surfaces](next/contact_enumeration_in_alternating_arrangements_boolean_intervals_and) | 38 |
 | [Grothendieck's reconstruction from basis triangles: the additive envelope and all its symmetries](next/grothendieck_s_reconstruction_from_basis_triangles_the_additive_envelo) | 14 |
 
@@ -67,6 +65,8 @@ Prepared here, now on Hexagon: cite the Hexagon version.
 | [Fake and arithmetical GT-shadows](next/fake_and_arithmetical_gt_shadows) | [hexagon:2612.00262](https://hexagonmath.org/2612.00262) |
 | [Radical identity testing is in coRP](next/radical_identity_testing_is_in_corp) | [hexagon:2612.00267](https://hexagonmath.org/2612.00267) |
 | [Invariants of power sums of odd degree and powers of wedge forms, after Bürgisser and Ikenmeyer](next/invariants_of_power_sums_of_odd_degree_and_powers_of_wedge_forms_after) | [hexagon:2612.00268](https://hexagonmath.org/2612.00268) |
+| [Abelian fourfolds with an automorphism of order three and the integral Hodge conjecture for one-cycles](next/abelian_fourfolds_with_an_automorphism_of_order_three_and_the_integral) | [hexagon:2612.00468](https://hexagonmath.org/2612.00468) |
+| [Grothendieck's convolution programme: coset gradings, torsion lifts, and sharp two-point concentration](next/grothendieck_s_convolution_programme_coset_gradings_torsion_lifts_and) | [hexagon:2612.00472](https://hexagonmath.org/2612.00472) |
 
 ## Superseded
 

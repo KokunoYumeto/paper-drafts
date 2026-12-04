@@ -1,6 +1,6 @@
 # Noncongruence towers of simultaneous triangulations, after Grothendieck
 
-State on 04 December 2026, 16:44 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `2c2322b853c860c3a634ef582d41a96846fcb6f8a9254e78468a7e0b369babee`.
+State on 04 December 2026, 23:00 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `2c2322b853c860c3a634ef582d41a96846fcb6f8a9254e78468a7e0b369babee`.
 
 ## Abstract
 

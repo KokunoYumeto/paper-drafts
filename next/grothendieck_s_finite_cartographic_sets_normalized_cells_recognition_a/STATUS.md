@@ -1,6 +1,6 @@
 # Grothendieck's finite cartographic sets: normalized cells, recognition, and isotopy
 
-State on 04 December 2026, 16:44 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `41f440af545283f89facb9b3fd5261c1852e14764d9d4f2bed617b1b0e466ee1`.
+State on 04 December 2026, 23:00 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `41f440af545283f89facb9b3fd5261c1852e14764d9d4f2bed617b1b0e466ee1`.
 
 ## Abstract
 

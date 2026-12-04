@@ -1,6 +1,6 @@
 # Grothendieck's regular affine figures over rings: faithful parameters and supporting subspaces
 
-State on 04 December 2026, 16:44 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `073332f62eea6dd330143c96893e78a1b082be09925111c8a82a6dd704b80ed7`.
+State on 04 December 2026, 23:00 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `073332f62eea6dd330143c96893e78a1b082be09925111c8a82a6dd704b80ed7`.
 
 ## Abstract
 

@@ -1,6 +1,6 @@
 # Grothendieck's conformal surgery: finite cap data and the sewing domain
 
-State on 04 December 2026, 16:44 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f1619a5acb3fa023975f14e76e629621c78f481d088eb32c6a9a501a0c3cd238`.
+State on 04 December 2026, 23:00 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `f1619a5acb3fa023975f14e76e629621c78f481d088eb32c6a9a501a0c3cd238`.
 
 ## Abstract
 
