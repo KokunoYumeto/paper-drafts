@@ -1,6 +1,6 @@
-% Grothendieck's finiteness questions on fundamental groups: the three texts joined into one paper (Parts I-III).
-% Parts I-III are written into parts/ by merge_build.py from their sources; every change of their text is in REWRITES.tsv.
-% Build: python -I -B merge_build.py, then pdflatex main.tex three times. CC0 1.0.
+% Grothendieck's finiteness questions on fundamental groups: three texts written into one paper by subject (Parts I-IV).
+% Where each section comes from, what was removed and the one proof step that changed: JOINING.md, published with this
+% source. Build: pdflatex this file three times. CC0 1.0.
 \documentclass[11pt]{article}
 \usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
@@ -1189,8 +1189,8 @@ For instance, in characteristic three take $E:y^2=x^3-x$, $f=x$ and
 $n=2$. There are four points above the origin under $[2]$. The tangent
 formula gives $[2]^*x=x+1/y^2$. At infinity this differs from $x$ by
 a regular function. At each $T=(a,0)$ put $h=x-a$, so
-$y^2=h^3-h$ and $x(\,cdot+T)=a-1/h$. The potentially polar terms of
-$[2]^*x-x(\,cdot+T)$ are $1/y^2+1/h=h^2/y^2$, which is regular.
+$y^2=h^3-h$ and $x(\cdot+T)=a-1/h$. The potentially polar terms of
+$[2]^*x-x(\cdot+T)$ are $1/y^2+1/h=h^2/y^2$, which is regular.
 The four translates of $x$ therefore isolate the four principal parts.
 Their poles have order two, giving four independent characters of $K$.
 
@@ -2180,8 +2180,10 @@ For every fixed $g>1$ and $d>0$, the numerical ramification data of
 Example~\ref{III-example-four-local-fierce-small-excess} satisfy this inequality for all
 sufficiently large $q$.  Thus the inequality by itself cannot exclude
 extensions with inseparable residue by imposing a large value of $d$.
-Realizability over a contracted surface, and the additional global
-conditions in the finite-generation question, remain separate issues.
+Realizability over a contracted surface remains a separate issue.
+The finite generation of the local fundamental groups and of the
+groups $Q(X,Y)$, proved in Parts~\ref{part:local} and~\ref{part:open},
+does not use these numerical data.
 \end{remark}
 \subsection{Tame radial covers with one exceptional curve}
 
@@ -3730,8 +3732,8 @@ pullbacks are injective, so every nonzero $e_Y$ persists.
 This is a conditional obstruction to a particular finite-cover
 construction. It neither constructs a contracted algebraic germ
 with the specified class nor implies that its exceptional wild
-inertia is infinite. The full local fundamental-group finiteness
-theorem cited earlier remains compatible with the obstruction.
+inertia is infinite. The finite generation of local fundamental
+groups, Theorem~\ref{I-thm:main}, is compatible with the obstruction.
 
 \section{The symmetric-square construction}
 This section contracts the image of the diagonal in a symmetric square and computes the resulting exceptional wild inertia.
@@ -3757,8 +3759,9 @@ purely inseparable of degree $2$. The cover does not extend to a
 finite \'etale cover of $Y_R$.
 
 Consequently one smooth positive-genus exceptional curve does not
-force radial tameness. This example does not refute the global
-finite-generation questions.
+force radial tameness. This is consistent with the finite generation
+proved in Parts~\ref{part:local} and~\ref{part:open}, whose proofs do
+not control this ramification.
 \end{example}
 
 \begin{proof}
@@ -4080,8 +4083,9 @@ with map
 In particular the hypothesis of formal linearity in
 Proposition~\ref{III-proposition-four-local-graded-cone-tame} cannot be discarded,
 even for a Gorenstein singularity with one smooth exceptional
-curve.  This example is a ramification obstruction; it is not
-a counterexample to the global finite-generation questions.
+curve.  This example is a ramification obstruction; it is
+consistent with the finite generation proved in
+Parts~\ref{part:local} and~\ref{part:open}.
 \end{example}
 
 \begin{proof}
@@ -4777,7 +4781,7 @@ The residue of $x$ is not a square in $k(C)$ because $dx\ne0$. An Artin--Schreie
 \end{example}
 
 \begin{remark}\label{III-remark-four-rem-four-coefficient-scope}
-The Swan sum in Corollary~\ref{III-corollary-four-cor-four-coefficients} is defined through its rank-one constituents on the displayed etale cover. No comparison with a higher-rank ramification filtration is needed. The theorem supplies a uniform geometric bound while the ranks and monodromy groups vary. By contrast, ordinary first-cohomology bounds now follow immediately from the full local finite-generation theorem: if a profinite group has $d$ generators, then $\dim H^1(G,V)\le(d-1)\dim V+\dim V^G$, since a cocycle is determined by its values on those generators and the coboundaries have dimension $\dim V-\dim V^G$. Such a group also has at most $|\operatorname{GL}_r(\mathbb F_q)|^d$ representations of rank $r$ over $\mathbb F_q$. These group-theoretic consequences are distinct from the numerical conductor vector.
+The Swan sum in Corollary~\ref{III-corollary-four-cor-four-coefficients} is defined through its rank-one constituents on the displayed etale cover. No comparison with a higher-rank ramification filtration is needed. The theorem supplies a uniform geometric bound while the ranks and monodromy groups vary. By contrast, ordinary first-cohomology bounds now follow immediately from the full local finite-generation theorem, Theorem~\ref{I-thm:main}(i): if a profinite group has $d$ generators, then $\dim H^1(G,V)\le(d-1)\dim V+\dim V^G$, since a cocycle is determined by its values on those generators and the coboundaries have dimension $\dim V-\dim V^G$. Such a group also has at most $|\operatorname{GL}_r(\mathbb F_q)|^d$ representations of rank $r$ over $\mathbb F_q$. These group-theoretic consequences are distinct from the numerical conductor vector.
 \end{remark}
 \section{One abelian cover and metabelian coefficient systems}
 This section makes the uniformity of the conductor vector useful for varying coefficient fields and monodromy groups. One cover of the puncture removes every abelian inertia action. On a resolution of that cover, the same vector then bounds all metabelian systems, in every rank.
@@ -6222,7 +6226,7 @@ This paper is AI-produced. No human has proved, written or checked any part of i
 
 \paragraph{The text of GPT-6 Astra, ChatGPT Pro mode, on exceptional wild inertia.} Part~\ref{part:wild}. Its first version, with the graded-cone theorem and the original genus-two equations, was posted as hexagon:2611.01072 on 25 November 2026 \cite[Theorems~A--B and Corollary~C]{EarlierWildNote}. The mathematics and text were developed by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026 and revised by the same model and mode on 1 and 2 December 2026, when it also reviewed the posted paper: this text keeps its construction and comparison, expands the surrounding results, and corrects source locators and archival qualifications. The source and citation checks of 2 December were by GPT-6 Astra, ChatGPT Pro mode. Claude Opus~5.5 (Anthropic) at effort max supplied the formal-comparison and rational-source observations on 25 November and checked the earlier local version on 30 November 2026; those checks are not counted as checks of the present text. The records distinguish proof audits, statement-only reconstructions, computations and source comparisons. A definition-based polynomial program checks the covering equations, deck transformation, resolution charts, Frobenius matrix, symmetric-square intersection arithmetic, the small-excess family and sample conductor-invariance matrices, the fixed-different rational chains, noncyclic tame modules, and the Gysin degree map, with deliberately false controls. The coefficient checks also detect an omitted Witt carry and the failure of semisimplification in the ground-field characteristic. The canonical-energy controls enumerate exceptional-cycle arithmetic and independent rounding, test the equality families, and reject smaller coefficients and the untruncated zero-genus bound. The formal-obstruction controls test the lower-jet degrees and Frobenius threshold. These computations do not certify geometric existence or the general proofs.
 
-\paragraph{The joining.} On 4 and 5 December 2026 Claude Opus~5.5 (Anthropic) at effort max joined the three texts into this paper, ordered by subject, and wrote the connecting text: the introduction, the frame of Section~\ref{II-sec:main}, the openings of Sections~\ref{II-sec:fregular} to~\ref{II-sec:families}, Section~\ref{II-sec:open}, the plan of Part~\ref{part:birat}, the opening of Part~\ref{part:wild} and of its Section~\ref{III-sec:credit}, and this section. The sections of the text of Part~\ref{part:wild} that repeated Sections~\ref{II-sec:curve} to~\ref{II-sec:curves} were removed, and what they added was carried into Part~\ref{part:open}: the full strict-local argument in the proof of Lemma~\ref{II-lem:projective}, the remark on Ito and Schr\"oer after Proposition~\ref{II-prop:hidden}, and one sentence of wording. The questions and the group $Q(X,Y)$ are introduced once, in Section~\ref{II-sec:main}; the passages of the text of 2611.01432 that called open what Theorem~\ref{I-thm:global} proves now say where it is proved, and Section~\ref{II-sec:open} says what remains open. Citations among the three texts became references within the paper. Apart from the strict-local argument just named, no theorem, proof or example was changed. Claude Fable~5.2 (Anthropic) at effort max checked the wording of the introduction and of the opening of Part~\ref{part:local} against the statements they cite, and read the joined text for coherence; its corrections were applied. The records of the joining are published with the source of this paper at \url{https://github.com/KokunoYumeto/paper-drafts}.
+\paragraph{The joining.} On 4 and 5 December 2026 Claude Opus~5.5 (Anthropic) at effort max joined the three texts into this paper, ordered by subject, and wrote the connecting text: the introduction, the frame of Section~\ref{II-sec:main}, the openings of Sections~\ref{II-sec:fregular} to~\ref{II-sec:families}, Section~\ref{II-sec:open}, the plan of Part~\ref{part:birat}, the opening of Part~\ref{part:wild} and of its Section~\ref{III-sec:credit}, and this section. The sections of the text of Part~\ref{part:wild} that repeated Sections~\ref{II-sec:curve} to~\ref{II-sec:curves} were removed, and what they added was carried into Part~\ref{part:open}: the full strict-local argument in the proof of Lemma~\ref{II-lem:projective}, the remark on Ito and Schr\"oer after Proposition~\ref{II-prop:hidden}, and one sentence of wording. The questions and the group $Q(X,Y)$ are introduced once, in Section~\ref{II-sec:main}; the passages of the text of 2611.01432 that called open what Theorem~\ref{I-thm:global} proves now say where it is proved, as do three sentences of Part~\ref{part:wild} that spoke of the finite-generation questions (in Remark~\ref{III-remark-four-local-rem-excess-scope} and Examples~\ref{III-example-four-local-one-curve-wild-swap-cover} and~\ref{III-example-four-local-wild-genus2-single-curve}), and Section~\ref{II-sec:open} says what remains open. Citations among the three texts became references within the paper. Apart from the strict-local argument just named and these sentences, no theorem, proof or example was changed. Claude Fable~5.2 (Anthropic) at effort max checked the wording of the introduction and of the opening of Part~\ref{part:local} against the statements they cite, and read the joined text for coherence; its corrections were applied. The records of the joining are published with the source of this paper at \url{https://github.com/KokunoYumeto/paper-drafts}.
 
 \paragraph{Availability.} The programs and proof records are available through the workbenches \url{https://github.com/KokunoYumeto/schemes-and-moduli-workbench} and \url{https://github.com/KokunoYumeto/k-theory-and-galois-groups-workbench}; the permanent record registry is \url{https://github.com/KokunoYumeto/mathematics-workbenches}. Our text is dedicated to the public domain under CC0~1.0.
 \addcontentsline{toc}{section}{References}

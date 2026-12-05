@@ -9,6 +9,8 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 | Paper | Pages |
 |---|---|
+| [Grothendieck's conjectures on the cohomological dimension of affine schemes](next/grothendieck_s_conjectures_on_the_cohomological_dimension_of_affine_sc) | 18 |
+| [Grothendieck's finiteness questions on fundamental groups](next/grothendieck_s_finiteness_questions_on_fundamental_groups) | 123 |
 
 ## Further papers
 
@@ -32,12 +34,11 @@ Prepared here, now on Hexagon: cite the Hexagon version.
 | [The profinite Grothendieck-Teichmüller monoid is a group, on a question of Lochak and Schneps](next/the_profinite_grothendieck_teichmuller_monoid_is_a_group_on_a_question) | [hexagon:2611.01024](https://hexagonmath.org/2611.01024) (version 2) |
 | [Counterexamples to the positivity and saturation hypotheses of GCT VI](next/counterexamples_to_the_positivity_and_saturation_hypotheses_of_gct_vi) | [hexagon:2611.01046](https://hexagonmath.org/2611.01046) (version 2) |
 | [Voisin's splitting question for abelian varieties and Grothendieck's integral inverses](next/voisin_s_splitting_question_for_abelian_varieties_and_grothendieck_s_i) | [hexagon:2611.01067](https://hexagonmath.org/2611.01067) (version 4) |
-| [Grothendieck's finiteness questions on fundamental groups](next/grothendieck_s_finiteness_questions_on_fundamental_groups) | [hexagon:2611.01072](https://hexagonmath.org/2611.01072) |
 | [Grothendieck smoothness and forgetting a marked point in the Charney–Lee category](next/grothendieck_smoothness_and_forgetting_a_marked_point_in_the_charney_l) | [hexagon:2611.01423](https://hexagonmath.org/2611.01423) (version 2) |
 | [Small finite models of the complex projective plane after Ben-Bassat](next/small_finite_models_of_the_complex_projective_plane_after_ben_bassat) | [hexagon:2611.01426](https://hexagonmath.org/2611.01426) (version 2) |
 | [Thakur's descent bound and the minimum field of a geometric isogeny class](next/thakur_s_descent_bound_and_the_minimum_field_of_a_geometric_isogeny_cl) | [hexagon:2611.01439](https://hexagonmath.org/2611.01439) (version 3) |
-| [Grothendieck's SGA 2 questions on local cohomology and homotopical depth](next/grothendieck_s_sga_2_questions_on_local_cohomology_and_homotopical_dep) | [hexagon:2611.01476](https://hexagonmath.org/2611.01476) (version 2) |
-| [Algebraic natural bundles and the finite-jet question in Grothendieck's archive](next/algebraic_natural_bundles_and_the_finite_jet_question_in_grothendieck) | [hexagon:2611.01483](https://hexagonmath.org/2611.01483) (version 2) |
+| [Grothendieck's SGA 2 questions on local cohomology and homotopical depth](next/grothendieck_s_sga_2_questions_on_local_cohomology_and_homotopical_dep) | [hexagon:2611.01476](https://hexagonmath.org/2611.01476) (version 3) |
+| [Algebraic natural bundles and the finite-jet question in Grothendieck's archive](next/algebraic_natural_bundles_and_the_finite_jet_question_in_grothendieck) | [hexagon:2611.01483](https://hexagonmath.org/2611.01483) (version 3) |
 | [Lidskii's trace formula in Grothendieck's archive and the Fuglede–Kadison determinant](next/lidskii_s_trace_formula_in_grothendieck_s_archive_and_the_fuglede_kadi) | [hexagon:2611.01497](https://hexagonmath.org/2611.01497) (version 2) |
 | [Grothendieck's strong transcendence prediction: a dimension formula and elliptic counterexamples](next/grothendieck_s_strong_transcendence_prediction_a_dimension_formula_and) | [hexagon:2612.00002](https://hexagonmath.org/2612.00002) (version 2) |
 | [The divisor Tate conjecture on simply connected surfaces, after Yuan](next/the_divisor_tate_conjecture_on_simply_connected_surfaces_after_yuan) | [hexagon:2612.00004](https://hexagonmath.org/2612.00004) (version 3) |
@@ -49,12 +50,11 @@ Prepared here, now on Hexagon: cite the Hexagon version.
 | [Noncongruence towers of simultaneous triangulations, after Grothendieck](next/noncongruence_towers_of_simultaneous_triangulations_after_grothendieck) | [hexagon:2612.00009](https://hexagonmath.org/2612.00009) (version 2) |
 | [Grothendieck's regular affine figures over rings: faithful parameters and supporting subspaces](next/grothendieck_s_regular_affine_figures_over_rings_faithful_parameters_a) | [hexagon:2612.00011](https://hexagonmath.org/2612.00011) (version 2) |
 | [Empty exceptional sets for points and sections over finite fields, after Grothendieck, Saïdi and Tamagawa](next/empty_exceptional_sets_for_points_and_sections_over_finite_fields_afte) | [hexagon:2612.00014](https://hexagonmath.org/2612.00014) (version 3) |
-| [Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample](next/grothendieck_s_henselian_comparison_question_closed_points_proper_comp) | [hexagon:2612.00026](https://hexagonmath.org/2612.00026) (version 2) |
+| [Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample](next/grothendieck_s_henselian_comparison_question_closed_points_proper_comp) | [hexagon:2612.00026](https://hexagonmath.org/2612.00026) (version 3) |
 | [Windowed Weil forms and pair-correlation tests, after Mori and Wiktorowicz](next/windowed_weil_forms_and_pair_correlation_tests_after_mori_and_wiktorow) | [hexagon:2612.00031](https://hexagonmath.org/2612.00031) (version 3) |
 | [Connes's cutoff trace formula over the rationals](next/connes_s_cutoff_trace_formula_over_the_rationals) | [hexagon:2612.00153](https://hexagonmath.org/2612.00153) (version 3) |
 | [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields) | [hexagon:2612.00155](https://hexagonmath.org/2612.00155) (version 3) |
 | [Boundary K-theory of semilocal adele spaces, after Connes and Consani](next/boundary_k_theory_of_semilocal_adele_spaces_after_connes_and_consani) | [hexagon:2612.00157](https://hexagonmath.org/2612.00157) (version 2) |
-| [Grothendieck's conjectures on the cohomological dimension of affine schemes](next/grothendieck_s_conjectures_on_the_cohomological_dimension_of_affine_sc) | [hexagon:2612.00160](https://hexagonmath.org/2612.00160) |
 | [The algebraic reduction and the automorphisms of a complex six-sphere](next/the_algebraic_reduction_and_the_automorphisms_of_a_complex_six_sphere) | [hexagon:2612.00161](https://hexagonmath.org/2612.00161) (version 2) |
 | [Stable bundles of small discriminant and the fundamental group of a surface](next/stable_bundles_of_small_discriminant_and_the_fundamental_group_of_a_su) | [hexagon:2612.00162](https://hexagonmath.org/2612.00162) (version 2) |
 | [Descent of proper families, abelian schemes and p-divisible groups along proper morphisms (on a remark in SGA 7, Exposé IX)](next/descent_of_proper_families_abelian_schemes_and_p_divisible_groups_alon) | [hexagon:2612.00257](https://hexagonmath.org/2612.00257) |

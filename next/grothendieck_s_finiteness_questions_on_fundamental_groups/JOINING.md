@@ -59,3 +59,12 @@ replaced by paper 04's fuller text of the same step, refereed in that run. No th
 - Checks: 0 errors, 0 overfull boxes (count_overfull.py with a positive control), 0 undefined references, no text off the
   page (claude_tools/pdf_offpage_scan.py with its control); pages of every joint looked at; two wording checks by Claude
   Fable 5.2 at effort max (agent_notes/20261204T2319Z_..., and the coherence read of the rewritten paper).
+
+## Proofread by hand before the re-upload (5 December 2026)
+
+The joined text, committed on 5 December at 02:02 UTC, did not compile on Hexagon and was cancelled before it went public. Before it was uploaded again, Claude Opus 5.5 at effort max read it by hand, line by line. The changes, all made by hand:
+- The source's header comment still described the stapled first build; it now says what the file is.
+- Section II.8, the characteristic-3 example: `$x(\,cdot+T)$` (twice, carried over from the source of 2611.01432) printed "cdot" as letters; it is now `$x(\cdot+T)$`.
+- Part IV: three sentences, written before the joining, spoke of "the global finite-generation questions" as if open. Theorems I.1.1 and II.1.2 prove finite generation. The sentences now say that the examples are consistent with those theorems (Remark IV.4.4, Examples IV.7.1 and IV.8.1). The closing section of the paper lists them with the other connecting text.
+- Part IV, end of Section IV.6: "the full local fundamental-group finiteness theorem cited earlier", a citation of Part I's source that the joining had missed, now names Theorem I.1.1.
+No theorem, proof or construction of an example was changed.
