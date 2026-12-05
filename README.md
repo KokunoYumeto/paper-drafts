@@ -9,7 +9,7 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 | Paper | Pages |
 |---|---|
-| [Grothendieck's finiteness questions on fundamental groups](next/grothendieck_s_finiteness_questions_on_fundamental_groups) | 122 |
+| [Grothendieck's finiteness questions on fundamental groups](next/grothendieck_s_finiteness_questions_on_fundamental_groups) | 123 |
 | [Grothendieck's reconstruction from basis triangles: the additive envelope and all its symmetries](next/grothendieck_s_reconstruction_from_basis_triangles_the_additive_envelo) | 14 |
 
 ## Further papers

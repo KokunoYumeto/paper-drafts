@@ -20,7 +20,7 @@ merge papers by script. Rewrite the parts that make it into a total whole."
 | I.1 Statements | E_LOCAL_PI1 Section 1 (the local statements, the paragraph on Saidi's theorem, the plan of the proofs); new first sentence |
 | I.2-I.6 | E_LOCAL_PI1 Sections 2-6 |
 | I.7 Examples and remarks | E_LOCAL_PI1 Section 9: examples (a)-(c), covers and coefficients, ramification along curves |
-| II.1 The question and the main theorem | new connecting text around: 2611.01432 Section 1 (the theorem of Achinger-Hubner-Lara-Stix, the paragraph on finite presentation, the definition of Q(X,Y), the criteria theorem, the paragraph on Hua's study); E_LOCAL_PI1 Section 1 (Theorem 1.6, Corollaries 1.7 and 1.8, the paragraph on scans 61, 64, 66); E_LOCAL_PI1 example 9(d) as Remark II.1.6; 2611.01432 Section 2 (proof overview) in the plan of the part |
+| II.1 The question and the main theorem | new connecting text around: 2611.01432 Section 1 (the theorem of Achinger-Hubner-Lara-Stix, the paragraph on finite presentation, the definition of Q(X,Y), the criteria theorem, the paragraph on Hua's study); E_LOCAL_PI1 Section 1 (Theorem 1.6, Corollaries 1.7 and 1.8, the paragraph on scans 61, 64, 66); E_LOCAL_PI1 example 9(d) as Remark II.1.5; 2611.01432 Section 2 (proof overview) in the plan of the part |
 | II.2-II.5 | 2611.01432 Sections 3, 4, 5, 8, with paper 04's additions to its own copies of Sections 3 and 5 |
 | II.6 Proof of the main theorem | E_LOCAL_PI1 Section 7 |
 | II.7 Strongly F-regular varieties | 2611.01432 Section 7, new first sentences |
@@ -42,7 +42,7 @@ merge papers by script. Rewrite the parts that make it into a total whole."
 - Paper 04's introductory proposition "The projective boundary and two distinctions", which restated Part II's results.
 - The three title pages and abstracts; E_LOCAL_PI1's paragraphs "What was known" (into the introduction) and "Origin and
   checks" (into the closing section); the method notes of the other two texts (into the closing section).
-- Status sentences that called open what Theorem II.1.3 proves (2611.01432 was written before it): rewritten in place.
+- Status sentences that called open what Theorem II.1.2 proves (2611.01432 was written before it): rewritten in place.
 - In IV.1.1, the sentence "none of these geometric statements depends on number-field RH or Dirichlet GRH".
 
 ## What was changed in a proof

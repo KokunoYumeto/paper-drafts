@@ -1,6 +1,6 @@
 # Grothendieck's reconstruction from basis triangles: the additive envelope and all its symmetries
 
-State on 05 December 2026, 00:04 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `eb6e4b61b6de05e5aeedb13ab6f2d2e9649b490413f2bc06797844fc16674f5b`.
+State on 05 December 2026, 00:13 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `eb6e4b61b6de05e5aeedb13ab6f2d2e9649b490413f2bc06797844fc16674f5b`.
 
 ## Abstract
 
