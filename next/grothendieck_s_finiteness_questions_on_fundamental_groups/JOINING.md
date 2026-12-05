@@ -67,4 +67,11 @@ The joined text, committed on 5 December at 02:02 UTC, did not compile on Hexago
 - Section II.8, the characteristic-3 example: `$x(\,cdot+T)$` (twice, carried over from the source of 2611.01432) printed "cdot" as letters; it is now `$x(\cdot+T)$`.
 - Part IV: three sentences, written before the joining, spoke of "the global finite-generation questions" as if open. Theorems I.1.1 and II.1.2 prove finite generation. The sentences now say that the examples are consistent with those theorems (Remark IV.4.4, Examples IV.7.1 and IV.8.1). The closing section of the paper lists them with the other connecting text.
 - Part IV, end of Section IV.6: "the full local fundamental-group finiteness theorem cited earlier", a citation of Part I's source that the joining had missed, now names Theorem I.1.1.
+- Second pass (after main relayed the user's words of 11:40 UTC), for open claims, repeated definitions and clashing notation:
+  - every sentence calling something open, unknown, unproved or a question (70 places) was checked against what the other parts prove; after the fixes above none contradicts another part;
+  - Part II called the covers classified by Q(X,Y) 'Q(X,Y)-covers' in Sections II.2-II.3 and 'admissible covers' in Section II.6; now 'Q(X,Y)-covers' throughout;
+  - Part IV defined the original-boundary group again, as Q (Theorem IV.H and Section IV.14) and as pi_1^t(U;X,D) (Section IV.3); each is now identified with Q(S,T) or Q(X,D) of Definition II.1.1;
+  - around Lemma IV.4.5 the self-intersection was written -delta, while delta is a different exponent everywhere else in Part IV; now -d, Part IV's letter; a group element called delta in the proof of Proposition IV.4.6 is now eta;
+  - the conventions paragraph of the introduction says which letters hold throughout a part;
+  - the paragraph 'The joining' of the closing section records the unified names.
 No theorem, proof or construction of an example was changed.
