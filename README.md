@@ -9,13 +9,7 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 | Paper | Pages |
 |---|---|
-| [Grothendieck's finiteness questions on fundamental groups (SGA 2, Exposé XIII, 3.1, and the Montpellier notes, cote 29)](next/grothendieck_s_finiteness_questions_on_fundamental_groups_sga_2_expose) | 25 |
-| [Grothendieck's elementary operations: continuum index and the tetrahedral action](next/grothendieck_s_elementary_operations_continuum_index_and_the_tetrahedr) | 17 |
-| [Noncongruence towers of simultaneous triangulations, after Grothendieck](next/noncongruence_towers_of_simultaneous_triangulations_after_grothendieck) | 22 |
-| [Grothendieck's regular affine figures over rings: faithful parameters and supporting subspaces](next/grothendieck_s_regular_affine_figures_over_rings_faithful_parameters_a) | 36 |
-| [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) | 66 |
-| [Grothendieck's finite cartographic sets: normalized cells, recognition, and isotopy](next/grothendieck_s_finite_cartographic_sets_normalized_cells_recognition_a) | 23 |
-| [Contact enumeration in alternating arrangements: Boolean intervals and Grothendieck's relative-position surfaces](next/contact_enumeration_in_alternating_arrangements_boolean_intervals_and) | 38 |
+| [Grothendieck's finiteness questions on fundamental groups](next/grothendieck_s_finiteness_questions_on_fundamental_groups) | 122 |
 | [Grothendieck's reconstruction from basis triangles: the additive envelope and all its symmetries](next/grothendieck_s_reconstruction_from_basis_triangles_the_additive_envelo) | 14 |
 
 ## Further papers
@@ -48,9 +42,13 @@ Prepared here, now on Hexagon: cite the Hexagon version.
 | [Lidskii's trace formula in Grothendieck's archive and the Fuglede–Kadison determinant](next/lidskii_s_trace_formula_in_grothendieck_s_archive_and_the_fuglede_kadi) | [hexagon:2611.01497](https://hexagonmath.org/2611.01497) (version 2) |
 | [Grothendieck's strong transcendence prediction: a dimension formula and elliptic counterexamples](next/grothendieck_s_strong_transcendence_prediction_a_dimension_formula_and) | [hexagon:2612.00002](https://hexagonmath.org/2612.00002) (version 2) |
 | [The divisor Tate conjecture on simply connected surfaces, after Yuan](next/the_divisor_tate_conjecture_on_simply_connected_surfaces_after_yuan) | [hexagon:2612.00004](https://hexagonmath.org/2612.00004) (version 3) |
+| [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) | [hexagon:2612.00005](https://hexagonmath.org/2612.00005) |
+| [Grothendieck's elementary operations: continuum index and the tetrahedral action](next/grothendieck_s_elementary_operations_continuum_index_and_the_tetrahedr) | [hexagon:2612.00006](https://hexagonmath.org/2612.00006) (version 2) |
 | [Grothendieck's elementary operations do not generate all profinite automorphisms](next/grothendieck_s_elementary_operations_do_not_generate_all_profinite_aut) | [hexagon:2612.00006](https://hexagonmath.org/2612.00006) (version 2) |
 | [The radius domain and geodesic-gluing image in Grothendieck's conformal surgery](next/the_radius_domain_and_geodesic_gluing_image_in_grothendieck_s_conforma) | [hexagon:2612.00008](https://hexagonmath.org/2612.00008) |
 | [A noncongruence pair in Grothendieck's triangulation programme](next/a_noncongruence_pair_in_grothendieck_s_triangulation_programme) | [hexagon:2612.00009](https://hexagonmath.org/2612.00009) |
+| [Noncongruence towers of simultaneous triangulations, after Grothendieck](next/noncongruence_towers_of_simultaneous_triangulations_after_grothendieck) | [hexagon:2612.00009](https://hexagonmath.org/2612.00009) |
+| [Grothendieck's regular affine figures over rings: faithful parameters and supporting subspaces](next/grothendieck_s_regular_affine_figures_over_rings_faithful_parameters_a) | [hexagon:2612.00011](https://hexagonmath.org/2612.00011) |
 | [Empty exceptional sets for points and sections over finite fields, after Grothendieck, Saïdi and Tamagawa](next/empty_exceptional_sets_for_points_and_sections_over_finite_fields_afte) | [hexagon:2612.00014](https://hexagonmath.org/2612.00014) (version 3) |
 | [Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample](next/grothendieck_s_henselian_comparison_question_closed_points_proper_comp) | [hexagon:2612.00026](https://hexagonmath.org/2612.00026) (version 2) |
 | [Windowed Weil forms and pair-correlation tests, after Mori and Wiktorowicz](next/windowed_weil_forms_and_pair_correlation_tests_after_mori_and_wiktorow) | [hexagon:2612.00031](https://hexagonmath.org/2612.00031) (version 3) |
@@ -66,10 +64,13 @@ Prepared here, now on Hexagon: cite the Hexagon version.
 | [Radical identity testing is in coRP](next/radical_identity_testing_is_in_corp) | [hexagon:2612.00267](https://hexagonmath.org/2612.00267) |
 | [Invariants of power sums of odd degree and powers of wedge forms, after Bürgisser and Ikenmeyer](next/invariants_of_power_sums_of_odd_degree_and_powers_of_wedge_forms_after) | [hexagon:2612.00268](https://hexagonmath.org/2612.00268) |
 | [Abelian fourfolds with an automorphism of order three and the integral Hodge conjecture for one-cycles](next/abelian_fourfolds_with_an_automorphism_of_order_three_and_the_integral) | [hexagon:2612.00468](https://hexagonmath.org/2612.00468) |
-| [Grothendieck's convolution programme: coset gradings, torsion lifts, and sharp two-point concentration](next/grothendieck_s_convolution_programme_coset_gradings_torsion_lifts_and) | [hexagon:2612.00472](https://hexagonmath.org/2612.00472) |
+| [Grothendieck's convolution programme: coset gradings, torsion lifts, and sharp two-point concentration](next/grothendieck_s_convolution_programme_coset_gradings_torsion_lifts_and) | [hexagon:2612.00472](https://hexagonmath.org/2612.00472) (version 2) |
+| [Contact enumeration in alternating arrangements: Boolean intervals and Grothendieck's relative-position surfaces](next/contact_enumeration_in_alternating_arrangements_boolean_intervals_and) | [hexagon:2612.00475](https://hexagonmath.org/2612.00475) |
+| [Grothendieck's finite cartographic sets: normalized cells, recognition, and isotopy](next/grothendieck_s_finite_cartographic_sets_normalized_cells_recognition_a) | [hexagon:2612.00478](https://hexagonmath.org/2612.00478) |
 
 ## Superseded
 
+- [grothendieck_s_finiteness_questions_on_fundamental_groups_sga_2_expose](next/grothendieck_s_finiteness_questions_on_fundamental_groups_sga_2_expose): Superseded on 5 December 2026 by [Grothendieck's finiteness questions on fundamental groups](next/grothendieck_s_finiteness_questions_on_fundamental_groups), of which this text is Part I; that paper joins it with the next versions of hexagon:2611.01432 and hexagon:2611.01072 and goes to Hexagon as the next version of hexagon:2611.01072.
 - [a_noncongruence_pair_in_grothendieck_s_triangulation_programme](next/a_noncongruence_pair_in_grothendieck_s_triangulation_programme): Superseded on 4 December 2026 by [Noncongruence towers of simultaneous triangulations, after Grothendieck](next/noncongruence_towers_of_simultaneous_triangulations_after_grothendieck), which goes to Hexagon as version 2 of hexagon:2612.00009.
 - [grothendieck_s_conformal_surgery_canonical_caps_tangent_tensors_and_se](next/grothendieck_s_conformal_surgery_canonical_caps_tangent_tensors_and_se): Superseded on 4 December 2026 by [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain), which goes to Hexagon as version 2 of hexagon:2612.00005.
 - [the_radius_domain_and_geodesic_gluing_image_in_grothendieck_s_conforma](next/the_radius_domain_and_geodesic_gluing_image_in_grothendieck_s_conforma): Not posted (4 December 2026): this pointer version is not needed. Its complete arguments are in [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) (version 2 of hexagon:2612.00005); hexagon:2612.00008 stays as posted.
