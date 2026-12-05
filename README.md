@@ -11,7 +11,6 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 |---|---|
 | [Grothendieck's conjectures on the cohomological dimension of affine schemes](next/grothendieck_s_conjectures_on_the_cohomological_dimension_of_affine_sc) | 18 |
 | [Grothendieck's finiteness questions on fundamental groups](next/grothendieck_s_finiteness_questions_on_fundamental_groups) | 123 |
-| [Grothendieck's reconstruction from basis triangles: the additive envelope and all its symmetries](next/grothendieck_s_reconstruction_from_basis_triangles_the_additive_envelo) | 14 |
 
 ## Further papers
 
@@ -67,6 +66,7 @@ Prepared here, now on Hexagon: cite the Hexagon version.
 | [Grothendieck's convolution programme: coset gradings, torsion lifts, and sharp two-point concentration](next/grothendieck_s_convolution_programme_coset_gradings_torsion_lifts_and) | [hexagon:2612.00472](https://hexagonmath.org/2612.00472) (version 2) |
 | [Contact enumeration in alternating arrangements: Boolean intervals and Grothendieck's relative-position surfaces](next/contact_enumeration_in_alternating_arrangements_boolean_intervals_and) | [hexagon:2612.00475](https://hexagonmath.org/2612.00475) |
 | [Grothendieck's finite cartographic sets: normalized cells, recognition, and isotopy](next/grothendieck_s_finite_cartographic_sets_normalized_cells_recognition_a) | [hexagon:2612.00478](https://hexagonmath.org/2612.00478) |
+| [Grothendieck's reconstruction from basis triangles: the additive envelope and all its symmetries](next/grothendieck_s_reconstruction_from_basis_triangles_the_additive_envelo) | [hexagon:2612.00481](https://hexagonmath.org/2612.00481) |
 
 ## Superseded
 

@@ -1,6 +1,6 @@
 # Grothendieck's conjectures on the cohomological dimension of affine schemes
 
-State on 05 December 2026, 01:32 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `70a446d7c161d5fa68f35dcd32c906158d1a51f7794fb7894064f2e549e6ce5c`.
+State on 05 December 2026, 01:57 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `70a446d7c161d5fa68f35dcd32c906158d1a51f7794fb7894064f2e549e6ce5c`.
 
 ## Abstract
 
