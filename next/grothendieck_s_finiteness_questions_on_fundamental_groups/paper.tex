@@ -432,6 +432,8 @@ The special fibre $\cC_k$ has the completed local ring $\bar A$ at its point ove
 \end{enumerate}
 \end{proposition}
 \begin{proof}
+Each assertion is read off from the three pieces from which $\cA_E$ was glued, \eqref{I-eq:at-zero}. The one point that needs an idea is (b): $\vp$ remains a uniformizer at the generic points of the special fibre (Lemma~\ref{I-lem:normal}), which leaves no room for a nontrivial finite extension of $K$ in the function field of $C_E$.
+
 (a) Let $c$ be a closed point of $C$, and $Z$ its closure in $\cC$. It is integral and proper over $R$ with finite fibres, hence finite over the complete ring $R$; so it has a unique closed point $c_0$. Let $Q=\OO_{\cC,c_0}$, with completion $\widehat Q$, and let $\fp\subset Q$ be the prime of $c$. Since $Q/\fp$ is finite over $R$ and local, it is complete, so $\widehat Q/\fp\widehat Q=Q/\fp$ is a domain and $\fp\widehat Q$ is a prime of height one over $\fp$. The map $Q_\fp\to\widehat Q_{\fp\widehat Q}$ is faithfully flat, so it is enough to see that the pull-back of $\cC_E$ to $\widehat Q$ is \'etale at $\fp\widehat Q$ when $c\notin T$. If $c_0$ lies over $0$, then $\widehat Q=A$ and this pull-back is $\Spec A_E$ by \eqref{I-eq:at-zero}; it is \'etale over $\Spec A$ outside the closed point. If $c_0$ lies over a point of ${\mathbb P}^1_k$ other than $0$ and $\infty$, then $\cC_E$ and $\cC$ are \'etale over $P$ over that point, so $\cC_E$ is \'etale over $\cC$ there. If $c_0$ lies over $\infty$, then $\widehat Q=R[[v]]$ with $v^e=u$, and the pull-back of $\cC_E$ is the spectrum of a product of rings $R[[v']]$, with $v'^{f}=u$ and $e$ dividing $f$, and $v=[\zeta]v'^{f/e}$ by the description of the morphisms above. It is \'etale over $R[[v]]$ where $v\neq0$, and $v=0$ is the only point of $T$ which specializes to $c_0$; so $c\notin T$ means $v\notin\fp\widehat Q$. At that point the completed local rings of $C$ and $C_E$ are $K[[v]]$ and products of $K[[v']]$, $v=[\zeta]v'^{f/e}$ with $f/e$ prime to the characteristic exponent of $k$, hence to that of $K$.
 
 (b) By Lemma~\ref{I-lem:normal}, $C_E$ is integral. Suppose that the function field of $C_E$ contains a finite extension $K_1$ of $K$, and let $R_1$ be the integral closure of $R$ in $K_1$, a complete discrete valuation ring with residue field $k$. Since $\cC_E$ is normal and integral, $R_1\subset\Gamma(\cC_E,\OO)$. Let $\vp_1$ be a uniformizer of $R_1$, so that $\vp$ is a unit times $\vp_1^e$ with $e=[K_1:K]$ ($R_1$ is finite over the complete ring $R$, and the residue fields agree). At the generic point $z$ of a component of the special fibre of $\cC_E$ the discrete valuation ring $\OO_{\cC_E,z}$ has $\vp$ as uniformizer, since the special fibre is generically reduced. The non-unit $\vp_1$ of $\OO_{\cC_E,z}$ satisfies $e\cdot v(\vp_1)=v(\vp)=1$, so $e=1$. Hence $K$ is algebraically closed in the function field of $C_E$, and $C_E$ is geometrically irreducible.
@@ -697,6 +699,8 @@ This section proves part~\textup{(i)} of Theorem~\ref{II-thm:criteria}, includin
 If $X$ is normal, connected and projective over an algebraically closed field and $Y\subsetneq X$ is closed, then $Q(X,Y)$ is topologically finitely generated.
 \end{lemma}
 \begin{proof}
+This is the curve argument outlined in the plan of this part, from Drinfeld's Lemma~C.2 \cite{Drinfeld}; the connectedness of the restricted covers comes from the theorem of Martinelli, Naranjo and Pirola \cite{MNP}.
+
 There is nothing to prove in dimension zero.
 In dimension one, $X$ is a smooth projective curve and the assertion is the tame-curve theorem, SGA~1, XIII, Corollary~2.12.
 Suppose that $d=\dim X\geq2$ and fix a projective embedding $X\hookrightarrow{\mathbb P}^r$.
@@ -1102,6 +1106,8 @@ finitely generated.
 \end{proposition}
 
 \begin{proof}
+The surface is built as in Proposition~\ref{II-prop:hidden}: a group $G$ of order $p$ acts on a smooth projective surface, here $B\times{\mathbb P}^1$ with $B\to E$ an Artin--Schreier cover of an elliptic curve, freely except at one point. The image of $G$ in $\pi_1(U)$, the inertia at the singular point $q$, generates $K$ as a closed normal subgroup. To find many characters of $K$, we pass to the finite \'etale cover of $X$ induced by multiplication by $n$ on $E$, above which $q$ has $n^2$ preimages. Riemann--Roch and the residue theorem on $E$ give, for each preimage, an Artin--Schreier character of the punctured cover which is nonzero on the local group at that preimage and zero on those at the others. So $\operatorname{Hom}_{\rm cont}(K,{\mathbb F}_p)$ has dimension at least $n^2$, for every $n$ prime to $p$.
+
 Let $E$ be an elliptic curve with origin $o$ and choose $m\geq2$ prime to $p$.
 Riemann--Roch \cite[Tag 0BS6]{Stacks} gives $h^0(E,\mathcal O_E(jo))=j$ for $j>0$, so there is a
 function $f$ with a pole of order $m$ at $o$ and no other poles.
@@ -1629,6 +1635,8 @@ zero $P_A$ is interpreted as the trivial group.
 \end{proposition}
 
 \begin{proof}
+The cover is studied on the dense open product $U_0=B\times C^\circ$ defined below. Tameness at $A$ is a condition at the single boundary point $c_1$ of $C$, so Hoshi's logarithmic product theorem \cite{HoshiLog} writes the monodromy as the product of a representation of $\pi_1(B)$, with no condition at the punctures $b_i$, and a commuting representation of the tame group of $C^\circ$. The punctures of $B$ are then tested with arcs through the exceptional curves $E_i$, which lie in $U$: the cover is trivial on such an arc, and this forces the $B$-factor to be tame at $b_0$ and $b_1$ and unramified at $b_2$. Abhyankar's lemma then gives tameness at the $R_i$.
+
 It suffices to consider connected Galois covers.  Indeed tameness of a
 finite separable extension of a discretely valued field is preserved
 under Galois closure, compositum and subextension: all these operations
@@ -1942,6 +1950,8 @@ No $\mathbb Q$-Gorenstein assumption on $S$ or $S'$ is required.
 \end{proposition}
 
 \begin{proof}
+The idea is to compute $K_Z\cdot f^*C$ in two ways on a minimal resolution $Z$ of $S'$ which maps to $Y$. Adjunction, Riemann--Hurwitz for the curves $F_i$ above $C$, and the nefness of $K_Z$ on exceptional curves bound it from below; the ramification formula $K_Z=f^*K_Y+R_f$ computes it exactly in terms of the exponents $\delta_i$. Comparing the two gives \eqref{III-local:eq:D-PG-1}. The lower bound, $\delta_i\geq e_i-1$ with equality exactly for tame ramification, is the local computation at the end.
+
 We shrink $S$ to an affine neighborhood of $s$ with no other
 singularities. Normalize $Y$ in the function field of $S'$ and
 resolve that normal surface by a morphism that is an isomorphism
@@ -2224,6 +2234,8 @@ $h$ is finite locally free. No Galois hypothesis is needed.
 \end{lemma}
 
 \begin{proof}
+The point is Abhyankar's lemma \cite[Tag~0EYG]{Stacks}: \'etale locally along $C$ the normalization of a radially tame cover is a Kummer model $s^e=z$, which is regular, so the curves above $C$ are smooth and disjoint; as the fibre above the closed point of $\Spec R'$ is connected, there is only one.
+
 Excellence makes both normalizations finite. We first determine
 the normalization at every point of $C$, rather than only at its
 generic point. Abhyankar's lemma for a regular divisor gives,
@@ -2346,6 +2358,8 @@ of $\chi$ to be prime to $p$.
 \end{proposition}
 
 \begin{proof}
+A radially tame cover has a single exceptional curve upstairs (Lemma~\ref{III-lemma-four-local-radial-tame-cover-one-curve}), so its whole Galois group is the decomposition group of that curve. This group is an extension of the Galois group of the \'etale cover $C'\to C$, a quotient of $\pi_1(C)$ with at most $2g$ generators (SGA~1, X, 2.6), by the cyclic tame inertia, which gives $2g+1$ generators. The cohomology bounds follow, since a crossed homomorphism is determined by its values on generators and the kernel of $\Gamma\to\Gamma^{\mathrm{rt}}$ is generated by pro-$p$ groups.
+
 We prove the generator bound on every finite quotient.
 Let $G$ be such a quotient, with connected Galois tame cover
 $V\to U$. The preceding lemma gives a unique exceptional
@@ -2452,6 +2466,8 @@ isogeny $\mathbb G_m\to\mathbb G_m$.  This lifted torus
 centralizes the deck group $G$.
 \end{lemma}
 \begin{proof}
+The lifts of the grading action to $B$ form an affine group scheme $E$ over $\mathbb G_m$, with kernel the deck group $G$. By Gabber's finiteness theorem \cite[XXI, Theorem~1.4]{Deglise2014}, the punctured spectrum has only finitely many classes of $G$-torsors, so the divisible group $k^*$ fixes the class of the given cover and every scaling lifts. Then $E\to\mathbb G_m$ is surjective, faithful flatness of Hopf algebras \cite[VI, Theorem~11.1]{Milne2012} makes it finite \'etale, and its identity component is the lifted torus.
+
 We first construct the lift group on all test algebras; this
 avoids assuming that a pointwise Isom functor is of finite type.
 Choose homogeneous parameters $x,y\in R_+$ such that $R$ is
@@ -2562,6 +2578,8 @@ a smooth proper curve has no wild inertia at that exceptional
 valuation in any finite cover \'etale on the punctured germ.
 \end{proposition}
 \begin{proof}
+The lifted torus commutes with $G$, so the cover inherits a grading: the weight vectors of $B$ form a finite graded $R$-algebra $S$ with completion $B$ and $S^G=R$. The radial valuation is the lowest weight. Its ramification index divides the degree $n$ of the isogeny, which is prime to $p$, and its residue field is a field of torus invariants on which $G$ acts with the invariants of the base as fixed field. So the residue extension is separable, and the valuation is tame.
+
 Let $\widetilde T=E^0$ be the lifted torus, acting on $A$ with
 weights $n$ times the original weights.  The finite-dimensional
 quotients $B/\mathfrak m_A^rB$ are rational torus
@@ -2885,6 +2903,8 @@ $\operatorname{Frac}(B)/\operatorname{Frac}(\widehat A)$ is asserted.
 \end{lemma}
 
 \begin{proof}
+The formal map is built one infinitesimal neighbourhood at a time, by the deformation theory of maps to the smooth surface $Y$. The first step exists because $h^*e_Y=0$. The obstruction to each further step lies in $H^1$ of an extension of $N'^{\,1-n}$ by $h^*T_C\otimes N'^{-n}$, which the other two hypotheses kill. Grothendieck existence then algebraizes the formal map, and formal functions identify the ring of the resulting cover with the completed section ring of $N'^{-1}$.
+
 Put $V=\operatorname{Tot}(N')$, with zero-section ideal $J$,
 and $V_n=(C',\mathcal O_V/J^n)$.  Write $I=\mathcal O_Y(-C)$
 and $C_n=(C,\mathcal O_Y/I^n)$.  We construct compatible maps
@@ -3438,6 +3458,8 @@ is required.
 \end{proposition}
 
 \begin{proof}
+This is the construction of Lemma~\ref{III-lemma-four-local-finite-formal-cone-cover}, with the relative Frobenius $h$ of degree $q$ as the curve map. Up to order $r$, the retraction and the vanishing of $H^1(C',N'^{\,1-n})$ identify the pullback of $C_r$ along $h$ with the $r$th neighbourhood of the zero section of $N'=h^*N$. Above order $r$ the obstruction groups vanish, because Frobenius pullback multiplies the degrees by $q$ and \eqref{III-local:eq:JQ} makes them exceed $2g-2$. The resulting cone cover of degree $q$ bounds the wild image as in Proposition~\ref{III-proposition-four-local-finite-cone-wild-bound}.
+
 Let $h:C'=C^{(-a)}\to C$ be the $k$-linear relative
 Frobenius of degree $q$, and put $N'=h^*N$.
 Use the retraction in \eqref{III-local:eq:JR} to form the ordinary finite
@@ -3611,6 +3633,8 @@ The Frobenius hypothesis holds in particular if
 \end{proposition}
 
 \begin{proof}
+Suppose that such a $\phi$ exists. On the cone, its leading normal coefficient splits the pulled-back first neighbourhood, so $h^*e_Y=0$ for the curve map $h$; the lower-order corrections vanish because the line bundles involved have negative degree. But a class in $H^1$ of a line bundle of negative degree that survives every Frobenius pullback survives every finite map of curves, since a separable pullback is injective on such $H^1$. That injectivity is proved first, by Galois descent; it also follows from Brenner's affine-torsor criterion \cite{Brenner2006}.
+
 We first prove the curve-theoretic fact that will be needed.
 If $\deg L<0$ and $a:C''\to C$ is finite separable, then
 $a^*:H^1(C,L)\to H^1(C'',a^*L)$ is injective.
@@ -3768,6 +3792,8 @@ not control this ramification.
 \end{example}
 
 \begin{proof}
+The cover is the quotient map $C\times C\to\operatorname{Sym}^2C$ in characteristic two, localized at the image $D$ of the diagonal, along which its residue extension is the relative Frobenius. The curve $D$ has negative square and is contracted by the nef and big line bundle $H+2D$, which is semiample by Keel's criterion \cite{Keel1999}; completing at the contracted point gives $R$ and the torsor.
+
 Put $W=C\times C$, let $\sigma$ interchange the two factors, and let
 \begin{equation}
        f:W\longrightarrow Y=\operatorname{Sym}^2 C
@@ -4092,6 +4118,8 @@ Parts~\ref{part:local} and~\ref{part:open}.
 \end{example}
 
 \begin{proof}
+The cover is the quadratic extension $z^2+tz=x$ of the function field: an Artin--Schreier extension where $t\neq0$, which degenerates along the exceptional curve $t=0$ to the purely inseparable $\bar z^2=x$; this is why it is wild there with ramification index one. It is connected because it is a torsor whose class is a nonzero element of $H^1(\OO)$ of a family of genus-two curves. The rest is checked under the four headings below.
+
 All polynomial calculations in this proof take place in
 characteristic two.
 
@@ -4337,6 +4365,8 @@ of both curves with $w^2+w=z^5$.  The discrepancy of $C'$
 over the Gorenstein surface $T$ is $-2$.
 \end{proposition}
 \begin{proof}
+As for $S$, a weighted blow-up, now with weights $(1,3,1)$, resolves $T$ in two charts; the self-intersection comes from the principal divisor of $c$, and in the same charts the map to the resolution of $S$ is $x=z^2+tz$, $y=w+z^5$, which on the exceptional curves is $(z,w)\mapsto(z^2,w^2)$.
+
 Use weights $(1,3,1)$ on $(c,d,t)$ and the weighted Rees
 construction of Example~\ref{III-example-four-local-wild-genus2-single-curve}.
 The algebra is generated by $cs,ds,ds^2,ds^3,ts$ over
@@ -4624,6 +4654,8 @@ Let $S$ and $S_0$ be as in Theorem~\ref{III-theorem-four-local-main-D}. The surf
 as complete local rings.
 \end{proposition}
 \begin{proof}
+The germ $S_0$ is the graded germ with the same exceptional curve: the weighted blow-up of Example~\ref{III-example-four-local-wild-genus2-single-curve} resolves it, and its grading makes Proposition~\ref{III-proposition-four-local-graded-cone-tame} apply, so its covers are tame. The wild double cover of $S$ survives completion. Hence the formal neighbourhood of $C$ in the resolution of $S$ is not that of a negative line bundle, and, since minimal resolutions are unique \cite{Lipman1969}, the two complete local rings are not isomorphic.
+
 The equation $F_0=b^2+t^5b+a^5$ is irreducible. A root in $k(t)(a)$, after division by $t^5$, would give $a^5/t^{10}=w^2+w$. The left side has an odd pole of order five at $a=\infty$, whereas every pole of $w^2+w$ has even order. Since $F_0$ is monic in $b$, Gauss's lemma gives irreducibility over $k[a,t]$. Its derivatives are $a^4,t^5,t^4b$; their common zero on the hypersurface is only the origin. The hypersurface is Cohen--Macaulay and regular in codimension one, hence normal, and it is Gorenstein.
 
 Use the same projective weighted blow-up of weights $(2,5,1)$ as in Example~\ref{III-example-four-local-wild-genus2-single-curve}. The finite generation of its Rees algebra and the two chart neighborhoods covering the exceptional fiber have already been proved there. On the $t$ chart the strict transform has equation
@@ -4673,6 +4705,8 @@ is finite and is annihilated by $p^e|\det B|$.
 \end{theorem}
 
 \begin{proof}
+Kato's refined Swan conductor of $\chi$ is a nonzero section of $\Omega^1_X(\log D)|_{C_i}\otimes\OO_X(S)|_{C_i}$ \cite[Theorem~4.1]{BN}. Every line subbundle of the twisted logarithmic differentials has degree at most $k_i$, so $Bs\geq-k$, and since $(-B)^{-1}$ has nonnegative entries, $s\leq t$. On an \'etale cover all the terms scale by the same degrees, so $t$ does not change. The torsion assertion uses two further inputs: a gap at small conductors (a nonzero Swan divisor has a coefficient divisible by $p$) and the Artin--Schreier--Witt filtration \cite{KLS}.
+
 Fix a character and write $S=\sum_i s_i C_i$. For $s_i>0$, the generic refined Swan conductor is nonzero. Kato's integrality theorem, in the precise form restated by Bright and Newton \cite[Theorem~4.1, \S4.3]{BN}, extends it to
 \begin{equation}\label{III-eq-four-refined-section}
  0\ne\operatorname{rsw}_i(\chi)\in
@@ -4848,6 +4882,8 @@ Let $\Delta$ be the dual graph of the connected exceptional divisor $D$. Put $g_
 topological generators. If $D$ is empty, the group is trivial and the bound is interpreted as zero.
 \end{proposition}
 \begin{proof}
+Every cover tame along $D$ becomes \'etale on the root stack $\mathfrak X_N$ for some $N$ prime to $p$, by Abhyankar's lemma. As $A$ is henselian, a connected cover of $\mathfrak X_N$ stays connected on its exceptional fibre $\mathfrak D_N$. That fibre is a nodal curve whose components are $\mu_N$-gerbes over root curves. So its group is generated by the elements of the tame groups of the $C_i$ minus their crossing points ($2g_i+\nu_i$ for each, by SGA~1, XIII, 2.12), one central element for each band, and one element for each loop of the dual graph.
+
 For an integer $N$ prime to $p$, form the stack $\mathfrak X_N$ which takes an $N$th root of each exceptional component, and let $\mathfrak D_N$ be its reduced exceptional substack. A root stack here can be defined by its elementary charts. At a smooth boundary point with local equation $x=0$ the chart is
 \[
  [\Spec R[u]/(u^N-x)\,/\,\mu_N],
@@ -5182,6 +5218,8 @@ No scheme contraction realizing this Schur complement is assumed.
 \end{proposition}
 
 \begin{proof}
+For an effective exceptional cycle $z$, Lipman's Euler-characteristic identity \cite{Lipman1969} gives $q(z)=\kappa^{\mathsf t}z-z^{\mathsf t}Nz=-2\chi(\OO_{D_z})$, and $h^1(\OO_{D_z})\leq p_g$ bounds it by $2\max\{p_g-1,0\}$. The energy is $4q(x)$ at the real maximizer $x=\frac12N^{-1}\kappa$. Rounding each coordinate of $x$ up or down at random, independently, gives integral cycles on which the average value of $q$ is at least $q(x)-\frac14\sum_ib_i$; this yields the bound, as an average of finitely many cycle inequalities.
+
 The exceptional intersection form is negative definite by
 \citet[Lemma~14.1 and its hypotheses in \S14, p.~224]{Lipman1969}.
 That result applies to a normal Noetherian two-dimensional local
@@ -5317,6 +5355,8 @@ be decreased either. The maximum with zero cannot be omitted.
 \end{example}
 
 \begin{proof}
+For the cone of a line bundle $L$ of degree $b$ on a smooth curve $C$, resolved by the total space of $L^{-1}$, one has $p_g=\sum_{n\geq0}h^1(C,L^{\otimes n})$ and $\mathcal E=(2g(C)-2+b)^2/b$; (i)--(iii) are choices of $C$ and $L$ that give the stated values. Most of the proof checks that the total space is a resolution when the section ring is not generated in degree one.
+
 Let $C$ be a smooth connected projective curve and let $L$ be
 a line bundle of positive degree $b$. Set
 \[
@@ -5538,6 +5578,9 @@ Finally, finitely many distinct Galois extensions with this same nonabelian simp
 \end{proof}
 
 \begin{proof}[Proof of Theorem~\ref{III-theorem-four-main-four-bounded-not-generated}]\label{III-proof-G}
+The group is an infinite product of copies of the simple groups $S_i=\operatorname{PSL}_2(\mathbb F_{q_i})$, realized as a quotient of $\pi_1(\mathbb G_{m,k})$ by the covers of Proposition~\ref{III-proposition-four-prop-four-simple-covers}, whose breaks are bounded uniformly. Every finite quotient sees only finitely many factors, all perfect, and this gives the bounds on nilpotent quotients and on $H^1$. But the multiplicity $N_i$ of $S_i$ exceeds the number of $i$-tuples of elements of $S_i$, so for $i\geq d$ two coordinates of any $d$ elements agree, and the product is not finitely generated.
+
+
 For $i\ge1$ set
 \[
  q_i=2^{i+1},\qquad S_i=\operatorname{PSL}_2(\mathbb F_{q_i}),
@@ -5609,6 +5652,8 @@ for every finite-dimensional continuous $\Lambda[H]$-module. Cohomology means co
 \end{theorem}
 
 \begin{proof}
+The group cohomology is first moved into \'etale cohomology: $H^2(Q,M)$ injects into $H^2(\pi_1(U),M)$, because $N$ is generated by pro-$p$ groups, and then into $H^2_{\mathrm{et}}(U,\mathcal M)$. On a normal-crossing model $Y$ of $(S,T)$, Theorem~\ref{III-theorem-four-main-four-all-ranks} bounds the logarithmic breaks of all these sheaves along the boundary by one constant. Hu and Teyssier's Betti bound \cite{HuTeyssierBetti} turns such a break bound into a bound for $h^2$ that is linear in $\dim M$. The exceptional curves of $Y$ above $U$ add an explicit Leray correction.
+
 Put $G=\pi_1(U)$. The kernel $N$ acts trivially on a $Q$-module. Every continuous homomorphism from $N$ to the additive group of $M$ kills each generating wild pro-$p$ subgroup, since the coefficient characteristic differs from $p$. It therefore kills their conjugates and their closed generated subgroup. Thus $H^1(N,M)=0$. The five-term group-cohomology sequence gives an injection
 \[
  H^2(Q,M)\lhook\joinrel\longrightarrow H^2(G,M).
@@ -5946,6 +5991,8 @@ point is tame at the components of that cycle and at its node
 subdivisions.
 \end{proposition}
 \begin{proof}
+By Lemma~\ref{III-lemma-four-lemma-four-lc-different}, tameness at a component $E_i$ amounts to a prolongation of discrepancy $-1$, the discrepancy of $E_i$ itself. The tool is the fundamental group $\widehat{\mathbb Z}$ of the cycle, onto which $\pi_1(U)$ maps, so that the exceptional fibre of the cover has a nonzero image in it. This excludes rational trees and elliptic cores upstairs, leaves a rational cycle of discrepancy $-1$, and forces that cycle to dominate every component of $E$.
+
 Pass to a Galois closure of the punctured cover and normalize; these
 normalizations are finite by excellence. It suffices to prove tameness
 there. Work over the strict henselization of the target and choose a
@@ -6080,6 +6127,8 @@ the strict henselization. No exceptional-configuration or cover-degree
 hypothesis is imposed.
 \end{corollary}
 \begin{proof}
+The index-one cover reduces the corollary to Theorem~\ref{III-theorem-four-theorem-four-lc-main}. Since $n$ is prime to $p$, the cyclic cover that trivializes $\omega^{[n]}$ is \'etale on the puncture and tame. The covering germ is Gorenstein, log canonical and not klt. A Gorenstein germ of this kind has an elliptic or cyclic minimal core (first paragraph), where the theorem applies, and tameness descends through the tame cyclic step.
+
 First observe that a Gorenstein non-klt log-canonical germ has an
 elliptic or cyclic minimal core. Indeed, the minimal discrepancies in
 Lemma~\ref{III-lemma-four-lemma-four-lc-configurations} are now integers, hence zero
@@ -6229,7 +6278,7 @@ This paper is AI-produced. No human has proved, written or checked any part of i
 
 \paragraph{The text of GPT-6 Astra, ChatGPT Pro mode, on exceptional wild inertia.} Part~\ref{part:wild}. Its first version, with the graded-cone theorem and the original genus-two equations, was posted as hexagon:2611.01072 on 25 November 2026 \cite[Theorems~A--B and Corollary~C]{EarlierWildNote}. The mathematics and text were developed by GPT-6 Astra (OpenAI), ChatGPT Pro mode, in November 2026 and revised by the same model and mode on 1 and 2 December 2026, when it also reviewed the posted paper: this text keeps its construction and comparison, expands the surrounding results, and corrects source locators and archival qualifications. The source and citation checks of 2 December were by GPT-6 Astra, ChatGPT Pro mode. Claude Opus~5.5 (Anthropic) at effort max supplied the formal-comparison and rational-source observations on 25 November and checked the earlier local version on 30 November 2026; those checks are not counted as checks of the present text. The records distinguish proof audits, statement-only reconstructions, computations and source comparisons. A definition-based polynomial program checks the covering equations, deck transformation, resolution charts, Frobenius matrix, symmetric-square intersection arithmetic, the small-excess family and sample conductor-invariance matrices, the fixed-different rational chains, noncyclic tame modules, and the Gysin degree map, with deliberately false controls. The coefficient checks also detect an omitted Witt carry and the failure of semisimplification in the ground-field characteristic. The canonical-energy controls enumerate exceptional-cycle arithmetic and independent rounding, test the equality families, and reject smaller coefficients and the untruncated zero-genus bound. The formal-obstruction controls test the lower-jet degrees and Frobenius threshold. These computations do not certify geometric existence or the general proofs.
 
-\paragraph{The joining.} On 4 and 5 December 2026 Claude Opus~5.5 (Anthropic) at effort max joined the three texts into this paper, ordered by subject, and wrote the connecting text: the introduction, the frame of Section~\ref{II-sec:main}, the openings of Sections~\ref{II-sec:fregular} to~\ref{II-sec:families}, Section~\ref{II-sec:open}, the plan of Part~\ref{part:birat}, the opening of Part~\ref{part:wild} and of its Section~\ref{III-sec:credit}, and this section. The sections of the text of Part~\ref{part:wild} that repeated Sections~\ref{II-sec:curve} to~\ref{II-sec:curves} were removed, and what they added was carried into Part~\ref{part:open}: the full strict-local argument in the proof of Lemma~\ref{II-lem:projective}, the remark on Ito and Schr\"oer after Proposition~\ref{II-prop:hidden}, and one sentence of wording. The questions and the group $Q(X,Y)$ are introduced once, in Section~\ref{II-sec:main}; the passages of the text of 2611.01432 that called open what Theorem~\ref{I-thm:global} proves now say where it is proved, as do three sentences of Part~\ref{part:wild} that spoke of the finite-generation questions (in Remark~\ref{III-remark-four-local-rem-excess-scope} and Examples~\ref{III-example-four-local-one-curve-wild-swap-cover} and~\ref{III-example-four-local-wild-genus2-single-curve}), and Section~\ref{II-sec:open} says what remains open. Citations among the three texts became references within the paper. Where the texts named one object in two ways, one name is used: the covers classified by $Q(X,Y)$ are $Q(X,Y)$-covers throughout Part~\ref{part:open}, the groups of Part~\ref{part:wild} defined like $Q(X,Y)$ are identified with it, and around Lemma~\ref{III-lemma-four-local-radial-tame-cover-one-curve} the self-intersection is written $-d$, as in the rest of Part~\ref{part:wild}, where $\delta$ is a different exponent. Apart from the strict-local argument just named, these sentences and this notation, no theorem, proof or example was changed. Claude Fable~5.2 (Anthropic) at effort max checked the wording of the introduction and of the opening of Part~\ref{part:local} against the statements they cite, and read the joined text for coherence; its corrections were applied. The records of the joining are published with the source of this paper at \url{https://github.com/KokunoYumeto/paper-drafts}.
+\paragraph{The joining.} On 4 and 5 December 2026 Claude Opus~5.5 (Anthropic) at effort max joined the three texts into this paper, ordered by subject, and wrote the connecting text: the introduction, the frame of Section~\ref{II-sec:main}, the openings of Sections~\ref{II-sec:fregular} to~\ref{II-sec:families}, Section~\ref{II-sec:open}, the plan of Part~\ref{part:birat}, the opening of Part~\ref{part:wild} and of its Section~\ref{III-sec:credit}, and this section. The sections of the text of Part~\ref{part:wild} that repeated Sections~\ref{II-sec:curve} to~\ref{II-sec:curves} were removed, and what they added was carried into Part~\ref{part:open}: the full strict-local argument in the proof of Lemma~\ref{II-lem:projective}, the remark on Ito and Schr\"oer after Proposition~\ref{II-prop:hidden}, and one sentence of wording. The questions and the group $Q(X,Y)$ are introduced once, in Section~\ref{II-sec:main}; the passages of the text of 2611.01432 that called open what Theorem~\ref{I-thm:global} proves now say where it is proved, as do three sentences of Part~\ref{part:wild} that spoke of the finite-generation questions (in Remark~\ref{III-remark-four-local-rem-excess-scope} and Examples~\ref{III-example-four-local-one-curve-wild-swap-cover} and~\ref{III-example-four-local-wild-genus2-single-curve}), and Section~\ref{II-sec:open} says what remains open. Citations among the three texts became references within the paper. Where the texts named one object in two ways, one name is used: the covers classified by $Q(X,Y)$ are $Q(X,Y)$-covers throughout Part~\ref{part:open}, the groups of Part~\ref{part:wild} defined like $Q(X,Y)$ are identified with it, and around Lemma~\ref{III-lemma-four-local-radial-tame-cover-one-curve} the self-intersection is written $-d$, as in the rest of Part~\ref{part:wild}, where $\delta$ is a different exponent. On 5 December 2026 it also wrote the short outline that now opens each proof of more than about 450 words, twenty-four in all: the idea of the proof, its route and where its method comes from, as a reader of another of our papers asked of long proofs. Apart from the strict-local argument just named, these sentences, this notation and these outlines, no theorem, proof or example was changed. Claude Fable~5.2 (Anthropic) at effort max checked the wording of the introduction and of the opening of Part~\ref{part:local} against the statements they cite, and read the joined text for coherence; its corrections were applied. The records of the joining are published with the source of this paper at \url{https://github.com/KokunoYumeto/paper-drafts}.
 
 \paragraph{Availability.} The programs and proof records are available through the workbenches \url{https://github.com/KokunoYumeto/schemes-and-moduli-workbench} and \url{https://github.com/KokunoYumeto/k-theory-and-galois-groups-workbench}; the permanent record registry is \url{https://github.com/KokunoYumeto/mathematics-workbenches}. Our text is dedicated to the public domain under CC0~1.0.
 \addcontentsline{toc}{section}{References}

@@ -75,3 +75,26 @@ The joined text, committed on 5 December at 02:02 UTC, did not compile on Hexago
   - the conventions paragraph of the introduction says which letters hold throughout a part;
   - the paragraph 'The joining' of the closing section records the unified names.
 No theorem, proof or construction of an example was changed.
+
+## Outlines before the long proofs (5 December 2026, 14:35-14:43 UTC; Claude Opus 5.5 at effort max, fork 1 of session 5c7e951b)
+
+Gate 11 of Documents/OUTGOING_GATES.md, from Chunyi Li's letter of 4 Dec 2026 on hexagon:2612.00162 (verbatim in
+knowledge/READER_LETTERS.md): before every proof of more than 450 words, a short outline with the idea of the proof, its
+route, and where its method comes from. `claude_tools/reader_check.py list` found 24 such proofs here (1 in Part I, 2 in
+Part II, 21 in Part IV). Each was read in full and an outline of two to five sentences was written as the opening
+paragraph of the proof, naming the cited sources of the method where the paper has them (Drinfeld, Martinelli-Naranjo-Pirola,
+Hoshi, Gabber in Deglise's exposition, Milne, Keel, Brenner, Bright-Newton for Kato, Hu-Teyssier, Lipman). The 24 texts,
+each written by hand after reading its proof, were placed at their proofs in one pass by a scratch script that checked
+that each anchor occurs once. The rows (outline's first words, the sources of the method, steps from outside the readers'
+field) are in READER_CHECK.json. The closing section's paragraph 'The joining' now says that these outlines were added and
+that, apart from them and the joining's sentences and notation, no theorem, proof or example was changed.
+Rebuilt: 126 pages (was 123), 0 overfull boxes, 0 undefined references; pages 20, 76 looked at as images.
+
+Said once (14:52-14:57 UTC, the same day; date -u 14:58). Read against the text just before each proof, with the lesson of our paper H01 of 21 Nov
+2026 ('You don't need to say the concept 4 times'; 'Don't summarize the proof'; USER_INPUTS P8669-P8743, and the user's words of
+5 Dec P11725-P11731), seven of the 24 outlines repeated what the reader had just read or summarized a short proof step by step:
+Proposition I.3.3 (step summary; now the one idea, for part (b)), Lemma II.2.1 (repeated the plan of Part II a few lines above; now a
+pointer to it with the two sources, Drinfeld and Martinelli-Naranjo-Pirola), Lemma IV.4.5 (step summary; now the point, Abhyankar's
+lemma), Example IV.7.1, Example IV.8.1 and Proposition IV.8.2 (re-listed their statements; now only the mechanism), and Example IV.12.7, the sharpness example
+(repeated the opening of its subsection IV.12.2). They were cut back by hand. Rebuilt: 125 pages, 0 overfull
+boxes (numbers read from paper.aux), 0 undefined references; page 23 looked at. Reader check rows updated; reader_check.py verify OK; outgoing_gate.py paper PASS.

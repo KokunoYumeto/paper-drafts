@@ -9,8 +9,8 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 | Paper | Pages |
 |---|---|
-| [Grothendieck's conjectures on the cohomological dimension of affine schemes](next/grothendieck_s_conjectures_on_the_cohomological_dimension_of_affine_sc) | 18 |
-| [Grothendieck's finiteness questions on fundamental groups](next/grothendieck_s_finiteness_questions_on_fundamental_groups) | 123 |
+| [Grothendieck's conjectures on the cohomological dimension of affine schemes](next/grothendieck_s_conjectures_on_the_cohomological_dimension_of_affine_sc) | 19 |
+| [Grothendieck's finiteness questions on fundamental groups](next/grothendieck_s_finiteness_questions_on_fundamental_groups) | 125 |
 
 ## Further papers
 
@@ -42,7 +42,7 @@ Prepared here, now on Hexagon: cite the Hexagon version.
 | [Lidskii's trace formula in Grothendieck's archive and the Fuglede–Kadison determinant](next/lidskii_s_trace_formula_in_grothendieck_s_archive_and_the_fuglede_kadi) | [hexagon:2611.01497](https://hexagonmath.org/2611.01497) (version 2) |
 | [Grothendieck's strong transcendence prediction: a dimension formula and elliptic counterexamples](next/grothendieck_s_strong_transcendence_prediction_a_dimension_formula_and) | [hexagon:2612.00002](https://hexagonmath.org/2612.00002) (version 2) |
 | [The divisor Tate conjecture on simply connected surfaces, after Yuan](next/the_divisor_tate_conjecture_on_simply_connected_surfaces_after_yuan) | [hexagon:2612.00004](https://hexagonmath.org/2612.00004) (version 3) |
-| [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) | [hexagon:2612.00005](https://hexagonmath.org/2612.00005) (version 2) |
+| [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) | [hexagon:2612.00005](https://hexagonmath.org/2612.00005) (version 3) |
 | [Grothendieck's elementary operations: continuum index and the tetrahedral action](next/grothendieck_s_elementary_operations_continuum_index_and_the_tetrahedr) | [hexagon:2612.00006](https://hexagonmath.org/2612.00006) (version 3) |
 | [Grothendieck's elementary operations do not generate all profinite automorphisms](next/grothendieck_s_elementary_operations_do_not_generate_all_profinite_aut) | [hexagon:2612.00006](https://hexagonmath.org/2612.00006) (version 3) |
 | [The radius domain and geodesic-gluing image in Grothendieck's conformal surgery](next/the_radius_domain_and_geodesic_gluing_image_in_grothendieck_s_conforma) | [hexagon:2612.00008](https://hexagonmath.org/2612.00008) |
