@@ -9,6 +9,7 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 | Paper | Pages |
 |---|---|
+| [Grothendieck's conjectures on the cohomological dimension of affine schemes](next/grothendieck_s_conjectures_on_the_cohomological_dimension_of_affine_sc) | 18 |
 | [Grothendieck's finiteness questions on fundamental groups](next/grothendieck_s_finiteness_questions_on_fundamental_groups) | 123 |
 | [Grothendieck's reconstruction from basis triangles: the additive envelope and all its symmetries](next/grothendieck_s_reconstruction_from_basis_triangles_the_additive_envelo) | 14 |
 
@@ -42,20 +43,19 @@ Prepared here, now on Hexagon: cite the Hexagon version.
 | [Lidskii's trace formula in Grothendieck's archive and the Fuglede–Kadison determinant](next/lidskii_s_trace_formula_in_grothendieck_s_archive_and_the_fuglede_kadi) | [hexagon:2611.01497](https://hexagonmath.org/2611.01497) (version 2) |
 | [Grothendieck's strong transcendence prediction: a dimension formula and elliptic counterexamples](next/grothendieck_s_strong_transcendence_prediction_a_dimension_formula_and) | [hexagon:2612.00002](https://hexagonmath.org/2612.00002) (version 2) |
 | [The divisor Tate conjecture on simply connected surfaces, after Yuan](next/the_divisor_tate_conjecture_on_simply_connected_surfaces_after_yuan) | [hexagon:2612.00004](https://hexagonmath.org/2612.00004) (version 3) |
-| [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) | [hexagon:2612.00005](https://hexagonmath.org/2612.00005) |
-| [Grothendieck's elementary operations: continuum index and the tetrahedral action](next/grothendieck_s_elementary_operations_continuum_index_and_the_tetrahedr) | [hexagon:2612.00006](https://hexagonmath.org/2612.00006) (version 2) |
-| [Grothendieck's elementary operations do not generate all profinite automorphisms](next/grothendieck_s_elementary_operations_do_not_generate_all_profinite_aut) | [hexagon:2612.00006](https://hexagonmath.org/2612.00006) (version 2) |
+| [Grothendieck's conformal surgery: finite cap data and the sewing domain](next/grothendieck_s_conformal_surgery_finite_cap_data_and_the_sewing_domain) | [hexagon:2612.00005](https://hexagonmath.org/2612.00005) (version 2) |
+| [Grothendieck's elementary operations: continuum index and the tetrahedral action](next/grothendieck_s_elementary_operations_continuum_index_and_the_tetrahedr) | [hexagon:2612.00006](https://hexagonmath.org/2612.00006) (version 3) |
+| [Grothendieck's elementary operations do not generate all profinite automorphisms](next/grothendieck_s_elementary_operations_do_not_generate_all_profinite_aut) | [hexagon:2612.00006](https://hexagonmath.org/2612.00006) (version 3) |
 | [The radius domain and geodesic-gluing image in Grothendieck's conformal surgery](next/the_radius_domain_and_geodesic_gluing_image_in_grothendieck_s_conforma) | [hexagon:2612.00008](https://hexagonmath.org/2612.00008) |
-| [A noncongruence pair in Grothendieck's triangulation programme](next/a_noncongruence_pair_in_grothendieck_s_triangulation_programme) | [hexagon:2612.00009](https://hexagonmath.org/2612.00009) |
-| [Noncongruence towers of simultaneous triangulations, after Grothendieck](next/noncongruence_towers_of_simultaneous_triangulations_after_grothendieck) | [hexagon:2612.00009](https://hexagonmath.org/2612.00009) |
-| [Grothendieck's regular affine figures over rings: faithful parameters and supporting subspaces](next/grothendieck_s_regular_affine_figures_over_rings_faithful_parameters_a) | [hexagon:2612.00011](https://hexagonmath.org/2612.00011) |
+| [A noncongruence pair in Grothendieck's triangulation programme](next/a_noncongruence_pair_in_grothendieck_s_triangulation_programme) | [hexagon:2612.00009](https://hexagonmath.org/2612.00009) (version 2) |
+| [Noncongruence towers of simultaneous triangulations, after Grothendieck](next/noncongruence_towers_of_simultaneous_triangulations_after_grothendieck) | [hexagon:2612.00009](https://hexagonmath.org/2612.00009) (version 2) |
+| [Grothendieck's regular affine figures over rings: faithful parameters and supporting subspaces](next/grothendieck_s_regular_affine_figures_over_rings_faithful_parameters_a) | [hexagon:2612.00011](https://hexagonmath.org/2612.00011) (version 2) |
 | [Empty exceptional sets for points and sections over finite fields, after Grothendieck, Saïdi and Tamagawa](next/empty_exceptional_sets_for_points_and_sections_over_finite_fields_afte) | [hexagon:2612.00014](https://hexagonmath.org/2612.00014) (version 3) |
 | [Grothendieck's henselian comparison question: closed points, proper components and a torsion counterexample](next/grothendieck_s_henselian_comparison_question_closed_points_proper_comp) | [hexagon:2612.00026](https://hexagonmath.org/2612.00026) (version 2) |
 | [Windowed Weil forms and pair-correlation tests, after Mori and Wiktorowicz](next/windowed_weil_forms_and_pair_correlation_tests_after_mori_and_wiktorow) | [hexagon:2612.00031](https://hexagonmath.org/2612.00031) (version 3) |
 | [Connes's cutoff trace formula over the rationals](next/connes_s_cutoff_trace_formula_over_the_rationals) | [hexagon:2612.00153](https://hexagonmath.org/2612.00153) (version 2) |
 | [Connes's cutoff trace formula over number fields](next/connes_s_cutoff_trace_formula_over_number_fields) | [hexagon:2612.00155](https://hexagonmath.org/2612.00155) (version 2) |
 | [Boundary K-theory of semilocal adele spaces, after Connes and Consani](next/boundary_k_theory_of_semilocal_adele_spaces_after_connes_and_consani) | [hexagon:2612.00157](https://hexagonmath.org/2612.00157) |
-| [Grothendieck's conjectures on the cohomological dimension of affine schemes](next/grothendieck_s_conjectures_on_the_cohomological_dimension_of_affine_sc) | [hexagon:2612.00160](https://hexagonmath.org/2612.00160) |
 | [The algebraic reduction and the automorphisms of a complex six-sphere](next/the_algebraic_reduction_and_the_automorphisms_of_a_complex_six_sphere) | [hexagon:2612.00161](https://hexagonmath.org/2612.00161) (version 2) |
 | [Stable bundles of small discriminant and the fundamental group of a surface](next/stable_bundles_of_small_discriminant_and_the_fundamental_group_of_a_su) | [hexagon:2612.00162](https://hexagonmath.org/2612.00162) (version 2) |
 | [Descent of proper families, abelian schemes and p-divisible groups along proper morphisms (on a remark in SGA 7, Exposé IX)](next/descent_of_proper_families_abelian_schemes_and_p_divisible_groups_alon) | [hexagon:2612.00257](https://hexagonmath.org/2612.00257) |
