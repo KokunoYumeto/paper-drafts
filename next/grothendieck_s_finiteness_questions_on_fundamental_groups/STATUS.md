@@ -1,6 +1,6 @@
 # Grothendieck's finiteness questions on fundamental groups
 
-State on 05 December 2026, 01:59 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `69a9faaf8eea555d545d45f40564ce1839ed3abfdfad62a7cabc28aa6f60f096`.
+State on 05 December 2026, 02:00 UTC: prepared; goes to Hexagon next. AI-produced; no human has checked it. SHA-256 of `paper.tex`: `69a9faaf8eea555d545d45f40564ce1839ed3abfdfad62a7cabc28aa6f60f096`.
 
 ## Abstract
 
