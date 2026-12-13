@@ -1,0 +1,133 @@
+\subsection{The germ at zero}
+In Burgin and Yip \cite[Theorem~1.3, p.~3, proof on p.~6]{f084by}
+nonconstancy must concern the germ. A function equal to an element
+of the proposed set near zero and different elsewhere is nonconstant
+on the real line and analytic at zero, yet sends every sufficiently
+late term to the set. A nonconstant germ supplies the least positive
+index with nonzero Taylor coefficient used in the proof.
+
+The estimate for the reparametrized function in the same proof on
+p.~6 needs one more step. The expansion by itself need not imply
+a local Lipschitz bound. For example, put \(g(0)=0\) and
+\(g(y)=y+y^2\sin(1/y^2)\) for \(y\ne0\). Its derivative at
+\(y=(2\pi j)^{-1/2}\) equals \(1-2/y\). In the analytic setting
+differentiate the convergent Taylor series of \(f\) first. Then
+\[
+  \frac{d}{dy}\,f(y^{1/k})=c_k+O(y^{1/k})\qquad (y>0).
+\]
+The reflected extension has the same limit of the derivative on the
+other side. The mean value theorem gives the two Lipschitz bounds
+because \(c_k\ne0\). Both corrections have been checked by a second
+AI reader.
+
+\subsection{Grids and thresholds in the similarity problem}
+
+Two AI readers checked these grid corrections. Page numbers for
+Kolountzakis \cite{f084kol} refer to his author manuscript.
+
+In \cite[Theorem~3, \S3.2, pp.~9--11]{f084kol}, include
+\(\alpha\) itself in (16), as in Chleb\'ik
+\cite[Theorem~15, pp.~15--16]{f084ch}. With a short dilation
+interval and all points initially in cell interiors there may be
+no crossing at all. For example take the pattern \(\{1,1/2\}\),
+\(\alpha=1/10\), a generic center near \(1/3\), and \(\beta\)
+sufficiently close to \(\alpha\). All cells may be selected.
+Adding one representative preserves the asymptotic estimate.
+In the same proof the interval of centers must contain all relevant
+translations. For a pattern in \([1,2]\) and a positive dilation,
+copies in \([0,1]\) can have negative centers. One may discard
+unbounded patterns at once and integrate over
+\([-\beta\sup |A|,1+\beta\sup |A|]\). To justify removing a cover
+of bad centers when zero need not be a limit of \(A\), choose any
+\(a_*\) in the closure of \(A\) and use centers \(x+ta_*\)
+throughout. Concretely, translate the finite patterns by
+\(-a_*\), keep the old mesh and count crossings of both signs,
+including the crossing and a point in every intervening interval.
+If \(a_*\) is chosen as a limit of the largest finite-pattern
+elements, pass to a subsequence on which the old maxima are
+comparable to \(a_*\) when it is positive. When the limit is zero
+the patterns are unchanged. In either case all translated
+magnitudes are at most a constant times the old maximum. The
+number of tests thus remains \(O(n/\delta_n)\). If the selected
+limit is isolated in \(A\), it belongs to \(A\) and the cover
+hits that point itself. Otherwise it hits a convergent subsequence.
+Also, the last probability on p.~10 is at most \(p^n\) if any
+point is outside the mesh. It is zero at \(x=1\) for positive
+dilation and positive pattern. Theorem~3 stands.
+
+In Chleb\'ik \cite[proof of Theorem~15, pp.~15--16]{f084ch},
+translation by \(-x_n\) changes the center from \(a\) to \(a+bx_n\).
+Its full range is \([x_n,1+2x_n]\) when \(x_n\ge0\), and
+\([2x_n,1+x_n]\) otherwise. With \(X=[-1,1]\) take arbitrarily
+long uniform grids reaching both endpoints. Here \(x_n=-1\),
+\(y_1=2\) and \(C(X)=1\). The interval to grid already has
+length six, exceeding \(1+4C(X)\). Use \(1+7C(X)\) in the
+choice of probability and estimates throughout, first reducing
+\(\varepsilon\) to at most one. Indeed the center range has
+length at most \(1+C(X)\), \(2y_1\le4C(X)\) and the two grid
+roundings cost at most \(2\tau\le2C(X)\), since \(n\ge3\).
+The remaining argument and conclusion hold. A second AI reader
+found the issue and both readers checked the repair.
+
+In Solymosi \cite[\S\S3.1--3.2, pp.~2--3]{f084sol}, use disjoint
+half-open cells for the enlarged set. Otherwise two selected
+neighbors contribute two to an indicator at their common endpoint.
+Round the witnessing dilation \(t\), not the center \(x\), up to
+the first admissible \(t_k\ge t\). The forward error is then less
+than \(\epsilon 2^{-l-N}\). For a shrunken cell closed at its
+right endpoint this strict inequality is useful. On the fine grid
+put \(D=2^{2N+l+R}\) and \(d_j=2^{N+j+R}+k2^j\).
+The \(j\)-th point in the expansion corresponds to \(a_{N-j}\).
+Retain the printed coarse numerator
+\(i2^{N+R}\), and a fine center of index \(a\) reads
+\(Y_{a+d_j}\), since \(Dt_k a_{N-j}=d_j\). With the printed
+negative lower limit on p.~3 the extra subtraction of \(2^{N+R}\)
+would already give a negative subscript at \(j=0\). The corrected
+indices run over \(0\le a+d_j<D\). The report leaves the limiting
+estimate open.
+
+In Tom \cite[pp.~1--2]{f084tom}, the width in the proof of
+Theorem~2 must be smaller than \(\alpha\min_{i<k}(a_i-a_{i+1})\)
+for decreasing sequences and \(\alpha>0\). The printed order of
+subtraction gives a negative bound. Treat \(k=1\) without a gap
+condition. In Lemma~0.2 exclude \(t=0\), as in the definition
+of a copy. Otherwise the projection contains \(E\) itself.
+The corrected threshold in Lemma~0.4 is given in
+Proposition~\ref{f084:digits}.
+
+In Kolountzakis and Papageorgiou
+\cite[(3.4) and (3.7)--(3.10), pp.~10--11]{f084kp},
+round the whole subdivision count up to an integer. Assign internal
+endpoints to the cell on their right and include the rightmost
+endpoint in the last cell. With closed cells a shared endpoint
+has probability \(2p_N-p_N^2\) of being retained. In (3.8) count
+only moving points. If \(x=0\), the stationary point coming
+from \(a_0=0\) is a boundary point at every scale. Include the
+endpoints of the scale interval and take a representative of
+each intervening interval as well as each crossing. This at most
+doubles the crossing count plus a constant and handles a point
+leaving the observation interval. Retain the lower bound on
+\(M_N(x,t)\) throughout the union bound after (3.10). The count
+is deterministic for fixed \(x,t\), so when it fails the joint
+event is empty and conditioning on that count is undefined.
+For example at \(x=N\) just one point remains, whose chance
+of retention is \(p_N\). When the count holds the grid separates
+all points and the bound is \(p_N^{A(N/(10b))}\). The subsequent
+decay estimate is unchanged.
+
+One further point in the proof of Chleb\'ik's Theorem~15 on p.~15
+concerns which points a single translate can hit. The exact range
+of \(a+by_i\) as both parameters and the index vary is
+\(\bigcup_i[A+y_i,B+2y_i]\). Its enclosing interval may have gaps.
+For \(X=[0,1]\cup\{4\}\) select a uniform grid in \([0,1]\) with
+both endpoints and adjoin \(4\). Then \(A=0,B=1\) and \(7/2\)
+is missed, although it is in \([A,B+2y_1]\). The relative minimum
+gap has order \(1/n\), so this is in the applicable regime. Only
+containment is needed for gridding. Two AI readers checked this.
+
+In the second lesson of \cite[Exercise~5.4]{f084course} the
+consecutive integers describe the span including gaps. The
+windows themselves occupy \(\sigma_d-(K-1)g\) positions. Each
+of the \(K-1\) intervening gaps costs \(g\) positions. The
+writer checked the example of \(60\) occupied positions in a
+span of \(73\) above.

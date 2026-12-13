@@ -1,0 +1,251 @@
+\subsection{Polynomial automorphisms and the orbit bound}
+These checks concern the indicated editions. The author of this
+section checked the substitutions by hand and by polynomial expansion.
+A second AI reader checked the items independently.
+
+\paragraph{A nonlinear substitution.}
+In the proof of Theorem~1.2 of \cite[p.~6]{f047sy2}, take
+\(\varphi(z_1,z_2)=(z_1+z_2^2,z_2)\). The first components of
+\[
+ x+\varphi(y-\varphi^{-1}(x))-\varphi(y)
+ \quad\text{and}\quad
+ x-\varphi^{-1}(y+\varphi(x))+\varphi^{-1}(y)
+\]
+are respectively \(2x_2(x_2-y_2)\) and \(2x_2y_2\). Both should
+vanish in the displayed argument. The calculation does work for
+linear maps. This leaves the general proof of Theorem~1.2, and
+its use for Corollary~1.3 and Remarks~2.1--2.2, unsupported by these
+substitutions. It gives no counterexample to their conclusions.
+Proposition~1.1(c) is independent of this step.
+
+\paragraph{The change of specialization.}
+Lemma~2.5 in \cite[p.~7]{f047sy2} fails even for
+\(\varphi(x)=x-y,\ \varphi(y)=y\). With \(q=1\) the image
+\(h=x-1\) gives an injection. The proposed \(q'=qh\) gives
+\(x\mapsto1\). In particular one cannot treat \(h,q\) as independent
+in one variable. In case (i) on p.~8 substitution in \(x_1\)
+would also change \(q'\) whenever it depends on \(x_1\).
+Proposition~\ref{f047:graph} proves the required existence in
+Propositions~2.4 and 2.4.1 and repairs Theorem~1.5 independently
+of both issues.
+
+\paragraph{The constant triple.}
+In \cite[\S4.1, p.~163]{f047mason} the Mason--Stothers bound
+needs a nonconstant member in a triple of nonzero polynomials.
+The coprime triple \(1+1=2\) otherwise gives \(0\le-1\).
+Theorem~\ref{f047:obstruction} proves and uses the corrected form.
+
+In Lemmermeyer's Corollary~2.1.5 \cite[p.~8]{f047lemma},
+\((1,1,-2)\) gives the same issue. Require one nonconstant
+member. In the equality example use \(C=-1-T^n\) to make
+the sum zero. At the top of p.~8 in the proof of Lemma~2.1.2
+differentiate with respect to \(T\), include the factor
+\(p_1'(T)\) in the first term and use \(p_j^{a_j-1}\mid f'\).
+For example \(T^2+1\) is irreducible over the rationals and
+its derivative is \(2T\). Theorem~2.1.4 remains valid.
+
+\paragraph{The degree bounds in Euclid's algorithm.}
+The polynomial gcd calculations for the orbit bound require only
+the B\'ezout identity. In \cite[\S1.8, pp.~10--11]{f031F} the
+additional bounds in \(af+bg=d=\gcd(f,g)\) are
+\(\deg a<\deg g\) and \(\deg b<\deg f\).
+With \(\deg 0=-\infty\), they hold precisely when both inputs
+are nonzero and at least one is nonconstant. A zero input would
+require a degree below \(-\infty\), and two nonzero constants
+would force \(a=b=0\). Conversely, reduce \(a\) modulo \(g\)
+and adjust \(b\) to preserve the identity. Then
+\(\deg d\leq\min(\deg f,\deg g)<\deg f+\deg g\), so
+\(bg=d-af\) gives the second bound. This includes a single
+nonzero constant input, with zero coefficient on the nonconstant
+one. The identity itself holds without the bounds.
+
+\paragraph{Splitting and multiplicity.}
+The splitting-field discussion of \cite[pp.~28--32]{f031F}
+uses the usual convention \(f\ne0\). Otherwise the definition on p.~28
+with scalar zero would make every extension a splitting field.
+Yet \(\mathbb Q(i)\) does not embed into \(\mathbb Q\).
+The convention suffices in Propositions~2.7 and 2.12 and Corollary~2.13,
+and in (4) no finite root multiplicity exists for zero.
+Nonzero constants split over \(F\), with degree bound \(0!=1\).
+For positive degree in the proof of Proposition~2.7 let \(g_1\)
+denote the first chosen monic irreducible factor.
+In Example~2.10 take \(a\ne0\). It is \(F[\alpha]\) that must
+contain all \(n\)-th roots of unity, by taking ratios of roots.
+For \(a=1\), \(n=3\) and a primitive cube root \(\alpha\),
+\(\mathbb Q[\alpha]\) splits \(X^3-1\) while \(\mathbb Q\) does not.
+For \(a=0\) the polynomial already splits over \(F\).
+
+On p.~31 after (4) the splitting fields are for \(f\).
+Under \emph{Separable polynomials} supply \(f\) after the second
+\emph{If} and read distinct factors as pairwise nonassociate,
+as required by Proposition~2.17. Over \(\mathbb Q\), \(X\) and
+\(2X\) are distinct irreducibles whose product has a double root.
+On p.~32 in the proof of Proposition~2.20,
+\((b)\Rightarrow(c)\), insert \emph{and} between \emph{if} and
+\emph{only if}. Indeed, a nonconstant polynomial has zero derivative
+precisely in positive characteristic \(p\) when every exponent with
+nonzero coefficient is divisible by \(p\).
+In \((c)\Rightarrow(d)\) retain the leading coefficient of \(g\)
+in all three products, as in (4). In \(\mathbb F_2(T)[X]\)
+the polynomial \(T(X^2-T)\) is irreducible since the order of
+\(T\) at zero is odd. Its leading coefficient is \(T\), whereas
+each printed product is monic. The multiplicities are unchanged.
+
+\paragraph{The quotient ring.}
+The first line on p.~14 of \cite{f047lorsch} concludes the
+proof of the ring axioms in Proposition~1.3.8(1). Read \(A/I\)
+for \(a/I\), as on p.~13. Here \(a\) denotes an element.
+Part~(2) on the universal property is unaffected.
+In the proof of Lemma~1.10.2 on p.~40 the universal property of
+polynomial rings is Proposition~1.9.3 on p.~39.
+Proposition~1.3.12 on p.~15 gives representatives in a quotient
+by a polynomial. The two evaluation maps still agree since they agree
+on coefficients and the variable.
+
+\paragraph{Ideals and their generators.}
+In \cite[Tag 00FN, p.~63 of \emph{Commutative Algebra}]{f195St},
+include zero in \(I_{i,d}\). More precisely take the coefficients
+of \(X^d\) for elements of \(J_i\) of degree at most \(d\).
+For \(J_i=0\) there is no polynomial of degree exactly \(d\)
+with nonzero leading coefficient. This convention gives the ideals
+used in the ascending chain argument.
+
+In the proof of \cite[Tag 00KH, p.~141]{f195St}, read minimal prime
+for minimal ideal. In \(k[t]/(t^3)\) the unique prime \((t)\) strictly
+contains \((t^2)\ne0\). Minimal primes are what the proof needs for
+irreducible components by Lemma~26.1(3), Tag 00ES, so the lemma stands.
+
+In the proof of \cite[Tag 034Q, p.~288]{f195St} take \(f,g\in R\).
+The step from \(x=fgx\) to \(fg=1\) requires \(x\ne0\).
+For \(x=y=0\) one may have \(f=g=0\). The conclusion still
+holds, with the unit \(1\). In the next proof
+\cite[Tag 034R, p.~288]{f195St} it suffices to write \(x=yz\)
+with both factors nonunits. At least one of them must still lack
+a factorization into irreducibles, which gives the required strictly
+larger principal ideal.
+
+\paragraph{The zero prime and Nagata's criterion.}
+In \cite[Definition 120.1(3), Tag 034P, p.~288]{f195St}, an element
+of a domain is prime if its principal ideal is prime. This includes
+zero. By Definition~9.1 (Tag 00CN, p.~14) the multiplicative set
+\(S=\{0,1\}\) is then generated by prime elements. Consequently
+Lemma~120.7 (Tag 0AFU, pp.~289--290) needs \(0\notin S\).
+For \(A=k[t^2,t^3]\), \(t^2\) is irreducible since two nonconstant
+factors would have product of degree at least four. It divides
+\((t^3)^2\) but not \(t^3\), so is not prime. Yet in the zero ring
+\(S^{-1}A\) its image is a unit. Also \(\mathbb Z\) is factorial
+while \(S^{-1}\mathbb Z\) is the zero ring, which is not a domain
+(Tags 00AQ, 00BR, 034S).
+
+Use nonzero prime generators. On clearing denominators in a
+factorization of an irreducible, cancel these primes successively
+from the two factors. This proves part~(1). For part~(2), if
+\(x\) becomes a unit, cancel successive prime factors from \(xy=s\)
+until one divides \(x\), hence is associated to it.
+If \(x\) becomes prime and \(x\mid ab\), one has, after interchanging
+\(a,b\) if necessary, \(sa=xy\) for some \(s\in S\).
+Again either a prime factor of \(s\) divides \(x\), or successive
+cancellation gives \(x\mid a\). Conversely localizing the quotient
+by a prime gives a domain or the zero ring. Thus the original
+factorization criterion follows by factoring before localization
+and using Lemma~120.5. In Lemma~120.10 (Tag 0BC1, p.~290), use
+the nonzero prime elements in forming the fraction field. In the
+two factorization assertions restrict to nonzero nonunits. The
+polynomial-ring conclusion and the formal application both stand.
+
+\paragraph{The quotient immersion.}
+In \cite[lines 110--111]{f047closed} the documentation for
+\nolinkurl{spec_of_quotient_mk} reverses the arrow. The quotient
+\(R\to R/I\) gives \(\operatorname{Spec}(R/I)\to\operatorname{Spec}R\).
+For \(R=\mathbb Z\), \(I=(2)\) there is no morphism in the printed
+direction since no unital ring map \(\mathbb F_2\to\mathbb Z\)
+exists. The declaration on lines 112--114 has the correct direction,
+as does the application of the preceding theorem in the fibre proof.
+
+\paragraph{Cross-references in the cancellation argument.}
+The references labelled Theorem in the closing proof on p.~25
+of \cite{f047can} point in order to Lemma~2.1, Proposition~2.2
+and Propositions~3.2, 3.4, 4.1, 4.3, 5.2 and 6.3. The numbers are
+correct. The same convention affects the earlier internal references
+to lemmas and propositions. No mathematical conclusion changes.
+
+\paragraph{The four triangular invariants.}
+In the author preprint of \cite[pp.~2--4]{f047maubach}, use
+Proposition~\ref{f047:triangular} for cases (3) and (4) of Theorem~3.2.
+The slice on p.~2 for \(D(p)=uq^l\) is \(p/(uq^l)\), since one
+needs derivative one. Omit zero generators when removing powers
+of \(q\) and use the theorem's slice \(X_4/\lambda_4\) in case (1).
+The exponents in the definition of \(r_5\) on p.~2 are interchanged.
+For the cusp the numerator there has residue \(u^9+u^4\), so
+no positive power of \(h\) can be divided out. The relation must
+instead pair the square of \(x\) with the cube of \(y\).
+The \(r_1\) sum in the proof on p.~3 and in Lemma~3.3 on p.~4
+must start at zero, with the successive signed coefficients of the
+recurrence in Proposition~\ref{f047:triangular}. Already for \(a=0\)
+the printed empty sum omits the term needed for invariance.
+In the last kernel equality of case (3) use \(r_1,r_2\) in place
+of \(r_3,r_4\). Even after normalization the divided generator need
+not depend modulo \(h\) on \(X_2=w\). For \(a=b=d=e=0,\ c=1,\ f=2\)
+and \(\lambda_1=\lambda_2=\lambda_3=1\), we have
+\(P_1=hv-u,\ P_2=h^2w-u,\ P_3=hw-v\). Dependence on \(v\) suffices.
+In case (4) the printed \(F\) can leave a denominator. For
+\(a=f=1,\ e=2,\ b=c=d=0\) it gives exponent \(-1\) at \(i=0\).
+Use \(l=\max(0,f-c+a\max(0,f-e))\) throughout.
+The repair preserves the four-generator bound.
+
+\paragraph{Two qualifications in the rigidity argument.}
+In the preprint \cite[Lemma 1.1(3), p.~2]{f047fm}, the condition
+\(f\ne0\) is necessary. For \(f=0\) on \(k[X]\), take the
+derivation \(X\partial_X\). In characteristic zero, with nonzero multiplier, the order
+of \(f\widetilde D(b)\) is the order of \(b\) minus one when
+nonzero, so \(\widetilde D\) is locally nilpotent. Also the action
+\(f\widetilde D\) sends \(f\) into \((f)\), hence kills \(f\).
+The general ring wording also needs restrictions. In characteristic
+\(p>0\), \(\partial_X\) on \(k[X,X^{-1}]\) kills \(X^p\) but
+moves the unit \(X\), contradicting parts (1) and (2). For (3)
+take \(X^{p-1}\) times \(X\partial_X\) on \(k[X]\). The product
+has \(p\)th iterate zero though \(X\partial_X\) does not.
+In the proof of Lemma~2.4 on p.~4 the differentiated identity is
+\(af^{a-1}f'=-bg^{b-1}g'\). This gives \(f\mid g'\) and
+\(g\mid f'\) as needed.
+
+\paragraph{The gradient test.}
+In the author preprint \cite[after Lemma 2.2, p.~2]{f047commute},
+\(XY+ZT+Z+T\) fails condition (ii). Its gradient vanishes at
+\((0,0,-1,-1)\). The degree-five example in
+Corollary~\ref{f047:stable} now gives a noncoordinate satisfying
+both (i) and (ii), by the integral fibres and the chain rule after
+stabilizing. In Lemma~2.3 on p.~3 assume also \(r\ne0\), as
+the zero ideal of a domain is prime.
+
+\paragraph{Counting residue-field maps.}
+In the proof of \cite[Lemma 10.4.11.1(ii), p.~104]{f047ega},
+the homomorphisms \(C\to\mathbb F_{p^d}\) surject by taking kernels
+onto the indicated closed points. A residue field of degree \(e\mid d\)
+admits \(e\) embeddings, all in one Frobenius orbit. Thus the
+bijection is with the orbits. For \(C=\mathbb F_4,\ p=d=2\) there
+is one point and two homomorphisms, the identity and squaring.
+Finiteness and Proposition~10.4.11 are unaffected. A second reader
+checked the scan and the example.
+
+\paragraph{Local invertibility and generic degree.}
+The opening of \cite[\S1, p.~1]{f047lou} needs the topology specified.
+An \'etale Keller map is locally invertible for the \'etale topology.
+A Zariski local isomorphism between nonempty opens would induce a
+function field isomorphism. The example there has degree three.
+The final box on p.~6 should also say generically three-to-one.
+In the notation of \cite[(12)--(13), p.~4]{f047lou} replace \(z\)
+by \(-z\) and reverse the outputs to obtain our \(F\).
+The original target \((0,0,0)\) has one preimage, and
+\((2/3,2,1/3)\) has none by Theorem~\ref{f047:incidence}.
+The determinant and the triple collision are unaffected.
+Both qualifications were checked by two readers.
+
+\paragraph{The third inverse component.}
+In \cite[\S2, p.~2]{f047vde} the composition with the inverse must
+read \(f(G_1,G_2,G_3)=x\). For the involution \(F=(z,y,x)\),
+the printed repetition of \(G_2\) gives \(y\). With the corrected
+identity any factorization of \(f\) transports to one of \(x\), as
+needed. The same version has spelling slips in the words
+\emph{dimensional} on p.~1 and \emph{conjecture} on p.~2.
+Two readers checked the source and the substitution.

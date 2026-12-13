@@ -1,0 +1,454 @@
+\section{An ample family on the quadric loses Griffiths semipositivity at the second power}\label{f050:section}
+Let \(G\) be the rank-two bundle on \(S=\mathbb P^1_{\mathbb C}\times\mathbb P^1_{\mathbb C}\) defined by the three graphs of OpenAI \cite[Theorem 1.1, p.~2 and Proposition 2.3, p.~6]{f050oai}. Let \(f_m\) raise both pairs of homogeneous coordinates to their \(m\)-th powers, \(m\ge1\). The ample bundles \(f_m^*G\otimes\mathcal O_S(1,1)\) admit a strictly Griffiths-positive Hermitian metric precisely at \(m=1\). For every \(m\ge2\) a two-circle estimate and the polar construction of Liu and Wan \cite[Proposition 3.5, pp.~14--15]{f050lw} exclude even smooth strongly pseudoconvex complex Finsler metrics of semipositive Kobayashi curvature. More generally, every fixed bound on the triangle inequality for plurisubharmonic squared gauges on the dual eventually fails. The positive case uses derivatives of evaluation. The obstruction uses the identities on the three graphs.
+
+Griffiths asked whether cohomological positivity implies positive Hermitian curvature \cite[(0.1)--(0.3), p.~185, and Problem (0.9), p.~188]{f050griff}. His definition of ampleness in (0.2) includes a first-jet condition. We use Hartshorne's convention. On a projective variety the cohomological condition is equivalent to ampleness of the tautological quotient line on the bundle of one-dimensional quotients \cite[Propositions 3.2 and 3.3, pp.~69--71]{f050hart}.
+
+Du and Xie \cite[Theorem 1.1, p.~1]{f050dx} give a rank-two counterexample on an abelian surface. Liu and Wan \cite[Theorem 1.1, p.~2 and proof, pp.~23--24]{f050lw} exclude smooth strongly pseudoconvex Finsler metrics of semipositive Kobayashi curvature on stable ample bundles on every Hirzebruch surface. On the quadric their bundle has first Chern class \((4,4)\). They deform a split model. The bundles below have specified transition data and different Chern classes. Du and Xie disclose use of generative AI, and Liu and Wan disclose use of ChatGPT. Both papers assign verification to the authors.
+
+\subsection{Two quotients that agree on three graphs}
+Put \(P=\mathcal O_S(1,1)\). With the matrices of \cite[(2.1), p.~4]{f050oai}, set
+\[
+ a=e^{i\pi/3},\quad s=\tfrac12-\frac{i(1+2\sqrt2)}{2\sqrt3},\qquad
+ A=\begin{pmatrix}a&0\\0&a^{-1}\end{pmatrix},\qquad
+ B=\begin{pmatrix}s&1\\\sqrt2/3&1-s\end{pmatrix}.
+\]
+Write \(D\) for the reduced union of the graphs \(\Gamma_M\) of \(M=I,A,B\), acting on lines in \(\mathbb C^2\). Put \(b=24\), \(L_1=\mathcal O_S(b,0)\), \(L_2=\mathcal O_S(0,b)\).
+
+\begin{lemma}\label{f050:graphs}
+The divisor \(D\) has bidegree \((3,3)\) and precisely six transverse nodes. The maps \(M^{\otimes b}\) on tautological powers over \(\Gamma_M\) glue to \(\alpha:L_1^{-1}|_D\longrightarrow L_2^{-1}|_D\), an isomorphism. With \(\beta=(\alpha^\vee)^{-1}\), the sheaf \(G\) of pairs \((u_1,u_2)\in L_1\oplus L_2\) satisfying \(u_2|_D=\beta(u_1|_D)\) is locally free of rank two. Its projections give exact sequences \(0\to L_i(-D)\to G\to L_j\to0\) for \(\{i,j\}=\{1,2\}\). The dual inclusions \(\iota_j\) span \(G^\vee\) off \(D\) and satisfy \(\iota_2\alpha=\iota_1\) on \(D\).
+\end{lemma}
+\begin{proof}
+This is the elementary transformation of Maruyama \cite[Introduction, (0.1), p.~1]{f050mar} with the gluing data of \cite[Lemmas 2.1--2.2 and Proposition 2.3, pp.~5--6]{f050oai}. We have
+\[
+ s(1-s)=1+\sqrt2/3,\qquad
+ a^{-1}s+a(1-s)=-\sqrt2 .
+\]
+Thus \(A,B,A^{-1}B\) have determinant one and traces \(1,1,-\sqrt2\). Their eigenvalues are respectively \(e^{\pm i\pi/3},e^{\pm i\pi/3},e^{\pm3i\pi/4}\). In particular \(A,B\) have projective order three. Neither coordinate axis is \(B\)-invariant, so there is no common eigenline. Also \(A+A^{-1}=I\) gives \(\operatorname{tr}(AB)=1+\sqrt2>2\).
+
+Each graph has one bilinear equation. Its intersection with another graph is given by the two eigenlines of \(M^{-1}N\). At each the projective multiplier is the ratio of distinct eigenvalues, giving transversality. A triple intersection would give a common eigenline. If \(Nv=\lambda Mv\), then \(\lambda^{24}=1\), giving the same tensor map at the node. In local parameters \(x,y\) the ring modulo \(xy\) is the fibre product of the rings modulo \(x,y\) over their common residue field, since \((x)\cap(y)=(xy)\). The maps therefore glue, with nonzero residue at each node.
+
+For a local equation \(d\) of \(D\), lift the scalar of \(\beta\) to a local unit \(h\). The vectors \((1,h),(0,d)\) form a basis, since \(d\) is a non-zero-divisor. Each projection is onto, and setting one coordinate to zero gives the stated kernel. Pairing against \(u_2=\beta u_1\) on \(D\) gives the dual identity. Off \(D\) the pair is unrestricted.
+\end{proof}
+
+\begin{proposition}\label{f050:ample}
+For \(m,k\ge1\), put \(E_{m,k}=f_m^*G\otimes P^k\). Then \(\mathcal O_{\mathbb P(E_{m,k})}(n)\) is very ample for every positive integer \(n\) with \(kn-1\ge3m\). In particular every \(E_{m,k}\) is ample.
+\end{proposition}
+\begin{proof}
+We continue the alternating filtration of \cite[Proposition 3.1, pp.~7--8]{f050oai} through the last odd degree. Write \(V=f_m^*G\), \(T_i=f_m^*L_i\), \(K_i=T_iP^{-3m}\) and \(K=K_1K_2=P^{18m}\). We use juxtaposition for tensor products of lines. Pullback preserves the two locally split sequences. At degree \(r\ge1\) each gives
+\[
+ 0\longrightarrow K_i\otimes\operatorname{Sym}^{r-1}V
+ \longrightarrow\operatorname{Sym}^r V\longrightarrow T_j^r\longrightarrow0 .
+\]
+Indeed the kernel consists locally of monomials divisible by a generator of \(K_i\), as in Hartshorne's filtration \cite[proof of Corollary 3.4, pp.~71--72]{f050hart}. Starting with \(i=1\), alternate the two choices. After \(j\) pairs the residual term is \(K^j\otimes\operatorname{Sym}^{n-2j}V\). For \(r=n-2j\ge2\) the next two quotients are
+\[
+ K^j T_2^r,\qquad K^j T_1^r P^{-3m}.
+\]
+For \(r=0\) the last term is \(K^j\). For \(r=1\) the two final factors are \(K^j T_2\) and \(K^j K_1\), the same displayed formula. Coincidence of kernel lines over a point causes no problem, since each step uses just one quotient.
+
+After twisting by \(P^{kn-1}\), all bidegrees are nonnegative. Monomials generate these lines and their first cohomology vanishes by \cite[Lemmas 30.8.1 and 33.29.1, Tags 01XT and 0BED]{f195St}. For the product computation use the total complex of the two \v{C}ech complexes, as clarified in the errata. Induct up the filtration. Vanishing of the first cohomology of the subbundle lifts the quotient generators, and the long exact sequence propagates the vanishing. Hence \(W=\operatorname{Sym}^n V\otimes P^{kn-1}\) is globally generated.
+
+Evaluation embeds \(\mathbb P(W)\) in \(\mathbb P(H^0(S,W))\times S\). Precompose with the relative Veronese map from \(\mathbb P(V)\). Both maps are closed immersions, locally given by the surjections of graded algebras from evaluation and from multiplication onto the Veronese subring \cite[Tags 01OA and 01N1]{f195St}. The latter subring has the same projective spectrum by taking degree-zero fractions on the charts of pure powers. The hyperplane pullback from the first factor is \(\mathcal O_{\mathbb P(V)}(n)\otimes\pi^*P^{kn-1}\), where \(\pi\) is projection to \(S\). Embedding \(S\) by \(P\) and applying Segre \cite[Tag 01WD]{f195St} adds \(\pi^*P\), giving exactly the claimed line under the identification of the projective bundles.
+\end{proof}
+
+\subsection{An obstruction with a uniform constant}
+A squared gauge on a complex vector bundle is a continuous nonnegative function \(q\), positive away from the zero section, with \(q(cv)=|c|^2q(v)\). We impose the following inequality for vectors over the same base point,
+\begin{equation}\label{f050:ineq}
+ q(v+w)\le C\bigl(q(v)+q(w)\bigr).
+\end{equation}
+Every squared norm has \(C=2\). We allow the limit to vanish, even on entire fibres. Plurisubharmonicity will always refer to the total space.
+
+\begin{lemma}\label{f050:obstruct}
+Every finite, nonnegative, plurisubharmonic function on \(G^\vee\) that is absolutely homogeneous of degree two on the fibres and satisfies \eqref{f050:ineq} for a finite constant is identically zero.
+\end{lemma}
+\begin{proof}
+The argument on the rulings is OpenAI's \cite[Lemma 5.1, p.~13]{f050oai}. For the dynamics we use the shorter classification in the formal proof \cite[HomogeneousClassification, lines 90--200]{f050lean}. Pull back the function along \(\iota_i\). For fixed \(x_i\) and fixed vector in \(\mathcal O(-b)_{x_i}\), varying the other coordinate gives a subharmonic function on a compact projective line, hence a constant \cite[I, Lemma 4.13 and Theorem 5.11, pp.~33 and 40]{f048Dem}. Thus we have two plurisubharmonic functions on \(\mathcal O(-b)\). They agree on the diagonal, and the other graphs make their common value \(u\) invariant under both lifted transformations.
+
+Take an eigenbasis of \(AB\), whose eigenvalues are \(\lambda,\lambda^{-1}\) with \(\lambda>1\) by the trace calculation. Set \(\psi(v)=u([v],v^{\otimes b})\) for \(v\ne0\). Then \(\psi(cv)=|c|^{2b}\psi(v)\) for \(c\ne0\), so invariance forces zero on either axis. On \(\mathbb C^*\) the function
+\[
+ R(z)=|z|^{-b}\psi((z,1))
+\]
+is subharmonic, being the pullback of \(u\) by the holomorphic section \(z^{-12}(z,1)^{\otimes24}\). Invariance under \(AB\) gives \(R(\lambda^2z)=R(z)\). A maximum on \(1\le |z|\le\lambda^2\) is a global maximum, so \(R\) is constant. Thus \(\psi((x,y))=c|xy|^b\) for \(c\ge0\). If \(c>0\), both \(A\) and \(B\) preserve the two zero lines as a set. Their projective orders are odd, so each fixes both, an impossibility. Therefore \(u=0\). Off \(D\) the two lines span, and \eqref{f050:ineq} gives zero everywhere there. The ball submean inequality extends this to all points, since the inverse image of \(D\) has measure zero.
+\end{proof}
+
+\begin{theorem}\label{f050:gauge}
+For every \(C\ge2\) there is \(\epsilon(C)>0\) such that, if \(m,k\ge1\) and \(k/m<\epsilon(C)\), the dual of \(E_{m,k}\) admits no plurisubharmonic squared gauge satisfying \eqref{f050:ineq}. In particular for sufficiently small \(k/m\), \(E_{m,k}\) admits no smooth strongly pseudoconvex complex Finsler metric of semipositive Kobayashi curvature, hence no smooth Griffiths-semipositive Hermitian metric.
+\end{theorem}
+\begin{proof}
+We use the trace of \cite[Proposition 4.1, pp.~9--10]{f050oai}. To keep the two-vector inequality we take regularized upper envelopes, which need no coefficient matrices. Suppose there are such gauges \(Q_j\) with \(k_j/m_j\to0\). Temporarily write \(k=k_j,m=m_j\) and \(F=G^\vee\). For a nonvanishing local frame \(t\) of \(P^{-1}\), set
+\[
+ q_{j,t}(x,v)=\frac{1}{m^2}\sum_{f_m(y)=x}
+ Q_j\bigl(y,v\otimes (f_m^*t)^{k/m}(y)\bigr),\qquad v\in F_x .
+\]
+Here \(f_m^*P^{-1}=P^{-m}\). Local roots exist by taking a logarithm of a unit, and their phases disappear. Roots counted with multiplicity vary continuously as a multiset in both projective coordinates. The trace is continuous and plurisubharmonic, first by the inverse branches, then across the branch divisor by \cite[I, Theorem 5.24, p.~45]{f048Dem}. The divisor is locally the zero set of a holomorphic function, hence pluripolar. The trace still satisfies \eqref{f050:ineq}, and \(q_{j,gt}=|g|^{2k/m}q_{j,t}\).
+
+Fix smooth background norms on \(P^{-1}\) and \(F\). Divide each trace by a positive constant so that the maximum of \(q_{j,t}(x,v)|t(x)|^{-2k/m}\) on the compact unit sphere bundle is one. This normalization is independent of \(t\). Now \(q_{j,t}\le |v|^2|t|^{2k/m}\). Form
+\[
+ q(p)=\lim_{N\to\infty}\left(\sup_{j\ge N} q_{j,t}\right)^*(p)
+     =\limsup_{j\to\infty,\ p'\to p}q_{j,t}(p'),
+\]
+where the star denotes upper semicontinuous regularization. The locally uniform bound and the envelope and decreasing-limit theorems \cite[I, Theorems 5.7 and 5.4, p.~39]{f048Dem} give a finite plurisubharmonic function. Since \(|g|^{2k/m}\to1\) locally uniformly, it glues. At any cluster point of the maximizing vectors its value is one.
+
+Scalar multiplication by a fixed nonzero scalar is a homeomorphism, so homogeneity survives. To see the less immediate inequality, choose in a bundle chart a sequence \((x_j,u_j)\to(x,v+w)\) realizing the upper limit along a subsequence. Split \(u_j=v+(u_j-v)\) in those coordinates. Apply \eqref{f050:ineq} before taking upper limits. Each term is bounded in the limit by the corresponding envelope at \(v\) or \(w\). This contradicts Lemma~\ref{f050:obstruct}.
+
+For the metric implication write \(E=E_{m,k}\). A squared complex Finsler metric \(H\) on \(E\) is a squared gauge smooth off the zero section. Strong pseudoconvexity means its vertical Levi block is positive definite off zero. Semipositive Kobayashi curvature means the Schur complement of this block is nonpositive \cite[(2.1), p.~6]{f050lw}. Use Liu and Wan's polar
+\[
+ Q(x,\xi)=\max_{v\in E_x\setminus\{0\}}\frac{|\xi(v)|^2}{H(x,v)}.
+\]
+It is continuous by compactness, and its square root is a norm as a supremum of absolute linear forms separating points. We give the local support argument of \cite[Proposition 3.5, pp.~14--15]{f050lw}, following Demailly \cite[Proposition 2.4, p.~238]{f050d99}. Locally replace \(H\) by \(H_\delta=e^{-\delta |z|^2}H\) with \(\delta>0\). The horizontal Levi form becomes strictly negative, since the Schur complement is scaled by the same factor after subtracting \(\delta H I\), by degree-two homogeneity. At a maximizing vector for a nonzero covector, choose a local holomorphic section through the vector tangent to the Levi-orthogonal complement of the vertical space. Such a first jet exists since this complement projects isomorphically to the base. The first derivative of \(H_\delta\) along the section vanishes by Euler's identity \(\mathcal L_{H_\delta}(w,\overline{v_{\rm rad}})=\partial H_\delta(w)\). Cancel any pure holomorphic quadratic term \(p\) and its conjugate by subtracting \(p\,v/H_\delta(v)\) from the section in centred coordinates. Euler's identity gives precisely this cancellation and the negative mixed part is unchanged. The resulting section \(\sigma\) gives a local maximum of \(H_\delta\circ\sigma\) at the centre. The polar of \(H_\delta\) therefore has the lower support \(|\xi(\sigma(z))|^2/H_\delta(v)\), with equality there. This plurisubharmonic support gives the disc submean inequality, also immediate at zero by nonnegativity. Letting \(\delta\downarrow0\) gives the same inequality for \(Q\). This contradicts the first conclusion with \(C=2\). For Hermitian metrics the horizontal condition is precisely Griffiths semipositivity.
+\end{proof}
+Taking \(k=1\) proves the stated counterexample for every sufficiently large \(m\). The quantitative argument below first treats all squared gauges with \(C=2\), then exploits the triangle inequality for norms. In fact the two quotient sequences give \(\det E_{m,k}=P^{21m+2k}\), confirming the distinction from the deformation example.
+
+
+\subsection{An explicit power}
+The preceding compactness argument has no rate. For the constant needed for metrics one can avoid limits altogether. Two points matter. On a transverse projective line, applying the maximum principle in both affine charts controls the maximum on a small circle. Also, along a graph, two holomorphic sections agree, so the squared gauge of their difference has a quadratic bound in the distance from that graph. These estimates allow the use of just two moving matrices.
+
+\begin{theorem}\label{f050:explicit}
+If \(m\ge43\,k\) with \(k\ge1\), the dual of \(E_{m,k}\) admits no plurisubharmonic squared gauge with \(C=2\) in \eqref{f050:ineq}. In particular \(E_{43,1}\) is an explicit ample bundle on the quadric admitting no smooth strongly pseudoconvex complex Finsler metric of semipositive Kobayashi curvature.
+\end{theorem}
+\begin{proof}
+Suppose such a gauge exists. Write \(\eta=k/m\). Take its trace as in Theorem~\ref{f050:gauge}, now evaluated with the frame vector \(v\otimes w\) of \(P^{-1}\) over \(([v],[w])\). Denote this value on \(\xi\in G^\vee_{([v],[w])}\) by \(Q(v,w,\xi)\). It is continuous, positive for \(\xi\ne0\), homogeneous of degrees \(2\eta,2\eta,2\) in the three entries under absolute complex scaling, and plurisubharmonic along holomorphic choices of all entries with \(v,w\ne0\). For the last assertion work locally with a holomorphic frame, putting a holomorphic fractional power of the changing scalar into \(\xi\). The trace satisfies \eqref{f050:ineq} in \(\xi\).
+
+Choose the same new linear coordinates in both copies of \(\mathbb C^2\), conjugating \(B\) by \(\operatorname{diag}(c,1)\) on the left and its inverse on the right, with \(c^2=\sqrt2/3,\ c>0\). Then \(A\) is unchanged and
+\[
+ B=\begin{pmatrix}s&c\\ c&\bar s\end{pmatrix},\qquad |s|^2=1+c^2 .
+\]
+This change takes place after tracing. All vector lengths in this proof use these new coordinates. For \(i=1,2\), let \(Q_i(v,w,\xi)\) mean \(Q\) with \(v\) in position \(i\) and \(w\) in the other position, and put
+\[
+ U_i(v)=\max_{\|w\|=1} Q_i(v,w,\iota_i(v^{\otimes b})),\qquad
+ p(v)=\sqrt2\max(|v_1|,|v_2|).
+\]
+The functions \(U_i\) are continuous and plurisubharmonic, by compactness of the maximizing set and the submean inequality for each fixed \(w\). They extend by zero at the origin by homogeneity and the submean inequality there. Normalize the joint maximum over both indices and over \(|v_1|=|v_2|=1/\sqrt2\) to one. The maximum principle in each coordinate of the bidisc and homogeneity give
+\begin{equation}\label{f050:bidisc}
+ U_i(v)\le p(v)^{2(b+\eta)}.
+\end{equation}
+
+\emph{The choice of matrices.}
+Start at a maximizing \(i,v_0\) on this torus. An allowed step changes the position \(i\) to \(3-i\) and the vector by \(M\), where \(M=I,A,B\) from position one and \(M=I,A^{-1},B^{-1}\) from position two. The last two inverse choices are just the same graphs traversed backwards. Each matrix preserves the cone \(|v_1|=|v_2|\). Their norms and inverse norms are at most two, since \(|s|+c<2\).
+
+We can choose at most four steps ending with \(B\) or \(B^{-1}\), with all previous steps unitary, so that the resulting ideal vector has norm at most \(\sqrt{2/3}\). Indeed, write \(z=v_1/v_2\), \(|z|=1\), and \(s=|s|e^{-i\theta}\). After a rotation by \(1\) or \(e^{\pm 2\pi i/3}\) of \(z\), the squared norm after the last step is either \(|sz+c|^2\) or \(|\bar s z-c|^2\) in the rotated coordinate. The minimizing arguments are \(\pi+\theta\) and \(-\theta\). Since \(\pi/3<\theta<\pi/2\), their translates by \(2\pi/3\) have largest circular gap \(2\theta-\pi/3\). Some choice therefore gives squared norm at most
+\[
+ 1+2c^2-2c|s|\cos(\theta-\pi/6)
+ =1+\frac{2\sqrt2-\sqrt[4]{2}(2+\sqrt2)}{3}<\frac23.
+\]
+In fact the square root of the exact expression preceding the \(2/3\) bound is less than \(0.768\), by \(\sqrt[4]{2}>1.1892\) and \(1.4142<\sqrt2<1.4143\). Use \(I\) before a rotation or before the final matrix if the current position requires it.
+
+\emph{The maximum in reciprocal charts.}
+Fix \(i,v\) and any unit vector \(w_0\) with an orthogonal unit vector \(e\). Set \(F(w)=Q_i(v,w,\iota_i(v^{\otimes b}))\). For \(0<r<1\) we claim
+\[
+ \max_{|z|=r}F(w_0+ze)\ge r^{2\eta}U_i(v).
+\]
+Indeed let the left side be \(L\) and let \(\alpha w_0+\beta e\) be any unit vector. If \(|\beta|\le r|\alpha|\), the maximum principle on \(|z|\le r\) bounds its value by \(|\alpha|^{2\eta}L\). Otherwise apply the same principle to \(F(e+zw_0)\) on \(|z|\le 1/r\). Its boundary maximum is \(r^{-2\eta}L\), so the value at the given vector is at most \(|\beta|^{2\eta}r^{-2\eta}L\). Taking the maximum proves the claim.
+
+\emph{Following the steps.}
+Set \(r=1/3000\). For each chosen matrix choose a unit \(e\perp Mv\), and write
+\[
+ w(z)=Mv+z\|Mv\|e.
+\]
+Apply the estimate in reciprocal charts with \(w_0=Mv/\|Mv\|\) to select \(|z|=r\) and take \(v'=w(z)\) as the next vector. Then
+\[
+ Q_i(v,v',\iota_i(v^{\otimes b}))\ge(r\|Mv\|)^{2\eta} U_i(v).
+\]
+Before the last step all matrices are unitary, and the perturbations are orthogonal. At every input, \(\|v\|\ge1\) and the distance from the ideal vector is at most \((1+r)^3-1<1/900\), by the recurrence \(d'\le (1+r)d+r\). At the final output the distance is at most \(2/900+r(1+2/900)\). Since \(p\) equals the norm on the preserved cone, this gives \(p(v_{\rm last})<5/6\).
+
+For every step the difference
+\[
+ D(z)=\iota_i(v^{\otimes b})-\iota_{3-i}(w(z)^{\otimes b})
+\]
+is a holomorphic section on this disc and vanishes at zero by Lemma~\ref{f050:graphs}. On the larger circle \(|z|=1/40\), the distance of \(w(z)\) from the ideal output is at most \(2/900+(1+2/900)/40\), since that output has norm at most one. Hence \(p(v),p(w(z))\le1.04\). Equation~\eqref{f050:bidisc} bounds both \(U\)'s by \(1.04^{50}<8\). Also \(\|v\|^{2\eta},\|w(z)\|^{2\eta}\le2^{2\eta}<21/20\). Consequently \eqref{f050:ineq} bounds \(Q_i(v,w(z),D(z))\) by \(34\) on this circle. Applying the maximum principle to the same expression with \(D(z)/z\) gives
+\[
+ Q_i(v,v',D(z))\le34\cdot40^2r^2
+\]
+at the selected point. This division is holomorphic even at zero. Since \(\|Mv\|\ge\|v\|/2\ge1/2\) and \(2\cdot6000^{2/43}<3\), the lower estimate and \eqref{f050:ineq} now give
+\[
+ U_i(v)
+ \le \frac{2}{(r\|Mv\|)^{2\eta}}
+  \left(\|v\|^{2\eta}U_{3-i}(v')+34\cdot40^2r^2\right)
+ \le 3U_{3-i}(v')+3\cdot34\cdot40^2r^2 .
+\]
+Iterating at most four times and using \eqref{f050:bidisc} yields
+\[
+ 1\le 3^4(5/6)^{48}+(1+3+9+27)\,3\cdot34\cdot40^2/3000^2<1 .
+\]
+The contradiction proves the assertion. The Finsler conclusion follows from the polar argument of Theorem~\ref{f050:gauge}.
+\end{proof}
+
+
+\begin{corollary}\label{f050:norm}
+If \(m\ge2k\), \(k\ge1\), the dual of \(E_{m,k}\) has no continuous family of norms with plurisubharmonic square. In particular \(E_{2,1}\) is ample and admits no smooth strongly pseudoconvex complex Finsler metric of semipositive Kobayashi curvature and no Griffiths-semipositive Hermitian metric.
+\end{corollary}
+\begin{proof}
+The trace used in Theorem~\ref{f050:explicit} is an average of squared norms. Its square root is a norm by the Euclidean triangle inequality on the list of summands' square roots. Use different coordinates on the two rulings to distribute the contraction over a few steps. To control the loss in following a path we estimate two transverse circles together. We give the finite arithmetic for this argument below.
+
+\emph{The coordinates.}
+After tracing and making the diagonal change of Theorem~\ref{f050:explicit}, put
+\[
+ T(x)=\frac{1}{\sqrt{1-|x|^2}}
+ \begin{pmatrix}1&x\\\bar x&1\end{pmatrix},\qquad
+ \tau=0.0825+0.181i,\qquad T_1=T(\tau),\quad T_2=T(-\bar\tau).
+\]
+Use \(T_1,T_2\) as coordinate changes on the respective copies of \(\mathbb C^2\). Thus the forward matrices are now \(M'=T_2MT_1^{-1}\), \(M=I,A,B\), and the reverse ones are their inverses. Restart the normalization of \(U_i\) on the balanced torus in these coordinates. The bidisc bound \eqref{f050:bidisc}, the reciprocal chart comparison and the graph identities hold exactly as before. Each matrix has determinant one and preserves the form \(|v_1|^2-|v_2|^2\), so the ideal paths stay on the cone of balanced vectors. The antiunitary map \((v_1,v_2)\mapsto(-\bar v_1,\bar v_2)\) interchanges \(T_1,T_2\) by conjugation and sends each original \(M\) to \(M^{-1}\). Hence it sends \(M'\) to \((M')^{-1}\). We need only find ideal paths starting at position one. This uses no invariance of the norm being tested.
+
+Write \(M\) for any transformed matrix allowed at the current position. It has form \(\left(\begin{smallmatrix}a&b\\\bar b&\bar a\end{smallmatrix}\right)\), with \(|a|<1.035,\ |b|<0.245\) by substitution. The Euclidean operator norm and the operator norm for \(p\) are at most \(L=1.28\), since both are at most \(|a|+|b|\). The inverses have the same bounds. Write
+\[
+ Y_i(v)=\sqrt{U_i(v)}/\|v\|^\eta
+ \le (p(v)/\|v\|)^\eta p(v)^{24}.
+\]
+Suppose the asserted family exists. At the initial maximizer \(Y_i(v_0)=1\).
+
+\emph{Errors along paths.}
+Use the small radius \(r=0.0012\) in the reciprocal charts, taking at most four steps. At each step follow \(v'=w(z)=Mv+z\|Mv\|e\), where \(e\perp Mv\) is unit and \(|z|=r\). The vectors with every perturbation set to zero are the ideal vectors. Suppose \(D\) bounds the error in \(p\)-norm before a step, and \(q\) bounds the ideal output norm. The moduli of the coordinates of \(\|Mv\|e\) are those of \(Mv\) in reverse order. Thus an error bound after the step and a bound for both \(p(Mv)\) and \(p(v')\) are
+\[
+ D'=L(1+r)D+rq,\qquad h'=q+D'.
+\]
+Start at \(D=0\). Independently of these chosen bounds, after \(j\le4\) steps the actual \(p\)-error is at most \(L^j((1+r)^j-1)\) since the ideal norms are at most \(L^j\). Their lower bound \(L^{-j}\) gives relative error at most \(L^8((1+r)^4-1)<0.035\). At the output before the most recent perturbation this improves to \(L^8((1+r)^3-1)<0.026\).
+
+Each coordinate modulus differs from the balanced ideal modulus by at most a fraction \(\epsilon=0.035\) of it. Consequently
+\[
+ (p(v')/\|v'\|)^\eta\le
+ \left(\frac{2(1+\epsilon)^2}{(1+\epsilon)^2+(1-\epsilon)^2}\right)^{1/4}<1.02.
+\]
+The same bound holds for \(Mv\). Thus at the child node \(H'=1.02(h')^{24}\) is an initial bound for \(Y_{3-i}(v')\).
+
+\emph{Two outgoing directions.}
+For two distinct allowed matrices \(M,N\), let \(u_M=Mv/\|Mv\|\), \(u_N=Nv/\|Nv\|\). Use
+\[
+ E_{MN}=0.60\ \text{for a pair involving the transformed identity},
+ \qquad E_{MN}=0.37\ \text{otherwise}.
+\]
+On a reverse step use the corresponding inverse labels. We have \(|\det(u_M,u_N)|>E_{MN}+r\). Here is an arithmetic check. For ideal balanced inputs the two lower bounds can be taken to be \(s=0.67,0.43\), respectively. Indeed, put \(x=(z,1),\ |z|=1\). For the three forward pairs check that one choice of sign gives
+\[
+ \pm\Im\bigl(\bar z\det(Mx,Nx)\bigr)
+   -s(\|Mx\|^2+\|Nx\|^2)/2>0 .
+\]
+This suffices by arithmetic-geometric mean. The expression is \(a_0+a_1\Re z+a_2\Im z\). Substituting \(1,-1,i,-i\) gives \(a_0>0,\ a_0^2>a_1^2+a_2^2\) with signs \(+,-,-\) for the transformed pairs \((A,I),(B,I),(B,A)\). The respective margins in the second inequality exceed \(0.00230,0.00216,0.01248\). The reverse pairs follow by the antiunitary symmetry. For actual inputs the distance between the projections onto the actual and ideal output lines is less than \(0.026\). Indeed, for unit vectors the operator norm of the difference of projections equals the absolute determinant, by diagonalizing the trace-zero difference. This is the distance from the ideal vector to the actual line divided by the ideal norm, bounded by the relative error since \(\|\cdot\|\le p\). The triangle inequality loses at most \(0.052\), proving the claim.
+
+For a child \(M\) write
+\[
+ Z_M\ \ge\
+ \max_{|z|=r}\frac{\sqrt{Q_i(v,w(z),\iota_i(v^{\otimes24}))}}
+                         {\|v\|^\eta\|Mv\|^\eta}.
+\]
+The reciprocal chart argument gives \(Y_i(v)\le Z_M/\sqrt r\). For two children it also gives
+\begin{equation}\label{f050:pair}
+ Y_i(v)\le \sqrt{Z_M Z_N}\,(r E_{MN})^{-1/4}.
+\end{equation}
+To see this write \(Y=Y_i(v)\), \(E=E_{MN}\). If \eqref{f050:pair} fails, the ratios \(Z_M/Y,Z_N/Y\) are both at least \(\sqrt r\) and their product is less than \(\sqrt{rE}\). Thus one can choose \(0<\alpha<1\) such that
+\[
+ Z_M/Y < (r^\alpha E^{1-\alpha})^{1/2},\qquad
+ Z_N/Y < (E^\alpha r^{1-\alpha})^{1/2}.
+\]
+In the notation of the reciprocal chart proof, a direction maximizing \(F\) cannot lie in either closed disc, since the interior chart would give \(Y\le Z_M\) or \(Y\le Z_N\). Apply the maximum principle on their complement to
+\[
+ F(w)\big/ \left(|\det(w,u_M)|^\alpha
+                  |\det(w,u_N)|^{1-\alpha}\right)^{2\eta}.
+\]
+This expression descends to the projective line and is locally subharmonic there off the two centres, by absorbing local holomorphic scalar powers in the fibre entry. At a unit maximizing vector it is at least \(U_i(v)\). On the first boundary, using the frame \(u_M+ze\), the two determinant moduli are \(r\) and at least \(E\). On the second they exchange roles. Since \(\eta\le1/2\), the two strict inequalities make the boundary values smaller than \(U_i(v)\), a contradiction.
+
+\emph{Bounding the circle maxima.}
+For a given child \(M\), suppose \(Y_i(v)\le x\) and \(Y_{3-i}(v')\le y_M\) uniformly on the small circle. Let \(u=Mv\). Choose the phase of \(e\) so that, with \(z=R e^{i\theta}\),
+\[
+ p(w(z))\le p(u)\sqrt{1+R^2+2R|\cos\theta|}.
+\]
+Indeed \(\|u\|e\) may have entries of the same phases as \(u_1,u_2\), with moduli reversed and a minus sign on the second. For \(R\in\{0.05,0.08,0.12,0.17\}\) and \(\lambda\in\{0.2,0.4\}\) set
+\[
+ \begin{aligned}
+ d_M(x)&=\min_{R,\lambda}\max_{0\le j<16}
+ \frac{1+\lambda(r/R)^2}
+      {R\sqrt{(1-\lambda)^2+4\lambda(j/16)^2}}
+ \\[-1pt]
+ &\qquad{}\times\left((1+R^2)^{1/4}x+
+ H'_M\bigl(1+R^2+2R(j+1)/16\bigr)^{49/4}\right),
+ \end{aligned}
+\]
+where \(j\) is integral and \(H'_M\) is the initial bound of this child. We may take
+\[
+ Z_M=1.00001\,y_M+r d_M(x).
+\]
+In fact write \(\Delta(z)\) for the graph difference used in Theorem~\ref{f050:explicit}. On \(|z|=R\) divide its norm by \(\|v\|^\eta\|u\|^\eta\). The first term is at most \((1+R^2)^{1/4}x\). The second is bounded by
+\[
+ p(w(z))^{24+\eta}/\|u\|^\eta
+ \le H'_M (1+R^2+2R|\cos\theta|)^{49/4}
+\]
+by \eqref{f050:bidisc}. Apply the maximum principle to the squared norm of the holomorphic section
+\[
+ \frac{\Delta(z)}{z(1+\lambda z^2/R^2)}.
+\]
+The second factor in the denominator has squared modulus \((1-\lambda)^2+4\lambda\cos^2\theta\) on the larger circle. Partitioning \(|\cos\theta|\) into sixteen equal intervals gives precisely the displayed bound \(r d_M(x)\) for the normalized difference at the small circle. The other summand there is bounded by \((1+r^2)^{1/4}y_M<1.00001\,y_M\), as required.
+
+\emph{Finite verification.}
+Cover the possible initial ratios by
+\[
+ z=\pm\frac{1-t^2+2it}{1+t^2},\qquad
+ t\in[l/64,(l+1)/64],\qquad -64\le l<64 .
+\]
+For each sign and integer \(l\) use the following recursion.
+\begin{enumerate}
+\item Start at position one with \(D=0,H=1\). Grow the tree of allowed steps to depth four, omitting immediate inverses. For a prefix product \(P\), take \(q\) to be the larger endpoint norm of \(P(z,1)/\sqrt2\), rounded up to a multiple of \(10^{-6}\). Discard that branch if \(q\ge1\). On each remaining arc the entire norm is bounded by \(q\). Indeed its square is affine in \(\Re z,\Im z\) with constant term \(\operatorname{tr}(P^*P)/2\ge1\). Intermediate unit directions on an arc shorter than \(\pi\) are nonnegative combinations of its endpoints with coefficient sum at least one. Pass \(D',H'\) to the child by the formulas above.
+\item Work upwards, starting at each node with \(x=H\). At a leaf return \(x\). Otherwise use the returned child values \(y_M\). Repeat sixteen times, computing all \(Z_M\) at the current \(x\) and replacing \(x\) by
+\[
+ \min\left\{x,\ \min_M Z_M/\sqrt r,\ 
+       \min_{M\ne N}\sqrt{Z_M Z_N}\,(rE_{MN})^{-1/4}\right\},
+\]
+omitting empty minima. Return the last value. By induction these bounds hold uniformly in the initial ratio and all perturbations reaching that node.
+\end{enumerate}
+For the positive sign the largest computed upper bound at the root is less than \(0.846\), attained at \(l=53\), and for the negative sign less than \(0.944\), attained at \(l=-5\). For reproducibility take \(\sqrt2,\sqrt3,c\) in intervals of width \(10^{-12}\) starting at \(1.414213562373,1.732050807568,0.686589047969\), respectively. The common matrix denominator is \(1-|\tau|^2\). Compute affine coefficients at \(1,-1,i,-i\) by interval arithmetic. Use upper bounds throughout the recursion, rounding coefficients multiplying \(x,H'_M\), reciprocal factors, square roots and intermediate bounds upwards to multiples of \(10^{-14}\). Fourth roots can be rounded by integer fourth-power comparison. The strict bounds contradict \(Y_i(v_0)=1\) in every case. The metric conclusions follow by taking polars.
+\end{proof}
+
+\subsection{Varying the tensor exponent}
+Write \(V(a,c)=V\otimes\mathcal O_S(a,c)\). Use the same matrices but let \(b\) run over the positive multiples of \(24\). Denote the resulting bundle by \(G_b\) and its pullback with twist by \(E_{m,k}^{(b)}\). The nodal compatibility only uses divisibility by \(24\). The alternating filtration replaces \(P^{18m}\) by \(P^{(b-6)m}\) and all lower bounds on degrees in Proposition~\ref{f050:ample} remain valid.
+
+\begin{theorem}\label{f050:vary}
+Fix \(C\ge2\) and \(0<\sigma<1\). For all sufficiently large multiples \(b\) of \(24\) and all \(1\le k\le\sigma m\), the dual of the ample \(E_{m,k}^{(b)}\) has no plurisubharmonic squared gauge with constant \(C\) in \eqref{f050:ineq}. In particular this holds for \(b=960,\ m=2,\ k=1,\ C=2\). For every such multiple \(b\), \(E_{m,k}^{(b)}\) admits a Griffiths-semipositive Hermitian metric if \(k\ge2m\), and a strictly positive one if \(k>2m\).
+\end{theorem}
+\begin{proof}
+Use Theorem~\ref{f050:explicit} with \(\eta=k/m\) and \(b\ge960\). At step \(j=0,1,2,3\) take the small radius \(r_j=b^{-a_j}\), where
+\[
+ a_j=2(1-\sigma)^{-j-1},\qquad S_j=\sum_{\ell=0}^j a_\ell,\qquad
+ a_j-\sigma S_j=2.
+\]
+Use the larger radius \(1/(4b)\) for division by the transverse coordinate. The accumulated displacement before the last step is bounded by \((1+b^{-2})^3-1<4/b^2\). The final displacement is bounded by \(8/b^2+b^{-2}(1+8/b^2)\), so the sharper ideal norm bound \(0.768\) of Theorem~\ref{f050:explicit} gives \(p(v_{\rm last})<0.77\). On the larger circle the displacement is at most \(8/b^2+(1+8/b^2)/(4b)\). Thus \(p(v),p(w(z))\le1+1/(2b)\). The bounds \eqref{f050:bidisc} give
+\[
+ U_i(v), U_{3-i}(w(z)) \le (1+1/(2b))^{2(b+1)}<3.
+\]
+The remaining norm factors of exponent \(2\eta\) are less than two. The squared gauge of the difference on this circle is at most \(12C\), and at the selected point is therefore at most \(12C(4br_j)^2\).
+
+Putting \(K=C2^{2\sigma}\) in the transfer estimate gives
+\[
+ U_i(v)\le K b^{2\sigma a_j}\bigl(U_{3-i}(v')+192C b^2r_j^2\bigr).
+\]
+Since \(2+2\sigma S_j-2a_j=-2\), the accumulated error at each step decays at the same rate. Iteration gives
+\[
+ 1\le K^4 b^{2\sigma S_3}\,0.77^{2b}
+       +192C b^{-2}\sum_{\ell=1}^4 K^\ell.
+\]
+The right side tends to zero. At \(\sigma=1/2,\ C=2,\ b=960\) it is at most \(256\cdot960^{60}\cdot0.77^{1920}+384\cdot340/960^2<1/6\).
+
+For the other direction put \(V=G_b\). The two quotient sequences give \(H^1(V(1,2))=H^1(V(2,1))=0\) using the respective kernels \(\mathcal O(b-2,-1)\) and \(\mathcal O(-1,b-2)\), and \(H^2(V(1,1))=0\), by the same cohomology formulas as before. Resolve the ideal of any point by the two ruling equations. Tensoring that resolution by \(V(2,2)\) gives
+\[
+ 0\longrightarrow V(1,1)\longrightarrow V(1,2)\oplus V(2,1)
+ \longrightarrow V(2,2)\otimes\mathcal I_x\longrightarrow0 .
+\]
+Thus \(H^1(V(2,2)\otimes\mathcal I_x)=0\), so evaluation is onto at every point. Pullback gives global generation for \(k=2m\). The dual then embeds as a holomorphic subbundle of a trivial bundle, whose Euclidean norm square restricts to a plurisubharmonic one. The metric criterion in \cite[(5), p.~366]{f050pub} gives semipositivity. For \(k>2m\), tensor with the product Fubini--Study metric on \(P^{k-2m}\). Its curvature adds a positive scalar form to the curvature matrix, giving strict positivity.
+\end{proof}
+
+
+\begin{proposition}\label{f050:sharp}
+For \(b=24\) and \(b=960\) the bundle \(G_b(1,1)\) is globally generated. For either exponent \(E_{m,k}^{(b)}\) admits a strictly Griffiths-positive Hermitian metric if \(k\ge m\) and no Griffiths-semipositive Hermitian metric if \(m\ge2k\). In particular at the original twist \(k=1\), strict positivity and semipositivity each hold exactly at \(m=1\).
+\end{proposition}
+\begin{proof}
+We first lift sections using the two rulings. For strict positivity we will test derivatives of evaluation off a finite set and correct the metric near the remaining points.
+
+Put \(V=G_b\). It suffices by the same ruling resolution to show
+\[
+ H^1(V(0,1))=H^1(V(1,0))=0,\qquad H^2(V)=0 .
+\]
+The last vanishing follows from the quotient sequences. For the first use
+\[
+ 0\longrightarrow\mathcal O(b-3,-2)\longrightarrow V(0,1)
+ \longrightarrow\mathcal O(0,b+1)\longrightarrow0 .
+\]
+It gives \(h^0(V(0,1))-h^1(V(0,1))=(b+2)-(b-2)=4\). A section maps injectively to a binary form \(g\) of degree \(b+1\) on the second factor. Its first component is linear in that factor, with coefficients of degree \(b\) on the first. On fixing \(v\), this linear form must take the three values \(g(Mv)\) at \(Mv\), for \(M=I,A,B\), by the defining gluing. Thus with \((u_0,u_1,u_2)=(v,Av,Bv)\) and indices modulo three,
+\[
+ \sum_{i=0}^2\det(u_{i+1},u_{i+2})g(u_i)=0.
+\]
+We use only necessity of these equations. Interchanging the rulings replaces \(A,B\) by their inverses.
+
+Here is a finite determinant check of \(b-2\) independent conditions for each orientation. Use the original matrices before the coordinate change. Reduce \(i,\sqrt2,\sqrt3\) to \(469,439,149\) modulo the prime \(1009\). The three squares are correct. This defines a homomorphism on the coefficient ring \(\mathbb Z[1/6,i,\sqrt2,\sqrt3]\) since the eight square-free monomials in the three radicals are independent over \(\mathbb Q\), by \(\sqrt3\notin\mathbb Q(\sqrt2)\) and reality of the two positive roots. Use \(v=(t,1)\), taking the first \(b-2\) integers \(t\ge0\) in order for which all three displayed determinants are nonzero modulo \(1009\). These same integers define the rows before reduction. Take columns \(g(x,y)=x^j y^{b+1-j}\) in order from \(j=0\) to \(b-3\). The following are the last \(t\) and the two determinants.
+\[
+ \begin{array}{c|c|cc}
+ b& t_{\rm last}& (A,B)&(A^{-1},B^{-1})\\ \hline
+ 24&22&180&303\\
+ 960&962&679&508
+ \end{array}
+\]
+To reproduce the table, at each column swap the first available nonzero pivot into the diagonal position and subtract the pivot row times the entry divided by the pivot from every row below. Multiply the pivots and change sign for each swap. The nonzero reductions prove independence over \(\mathbb C\). At most four dimensions remain, proving both first cohomology vanishings. 
+
+\emph{The first power is strictly positive.}
+To obtain strict positivity we check that the evaluation of \(V(0,1)\) has rank two off a finite set. Put \(v=(v_1,v_2)\), \(w=(w_1,w_2)\). The preceding computation gives four independent sections. Take as free variables the coefficients of \(g\) with indices \(b-2,\ldots,b+1\) and choose the four standard basis vectors for these variables. Indeed the matrix of the first \(b-2\) columns is invertible, and the space of actual sections has dimension four. Thus every solution of this finite subsystem comes from an actual section. The coefficients are defined over the ring used above localized at the kernel of reduction modulo \(1009\), since the determinant is a unit there.
+
+Write \(g=\sum g_jw_1^jw_2^{b+1-j}\). Its companion \(\ell(v,w)\) is determined by the graphs of \(I,A\). Solving the two linear equations gives
+\[
+ u_j=\frac{a^{2j-b-1}-a^{-1}}{a-a^{-1}},\qquad
+ \ell(v,w)=w_1\sum_{j=1}^{b+1}u_jg_jv_1^{j-1}v_2^{b+1-j}
+       +w_2\sum_{j=0}^b(1-u_j)g_jv_1^jv_2^{b-j},
+\]
+where \(a=e^{i\pi/3}\), \(u_0=0,\ u_{b+1}=1\). These identities hold first for \(v_1v_2\ne0\) and hence everywhere.
+
+For each pair \(i<j\) of sections, in the chosen order, the determinant of their evaluation is represented by
+\[
+ \frac{\ell_i(v,w)g_j(w)-\ell_j(v,w)g_i(w)}
+      {\det(v,w)\det(Av,w)\det(Bv,w)}
+\]
+where the subscripts now label sections. This division removes the local factor from the inclusion into the direct sum, by the basis at the divisor in Lemma~\ref{f050:graphs}. The resulting bidegree is \((b-3,b-1)\). On the slices where either \(v=(1,1)\) or \(w=(1,1)\), the quotient can also be formed over the local coefficient ring. The denominator reduces to a nonzero polynomial. For example, dehomogenize the variable vector as \((t,1)\) and interpolate the quotient of known degree bound at distinct integers with nonzero reduced denominator. The denominators and Vandermonde determinant are units, and there are at least \(1006\) available residues.
+
+Solve the preceding finite system for the first \(b-2\) coefficients modulo \(1009\), substitute the displayed \(\ell\), and divide the six determinants in lexicographic pair order by the common graph polynomial. For both \(b=24,960\), the degrees after dehomogenization are
+\[
+ \begin{array}{c|rrrrrr}
+ \text{variable}&12&13&14&23&24&34\\\hline
+ v&b-4&b-3&b-3&b-3&b-3&b-3\\
+ w&b-3&b-2&b-1&b-2&b-1&b-1
+ \end{array}
+\]
+and the monic greatest common divisor by successive Euclidean divisions is \(1\) in each row. The largest degree excludes a common zero at infinity. To see the characteristic-zero consequence, write \(d\) for the homogeneous degree in a row. Over the algebraic closure of the finite field two linear combinations can be chosen coprime. Take a nonzero combination first and avoid the finitely many hyperplanes of combinations vanishing at its roots. Their multiples by forms of degree \(d-1\) span all forms of degree \(2d-1\), since coprimality gives zero kernel and both dimensions are \(2d\). Thus the corresponding multiplication matrix for all six forms has a full minor that remains nonzero in characteristic zero. There is no common complex zero on either slice. A curve on the surface projects onto at least one ruling, so the common zero set on the surface is finite.
+
+We use the differential of evaluation, the untwisted test of Du and Xie \cite[\S3.1, pp.~7--8]{f050jet}, away from the finite exceptional set. They attribute their general strategy to the authors and disclose AI assistance with the example and presentation \cite[p.~11]{f050jet}. Give \(V(1,1)\) the quotient metric from a basis of all its global sections. The dual squared norm is the sum of squares of the pairings with these sections. Its Levi form on the total space is the sum of squares of their differentials. At a nonzero covector, a tangent vector annihilated by all differentials must be vertical if, for every nonzero base direction, sections vanishing at the point have directional derivatives spanning the fibre. Such a vertical vector must then be zero by global generation. This gives strict Griffiths positivity by the dual criterion \cite[(5), p.~366]{f050pub}.
+
+For a direction with nonzero first component, the derivative condition holds off the finite set by multiplying sections of \(V(0,1)\) by a first-coordinate linear form vanishing at the point. For a direction in the second factor restrict to the corresponding line. All sections there lift by \(H^1(V(0,1))=0\). The restriction is an extension of \(\mathcal O(1)\) by \(\mathcal O(b-2)\), split by \(H^1(\mathcal O(b-3))=0\), so the derivatives span by linear monomials in local coordinates.
+
+Finally choose disjoint coordinate balls about the exceptional points. A smooth function equal to squared coordinate distance near each centre and supported inside the balls has positive complex Hessian near the centres. Multiply the metric by the exponential of a small negative multiple of this function. This adds a small positive scalar multiple of its complex Hessian to the curvature. It gives positivity near the centres and preserves it on the compact complement for a sufficiently small multiple.
+
+Let \(\omega\) be the curvature of the product Fubini--Study metric on \(P\). The resulting curvature dominates \(\delta\omega\) in Griffiths order for some \(\delta>0\). Pulling back gives a bound \(\delta f_m^*\omega\). The difference \(m\omega-f_m^*\omega\) is the complex Hessian of a global smooth function, by comparing the two metrics on \(P^m=f_m^*P\). A scalar change of metric therefore raises the lower bound to \(\delta m\omega\), even at ramification. Further positive twists preserve positivity. The negative assertions for \(m\ge2k\) follow from Corollary~\ref{f050:norm} at \(b=24\) and the estimate in Theorem~\ref{f050:vary} with \(\sigma=1/2\) at \(b=960\).
+\end{proof}
+
+
+\subsection{Quadratic limits and logarithmic curvature}
+The upper envelope can lose the parallelogram identity. For example, alternating the forms \(2|x|^2+|y|^2\) and \(|x|^2+2|y|^2\) gives a maximum taking values \(2,2,3,3\) at \(e_1,e_2,e_1+e_2,e_1-e_2\). The manuscript's separate result on Hermitian limits \cite[Proposition 4.1, pp.~9--12]{f050oai} retains that identity. We obtain it directly from compactness on the total space. This also explains why the graph identities hold even at nodes.
+
+\begin{proposition}\label{f050:quadratic}
+Let \(V\) be a holomorphic vector bundle of positive rank on \(S\). Suppose \(m_j,k_j\ge1\) and \(k_j/m_j\to0\), and each \(f_{m_j}^*V\otimes P^{k_j}\) has a smooth Griffiths-semipositive Hermitian metric. There is a nonzero, finite, nonnegative plurisubharmonic function on \(V^\vee\) restricting on every fibre to a positive semidefinite Hermitian quadratic form.
+\end{proposition}
+\begin{proof}
+Use the same normalized traces on \(V^\vee\). For a Hermitian metric its polar square is the squared dual norm by Cauchy--Schwarz, so the traces are Hermitian quadratics. They are locally uniformly bounded. Demailly's compactness theorem \cite[I, Propositions 4.21 and 5.9, pp.~36 and 40]{f048Dem} gives a subsequence converging in \(L^1_{\rm loc}\) on each total-space chart to a plurisubharmonic representative \(q\), by diagonal extraction. Each trace bound passes to the limit almost everywhere and then everywhere by ball means and upper semicontinuity. These also recover the value at a point from the shrinking ball averages, so the limiting transition law, initially almost everywhere, glues the representatives. The limit cannot be zero. In a fixed chart near a cluster point of the maximizing vectors, the submean inequality on balls of a fixed small radius around them bounds the integral on a common compact neighbourhood below by half the volume of such a ball, eventually.
+
+To see quadraticity, write the trace as \(v^*H_j(x)v\). On any fixed fibre ball the integral of the absolute value of a Hermitian quadratic defines a norm on its finite-dimensional coefficient space. It bounds every coefficient up to a constant by compactness of the coefficient unit sphere. Thus the \(H_j\) are Cauchy in \(L^1_{\rm loc}\) on the base, and \(q(x,v)=v^*H(x)v\) almost everywhere for their limit \(H\). Regularize only the base, as in Berndtsson and P\u aun \cite[Proposition 3.1, p.~15]{f050bp} and Raufi \cite[Proposition 1.3, p.~361]{f050pub}. For a fixed smooth nonnegative radial mollifier \(\rho\) of unit mass, use \(\rho_\delta(z)=\delta^{-4}\rho(z/\delta)\) in two complex dimensions. At each fixed \(x\) on a smaller chart the convolution of \(q\) equals \(v^*(H*\rho_\delta)(x)v\) for almost every \(v\) by Fubini \cite[Theorem 5.32, p.~132]{f050ax}. Both are plurisubharmonic in \(v\), the former by averaging and the latter since \(H\) is positive semidefinite almost everywhere. Equality follows everywhere by ball means. For each fixed \(v\) these convolutions decrease to \(q(x,v)\) by \cite[I, Theorem 5.5, p.~39]{f048Dem}. Polarization at \(e_i,e_i+e_j,e_i+\mathrm i e_j\) gives convergence of every entry and proves the assertion. This argument allows the determinant to vanish identically. Inversion of the limiting matrix would need a further hypothesis, as discussed in the errata.
+\end{proof}
+
+The alternative proof in \cite[Lemmas 5.2--5.3, pp.~14--16]{f050oai} and \cite[lesson 5, Lemmas 2.1 and 3.1]{f050course} also gives an invariant-measure criterion useful on other curves.
+
+\begin{lemma}\label{f050:measure}
+Let \(L\) be a holomorphic line bundle on a connected Riemann surface and \(u\) a nonzero finite nonnegative plurisubharmonic function on \(L\), homogeneous of degree two under complex scalars in absolute value. For a holomorphic frame \(e\), \(\log u(e)\) is locally integrable and subharmonic, and \(i\partial\bar\partial\log u(e)\) is a global positive Radon measure preserved by every base automorphism having a fibrewise invertible linear holomorphic lift preserving \(u\). For \(L=\mathcal O_{\mathbb P^1}(-b)\) with \(b\ge1\) its mass is \(2\pi b\). The matrices \(A,B\) above preserve no common nonzero finite positive Borel measure on \(\mathbb P^1\).
+\end{lemma}
+\begin{proof}
+In the frame write \(u(z,w)=h(z)|w|^2\). Where \(h\) vanishes set \(\log h=-\infty\). Convolve \(h\) in the base as above, now in real dimension two, and add \(\delta>0\). The functions \(h_\delta|w|^2\) are plurisubharmonic by averaging translates and adding \(\delta|w|^2\). At \(w=1\) the Levi determinant gives \(h_\delta(h_\delta)_{z\bar z}\ge |(h_\delta)_z|^2\), so \(\log h_\delta\) is subharmonic. The decreasing limit is subharmonic. By \cite[I, Theorems 4.15, 4.17 and Corollary 4.19, pp.~34--35]{f048Dem} it is integrable locally with nonnegative distributional Laplacian unless identically minus infinity on a chart. The latter case propagates across connected overlapping discs, by local integrability on each nontrivial disc, contradicting nonzero \(u\).
+
+The logarithms differ by \(\log|g|^2\) under \(e\mapsto ge\), a harmonic term. This gives both gluing and invariance by using the lifted frame. For \(\mathcal O(-b)\), subtract the logarithm of the reference weight \((1+|z|^2)^b\) in the frame \((1,z)^{\otimes b}\). The difference is globally integrable, so its distributional \(i\partial\bar\partial\) pairs to zero with the constant one. The reference mass is \(4\pi b\int_0^\infty r(1+r^2)^{-2}dr=2\pi b\).
+
+In the eigenbasis of \(AB\) all annuli \(\lambda^{2j}\le|z|<\lambda^{2j+2}\), \(j\in\mathbb Z\), have equal mass under an invariant measure. They are disjoint, hence all have mass zero by finiteness. A nonzero measure would have nonempty support among the two fixed points. Both order-three transformations would then fix the support pointwise, which was excluded in Lemma~\ref{f050:graphs}.
+\end{proof}
+
+\subsection{What the formal statement tests}
+The target in \cite[QuadricBundles, lines 13--175]{f050lean} is phrased entirely in coordinates. A projective line is \(\mathbb C\cup\{\infty\}\) in its direct and reciprocal charts, the surface their product. A bundle has a finite cover by polynomial nonvanishing sets in these charts, represented by a sequence with zero equations beyond the last chart. The matrices \(T_{ij}\) have size two, \(T_{ii}=I\), \(T_{ij}T_{jk}=T_{ik}\) on overlaps. Each entry is regular, meaning that about each point some polynomial ratio represents it wherever its denominator is nonzero on the overlap, including that point. Dual coordinates change by \(D_{ij}=T_{ji}^{\mathsf T}\).
+
+\begin{corollary}[The comparator target]\label{f050:formal}
+There exist one such \(G\) and a sequence \(E_m\) of such bundles, indexed by \(m\ge0\), such that for every \(m>0\), \(E_m\) is the power pullback twisted by \(P\) and ample in the coordinate test below. For some \(m_0>0\), every \(m\ge m_0\) fails the strict metric test below.
+\end{corollary}
+The power pullback uses the same charts and replaces the two variables in each equation by their \(m\)-th powers. Multiply \(T_{ij}(f_m x)\) by the product of the two hyperplane factors, each one on identical chart choices and otherwise the coordinate of \(x\) in the receiving chart.
+
+The ampleness test requires some \(n>0\) and a finite vector \(s\) of homogeneous binary forms of degree \(n\) on dual coordinates with regular coefficients and \(s_i(x,D_{ij}v)=s_j(x,v)\). Its value never vanishes for \(v\ne0\). Proportional outputs for nonzero vectors force equal base points and proportional dual coordinates after transition. The union of the image lines with zero is cut out by homogeneous polynomials. At every input, in each chart containing it, one can choose a nonzero fibre component and a nonzero output component. On normalizing the output by that component, three polynomial ratios must recover the two base coordinates and the ratio of the other fibre component to the chosen one. The denominators must be nonzero there. Wherever that output component and all three denominators stay nonzero on the image, the original chart and chosen fibre component must remain valid and the formulas hold.
+
+The metric test asks for positive definite smooth matrices \(H_i\) on the dual, \(H_j=D_{ij}^* H_i D_{ij}\), with
+\[
+ H_{u\bar u}-(\partial_u H)^*H^{-1}\partial_u H>0
+\]
+for every nonzero complex base direction \(u\). Here \(\partial_u H=(d_uH-i d_{iu}H)/2\) and \(H_{u\bar u}=(d^2_{u,u}H+d^2_{iu,iu}H)/4\).
+\begin{proof}
+Use the graph bundle and \(E_m=E_{m,1}\) for \(m>0\), with \(E_0=G\) as in \cite[Main, lines 10--28]{f050lean}. Local frames on principal opens exist by the basis in Lemma~\ref{f050:graphs}, shrinking around a point as necessary. A finite subcover suffices by quasi-compactness. Their transition maps give the cocycle, and hyperplane coordinates give the twist rule. Proposition~\ref{f050:ample} gives the embedding by binary forms. Its image is closed, and the inverse on that image is regular. In a normalized affine output chart the inverse has polynomial ratios around each point. To enforce the specified domain shrink to a principal neighbourhood contained in the image of the input chart with the chosen fibre component nonzero, and multiply all three numerators and denominators by its defining polynomial. Conversely these formulas give a regular inverse on the reduced closed image, explaining the test.
+
+For the metric test one can normalize the matrix at a point to the identity by a constant change of frame, then kill the first derivatives in centred coordinates with \(I-\sum_j z_j H_{z_j}(0)\), as in \cite[lesson 1, Lemma 1.1]{f050course}. In arbitrary coordinates the Levi matrix of \(v^*H(z)v\) has vertical block \(H\) and horizontal Schur complement evaluated at \(u\) equal to the displayed matrix paired against \(v\). This is the negative of the dual curvature pairing, also obtained by differentiating \(H^{-1}\partial H\) as in \cite[pp.~365--366, (3)--(5)]{f050pub}. Thus the strict test implies plurisubharmonicity of the squared dual norm. Theorem~\ref{f050:gauge} excludes this eventually.
+\end{proof}
+
+The existential exponent in the target is distinct from the universal even-exponent assertion in \cite[Proposition 3.1]{f050oai}. The scope note \cite{f050lean} omits the latter as a separate result. The implementation nevertheless supplies its ingredients. In \texttt{Embedding.lean}, lines 284--294 construct the system for arbitrary \(e\ge3m\) and \(e+1=2t\), and lines 414--419 prove closed embedding for positive degree. In \texttt{Ampleness.lean}, lines 10--19 specialize to \(t=3m+1\). The comparator has no variable twist, odd-exponent claim, or semipositive metric exclusion.
+
+The challenge has a placeholder at line 175. The published run \cite[lines 48--80]{f050log} reports kernel acceptance of the separate solution. We compiled the same 34 solution files from OpenAI commit \nolinkurl{fd4aeeb2ee4fc729c18d98444fed42fd0529eeeb} with Lean 4.34.1. We restricted the external import \texttt{Mathlib} to a selection of modules at commit \nolinkurl{d13f23b723b8a846827a245b89c10fc7d3f11612}, using at most 20 import roots. In this build \texttt{\#print axioms} for \nolinkurl{OAI.QuadricCounterexample.main_theorem} gives precisely \texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}. MathVet's run of 8 October 2026 on the unmodified upstream revision \nolinkurl{adc7f1241b42} reports the same three axioms \cite[QuadricBundles, solution line 2 and comparator lines 5--9]{fAformal}. This checks the coordinate statement above. The stronger estimates in this section are outside that statement.
+
+The formal argument \cite[Noncollapse, lines 240--265]{f050lean} uses coefficient limits, whereas Proposition~\ref{f050:quadratic} works directly on the total space. Simultaneous extraction in \texttt{Compactness.lean}, lines 293--325, uses Hilbert duality \cite[Theorem 8.47, p.~233]{f050ax} and compactness and metrizability of weak-star dual balls for separable spaces \cite[Theorems 3.26 and 3.28, Corollary 3.30 and Remark 3.31, pp.~83--86]{f050ph}. A countable product gives a common subsequence. In \texttt{WeakLimits.lean}, lines 38--68, closed convex constraints persist by separation \cite[Theorems 3.5 and 3.20, pp.~70 and 79]{f050ph}. To check closedness of almost-everywhere constraints one extracts pointwise convergent subsequences from norm convergence in \(L^2\), applying \cite[Theorems 7.23--7.24, p.~205]{f050ax} in each of finitely many coordinates. The ball recovery in \texttt{BallAverage.lean}, lines 131--145, uses differentiation of averages, here for a finite-dimensional normed space with Lebesgue measure \cite[Theorem 71, p.~54]{f050ha}. The separate source register traces the restricted proof to \(3{,}394\) external declarations used directly by the solution. Of these, \(2{,}057\) are theorem constants, including generated rules. We give their formal sources and group their mathematical uses, the three axioms and the Hilbert representation map in \(173\) groups, each with a reference or an argument for the application. File credits do not establish authorship of individual lemmas. For the \(44{,}867\) further theorem constants reached through these imports, the register traces formal dependencies. Their individual attribution to the mathematical literature remains incomplete.

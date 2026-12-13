@@ -1,0 +1,1175 @@
+\section{Four generators suffice for zero divisors in characteristic two}\label{f196:sec}
+
+We split a single point of the projective plane into two letters.
+The two factors see these letters differently. On one side a line
+through the point takes just one of them, on the other it takes both.
+Thus the sizes of the cross-intersections do not change. One can
+balance the incidences on each side and bound the probabilities of
+word coincidences separately. In particular the plane of order two
+suffices.
+
+OpenAI \cite[Theorem 1.1 and §§2,6]{f196OAI} obtained the
+counterexample with \(8258\) rose edges.
+The AI-assisted note of acprk \cite[§2]{f196R} reduces this to
+\(138\) within that design. Ivanov \cite[Theorem 1.1 and Lemma 2.2]{f196Ivanov}
+introduced a bipartite graph on one side to obtain odd-characteristic
+examples. Mghirbi and Douglas \cite[Corollary 5.3]{f196MD} established
+hyperbolicity for the original construction. Lee and Miasnikov
+\cite[Theorems B and C, pp.~7--9]{f196LM} also cover the original
+construction, Ivanov's version and examples violating direct
+finiteness. They specify the roles of Claude Opus~5.5, Fable and
+GPT-6 in exploration and of Claude in checking and drafting
+\cite[p.~74]{f196LM}.
+The two-sided criterion of Bunina, Lee, Miasnikov and Muliarchyk
+\cite[Theorem 9.2]{f196BLMM}, who attribute the general criterion to
+Lee, lets us apply the new design in characteristic two immediately.
+We give a common proof below that also handles signs by prescribing
+the colours of the ends of each matching.
+
+Let \(T\) have a fixed-point-free involution \(t\mapsto\bar t\).
+Each pair gives one oriented petal of a rose \(F\), read with the
+opposite label backwards. A finite graph \(\Gamma\) immersed in \(F\)
+has distinct outgoing labels at each vertex \(x\), forming a set \(S_x\).
+Write \(x\cdot t\) for the corresponding neighbour when \(t\in S_x\).
+Cone off each component along its map to \(F\), giving \(X\).
+The group \(G=\pi_1(X)\) is presented on the petals by the labels of
+closed paths in \(\Gamma\). Indeed, collapse one cone edge per component.
+The triangular cells over a spanning forest then eliminate the other
+cone edges. Each remaining triangle imposes one fundamental cycle
+relation \cite[Propositions 1.26 and 1A.2]{f196H}.
+In particular the presentation is finite. We multiply paths in traversal order.
+
+\begin{lemma}[Cancellation by simultaneous steps]\label{f196:steps}
+For \(\Gamma=\Gamma_A\sqcup\Gamma_B\) choose vertices \(x_A,x_B\) and
+write \(A',B'\) for the vertex sets of their components. Let \(g_x,h_y\)
+be the labels in \(G\) of paths from the respective roots. Over a field
+of characteristic \(p>0\), suppose \(|S_x\cap S_y|\equiv d\bmod p\)
+on \(A'\times B'\), with \(p\nmid d\). Let \(s(x)\in\{1,-1\}\) in the field change
+sign across each edge on \(A'\), with \(s(x_A)=1\). Then
+\[
+  \alpha=\sum_{x\in A'}s(x)g_x,\qquad
+  \beta=\sum_{y\in B'} h_y^{-1}
+  \quad\text{satisfy}\quad \alpha\beta=0 .
+\]
+If only the roots have trivial label, the two identity coefficients are one.
+\end{lemma}
+\begin{proof}
+Path independence follows from the closed path relations.
+Use Ivanov's signed count \cite[Lemma 2.2]{f196Ivanov}.
+Multiply each summand of \(\alpha\beta\) by the cross-intersection size,
+thus obtaining \(d\alpha\beta\). Each resulting term for \(x,y,t\)
+pairs with that for \(x\cdot t,y\cdot t,\bar t\).
+The group elements agree since \((g_xt)(h_yt)^{-1}=g_xh_y^{-1}\),
+and the signs are opposite. There are no fixed points. In characteristic
+two signs can be constant. The last assertion follows by inspection.
+\end{proof}
+
+For a distribution on outgoing sets let \(w(t,u)\) be the conditional
+probability of \(u\) given \(\bar t\), with \(w(t,\bar t)=0\).
+The collision matrix \(M\) has entries \(w(t,u)^2\)
+\cite[Definition 2.3]{f196BLMM}. We certify strict decay by
+\(Mf<f\) entrywise for some positive \(f\). Indeed, with
+\(\lambda=\max_t(Mf)_t/f_t\) one has \(M^h f\le\lambda^h f\).
+The sum of squared products of turn probabilities on words of length
+\(h\) is \(\mathbf 1^{\mathsf T} M^{h-1}\mathbf 1=O(\lambda^{h-1})\).
+
+\begin{proposition}[Splitting one point]\label{f196:split}
+For every prime power \(q\) there are two rational distributions on
+subsets of an alphabet of size \(q^2+q+2\), with every subset used
+having size \(q+1\) or \(q+2\). All letters have the same positive
+marginal within each distribution. Every cross-intersection has
+size one or \(q+1\). For a common choice of inverse pairs both
+collision matrices satisfy the strict decay test.
+\end{proposition}
+\begin{proof}
+Use the finite field supplied by Milne
+\cite[Proposition 4.20, p.~53]{f197ft}.
+The one- and two-dimensional subspaces of \(\mathbb F_q^3\)
+give \(v=q^2+q+1\) points and as many lines, by counting nonzero
+vectors and linear forms up to scaling. Each line contains \(q+1\)
+points, and dually. Two distinct points span one line and distinct
+lines meet in one point.
+
+Replace a point \(P\) by \(P_0,P_1\). Pair these with two distinct
+ordinary points \(R,S\) and partition the remaining \(q^2+q-2\)
+letters into inverse pairs.
+On side \(B\) take a uniform line and replace \(P\), if present,
+by both new letters. On side \(A\), before normalization, give each
+line missing \(P\) weight one and each line through \(P\) weight
+\(a=2q/(q-1)\). In the latter case choose one new letter uniformly.
+Projection to the original plane preserves the intersection size
+of any two sets from opposite sides. The marginal on \(B\) is
+\((q+1)/v\). On \(A\) the unnormalized incidences are
+\(a+q\) at an ordinary letter and \((q+1)a/2=a+q\) at a new one.
+
+For \(A\) take \(f=\mathbf1\). Conditioning on a new letter leaves
+each ordinary letter with probability \(1/(q+1)\), hence the row
+sum is \(q/(q+1)\). For an ordinary conditioning letter the line
+through \(P\) contributes \(q-1\) other ordinary points of weight
+\(a\) and the two new ones of weight \(a/2\) each. The other
+\(q\) lines supply \(q^2\) terms of weight one. Thus the row sum is
+\[
+ \frac{(q-1/2)a^2+q^2}{(a+q)^2}=1-\frac{2}{(q+1)^2}.
+\]
+For \(B\) take \(f(R)=f(S)=b\), all other entries one, where
+\(b=19/10\) for \(q=2\) and \(b=2\) otherwise. If \(\bar t\)
+is ordinary, all allowed turns have probability \(1/(q+1)\).
+If it is new, the other new letter is certain and all ordinary
+letters have probability \(1/(q+1)\). Consequently
+\[
+ (Mf)_t\le
+ \begin{cases}
+  (v+2(b-1))/(q+1)^2 & \bar t\text{ ordinary},\\
+  1+(v-1+2(b-1))/(q+1)^2 & \bar t\text{ new}.
+ \end{cases}
+\]
+The first bound is less than one and the second less than \(b\).
+For \(q=2\) they are \(44/45\) and \(28/15\), respectively.
+For \(q\ge3\) the numerator gaps are \(q-2\) and \(q-1\).
+\end{proof}
+
+\begin{theorem}[Four generators]\label{f196:four}
+For every \(R>0\) there are infinitely many pairwise nonisomorphic
+torsion-free non-elementary hyperbolic groups generated by four
+elements, with no nonempty freely reduced relation of length
+at most \(R\) on those generators, a finite two-dimensional
+classifying space and nonzero zero divisors over every field of
+characteristic two.
+\end{theorem}
+\begin{proof}
+Use Proposition~\ref{f196:split} at \(q=2\) on two equal parts of
+a growing vertex set of size \(n\), taking exact type proportions.
+For example \(224\mid n\) suffices since the denominators on
+the two sides divide \(16\) and \(7\).
+Independently match occurrences of each letter to its inverse
+within each part by uniform bijections, one per inverse pair.
+Condition on girth at least \(\lfloor c\log n\rfloor\) for a
+sufficiently small fixed \(c>0\).
+All three hypotheses in \cite[Theorem 9.2, p.~31]{f196BLMM}
+hold in each part by the proposition, including minimum degree three.
+Fix the two roots before sampling. The theorem applied once per root
+and the union bound give simultaneous root protection, the asserted
+topology and hyperbolicity, and no nonempty cyclically reduced
+relation below a fixed positive multiple of \(\lfloor c\log n\rfloor\),
+with probability tending to one. Cyclic reduction of a nonempty
+freely reduced word stays nonempty. Lemma~\ref{f196:steps}
+supplies the two factors, with coefficients in the prime field.
+
+For \(k\) graph components and \(E\) edges, counting the cone cells gives
+\(\chi(X)=1+k-4-n+E\ge 1+k-4+n/2\).
+This tends to infinity and is an invariant of the group by
+\cite[Theorems 1B.8 and 2.44]{f196H}. Thus infinitely many
+isomorphism types occur even after fixing the length cutoff.
+\end{proof}
+
+\begin{proposition}[A sharp bound for the common-residue construction]\label{f196:lower}
+Fix a prime \(p\). Suppose two laws on subsets of a paired alphabet
+\(T\) use only sets of size at least three. In each law inverse
+letters have equal marginals. On each side form the collision matrix
+on its positive-marginal letters and suppose both matrices have
+spectral radius less than one. If every cross-intersection has the
+same nonzero residue modulo \(p\), then \(|T|\ge8\). The bound is
+sharp for \(p=2\).
+\end{proposition}
+\begin{proof}
+Compare the real rank obstruction of Mghirbi and Douglas
+\cite[Theorem 8.1 and Corollary 8.2]{f196MD}. Here work over
+\(\mathbb F_p\) with the affine spans of the two families of incidence
+vectors. If their dimensions are \(r,s\), the direction space on the
+first side annihilates the linear span of the second. The latter has
+dimension \(s+1\), since a vector on the first side takes a constant
+nonzero dot product on the second affine span. Thus
+\(r+s\le |T|-1\).
+
+If \(|T|\le6\), one affine dimension is at most two. On that side,
+a coordinate takes the value one either everywhere or on a slice
+of dimension at most one. A line contains at most two binary vectors
+since one coordinate is injective on it. A universal letter would
+have a universal inverse, giving a diagonal entry one in the
+collision matrix and contradicting strict decay. Consequently each
+active letter is carried by at most two sets. After conditioning
+on it, the vector of turn probabilities is a mixture
+\(t u+(1-t)v\) of two binary vectors with at least two ones each,
+allowing repetition. Its squared norm is at least
+\(2t^2+2(1-t)^2\ge1\). Every row sum of the collision matrix is
+therefore at least one, again contradicting strict decay. Since the
+alphabet has even size, this proves the bound. Equality is attained
+by Proposition~\ref{f196:split} at \(q=2\).
+\end{proof}
+
+This bound concerns the two laws and their collision tests. It does
+not bound the rank of the resulting group from below.
+
+\subsection{Matchings with prescribed colours}
+
+The issue in passing from parity to signed sums is to keep the graph
+on one side bipartite without losing the exponential estimate for
+matching labels. We give one argument for both settings. It allows
+a different transition between colours for each letter.
+For the separate parts and degree three see \cite[§§4,6,9]{f196BLMM},
+and for bipartite matching see \cite[§6.1]{f196Ivanov} and
+\cite[§§6,7]{f196MD}. The basic conditioned matching argument and
+the subdivision into aligned blocks come from \cite[§§2,3]{f196OAI}.
+Mghirbi and Douglas \cite[p.~42]{f196MD} credit their models with
+the colour balance, residue and Perron certificates and the
+transfer of estimates. The authors supplied the projective-plane
+design, the signed root argument and the disc argument.
+
+Lee and Miasnikov \cite[Theorem B]{f196LM} admit general measures
+with a prescription kernel. Their condition (R2) bounds the mass
+for each possible next letter by the corresponding frequency within
+the part, up to a factor tending to one. Here we retain independent
+bijections before conditioning but test entire words along the
+runs of colours. In particular we need no comparison of a single
+colour's turns with the pooled frequencies of a larger part.
+
+Use at most \(C_0 n\) vertices in a fixed finite set of colours.
+Prescribe at each vertex \(x\) a set \(S_x\) of between three and
+\(D\) distinct letters of \(T\). For each colour \(i\) and letter
+\(t\), form the pool of vertices of colour \(i\) carrying \(t\).
+Pair nonempty pools by an involution
+\((i,t)\leftrightarrow(j,\bar t)\) preserving their sizes
+\(N_{i,t}\ge\eta n\), where \(\eta>0\) is fixed. Each pair gets one
+independent uniform bijection before conditioning. Thus a starting
+colour and a word determine at most one sequence of colours.
+An edge traversed with label \(t\) into colour \(j\) followed by
+label \(u\ne\bar t\) has turn frequency
+\[
+  w_j(t,u)=
+  \frac{\#\{x\text{ of colour }j : \bar t,u\in S_x\}}{N_{j,\bar t}}.
+\]
+Assume the following estimate for reduced words \(W\) of length \(h\).
+There exist \(a,\delta>0\) and weights \(P(W)\) such that
+\[
+ e^{-ah}\le P(W)\le1,\qquad
+ \sum_{|W|=h}P(W)^2\le e^{-2\delta h}
+ \quad(h\text{ sufficiently large}).
+\]
+For each run of colours on \(W\), the product of its \(h-1\) turn
+frequencies is at most \(e^{\xi_n h}P(W)\), with \(\xi_n=o(1)\)
+uniform. We may take the maximum of a bounded number of such weights,
+decreasing \(\delta\) to absorb a constant. Zero weights on
+impossible words can be raised to \(e^{-ah}\) by increasing \(a\)
+so that \(2a>\log|T|\), and decreasing \(\delta\) if necessary.
+In particular no comparison between opposite directions is needed.
+
+An occurrence is a position on a path, even if its edge appears
+elsewhere. Consider any bounded number of positive-length cyclically
+immersed closed paths, with provision for one additional immersed
+interval starting at a prescribed vertex. Compare disjoint pairs
+of intervals of occurrences by isometries. Labels agree for a
+translation and are inverse at corresponding positions for a
+reflection. Corresponding edges must always be different as
+unoriented graph edges. Intervals are disjoint across the entire
+list of comparisons.
+
+\begin{theorem}[Coloured matchings]\label{f196:model}
+For sufficiently small fixed \(c>0\) the law conditioned on girth
+at least \(L=\lfloor c\log n\rfloor\) is defined for all sufficiently
+large admissible \(n\). With probability tending to one each component
+has diameter \(O(L)\). There is \(\varepsilon>0\) such that, for
+every fixed \(K,C,I\), with probability tending to one no system of
+the preceding kind has at most \(K\) paths in all, total length
+\(L\le H\le CL\) and at most \(I\) interval pairs leaving at most
+\(\varepsilon H\) occurrences unpaired. The interval may start at
+any one of a bounded list of prescribed vertices.
+\end{theorem}
+\begin{proof}
+\emph{Conditioning.}
+Choose \(c\) with \(2c\log D<1\) and
+\(c\log(2C_0|T|/\eta)<1\).
+The expected number of edges on cycles shorter than \(L\) is at most
+\(\sum_{1\le k<L}k(2C_0|T|/\eta)^k=o(n)\).
+Indeed, specify \(k\) vertices and \(k\) letters and pay at most
+\((\eta n-k)^{-k}\) for the distinct prescriptions of a simple cycle.
+Include loops and pairs of parallel edges.
+
+Starting with \(o(n)\) such edges, remove one \(xy\) at a time by
+transposing its match with another \(uz\) in the same bijection,
+outside short cycles and at distance greater than \(2L\) from
+\(\{x,y\}\). The balls exclude \(O(D^{2L+2})=o(n)\) choices.
+A new short cycle using \(xz\) or \(uy\) would either connect the
+distant sets by an old short path or use both new edges and contain
+an old path completing a short cycle with \(uz\). This argument
+allows \(x=y\). It proves existence. On the conditioned space, given
+\(r\) earlier prescriptions, the same switch removes an additional
+prescribed edge of pool size \(N\) in at least \(N-r-O(D^{2L+2})\)
+ways. The output recovers both old edges since we know which match
+to restore. Hence the reciprocal of this lower bound, when positive,
+bounds the conditional probability of that additional edge.
+For \(O(L)\) distinct prescriptions the resulting product is at most
+\(e^{o(L)}\prod_e N_e^{-1}\), uniformly. This is the switching argument
+in \cite[Lemma 2.2]{f196OAI} and \cite[Lemmas 4.1--4.4]{f196BLMM}.
+
+For small fixed \(\rho>0\), failure of a \(k\)-set, \(k\le\rho n\),
+to grow to \(5k/4\) on adjoining its neighbours places at least
+\(r=\lceil3k/2\rceil\) edges inside \(y=\lfloor5k/4\rfloor\) vertices.
+By the preceding bound the failure probability is at most
+\[
+ \binom{\lceil C_0n\rceil}y\binom{|T|y^2}r
+       (2/(\eta n))^r
+ \le (C_1(k/n)^{1/4})^k .
+\]
+Here \(r\le\eta n/3\) and \(\rho\) can be decreased until the
+parenthesis is at most \(1/2\). Sum separately below and above
+\(\sqrt n\) to get \(o(1)\). Balls of radius \(O(\log n)\) then
+contain more than \(\rho n\) vertices. Only boundedly many such
+balls with disjoint interiors fit along a geodesic, proving the
+diameter assertion \cite[Lemma 4.5]{f196BLMM}.
+For minimum degree \(129\) the same proof with \(y=2k\) and
+\(r=\lceil129k/2\rceil\) recovers the exponent \(62.5\) of
+\cite[Lemma 2.3]{f196OAI}.
+
+\emph{Counting the image.}
+Fix \(K,C,I\). We follow the method of \cite[Proposition 3.1]{f196OAI},
+with a different calculation for the sizes of the matching pools.
+Mark the starts, ends and vertices of degree different from two in
+the actual union \(\Delta\) of all traversed edges. It splits into
+boundedly many chains between marks. To see the bound, remove trees
+by pruning, discard circle components (at most \(C\)) and suppress
+vertices of degree two. If the remaining multigraph has \(r>0\) edges,
+its minimum degree is three and its total expanded length is at most
+\(CL\). A uniform oriented edge remains uniform after a random
+non-backtracking step, since each dart gets \(\deg(z)-1\) equal
+contributions at its origin \(z\). Thus at least half the probability
+of walks of \(k\) edges lies on walks expanding to length at most
+\(2kCL/r\). Each has probability at most \(2^{1-k}/(2r)\).
+Choose \(k=O(\log(2r))\) with \(r2^{k-1}>(2r)^2\). Two such walks
+have identical endpoints. Their distinct reduced expansions contain a
+cycle between them, whence \(r\le4kC\). This bounds the cycle rank.
+There are at most two leaves, at interval ends. The sum of degree
+excesses over two at branching vertices is therefore bounded by twice
+the cycle rank, proving the chain bound, including chains returning
+to their starting marks.
+
+Multiplicity \(m_e\) is constant on a chain. Successive traversals of
+one oriented edge by the same path start at least \(L\) steps apart,
+by girth. Hence \(m_e\le2(C+K)\). There are only polynomially many
+unlabelled patterns in \(L\). Record the marked graph, chain lengths,
+path itineraries following whole oriented chains, the possible root
+and comparison endpoints and directions. These lists have bounded
+length. Cut comparisons at indexing starts and chain ends on either
+side, still making only boundedly many cuts.
+
+Use the multiplicity ordering of Ollivier
+\cite[Lemma 7 and preceding discussion, pp.~15--16]{f196Oll}.
+At stage \(j\) retain edges of multiplicity at least \(j\) with their
+endpoints, in numbers \(E_j,V_j\). Write \(k_1=1\) if an interval is
+present and put all other \(k_j=0\), including \(k_1\) if there is
+none. At any vertex the occurrences of a most used half-edge are
+coupled by immersion to occurrences of other half-edges except for
+possible interval ends. Thus twice the maximum multiplicity there is
+at most the total incidence count plus the number of such ends.
+Summing gives
+\[
+ \sum_j V_j\le H+k_1,\qquad
+ \sum_j E_j=H,\qquad
+ \sum_j(V_j-E_j-k_j)\le0 .
+\]
+
+\emph{Subdivision and links.}
+Put the edge positions of each oriented chain at half-integers starting
+with \(1/2\). The cut comparisons now act by \(x\mapsto\pm x+b\)
+with a bounded list of integer offsets. Pad it to length \(d\ge1\).
+Let \(N=\lfloor L^{1/(2d+2)}\rfloor\) and \(R=\lfloor\sqrt N\rfloor\).
+Two of the \(N^d+1\) successive multiples starting at zero of the
+offset vector divided by \(L\) fall modulo one in the same cube of
+the mesh \(1/N\). Their index difference \(u\) gives a spacing
+\(s=L/(uR)\) with
+\[
+ L/N^{d+1/2}\le s\le L/R,\qquad
+ \operatorname{dist}(b/s,\mathbb Z)\le R/N .
+\]
+Use the first such pair in a fixed order. The spacing tends uniformly
+to infinity and is \(o(L)\). On each chain use the full intervals
+\([ks,(k+1)s)\) from zero, leaving a final fragment. The full blocks
+have \(s+O(1)\) letters. Use the same blocks at each traversal.
+
+Join two block occurrences when a comparison identifies substrings
+of length at least \(s-sR/N-3\) between them. This is a partial
+matching, since two such substrings would overlap. A translation
+puts a block within \(sR/N\) of a grid interval and a reflection
+does the same with reversed endpoints. Rounding at both ends costs
+at most two positions. Away from the boundedly many cuts and chain
+ends every compared block thus has a partner. Only boundedly many
+block occurrences are within \(3s\) of those exceptional positions.
+If \(b_0\) positions in all are unpaired, the number \(b_*\) of
+unmatched full block occurrences satisfies
+\[
+ s b_*\le b_0+O(s+L/s)=b_0+o(L).
+\]
+
+Project these joins to links between the underlying blocks.
+For a connected component \(U\), including a possible singleton,
+let \(S=\sum_{i\in U}m_i\), \(z=\max_{i\in U}m_i\) and \(b_U\)
+count unmatched occurrences in it. Here \(m_i\) is the multiplicity
+of block \(i\). A word at one block determines all the others up
+to \(\exp(o(s)|U|)\) choices by following a spanning tree, since each
+link leaves \(o(s)\) positions free. If a link returns to the same
+block by translation, its nonzero displacement imposes \(s-o(s)\)
+distinct constraints forming a forest of arithmetic progressions,
+so only \(o(s)\) letters are free even at this block. Displacement
+zero would compare an edge with itself. For a reflection the
+intersection of domain and image contains the centre and is a
+string of \(s-o(s)\) positions. At the centre either one letter
+equals its inverse or two adjacent letters cancel, both impossible.
+In a component with no such returning link, the most used block
+has at least \(z-b_U\) partners among the other \(S-z\) occurrences.
+Thus \(2z\le S+b_U\).
+
+\emph{Stage estimates.}
+For each full block word \(W_i\) in its chain orientation record
+\(d_i=\lfloor-\log P(W_i)\rfloor\). For large \(n\),
+\[
+ \delta s/2\le d_i\le A s,\qquad
+ \#\{W_i\text{ in this bin}\}\le\exp(2d_i-\delta s),
+ \qquad A=2a+1 .
+\]
+Indeed each contributes more than \(e^{-2d_i-2}\) to the squared
+sum. Recording all bins costs \(\exp(O((L/s)\log(s+1)))=\exp(o(L))\)
+choices. Fix this enlarged pattern. At stage \(j\) count injective
+realizations whose labelled image immerses in the rose and whose words extend as strings to the entire pattern,
+and impose the prescribed initial vertex only at stage one.
+
+For fixed labels the expectation is bounded by
+\[
+ n^{V_j-E_j-k_j}
+ \exp\left(-\sum_{m_i\ge j}d_i+o(L)\right).
+\]
+Indeed, choose colours at the marked vertices in boundedly many
+ways. The labels determine all internal colours. At an internal
+chain vertex reached along edge \(e\), the number of choices equals
+\(N_e\) times the turn frequency, cancelling the factor \(1/N_e\)
+from the edge prescription. At a marked vertex use \(C_0n\) choices
+unless fixed. The last edge of each chain still costs \(1/N_e=O(1/n)\).
+There are \(E_j\) minus the number of active chains internal vertices,
+which gives the stated power. We counted vertex choices freely but
+apply the probability bound only to injective choices. Distinct edges
+then prescribe distinct pairs by immersion. Drop turns outside full
+blocks and between them, at cost at most one. Inside blocks the run
+estimate gives the displayed exponential, since \(\xi_n H=o(L)\).
+
+A link component need only be counted at stages \(j\le z\). Up to
+the spanning tree error, a component with a returning link costs one
+choice. Otherwise it costs at most \(\exp(2d_{\min}-\delta s)\)
+where \(d_{\min}=\min_{i\in U}d_i\). Even if the minimizing block
+is absent, count full string assignments and project to the active
+blocks. The sum of logarithmic errors including final fragments is
+\(o(L)\). Multiplying these numerical expectation bounds over stages
+leaves a nonpositive exponent of \(n\). Each component without a
+returning link contributes to the remaining logarithm at most
+\[
+ -\sum_{i\in U}m_i d_i+2z d_{\min}-\delta s z
+ \le -\delta s S/2+A s b_U .
+\]
+For \(2z\le S\) use the lower bound on \(d_{\min}\), otherwise its
+upper bound and \(2z-S\le b_U\). A returning link gives the same
+bound from the negative term alone. As \(\sum_U sS=H+o(L)\),
+the log product is at most \(-\delta H/2+A b_0+o(L)\).
+Take \(\varepsilon=\min(1/4,\delta/(8A))\). When
+\(b_0\le\varepsilon H\) one of the boundedly many stages thus has
+expectation exponentially small in \(L\). Every realization needs
+that stage, so Markov's inequality and the union bound over
+\(\exp(o(L))\) patterns and boundedly many roots finish the proof.
+\end{proof}
+
+\subsection{From paths to the fundamental group}
+
+For a word \(w\) representing the identity let \(\operatorname{Area}(w)\)
+be the smallest number of conjugates of fundamental cycle relators
+and their inverses with product \(w\) in the free group. The label of
+a closed walk of length \(h\) has area at most \(h\). Insert paths in
+the spanning tree to and from a fixed basepoint at each vertex, so
+each edge contributes either one relator or a freely trivial word,
+up to the common conjugation needed to move the basepoint.
+
+\begin{theorem}[Cone criterion]\label{f196:cone}
+Suppose \(\Gamma\) is nonempty, of minimum degree three, girth at
+least \(L\ge3\), component diameters at most \(dL\), and
+\(\log_2 |V(\Gamma)|\le\lambda L\). Fix \(0<\varepsilon\le1\) and
+\(0<\tau<1/4\). There are bounds \(K,C,I\) depending only on
+\(d,\lambda,\varepsilon,\tau\) such that absence of the systems
+excluded in Theorem~\ref{f196:model} for these bounds implies the
+following conclusions. The cone complex \(X\) is a finite
+two-dimensional classifying space for the torsion-free hyperbolic
+group \(G\). A path from a specified root to any different vertex
+has nontrivial label in \(G\). Every null word satisfies
+\[
+  \operatorname{Area}(w)\le\frac{|w|}{(1-\tau)\varepsilon}.
+\]
+Every nonempty freely reduced null word has length at least
+\((1-\tau)\varepsilon L\).
+\end{theorem}
+\begin{proof}
+We use the three pictures of Mghirbi and Douglas
+\cite[Lemmas 4.2--4.3 and Proposition 4.4]{f196MD}, combining the
+sphere and root arguments of \cite[§§4--5]{f196OAI} with a free
+boundary. Keeping a variable error gives the displayed constant.
+The use of actual lifts of labels to the graph goes back to the
+diagram arguments of Gruber \cite[Lemmas 2.10 and 2.12]{f196Gr}
+and Bereznyuk \cite[Lemma 1]{f196Be}. We require no small cancellation
+hypothesis.
+
+\emph{The three pictures.}
+Consider an essential map of a sphere into \(X\), a null-homotopy of
+a path label from a root to a fixed different vertex, or a filling
+of a nonempty cyclically reduced null word. In the last case we
+may read its inverse if required by orientation. In each case arrange
+that finitely many disjoint inner discs are filled in abstract cones
+and the rest of the surface maps to \(F\). Each inner boundary has
+a specified closed lift to \(\Gamma\).
+
+Here are details justifying the representation. For a graph component
+temporarily attach discs along a free basis of its fundamental group
+instead of attaching its cone. The result is simply connected and
+acyclic by cellular chains, since these loops give a basis of first
+homology. It is contractible by \cite[Corollary 4.33]{f196H}. The two
+contractible fillings are homotopy equivalent relative to that graph
+by extension over cells of maps and homotopies. This equivalence
+persists on gluing to \(F\), even if the attaching immersion identifies
+vertices. Triangulate the resulting relator complex using mapping
+cylinder collars and subdivided rose edges. Apply simplicial
+approximation \cite[Theorem 2C.1]{f196H}. On a prescribed boundary
+take a simplicial approximation in the rose, restoring the boundary
+word by the approximation homotopy in a collar. This is possible
+since the open stars used at boundary points may be chosen at rose
+vertices of the subdivision, and the same star condition holds on a
+small neighbourhood in the surface. In each relator disc take a
+small disc about a point avoiding images of all edges and collapsed
+triangles. Its preimage consists of disjoint discs mapped
+homeomorphically to it. Expand the small target disc to the whole
+relator disc radially, mapping the remaining annulus to its boundary.
+This is homotopic to the identity relative to \(F\). Return to the
+cone model. This gives the asserted pictures, including one for
+every essential sphere, as in \cite[Lemma 5.2]{f196OAI}.
+
+Cap a boundary of the domain by an exterior disc with no required
+filling. Its word is fixed in the free case. In the root case vary
+the graph path keeping both endpoints and a marked break for reading
+it. Orient boundaries as boundaries of their discs on the sphere.
+In the free case the area is bounded by the sum of inner lengths.
+Indeed cutting the punctured disc along disjoint paths from the
+outer boundary to the inner circles expresses its word up to
+inversion as a product of conjugates of inner words in the free
+group. Apply the closed walk bound above.
+
+\emph{Reduction.}
+In each problem minimize the total graph length \(H\), counting all
+inner lifts and the rooted path if present. In the sphere problem
+allow all essential classes. Tightening in the graph on collars
+makes the inner lifts cyclically immersed and the rooted path
+immersed. An inner filling changed in its own abstract cone stays
+homotopic relative to its boundary. Delete empty inner discs.
+At least one inner disc remains since the rose has no essential
+sphere and an immersed nonempty path in it reads a reduced word.
+In particular \(H\ge L\).
+
+Take transverse preimages in the complement of the disc interiors
+of one point inside each petal. With a piecewise linear map straight
+on boundary collars one can take these points away from all vertex
+images. The preimages are disjoint arcs and circles. Ignore circles.
+Each letter is paired by an arc to its inverse, by the opposite
+crossing signs at the two ends of an oriented strip.
+
+No arc between graph paths can pair the same underlying edge. A thin
+strip about such an arc lifts to that edge with both specified
+attachments. Splice across the strip and contract the residual
+fragments in the edge, deleting two letters. For two distinct inner
+discs with lifts \(ea,e^{-1}b\) their union with the strip becomes
+one disc with lift \(ab\) in the same cone. A rooted path \(aec\)
+and inner lift \(e^{-1}b\) similarly give \(abc\). A strip returning
+to the rooted path \(aebe^{-1}c\) cuts off the loop \(b\), leaving
+\(ac\) at the break. Retain the complementary disc adjacent to this
+last path. Both changes preserve the specified endpoints.
+
+For a strip returning to an inner disc \(eae^{-1}b\) the disc and
+strip form an annulus with new boundaries \(a,b\). Cap the
+complementary discs through the same abstract cone. In a boundary
+problem keep only the side containing the exterior. For a sphere,
+lift the whole map to the universal cover. The cone map has a lift
+agreeing throughout the connected annulus once fixed at one point.
+Use this lift on both caps. With compatible orientations the two
+new spheres sum in second homology to the old one since the difference
+factors through the contractible cone. Hurewicz on the simply
+connected cover detects the original essential class
+\cite[Propositions 1.33 and 4.1, Theorem 4.37]{f196H}. Thus at least
+one smaller sphere is essential. Every case contradicts minimality.
+
+\emph{Intervals and closures.}
+For \(N_0\) discs including any exterior, cut the boundary words
+into \(N'\) pieces at gaps between letters, using at least one cut
+per circle including the marked break. The pairing is a union of
+at most \(6N'\) reversed pairs of intervals within pieces. To see
+this, thicken the discs and arcs. A complementary region \(Q\)
+has as many arc sides \(\ell_Q\) as gaps. If there are \(E\) arcs
+the thickening has Euler characteristic \(N_0-E\), so
+\[
+  \sum_Q(\ell_Q-2\chi(Q))=2N_0-4 .
+\]
+A disc with one side requires the break, hence occurs at most once.
+A two-sided disc with the same arc twice uses gaps on one-letter
+circles, at most \(N_0\) gaps altogether. Every other region except
+a disc between two distinct arcs has
+\(\ell_Q\le3(\ell_Q-2\chi(Q))\).
+Thus fewer than \(7N_0\) gaps lie outside ordinary two-arc digons.
+Cut these gaps, the specified gaps and the opposite gap in any
+digon cut on one side. There are at most \(7N_0+2N'\) cuts.
+Uncut digons carry consecutive letters onto consecutive letters in
+reverse order, so the resulting runs pair exactly. A run paired to
+itself would have a fixed letter or adjacent inverse middle letters
+away from the break. This proves the bound, following
+\cite[Lemma 4.3]{f196OAI} and \cite[Appendix A]{f196MD}.
+
+Each positive immersed segment can be closed cyclically by adding
+at most \(D_0L\) edges, \(D_0=d+4\lambda+12\).
+At a vertex choose a dart avoiding up to two forbidden incident
+edges. Among non-backtracking walks of
+\(k=\lceil\log_2 |V(\Gamma)|\rceil+2\) steps with this first dart,
+two end together since \(2^{k-1}>|V(\Gamma)|\). Cancel only their
+common terminal segment, then concatenate the remainder of the first
+with the reverse of the second. Both remainders are nonempty and
+the resulting based loop uses the chosen edge at both ends.
+Return along a geodesic between the segment endpoints, inserting
+such a loop at each join to avoid the incident edges there. For
+coincident endpoints insert one loop. This is the degree-three
+argument of \cite[Lemma 4.6]{f196BLMM}.
+
+\emph{Separating pieces.}
+For an integer \(U\ge6\), split every graph path longer than \(UL\)
+into \(\lceil h/(UL)\rceil\) almost equal segments for its length
+\(h\), differing by at most one. These have lengths between \(UL/3\)
+and \(UL\). Close only these segments, leaving all added letters
+unpaired, at total cost at most \(2D_0 H/U\). Each graph piece had
+at least \(L\) original letters except possibly the intact rooted
+path. Including the possible free exterior as one extra piece,
+\(N'\le 2H/L\), so there are at most \(12H/L\) interval pairs.
+
+Make a vertex for each graph piece and retain arcs between such
+pieces as edges. This is planar since disjoint stars can be drawn
+inside each disc along consecutive boundary intervals. A planar
+graph on \(m\) vertices can be split into components of at most
+\(K\) vertices by deleting at most \(C_2m/\sqrt K\) vertices with
+\(C_2=2\sqrt2/(1-\sqrt{2/3})\). Ignore loops and parallel copies.
+Lipton and Tarjan \cite[Corollary 2, p.~183]{f196LT} separate a
+component of size \(j>K\) by deleting at most \(2\sqrt{2j}\)
+vertices, leaving sizes at most \(2j/3\). Charge \(2\sqrt{2/j}\)
+to each original vertex there and recurse. Summing the charges
+backwards along the components containing one vertex gives the
+stated geometric sum.
+
+Write \(r=2C_2U/\sqrt K\). Deletions cost at most \(rH\) original
+letters and break at most that many surviving matches. In a surviving
+component \(Z\), let \(H_Z,b_Z,I_Z\) count letters including closures,
+unpaired positions and intact interval pairs. An interval pair with
+both pieces retained is entirely in one component. Writing \(\ell\)
+for the free exterior length, zero in the other two cases, gives
+\[
+ \sum_Z H_Z\ge(1-r)H,\qquad
+ \sum_Z b_Z\le(2D_0/U+r)H+\ell,\qquad
+ \sum_Z I_Z\le 12H/L .
+\]
+Discard components with \(b_Z>\varepsilon H_Z\) or
+\(I_Z>JH_Z/L\). Choose \(U,J\) large and then \(K\) large enough
+that \(r+(2D_0/U+r)/\varepsilon+12/J\le\tau\).
+The remaining total length is at least
+\((1-\tau)H-\ell/\varepsilon\).
+For a sphere this is positive. For a rooted picture the only possible
+component shorter than \(L\) is the intact rooted path alone, of
+length less than \(H/2\) since there is an inner disc. Thus in
+either case a remaining component contradicts the hypothesis with
+\(C=K(U+D_0)\), \(I=\lceil JC\rceil\).
+In the free case the same contradiction follows whenever
+\(\ell<(1-\tau)\varepsilon H\).
+The interval and length bounds were fixed independently of the size
+of the picture.
+
+\emph{Consequences.}
+The free case gives both inequalities since \(H\ge L\). Freely
+reducing and cyclically reducing do not increase length or change
+area. A nonempty freely reduced word remains nonempty on cyclic
+reduction. Gromov's linear isoperimetric criterion in
+\cite[Theorem 6.1.5, p.~31]{f196Br} gives hyperbolicity.
+The rooted case gives the label assertion. The sphere case gives
+\(\pi_2(X)=0\), hence the simply connected two-dimensional universal
+cover is acyclic and contractible
+\cite[Theorems 2.35 and 4.32, Corollary 4.33]{f196H}.
+Finally \(G\) is torsion-free by \cite[Proposition 2.45, p.~149]{f196H}.
+Indeed a cyclic subgroup of order \(m>1\) would give a two-dimensional
+cover whose homology in every odd positive degree is
+\(\mathbb Z/m\), by the lens space calculation there.
+\end{proof}
+
+\begin{corollary}[Prime characteristic]\label{f196:prime}
+For each prime \(p\) and each \(R>0\), infinitely many pairwise
+nonisomorphic torsion-free hyperbolic groups generated by at most
+\((p^2+p+2)/2\) elements admit a finite two-dimensional classifying
+space and have nonzero zero divisors over every field of
+characteristic \(p\). The indicated generating lists can be chosen
+with no nonempty freely reduced relation of length at most \(R\).
+\end{corollary}
+\begin{proof}
+Use Proposition~\ref{f196:split} at \(q=p\). Take three equally
+large classes \(A_+,A_-,B\), with the same exact \(A\)-distribution
+on both signs, along growing common multiples of the denominators.
+For every letter pair its pool on \(A_+\) with its inverse pool on
+\(A_-\), and pair within \(B\) as before. Take the maximum of the
+two whole-word weights, using the positive floor described before
+Theorem~\ref{f196:model}. Each word on \(A\) uses the same turn
+table at both signs. Theorem~\ref{f196:model} now supplies the
+hypotheses of Theorem~\ref{f196:cone} with probability tending to
+one, fixing roots in \(A_+\) and \(B\). The signs in
+Lemma~\ref{f196:steps} are the displayed colours and the common
+residue is one. The same Euler characteristic argument as in
+Theorem~\ref{f196:four} gives infinitely many groups.
+\end{proof}
+
+\subsection{The original three extra letters}
+
+The smaller design above changes the type spaces. For comparison,
+we give the constants and the limitation of the original type
+spaces, including the reduction of acprk \cite[§2]{f196R}.
+The repository names no individual author for this note and
+acknowledges Claude Opus~5.5.
+
+\begin{proposition}[Original matching law]\label{f196:release}
+The design of \cite[§2]{f196OAI} at \(q=128\), and the same design at \(q=16\), give torsion-free hyperbolic groups with finite two-dimensional classifying spaces and nonzero zero divisors over every field of characteristic two, with probability tending to one under the prescribed girth conditioning. Their rose sizes are \(8258\) and \(138\), respectively. In either family infinitely many isomorphism types occur. For the same design at \(q=2,4,8\) the squared-word estimate fails.
+\end{proposition}
+\begin{proof}
+For order \(128\) compare \cite[Proposition 10.1 and Corollary
+10.2, pp.~33--34]{f196BLMM}. At either order put \(d=q+1\),
+\(v=q^2+q+1\), \(\mu=d/v\). Adjoin three extras to the
+\(v\) points of the plane, pairing the extras with three distinct
+points and pairing the remaining points among themselves.
+On each side take \(n\) vertices for \(2v^2\mid n\).
+Use every line equally often. Within each line class on \(A\)
+add each particular pair of extras to a fraction \(\mu/2\)
+of the vertices, leaving the rest unchanged. On \(B\) add the
+three together to a fraction \(\mu\). At \(n=2v^2\) the
+counts of unchanged vertices per line are \(2v-3d\) and
+\(2v-2d\), respectively. The marginals are all \(\mu\).
+Every cross-intersection has odd size.
+
+The frequencies of reduced turns on \(B\) dominate those on
+\(A\). For two ordinary points, one point and one extra, and
+two extras, respectively, the upper frequencies are
+\(1/d,\mu,1\), by the unique joining line and the independent
+extra choices. Set \(o=d^{-2}\) and \(z=\mu^2\).
+Use the three classes of ordinary letters with ordinary inverse,
+ordinary letters with extra inverse, and extras. The sums of
+squared turn weights into each class give the matrix
+\[
+ Q=\begin{pmatrix}
+ (v-4)o&3o&3z\\
+ (v-3)z&3z&2\\
+ (v-3)o&2o&3z
+ \end{pmatrix}.
+\]
+Indeed the prohibited inverse removes one letter in the first,
+third or second class in the three rows, respectively.
+For \(f=(1,5,1)^{\mathsf T}\), the maximum ratio
+\((Qf)_i/f_i\) is the first row value
+\[
+ b=q/d+12o+3z
+ =
+ \begin{cases}
+ 500731261911/504183783481&q=128,\\
+ 7138933/7179627&q=16.
+ \end{cases}
+\]
+The two other ratios are \((2+(v+12)z)/5\) and
+\((v+7)o+3z\). Hence the squared-word sum is at most
+\((v+15)b^{h-1}\), which is at most \(\exp(-h/300)\)
+for \(h\ge3002,2412\), respectively. To check the endpoints
+without logarithm tables, put \(x=1-b\) and
+\(t=(h-1)(x+x^2/2)-h/300\). In each case \(t\) increases,
+and \(\sum_{j=0}^{48} t^j/j!>v+15\) at the endpoint by
+rational arithmetic. Use \(-\log b\ge x+x^2/2\).
+
+Match independently within sides and choose one root on each
+side in advance. Theorem~\ref{f196:model} applies with
+\(C_0=2,\eta=\mu,D=q+4,c=1/100\), since
+\((q+4)^2<e^{100}\) and \(4(v+3)/\mu<e^{100}\).
+Theorem~\ref{f196:cone} and Lemma~\ref{f196:steps} give
+the asserted properties. The Euler count in
+Theorem~\ref{f196:four} tends to infinity for these degrees.
+
+For the three smaller orders, direct expansion gives
+\[
+ \det(I-Q)=
+ -\frac{49792}{64827},\quad
+ -\frac{596192}{2701125},\quad
+ -\frac{265061824}{20702317689},
+\]
+respectively. Thus \(Q\) has a real eigenvalue greater than one,
+by the sign at positive infinity. Its eigenvector lifts to one
+constant on each class for the full matrix on \(B\).
+The sum of entries of a nonnegative matrix bounds the modulus
+of every eigenvalue by applying it to a largest coordinate.
+The squared-word sums for \(B\) therefore grow exponentially.
+This obstruction concerns the estimate alone.
+\end{proof}
+
+\subsection{The seven extra letters in direct finiteness}
+
+The binary construction for direct finiteness uses a different law
+\cite[\S3.1, pp.~4--6]{f197free}. The next test explains a limit
+of the reduction in Theorem~\ref{f197:binary}.
+
+\begin{proposition}[A sharp threshold for seven extra letters]\label{f196:eight}
+Let \(q\) be a positive power of two. Pair seven additional letters
+with the members of a seven-point set \(J\) of the plane of order
+\(q\), and pair the remaining points among themselves. Each outgoing
+set consists of a line together with either zero or at least four
+additional letters. Require all letter marginals positive. Strict
+exponential decay of the squared turn sums is possible for some
+pairing and probability law exactly for \(q\ge16\).
+\end{proposition}
+\begin{proof}
+For \(q=16\) use the limiting law in Theorem~\ref{f197:binary}.
+For \(q\ge32\) use its uniform line choice and marginal
+\(\lambda=(q+1)/(q^2+q+1)\). The same test applies since
+\(7\lambda^2(q+1)^2<7(1+1/q)^2<q+1-21\) and
+\((q^2+q+22)\lambda^2<2\).
+
+For \(q=2,4,8\) we construct \(f>0\) with \(Mf>f\),
+forcing exponential growth. The law may correlate the line
+and the additional letters arbitrarily.
+Write \(v=q^2+q+1\), \(d=q+1\).
+Give the points of \(J\) weight \(b\), and the additional
+letters weight \(c\). At each unmarked ordinary point \(P\)
+assign a deficit \(0\le e_P<1\) and set \(f(\bar P)=1-e_P\).
+If \(\bar t\) is additional then \(t\in J\).
+The conditional probabilities sum to \(d\) on ordinary points
+and at least three on the other six additional letters.
+Cauchy's inequality gives
+\[
+ (Mf)(t)\ \ge\ \tfrac32 c+
+      \frac{d^2}{7/b+\sum_{P\notin J}(1-e_P)^{-1}},
+\]
+where the sum is over ordinary points.
+If \(P=\bar t\) is ordinary, put
+\(a_l=|J\cap(l\setminus\{P\})|\) and
+\(D_l=\sum_{X\in l\setminus(J\cup\{P\})}e_{\bar X}\)
+on the \(d\) lines through \(P\). Conditioned on \(P\), write \(p_l\)
+for the line probabilities. Ignoring all additional outputs gives
+\[
+ (Mf)(t)\ge\sum_l (q+(b-1)a_l-D_l)p_l^2
+       \ge\frac1{U_P},\qquad
+ U_P=\sum_l\frac1{q+(b-1)a_l-D_l}.
+\]
+For \(q=2,4\) take \(b=5/2,\ c=1\) and all deficits zero.
+The additional conditioning bound exceeds \(b\).
+For \(q=2\) all ordinary points are marked so \(U_P=3/5\).
+For \(q=4\), the \(a_l\) sum to at least six and are at most four.
+By convexity their reciprocal sum is largest when the mass
+is concentrated, giving \(U_P\le3/4+1/10+1/7<1\).
+
+For \(q=8\) take \(b=18/7,\ c=15/16\). Distribute \(1/45\)
+for each pair of marked points equally among the unmarked points
+of their line. Thus at unmarked \(P\),
+\[
+ e_P=\sum_{l\ni P}\frac{\binom{a_l}2}{45(9-a_l)},\qquad
+ \sum_{P\notin J}e_P=E=\frac7{15},\qquad e_P\le E/2 .
+\]
+Then \(\sum(1-e_P)^{-1}\le66+E/(1-E/2)\),
+so the additional conditioning bound exceeds \(18/7\).
+Since \(\sum_{l\ni P}D_l\le E\), the increase in \(U_P\)
+over its value at zero deficits is at most \(E/[8(8-E)]\).
+At marked \(P\), concentrating the six other marks gives
+\[
+ U_P\le 1+\frac1{8+66/7}+\frac{E}{8(8-E)}<1/c .
+\]
+At unmarked \(P\), use the elementary inequalities
+\[
+ \frac1{8+11a/7}\le
+ \frac18-\frac{19a}{1000}+\frac{\binom a2}{45(9-a)}
+       \qquad(a=0,1,\ldots,7),
+\]
+verified by substitution. Summing with \(\sum a_l=7\) yields
+\[
+ U_P\le\frac98-\frac{133}{1000}+e_P+\frac{E}{8(8-E)}
+   <1+e_P\le(1-e_P)^{-1}.
+\]
+Thus all rows satisfy the required strict inequality.
+\end{proof}
+
+\subsection{One group for finitely many characteristics}
+
+The examples for different primes can be made to occur inside
+one group, without increasing the number of generators beyond two.
+This uses Osin's relative quotient theorem and the argument of
+Corollary~\ref{f252:radical}. The bound of eight letters in
+Proposition~\ref{f196:lower} concerns the matching construction
+before passage to such an overgroup.
+
+\begin{theorem}[Simultaneous obstructions]\label{f196:joint}
+Given a nonempty finite set \(\mathcal P\) of primes and a finite
+list of torsion-free hyperbolic groups, there is a two-generator
+torsion-free hyperbolic group \(K\) containing an isomorphic copy of
+each listed group. Every homomorphism from \(K\) to a sofic group
+is trivial, as is every finite-dimensional linear representation
+over any commutative field. For every \(p\in\mathcal P\) and every
+field \(k\) of characteristic \(p\), \(k[K]\) is not directly finite
+and contains a unital copy of
+\[
+  k\langle X,Y\rangle/(XY-1).
+\]
+In particular it has nontrivial idempotents, nonzero zero divisors
+and a unit of order \(p\) which is not a scalar times a group element.
+\end{theorem}
+\begin{proof}
+Mghirbi and Douglas \cite[Main Theorem, Theorem C and §5]{f196MD}
+obtain the ring obstructions prime by prime. For each
+\(p\in\mathcal P\) take a torsion-free hyperbolic group \(G_p\)
+and a pair in \(\mathbb F_p[G_p]\) with \(ab=1\ne ba\),
+as in Theorems~\ref{f197:binary} and \ref{f197:oddall}.
+Include these groups and the group \(G_*\) from
+Theorem~\ref{f252:main} in the list. In \(G_*\) select one
+of the nonidentity elements \(\sigma\) killed by all its maps
+to sofic groups and by all its finite-dimensional linear
+representations. For the earlier existence result on sofic
+quotients see Sandhu and Thom \cite[Corollary B, p.~2]{f252ST}.
+
+Take the free product of the listed groups and the free group on
+\(x,y\). It is torsion-free by cyclic reduction. It is hyperbolic
+relative to the list by the empty set of relative relators
+\cite[Definition 3.8, p.~10]{f252Os}. Apply the construction of
+Corollary~\ref{f252:radical} with the same two commutators
+\([\sigma,x],[\sigma,y]\). Their nonzero powers have unbounded
+syllable length under iteration, so neither is conjugate into
+any listed group. Killing \(x\) by retraction still distinguishes
+their powers. In the torsion-free free product the two maximal
+virtually cyclic subgroups therefore have trivial intersection.
+This is suitability in \cite[Definition 2.2]{f252Os}.
+Osin's Theorem 2.4, applied to all members of finite generating
+lists for the factors and to \(x,y\), gives a torsion-free
+quotient generated by the two commutators. Each listed group
+embeds. The quotient is hyperbolic relative to their images,
+hence hyperbolic by \cite[Lemma 8.2, p.~28]{f252Os} since the
+list is finite and each member is hyperbolic. Any map in either
+of the two indicated classes kills \(\sigma\) by restriction,
+so kills both generators.
+
+The injections \(\mathbb F_p\hookrightarrow k\) and
+\(G_p\hookrightarrow K\) preserve distinct group basis elements
+and the identity, so \(ab=1\ne ba\) still holds in \(k[K]\).
+For the Toeplitz--Jacobson algebra compare Iovanov and Sistko
+\cite[Theorem 1, p.~2 and the discussion on p.~9]{f196IS}.
+Set \(e=1-ba\). Then \(e^2=e\ne0\), \(ae=eb=0\), and \(ba\ne0\)
+since \(a(ba)b=1\). The unital map \(X\mapsto a,\ Y\mapsto b\)
+is injective. Indeed \(Y^iX^j\) span by cancellation. In any
+nonzero finite linear relation between their images, take the
+least second index \(j_0\) occurring, then the least first index
+\(i_0\) in that column. Multiplication on the right by \(b^{j_0}e\)
+and on the left by \(ea^{i_0}\) leaves that coefficient times
+\(e\), a contradiction. In particular \(e\) and \(1-e\)
+are nonzero orthogonal idempotents. As in
+\cite[Lemmas 2.1--2.2, p.~8]{f196MD}, \(u=be\) satisfies
+\(u^2=0\) and \(au=e\ne0\). Thus \((1+u)^j=1+ju\), giving
+order exactly \(p\). If \(1+u=cg\), this order forces \(g^p=1\)
+and \(c^p=1\). Torsion-freeness and \((c-1)^p=0\) would give
+\(1+u=1\).
+\end{proof}
+
+The finite list and prime set are fixed before choosing the
+quotient. The two-dimensional models used for \(G_p\) do not
+give that dimension bound for \(K\). The conclusion makes no
+assertion about the algebra in characteristic zero.
+
+\subsection{Checks on the course arguments}\label{f196:course}
+
+These details refer to the ten lessons of Claude Opus~5.5 (Anthropic) at effort max
+\cite{f196Course}. They give the auxiliary arguments in the
+notation used here.
+
+\emph{Group rings and types, Lessons 1 and 2.}
+A unique product of finite nonempty supports means an element
+having just one expression as a product of an element of each.
+Its coefficient in the product of two group-algebra elements
+is a single product of nonzero scalars. Thus the unique-product
+property excludes zero divisors over every field, as stated
+in \cite[pp.~1,18]{f196St}. In \(\mathbb Z^k\) the sum of the
+two lexicographic maxima is such a product. In one variable
+this is the leading term test. A singleton support always gives
+a unit. An element \(g\) of order \(m>1\) gives the opposite
+test. Its subgroup multiplied by itself represents each member
+\(m\) times, and \((1-g)\sum_{j=0}^{m-1}g^j=0\) with both
+factors nonzero. Even for a torsion-free group the absence of
+unique products alone does not furnish a choice of coefficients
+giving zero.
+
+The earlier graphical examples of Rips and Segev are treated by
+Steenbock \cite[§3, especially Theorem 3.2 and the preceding
+paragraph]{f196St}. Gardam \cite[Theorem A, p.~1]{f196Ga}
+gave a nontrivial unit. Mian and Siddique
+\cite[Theorem 1.1 and scope statement, p.~2]{f196MS} report
+a formal proof of failure of unique products for a lattice of
+Gardam. They attribute the statement to Gardam and disclose
+Claude's role in search, formalization and writing. The two
+factors in Lemma~\ref{f196:steps} instead come from a weighted
+degree sum. If all outgoing sets were inverse-closed then all
+cross-intersections would have even size. In the parity case
+the simultaneous-step graph has even order in each component,
+since its degrees sum to twice its edge count and are all odd.
+
+The seven nonzero binary triples give the Fano plane in
+Proposition~\ref{f196:split}. A diagram can be read from a
+triangle with vertices the basis vectors, side midpoints labelled
+by the corresponding pair sums, and centre their triple sum.
+The three sides, three medians and the circle through the
+midpoints are the lines, each consisting of three vectors
+summing to zero. In the three-extra design a singleton in place
+of a pair on \(A\) would meet the full extra set in odd size,
+reversing the required parity. Every non-squared turn row has
+sum at least \(q\) for an ordinary inverse and at least two for
+an extra inverse. Squaring is essential. Matrix multiplication
+enumerates all words, with zero factors removing inverse turns.
+
+\emph{Counting, Lessons 3--6.}
+Switching changes only partners, retaining the two prescribed
+pools. For \(q=128\), \(k\) vertices with their neighbours
+contained in \(2k\) vertices force at least
+\(\lceil129k/2\rceil\) edges there by counting ends.
+Pruning a leaf lowers edge and vertex counts by one each,
+while removing an isolate lowers the vertex and component
+counts by one each. In the cycle-rank argument the least \(k\)
+satisfying \(r2^{k-1}>4r^2\) is at most \(\log_2r+4\).
+For \(C=1\) this gives \(r\le36\), since
+\(4(\log_2 37+4)<37\) and the difference from the diagonal
+decreases thereafter. Two paths each going twice around the
+same \(L\)-cycle give multiplicity four. A single lap has
+\(E_1=V_1=H=L\). On three disjoint-interior chains joining
+the same two vertices, take the three circuits made from pairs
+of chains. Every edge has multiplicity two, but
+\(\sum V_j=H-2\).
+
+With one offset and \(L=10^{12}\) the course grid has
+\(N=1000,R=31\), so
+\(10^{12}/1000^{3/2}\le s\le10^{12}/31\).
+Reflection sends \([a,b)\) to \((t-b,t-a]\), with endpoint
+rounding absorbed in the block error. A nonzero translation
+connects positions in paths along a residue class. A least
+vertex of a putative cycle has only one possible larger
+neighbour. Two linked blocks of multiplicities two and one
+with no self-links leave at least one unmatched occurrence.
+The least bin \(d_{\min}\) is used so that the entropy cost
+\(2z d_{\min}\) can be charged against
+\(\sum m_i d_i\) apart from the unmatched occurrences.
+If every turn were assigned one, all bins would vanish and
+the positive lower bound would fail. On side \(A\) the
+joint counts are bounded by \(n\mu w(t,u)\) because the
+conditional frequencies are dominated by those on \(B\).
+Taking the least stage bound uses only that a minimum is
+at most a geometric mean.
+
+\emph{Separation and pictures, Lessons 7--9.}
+A single edge followed by its shortest return backtracks.
+At \(c=1/100\) the extra allowance
+\(8/(c\log2)+8\) in the course closure proof is below \(1163\).
+For \(h\ge2\) disjoint arcs crossing the annulus between two
+discs, cutting along one arc and then the others gives \(h\)
+digons. Marking opposite gaps on a digon gives one cut on each
+circle, and the two runs pair in reverse order. In general \(j\)
+cuts give \(j\) runs for \(j>0\). Without a cut there is no
+distinguished first occurrence.
+
+Here \(C_2\approx15.41\), so the recursive separator at
+\(m=10^6,K=10^4\) costs at most \(1.55\cdot10^5\).
+For the parameters of Lesson 8, Exercise 4.3,
+\(U=1.92\cdot10^{10}\), \(\eta\approx8.14\cdot10^{-18}\)
+and \(K\approx3.6\cdot10^{36}\).
+It matters that \(\varepsilon\) was chosen before these bounds.
+For \(h>UL\), division by \(\lceil h/(UL)\rceil\) gives
+average length greater than \(UL/2\), so rounding down still
+gives at least \(UL/3\) for \(UL\ge6\). Seven letters at
+\(UL=6\) split as three and four. A closure of \(DL\)
+edges on \(UL/3\) original edges costs a fraction at most
+\(3D/U\).
+
+A cycle with a disc on its sole fundamental circuit is a disc.
+Its reduced boundary label is nontrivial in the free group
+of the rose and trivial in the cone group. A map of a sphere
+to a contractible target extends across its cone by contraction.
+This also gives homotopies relative to a disc boundary by
+extension over the cylinder. In the splice \(aec,e^{-1}b\)
+with single edges \(a,b,c\), five letters become three.
+In \(eae^{-1}b\) both \(a,b\) are nonempty by cyclic immersion.
+
+\emph{Resolutions, Lesson 10.}
+The cellular resolution of a contractible universal cover
+is free over the group ring by lifting one cell of each orbit.
+For the circle the only positive boundary is multiplication
+by \(z-1\) in \(\mathbb Z[z,z^{-1}]\). The forest count of
+fundamental relators is \(E-V+c\) for \(c\) components.
+For a cyclic group of prime order \(\ell\), alternate the
+maps \(g-1\) and \(N=\sum_{i=0}^{\ell-1}g^i\), starting
+with \(g-1\) in degree one. The kernel of \(g-1\) consists
+of constant coefficient lists, the image of \(N\).
+The kernel of \(N\) consists of lists of sum zero, which are
+cyclic differences by taking partial sums. This proves exactness
+with the augmentation. Applying \(\operatorname{Hom}\) with
+trivial integer coefficients gives cohomology \(\mathbb Z\)
+in degree zero, zero in odd degrees and \(\mathbb Z/\ell\)
+in positive even degrees. With \(\mathbb F_\ell\) coefficients
+it gives \(\mathbb F_\ell\) in every degree.
+
+To compare free resolutions, lift a map of the augmented
+modules one basis element at a time. At each step the required
+boundary is a cycle by the preceding chain identity, hence
+has a preimage by exactness. For two lifts do the same for
+their difference after subtracting the homotopy already defined
+on the boundary. This gives a chain homotopy, so comparisons
+in opposite directions induce inverse cohomology maps
+\cite[Lemma 3.1, p.~194 and remark, p.~197]{f196H}.
+Restriction to a subgroup preserves freeness by a coset basis.
+Every nontrivial finite group has a cyclic subgroup of prime
+order by taking a power of a nonidentity element. Thus no such
+group admits a finite-length free resolution of its trivial
+integer module, giving also the cohomological torsion argument.
+
+\subsection{The original formal assertion}\label{f196:formal}
+
+The declaration
+\texttt{OAI.\allowbreak TorsionFreeZeroDivisors.\allowbreak main}
+in \cite[Main.lean, lines 13--18]{f196Lean} proves
+\texttt{MainTheorem}, with no external mathematical hypothesis.
+Reading the comparator definitions at lines 8--33 gives the following
+content. There is a group \(G\) admitting a surjection from a
+finitely generated free group with finitely normally generated
+kernel. Every \(g\in G\) satisfying \(g^m=1\) for some positive
+integer \(m\) equals \(1\). There is a path-connected Hausdorff
+space \(X\) with a finite CW structure, at least one two-cell and
+no cells above dimension two. At a chosen point \(x\) there is an
+isomorphism \(G\cong\pi_1(X,x)\), and a surjective covering of \(X\)
+has contractible total space. Finally two nonzero finitely supported
+functions \(G\to\mathbb Z/2\) have zero convolution,
+\(\sum_{gh=k}\alpha(g)\beta(h)=0\) for all \(k\in G\).
+This is the existence statement of \cite[Theorem 1.1]{f196OAI}.
+The formal conclusion specifies neither the number of generators
+nor any bound on lengths of relations.
+
+In the solution, \texttt{TypedComponent.lean}, lines 209--244,
+supplies the sample and factors. The separator condition introduced
+earlier in \texttt{ConcreteGroup.lean}, lines 31--46, is discharged
+in \texttt{PlanarMap.lean}, lines 219--230. The same sample supplies
+torsion-freeness and the CW model by \texttt{ConcreteTorsion.lean},
+line 45, and \texttt{ConcreteModel.lean}, lines 29--49. The finite
+presentation predicate is Mathlib's
+\texttt{Group.IsFinitelyPresented} in
+\texttt{GroupTheory/FinitelyPresentedGroup.lean}, lines 98--104.
+
+MathVet \cite[8 October, comparator lines 5--21 and solution lines
+1--20]{fBformal} records acceptance of the solution by Lean
+\(4.34.1\). Its three reported principles are propositional
+extensionality, classical choice and soundness of the quotient
+constructor.
+The admission at line 36 of the comparator template belongs to
+the challenge. The release tree at \texttt{fd4aeeb2ee4f} has the
+same solution subtree and challenge blob as the checked revision
+\texttt{adc7f1241b42}. Mathlib is pinned at
+\path{d13f23b723b8a846827a245b89c10fc7d3f11612}.
+The source comparison in \path{work/197/lean196.tsv} reaches \(123\)
+of \(124\) local modules by imports, omitting \texttt{CylinderRetention}.
+The umbrella Mathlib import reaches \(10744\) external modules.
+These are file counts. They do not identify the individual theorems
+used by the kernel. We have not rerun this kernel check.

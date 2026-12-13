@@ -1,0 +1,104 @@
+\subsection{Path labels and finite graph tests}
+
+In Bereznyuk \cite[§2.1, p.~5 and Lemma 1, p.~7]{f196Be}, the
+proper closed subpaths excluded in a simple closed path should be
+understood as nonempty. The empty path has been counted as closed.
+At a spur in the proof of Lemma 1 it is the skeleton of edges
+\emph{not} originating in the graph that is under consideration
+throughout. At the final step compare lifts of \(e\) from the two
+sides of the spur, via \(\partial\Pi_1^+\) and \(\partial\Pi_n^-\)
+after choosing orientation. The text repeats the first boundary.
+The successive equalities \(v_i=v_{i+1}\) give \(v_1=v_n\), and
+uniqueness of the outgoing edge of a given label then gives equality
+of these two lifts. This also covers two sides on a single face.
+
+In Elek and Szabó \cite[Definitions 4.2--4.3 and Proposition 4.4,
+pp.~5--6]{f197es}, take the finite graph in Definition 4.3 to be
+nonempty. Otherwise the empty graph passes every local test.
+In the direction from balls to maps, a chart at an intermediate
+vertex need not have been supplied. For each required element
+choose a spelling, using the empty one at the identity. Follow a
+fixed spelling from any starting vertex using the labelled edge
+when unique and making arbitrary choices otherwise. Use a ball
+radius larger than twice the maximum spelling length for the given
+finite set, also covering the spellings of its products. At a good
+centre the paths for a product and the concatenation of the paths
+for its factors agree at their endpoints by the ball isomorphism,
+with factors traversed in the order of the left action. All three
+finite tests hold there. This supplies the missing choices in the
+proof, without assuming that good centres are closed under steps.
+
+In the formal solution \cite{f196Lean} the comments on the outstanding
+separator input in \texttt{ConcreteGroup.lean}, lines 31--46, describe
+an intermediate stage. The theorem in \texttt{PlanarMap.lean},
+line 221, supplies that input explicitly. The final statement does
+not assume a separator.
+
+In Iovanov and Sistko \cite[p.~9, strategy paragraph]{f196IS}
+the witnesses \(x,y\) for \(xy=1\ne yx\) must belong to \(k[G]\).
+Elements of \(G\) itself cannot have this property. In the
+translated pair take \((gxh^{-1},hyg^{-1})\). The printed
+\(hyg^1\) gives forward product \(g^2\), which need not be the
+identity. With the inverse exponent the reverse product is
+\(h(yx)h^{-1}\ne1\) as required.
+
+Five details in the course \cite{f196Course} affect how the
+exercises are read.
+\begin{enumerate}
+\item In Lesson 3, Exercise 5.2, distinct prescriptions must
+also be consistent. Otherwise the probability is zero. For
+\(0\le i\le m\) consistent prescriptions leave \((m-i)!\)
+bijections. Use \(i<m\) when bounding the probability by
+\((m-i)^{-i}\).
+\item In Lesson 3, Exercise 5.4, the radius-one ball in \(K_4\)
+has girth three. It is not a tree despite \(1<3/2\).
+A breadth-first tree through level \(j\) has every edge of the
+induced ball if \(2j+1<L\), since a missing edge would close
+a walk with a simple cycle of length at most \(2j+1\).
+For \(j\ge1\) and \(2j<L\) no collision occurs in reaching
+level \(j\). Degree at least three therefore still gives
+\(3\cdot2^{j-1}\) or more vertices on that sphere.
+At radius zero there is just one vertex.
+\item In Lesson 5, Exercise 6.4, use all half-integers \(x\)
+for which \(x\) and \(x+a\) are in the block. The domain in
+the question presupposes a positive shift. For
+\(0<|a|<h\) the first \(|a|\) letters determine the word by
+repetition, with \(|T|^{|a|}\) choices before reduction.
+\item In Lesson 6, Solution 6.2, the denominator
+\(16(1+2\log129)\) rounds to \(171.5\), so use
+\(\varepsilon\approx\delta/171.5\).
+\item In Lesson 9, Exercise 7.4, either of \(a,c\) may be empty,
+but they cannot both be empty. Deleting a backtrack preserves
+the distinct ends of the lifted path, as the solution observes.
+\end{enumerate}
+
+In acprk's R14 note \cite[§§1--2]{f196R}, the expansion lemma of
+the original preprint is Lemma 2.3. The classification of turn
+weights in §2 presupposes a reduced turn, since \(w(t,\bar t)=0\).
+The listed decimal roots for \(q=2,4,8,16\) are rounded. For
+example substitution of \(0.975008\) into the displayed cubic
+gives a negative value, as can be checked directly with the
+matrix in Proposition~\ref{f196:release}.
+
+The accompanying README lists order \(14\) as open. Here is a
+short special case of the Bruck--Ryser obstruction. The incidence
+matrix \(A\) of such a plane would have size \(211\), all row
+and column sums \(15\), and \(A^{\mathsf T}A=14I+\mathbf1\mathbf1^{\mathsf T}\).
+Thus it preserves the integral lattice of vectors of sum zero
+and multiplies the form there by \(14\). In the basis
+\(e_i-e_{211}\), \(1\le i\le210\), the form has determinant
+\(211\). Taking determinants shows that the restriction of \(A\)
+has determinant of \(7\)-adic valuation \(105\). Its reduction
+has rank at least \(105\), since each null direction contributes
+a factor of seven by row elimination. Its image is totally
+isotropic in the nondegenerate reduction of the lattice, so has
+dimension exactly \(105\). Extend an image basis by vectors
+pairing dually with it. In this basis the Gram matrix has blocks
+\(0,I,I,*\) in row order, so its determinant is \((-1)^{105}\).
+This is a nonsquare modulo seven, whereas \(211\equiv1\bmod7\).
+
+In Steenbock \cite[p.~1 and §3, p.~18]{f196St}, restrict the
+nilpotent examples on p.~1 to torsion-free groups. In the opening
+definition on p.~18 the two subsets belong to \(G\). For example
+\(G=C_2\) is nilpotent but its multiplication table repeats each
+product twice, so it lacks unique products.

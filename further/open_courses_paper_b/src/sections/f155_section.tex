@@ -1,0 +1,2042 @@
+\section{Translational tilings of three-dimensional space}\label{sec:155}
+
+\begin{theorem}[A common period group]\label{f155:main}
+There is a finite nonempty \(T\subset\mathbb Z^3\) which tiles
+\(\mathbb Z^3\) by translations, and whose closed unit-cube
+thickening tiles \(\mathbb R^3\) almost everywhere. For one
+positive integer \(Q\), every tiling in either problem has
+translation set with period group exactly \(11Q\mathbb Z e_3\),
+even when the Euclidean translations are arbitrary real vectors.
+Dimension three is least for failure of full periodicity in the
+lattice problem and among unit-cube thickenings.
+\end{theorem}
+
+OpenAI \cite[Theorem 1.1, p.~1]{f155oai} gives the first
+three-dimensional failure for these two problems. We use its
+cyclic coding method. The equality of all period groups here
+is an additional conclusion for a changed construction. The
+argument first separates the geometric lifting issue, then
+builds a finite system whose tilings have no period at all
+before lifting. The proof concludes after the stacking argument.
+
+Lagarias and Wang \cite[p.~346]{f155lw} asked whether a region
+that tiles by translations must admit a periodic tiling.
+The issue is existence of \emph{some} periodic set of translates.
+A square can already have independently shifted rows.
+
+In the integer lattice, three is the first possible dimension
+for the failure in Theorem~\ref{f155:main}. Here is Newman's
+finite-state argument in dimension one
+\cite[p.~1]{f155bh}\cite[\S1.3, p.~2]{f155gts}.
+Translate a finite tile \(F\) to have extremes \(0,D\).
+If \(D=0\) the claim is immediate. Otherwise, writing \(a\)
+for the indicator of the translation set, the equation
+\(\sum_{f\in F}a(j-f)=1\) determines either extreme from
+the other \(D\) entries in the window. Equal blocks of \(D\) consecutive
+entries at any two starting indices force equality
+in both directions. Among \(2^D+1\) successive starting indices
+some block repeats, giving a period at most \(2^D\).
+In the plane an earlier result of Wijshoff and van Leeuwen
+treated polyominoes without holes
+\cite[p.~1 and reference 13]{f155bh}.
+Bhattacharya \cite[Theorem~1.1, p.~2]{f155bh} proved existence
+of a periodic tiling for every finite tile in \(\mathbb Z^2\).
+Greenfeld and Tao \cite[Theorems~1.3(i) and 1.5, pp.~3--4]{f155gts}
+bound a possible period polynomially in the diameter for fixed
+cardinality. Every tiling set is a disjoint union of finitely
+many pieces, each with a nonzero period, possibly in different
+directions. Their later theorem
+\cite[Theorem~1.9, p.~5]{f155var} gives existence of a periodic
+indicator solution even to \(f*a=g\) on \(\mathbb Z^2\)
+for finitely supported integer \(f\) and periodic integer \(g\)
+whenever an indicator solution exists.
+
+For unit-cube thickenings the same lower dimension bound holds
+even with arbitrary real translations. Indeed, given such a
+tiling in dimension \(d\), its translation set is countable by
+disjointness of cube interiors. Choose \(u\in(0,1)^d\) such that
+every point of \(u+\mathbb Z^d\) is covered exactly once and
+lies on no cube boundary. This excludes only countably many
+null sets. A tile with translation \(t\) then covers exactly
+the sample points indexed by \(F+\lceil t-u\rceil\),
+rounding componentwise. This gives a lattice tiling by \(F\).
+Conversely any periodic lattice tiling thickens to a periodic
+Euclidean one. Compare \cite[p.~1]{f155bh}.
+More generally de Dios Pont, Greb\'ik, Greenfeld and Madrid
+\cite[Theorems~1.1 and 1.2, pp.~2--3]{f155dggm} prove periodic
+existence and the finite decomposition into singly periodic
+pieces for bounded open polygonal sets in the plane with rational
+vertex differences. These statements leave the case of arbitrary
+bounded measurable planar tiles outside the dimension comparison.
+
+\subsection{A planar obstruction from the orthogonal Dehn invariant}
+
+Let \(\Omega\) be a bounded nonempty regular open subset of
+\(\mathbb R^2\) bounded by finitely many axis-parallel segments.
+Regular open means equal to the interior of its closure.
+Subdivide into rectangles of widths \(w_i\) and heights \(h_i\),
+ignoring null sets. Use the transpose of Eppstein's orthogonal
+Dehn invariant \cite[\S3, pp.~4--5]{f155epp},
+\[
+        D(\Omega)=\sum_i w_i\otimes h_i
+              \quad\text{in }\mathbb R\otimes_{\mathbb Q}\mathbb R .
+\]
+A common grid refinement and bilinearity show independence of
+the subdivision. Rank means matrix rank over \(\mathbb Q\) in
+any rational bases for the finite spans of widths and heights.
+It is positive since multiplying the factors gives the area.
+Eppstein \cite[Theorem~12, pp.~12--13]{f155epp} gives the
+rank obstruction for fully periodic tilings. We remove that
+assumption by using the recent decomposition of de Dios Pont,
+Greb\'ik, Greenfeld and Madrid \cite{f155axis}.
+Their paper reports use of a language model for proofreading
+and for alternative arguments in two remarks
+\cite[p.~4]{f155axis}.
+
+\begin{theorem}[Ranks of axis-parallel tiles]\label{f155:periods}
+If \(\Omega\) tiles by translations, then \(D(\Omega)\) has rank at most two. In rank two, \(\Omega\) admits a fully periodic tiling and all its tilings have finite local complexity uniformly. That is, for each \(R\), only finitely many differences of centres of norm at most \(R\) occur across all tilings. Each tiling is also a finite disjoint union of sets with nonzero periods. No tiling in rank two can have a nonzero horizontal or vertical period. Thus any counterexample to periodic existence in this class must have rank one.
+\end{theorem}
+\begin{proof}
+\emph{One period.}
+Suppose translates with centres in \(S\) tile a nonnull
+\(B\times\mathbb R\) up to null sets, for a measurable
+\(B\subseteq\mathbb R\), and \((0,\alpha)\) is a period of \(S\),
+with \(\alpha>0\). Write \(f(x)\) for the length of the vertical
+section of \(\Omega\) at \(x\), using a compactly supported step
+function representative. Choose centres \(s\) with vertical
+coordinate in \([0,\alpha)\), one per orbit, and denote their
+horizontal coordinates with multiplicity by \(x_s\).
+There are boundedly many \(x_s\) in any unit interval,
+uniformly, since the corresponding translates have disjoint
+interiors of fixed positive area in a uniformly bounded box.
+Integrating the tiling identity over one vertical period gives
+\[
+             \sum_s f(x-x_s)=\alpha\mathbf1_B(x)
+                 \quad\text{for almost every }x .
+\]
+In particular \(\alpha\) belongs to the rational span of
+the heights. For any rational linear functional \(\phi\)
+on this span apply it pointwise and subtract \(\phi(\alpha)/\alpha\)
+times the original identity. The resulting summand
+\[
+          g=\phi\circ f-\frac{\phi(\alpha)}{\alpha} f
+\]
+is again a compactly supported step function. Integrate the zero
+sum of its translates over \([-R,R]\). The result is
+\(\#\{s:|x_s|\le R\}\int g+O(1)\), since only boundedly many
+translates meet an endpoint. If there are infinitely many centres
+modulo the period, division and passage to the limit give
+\(\int g=0\). For finitely many take \(R\) large enough for
+the error to vanish. Consequently
+\[
+       \sum_i w_i\phi(h_i)
+            =\frac{|\Omega|}{\alpha}\phi(\alpha).
+\]
+Testing the coordinate functionals proves the stronger identity
+\(D(\Omega)=(|\Omega|/\alpha)\otimes\alpha\).
+In particular all such vertical periods, even for different
+covered sets \(B\), are rational multiples of one another.
+Indeed a rational linear functional cannot vanish on one and
+be nonzero on another. This also proves the common-period
+calculation of \cite[Claim~12.1, p.~71]{f155axis}
+without approximating the tile. Interchanging the axes gives
+the horizontal assertion.
+
+\emph{A minimal tiling.}
+Assume the rank exceeds one. A topologically minimal tiling
+is one whose translation orbit closure contains no smaller
+nonempty closed translation-invariant set. Finite local complexity
+means that in each fixed radius there are just finitely many
+patches of centres seen from a centre.
+Use the existence of a minimal tiling and the decomposition
+in \cite[pp.~2--3, Theorems~1.1--1.2]{f155axis}.
+After a possible interchange of axes, any such tiling consists
+of vertical columns and finitely many nonempty sets of centres
+of finite local complexity. Each of the latter tiles with
+\(\Omega\) a horizontally periodic cylinder \(B_j\times\mathbb R\).
+
+There is no column. Indeed a column tiles
+\((a+\operatorname{proj}_1\Omega)\times\mathbb R\)
+with all centres on the line \(x=a\). The restriction on centres
+also follows by comparing the extreme horizontal coordinates.
+If \(n_R\) of those centres have height in \([-R,R]\), then
+for almost all \(x\) in the projection of \(\Omega\),
+\[
+                n_R f(x)=2R+O(1)
+\]
+by integrating along the line \(x+a\), with the same bounded
+endpoint error argument. Taking integer \(R\) shows that
+\(f\) is constant almost everywhere on the projection.
+Subdividing into vertical strips then gives rank one.
+
+If at least two pieces remain, choose one of their cylinders.
+Both its base and its complement have positive measure.
+Use the regular open representative for the cylinder, as in
+\cite[Theorem~11.1(ii), p.~53 and proof of Theorem~12.2,
+pp.~70--71]{f155axis}. That result gives a tiling of the
+cylinder by \(\Omega\) with a full period lattice.
+The horizontal projection of this lattice cannot be dense.
+Indeed every projected period preserves the base modulo null
+sets. A dense set of such periods would carry an open interval
+in the base onto translates covering the line, contradicting
+the positive measure of the complement. Hence the projection
+is cyclic, since a subgroup with arbitrarily small positive
+elements is dense. Some nonzero lattice vector is therefore
+vertical. The first step again gives rank one.
+There is just one piece, proving finite local complexity for
+every minimal tiling. Theorem~1.1 of \cite{f155axis} gives
+a fully periodic tiling.
+
+\emph{All tilings.}
+First, no part of any tiling can tile a proper nonempty
+regular open cylinder \(E=X\times\mathbb R\) with
+\(X\) periodic. Suppose a part \(P\) of \(T\) does so,
+and fix a period \(\beta>0\) of \(X\).
+Use compactness for tilings of either the plane or \(E\)
+in the weak topology \cite[Lemma~7.1, p.~31]{f155axis}.
+In this topology centres in any bounded region are matched
+to nearby centres of the limit and conversely. A minimal
+closed invariant set in the orbit closure exists by compactness.
+Indeed, going through a countable base of the compact metric
+space, pass at each step to a nonempty closed invariant subset
+missing that basic open set if possible. Their intersection is
+nonempty and minimal, since a proper closed invariant subset
+would have permitted skipping a neighbourhood of a remaining point.
+
+Take a sequence of translates \(T+g_j\) converging to a minimal
+tiling. Subtract from \(g_j\) its horizontal residue in
+\([0,\beta)\) in the first coordinate, passing first to a
+subsequence with these residues converging. With the new
+shifts the limit is still minimal, being a translate of
+the original limit. The sets \(P+g_j\) now all tile the
+\emph{same} \(E\), so have a subsequential limit tiling \(E\)
+by compactness there. Each centre of this limit is a limit of
+centres in the whole tiling, so this is a subset of a minimal
+tiling. In particular it has finite local complexity, since
+a subset gives only subsets of the finitely many finite patches.
+Theorem~11.1(ii) of \cite{f155axis} gives the same contradiction
+as before. This argument keeps the cylinder from disappearing
+in the limit.
+
+In an arbitrary tiling join two centres when horizontal boundary
+edges of their translates overlap in positive length.
+This graph is connected. To see it, use the vertical earthquake
+decomposition of \cite[p.~6 and Definitions~6.1 and 6.4,
+pp.~24--25]{f155axis}, whose parts are these components.
+There are no columns. If there are several components,
+Lemma~8.6 on p.~39 implies finite horizontal complexity,
+meaning that the projected set of horizontal coordinates
+is discrete with finite local complexity. Lemma~6.2 and
+Theorem~6.1 on pp.~24 and 26 then say each component tiles
+a regular open cylinder with periodic base. This contradicts
+the preceding paragraph. By symmetry the graph of vertical
+contacts is connected too.
+
+Now suppose there are infinitely many distinct bounded
+differences of centres. Translate one centre in each pair to
+zero. As in \cite[Lemma~7.2, p.~32]{f155axis}, extract a
+convergent subsequence of tilings, this time possibly from
+different translation orbits, with the other centre tending
+to some \(s\) in the limit tiling. Join zero to \(s\) by a
+finite chain of horizontal contacts there. The centres of
+this chain have unique nearby representatives eventually,
+by uniform separation. Each contact persists. Indeed choose
+an open subinterval of the overlap, strictly within the
+horizontal sides of two rectangles in our subdivision,
+one on either side. Their horizontal projections still
+overlap in positive length. The two sides cannot cross by
+disjointness, and any positive gap smaller than the minimum
+rectangle height is impossible. On almost every vertical
+line in the overlap, it would need filling by intervals
+at least that high. Thus the vertical difference across
+each contact is eventually fixed, and so is the vertical
+coordinate of the second centre. The other graph fixes its
+horizontal coordinate, contradicting distinctness.
+The weak periodicity assertion now follows from
+\cite[Theorem~1.1, p.~2]{f155axis}.
+
+\emph{The full lattice.}
+We give a direct formula for the periodic case.
+Let \(u=(a,b)\), \(v=(c,d)\) be a positively oriented period
+basis with \(l\) centres modulo the lattice. Then
+\[
+             lD(\Omega)=a\otimes d-c\otimes b .
+\]
+To see this, independently replace horizontal and vertical
+coordinates by nearby rational linear images, on the finite
+rational spans of the rectangle endpoints, the \(l\) centres
+and the period vectors. These replacements preserve the tiling
+for all sufficiently small perturbations of the images of basis
+elements. Indeed a fixed large box contains the closed fundamental
+parallelogram for all these perturbations. Only boundedly many
+integer pairs of period coefficients can bring a rectangle
+into the box, since the inverse basis matrices are uniformly
+bounded. More explicitly, bound those inverse norms by \(C\),
+the box radius by \(R\) and the norms of points in the
+unshifted period representatives by \(R'\). Then only pairs
+of norm at most \(C(R+R')\) need testing.
+In that finite list the orders of horizontal endpoints
+and of vertical endpoints are preserved, including all ties by
+linearity. To keep the boundary of the box in the same order,
+choose it initially off all translated endpoints. Thus every
+open cell of the grid inside the box is still covered exactly
+once. Periodicity takes care of the rest.
+
+The ordinary area identity for the perturbed rectangles follows
+by integrating over the new fundamental parallelogram. For
+horizontal and vertical maps \(P,Q\) it reads
+\[
+       l\sum_i P(w_i)Q(h_i)=P(a)Q(d)-P(c)Q(b).
+\]
+This polynomial identity on an open set holds identically.
+Testing pairs of coordinate functionals proves the tensor
+formula and the rank bound.
+\end{proof}
+
+Rank two occurs. Take the interior of the union
+\[
+ [0,1]\times[0,1+\sqrt2]\ \cup\
+ [1,1+\sqrt2]\times[0,1].
+\]
+The invariant is \(1\otimes(1+\sqrt2)+\sqrt2\otimes1\),
+of rank two. Use lattice generators \((1,1)\) and
+\((-\sqrt2,1+\sqrt2)\). A difference using a positive
+coefficient of each generator has vertical component larger
+than the height. Opposite signs give horizontal component
+of absolute value at least the width. A nonzero multiple of the
+second generator has vertical component of absolute value
+at least the height. A positive multiple of \((1,1)\) shifts
+the interior into the missing corner or beyond. Thus the translates pack,
+and equality of area and covolume gives the tiling.
+
+Even a minimal tiling in rank two may have no period.
+Write \(u,v\) for the lattice basis just used and work in
+its coordinates for shifts. Take the interior of the closure
+of the union of copies at \(\{0,2\}\times\{0,1\}\).
+The new tensor is four times the old one.
+Use Greenfeld and Tao's construction
+\cite[p.~2, (2)]{f155gts} with both indices free. Put
+\(a(j)=\nu_2(3j+1)\bmod 2\), where \(\nu_2\) counts factors
+of two. Take
+\[
+ \{(4n,2m+a(n)):n,m\in\mathbb Z\}
+ \ \cup\
+ \{(4n+1+2a(m),2m):n,m\in\mathbb Z\}.
+\]
+The first set, adding
+the four shifts, covers the even columns exactly once and
+the second does the same on odd columns. Any period has integer
+coordinates. The occupied columns modulo four are \(0,1,3\),
+so its first coordinate is divisible by four. Odd columns
+then force an even second coordinate, whose half is a period
+of \(a\). This period must be zero. Indeed for any nonzero
+candidate \(h\) choose \(j\) with
+\(\nu_2(3j+1)=1+\nu_2(h)\), possible since three is invertible
+modulo powers of two. Then
+\(\nu_2(3(j+h)+1)=\nu_2(h)\). The even columns now force the
+first coordinate to vanish too.
+
+Each finite block of \(a\) repeats under some power-of-two
+step, by taking a power larger than all the powers dividing
+its arguments. Thus every bounded window of centres recurs
+under a full lattice of shifts depending on the window.
+To see minimality, take a limit of translates. For each fixed
+window reduce the shifts modulo that lattice, passing to
+a subsequence of convergent residues. Undoing the limiting
+residue recovers the window in a translate of the limit,
+using a slightly enlarged window first. Taking growing windows
+shows that the original tiling belongs to the orbit closure
+of each such limit.
+
+\subsection{Quotient tilings and their Euclidean lifts}
+
+An arithmetic obstruction to periodicity must survive passage to
+ordinary space. Even a perfectly rigid discrete tiling could in
+principle admit a new tiling by sliding some of its rows. We give
+a construction in which every real tiling descends to the original
+group. We will apply it with just one tile and one relation.
+
+In a discrete abelian group, a tiling by \(F_1,\ldots,F_k\) means a
+choice of sets \(A_j\) for which each point has a unique expression
+\(f+a\), counting the index \(j\), with \(f\in F_j,\ a\in A_j\).
+An individual \(A_j\) may be empty. In Euclidean space we require
+multiplicity one almost everywhere for Lebesgue measure. Write
+\(\operatorname{Per}(A)\) for the group of translations preserving
+each \(A_j\).
+
+The discrete reduction is due to Meyerovitch, Sanadhya and
+Solomon \cite[Theorem 1.1 and Corollary 1.2, p.~2]{f155mss}.
+Greenfeld and Tao use a rigid transversal in
+\cite[Lemma 9.3, pp.~27--28]{f155gtn} and rigid Euclidean
+pieces in \cite[Theorem 2.1 and Lemma 2.2, pp.~8--9]{f155gt}.
+For random difference tests see their
+\cite[Lemma 3.2, pp.~10--11]{f155gt}. The random choice of
+representatives, a single moved representative and the rounding
+argument in dimension three come from OpenAI
+\cite[Lemmas 7.1, 7.3 and 7.4, pp.~21--24]{f155oai}.
+Their assembly lemma assumes a periodic set of centers. The
+protected sites below remove that assumption. Encoding a color
+in bits also bounds the size independently of the relations'
+lengths. These additions are ours.
+
+\begin{theorem}[Uniform lift]\label{f155:lift}
+Let \(\pi\colon\mathbb Z^d\to\Gamma\) be onto, \(d\ge1\), with
+kernel \(L\) generated by \(w_1,\ldots,w_r\). Suppose
+\(0\in F_j\subset\Gamma\) for \(1\le j\le k\), with \(k\ge1\)
+and each \(F_j\) finite. There is an odd \(m\ge9\), depending
+only on \(d,r,k\), with
+\[
+ m^d=O_d\big(1+r\lceil\log_2(k+1)\rceil\big),
+\]
+and there are sets \(T_j\subset\mathbb Z^d\) of cardinality
+\(m^d|F_j|\) with the following property. The translation sets of
+all tilings by \(T_j+[0,1]^d\) are precisely
+\[
+ C_j=c+m\pi^{-1}(A_j)\qquad(1\le j\le k)
+\]
+for a common \(c\in\mathbb R^d\) and a tiling \(A\) by the \(F_j\).
+For tilings of \(\mathbb Z^d\) by the \(T_j\) the same description
+holds with \(c\) integral. In both cases
+\(\operatorname{Per}(C)=m\pi^{-1}(\operatorname{Per}(A))\).
+In particular, full periodicity on either side is equivalent to
+finite index of \(\operatorname{Per}(A)\) in \(\Gamma\).
+\end{theorem}
+
+\begin{proof}
+Put \(b=\lceil\log_2(k+1)\rceil\), \(h=rb\). Work with the
+centered representatives \(v\) modulo \(m\), so
+\(\|v\|_\infty\le(m-1)/2\). We construct \(k+1\) sets
+\(R_0,\ldots,R_k\) of representatives. They agree outside
+\(h\) distinguished residues, called tags. The extra color \(0\)
+will fill the noninitial positions of a tile.
+
+\smallskip\noindent\emph{The common part.}
+For each of the \(2d\) signed coordinate vectors \(e\) choose
+\(h+1\) protected sites \(v\) in \([-m/8,m/8]^d\) with all
+coordinates even, excluding zero. Set \(t(0)=0\). Choose them all distinct and prescribe at
+each of them the representative \(t(v)=v-me\). Choose the
+\(h\) tags \(z_{a,\ell}\), \(1\le a\le b,\ 1\le\ell\le r\),
+elsewhere. At every remaining residue put \(t(v)=v+mY_v\),
+where the coordinates of all the \(Y_v\) are independent with
+probabilities \(2/5,1/5,2/5\) at \(-1,0,1\), respectively.
+We can arrange that the common part \(K\), consisting of the
+representatives of all nontags, satisfies
+\[
+ ([-2m,2m]^d\cap\mathbb Z^d)\setminus m\mathbb Z^d
+ \ \subset\ K-K. \tag{G}\label{f155:grid}
+\]
+Indeed, addition of a required difference \(p\) on the residue
+group decomposes into cycles of length at least two. Taking
+alternate disjoint edges gives at least \(m^d/3\) pairs. At most
+\(1+h+2d(h+1)\) of the pairs meet reserved sites. For each remaining
+edge \(u\to v\), the required difference \(Y_v-Y_u\) is
+\((p-v+u)/m\), an integer vector of norm strictly less than three.
+The probability is at least \((4/25)^d\), independently over
+the chosen edges. Take \(m\) odd and large enough that
+\[
+ \begin{split}
+ (2\lfloor m/16\rfloor+1)^d&\ge 1+2d(h+1),\\
+ m^d&\ge6\big(1+h+2d(h+1)\big),\\
+ (4m+1)^d\big(1-(4/25)^d\big)^{\lfloor m^d/6\rfloor}&<1.
+ \end{split}
+\]
+These inequalities hold for \(m\) of the asserted order, since
+the last holds for all sufficiently large \(m\) depending on \(d\).
+A union bound proves \eqref{f155:grid}. One could also search
+the finite set of choices exhaustively.
+
+Write \(b_a(j)\) for bit \(a\) of \(j\), including leading zeros.
+Complete \(K\) to \(R_j\) by using the representatives
+\(z_{a,\ell}+m b_a(j)w_\ell\) at the tags.
+
+\smallskip\noindent\emph{The grid.}
+Consider any tiling by the \(R_j+[0,1]^d\). Call a translation
+vector a center. Centers are separated by at least one in sup
+norm, since otherwise two copies of the same common cube overlap
+in positive volume. Thus there are countably many. If a difference
+of centers of norm at most \(2m\) lies outside \(m\mathbb Z^d\),
+round it to an integral \(p\) still in that box, off \(m\mathbb Z^d\)
+and at distance strictly less than one. Indeed, one may keep an
+integral coordinate off \(m\mathbb Z\), or choose a floor or ceiling
+off \(m\mathbb Z\) at a nonintegral coordinate. By \eqref{f155:grid}
+two common cubes then overlap in positive volume. This proves in
+particular that distinct centers are at least \(m\) apart.
+
+Fix a center \(c\) and a direction \(e\). At each protected site
+\(v\) for \(e\) take one point in \(c+v+(1/3,2/3)^d\) with
+unique coverage, off all cube boundaries. If the covering corner
+relative to its center \(c'\) is a nontag or an unshifted tag,
+then
+\[
+ \|c'-c\|_\infty < m/8+1+3m/2 \le 2m .
+\]
+Thus \(c'-c\in m\mathbb Z^d\). The corner in space must equal
+\(c+v\), and the unique representative of that residue is \(v-me\).
+This gives \(c'=c+me\).
+
+For each fixed tag the shifted corner is the same in all colors
+using that shift. Centers furnishing that corner at any of the test
+points lie in a box of diameter at most \(m/4+2<m\), hence
+coincide. A single such cube cannot cover two test points because
+the protected sites differ by at least two in some coordinate.
+The \(h\) tags cannot account for all \(h+1\) points. We have
+therefore forced \(c+me\) for every \(e\). Iteration gives the
+whole grid \(c+m\mathbb Z^d\), and no further center is possible
+since every point is within \(m/2\) of this grid.
+
+\smallskip\noindent\emph{Reading the colors.}
+Let \(j(x)\) be the color at \(c+mx\), and put
+\(\beta_a(x)=b_a(j(x))\). At the cube with corner
+\(c+mx+z_{a,\ell}\), the multiplicity on the interior is
+\[
+ 1-\beta_a(x)+\beta_a(x-w_\ell)=1.
+\]
+Thus every bit is \(L\)-invariant. Conversely, every \(L\)-invariant
+coloring of the grid gives a tiling, by the same calculation at
+tags and uniqueness at every other residue.
+
+\smallskip\noindent\emph{Returning to the given tiles.}
+Choose a set \(U_j\) of lifts, one for each element of \(F_j\),
+using zero for zero. Set
+\[
+ T_j=R_j\ \sqcup\
+ \bigsqcup_{u\in U_j\setminus\{0\}}(mu+R_0).
+\]
+Equal points would have the same residue, and the representatives
+of that residue differ by an element of \(mL\). The lifts are
+distinct modulo \(L\), proving disjointness and the size assertion.
+On splitting a tiling into these parts, the centers have the grid
+just proved. Exactly the centers of colors \(j>0\) were initial
+positions, so \(C_j=c+mB_j\), where \(B_j\) is \(L\)-invariant.
+The parts cover the grid exactly once, which says that the
+\(U_j\) tile \(\mathbb Z^d\) with translation sets \(B_j\).
+Writing \(B_j=\pi^{-1}A_j\), the multiplicity at \(x\) equals
+that of the \(F_j\) at \(\pi x\). This proves descent. Conversely
+lift the \(A_j\) and give all noninitial positions color zero.
+This coloring is \(L\)-invariant, so the parts tile and can be
+regrouped as claimed.
+
+Thickening unit lattice cells gives the integral assertion in
+both directions. A period belongs to \(m\mathbb Z^d\) by looking
+at a single nonempty \(C_j\). After division by \(m\) it preserves
+all preimages precisely when its image preserves all \(A_j\).
+The index assertion follows from surjectivity of \(\pi\).
+\end{proof}
+
+\begin{example}[One relation in dimension three]\label{f155:eleven}
+For \(d=3,\ r=k=1\), one may take \(m=11\).
+\end{example}
+
+\begin{proof}
+Here is a finite certificate. Use the zero residue as the sole
+tag. In lexicographic order take the first six strictly
+lexicographically positive vectors of \(\{-1,0,1\}^3\). Assign
+each vector and its negative as a pair of protected sites to
+the successive directions \(e_1,e_2,e_3,-e_1,-e_2,-e_3\), with
+representatives as above. Opposite sites differ by two in at least
+one coordinate. Traverse the remaining nonzero residues of
+\([-5,5]^3\) in lexicographic order. Starting at \(u=337\),
+before each coordinate replace \(u\) by \(16807u\bmod 2147483647\).
+Add \(11\) times entry \(u\bmod 5\) of the zero-indexed list
+\((-1,-1,0,1,1)\) to the coordinate. The following finite count
+is reproducible by the indicated loops.
+\[
+ \begin{aligned}
+ P&\gets\{p\in[-18,18]^3\cap\mathbb Z^3:p\notin11\mathbb Z^3\},\\
+ &\text{for each }x\in K\text{ and each }y\in K,\quad
+      P\gets P\setminus\{x-y\}.
+ \end{aligned}
+\]
+The initial and final counts are \(50626\) and \(0\), with
+\(|K|=1330\) and last state \(1681656380\). The smaller box
+suffices since unshifted donors have center displacement at most
+\(1+1+16=18\). Separation and propagation use only this bound.
+\end{proof}
+
+\paragraph{What fails in the earlier local test.}
+Demaine and Langerman \cite[footnote 7, p.~4]{f155poly}
+point out the neighboring-center gap in
+\cite[Lemma 2.1, pp.~3--5]{f155mss} and report a formal repair
+in their setting. They describe the use of AI and the role of
+the formal development in \cite[\S4, p.~9]{f155poly}.
+Here are three direct tests of the printed implications. Use
+the notation of the latter lemma, with \(B_i=[-i,i]^d\cap
+\mathbb Z^d\), \(S_i=B_i\setminus B_{i-1}\), \(m=50\),
+\(N=101\), \(v_i=-10ie_1\). The common tile \(T\) moves
+\(v_i+S_i\) by \(Ne_i\) for \(1\le i\le d\). All required
+enclosing boxes are disjoint and inside \(B_m\).
+
+First take \(d=3\), \(r=0\). In the first bump
+\(v=92e_1\) belongs to \(T\). The whole bump is within distance
+two of \(v\), and every other part of \(T\) is farther than
+three. Thus \((v+S_3)\cap T=\varnothing\), though \(v\ne v_3\).
+This disproves the uniqueness of the point missing its shell
+on p.~4.
+
+Now take \(d=2,\ r=1,\ s=2,\ w_1=3e_1\). The first coordinate
+of \(T\) lies between \(-50\) and \(92\), with \(-50e_1\in T\).
+Hence \(151e_1+T\) covers \(Ne_1\) and is disjoint even from
+all of \(T\). It is not \(Ne_1+T\). This contradicts the next
+uniqueness claim on p.~4.
+
+Finally the colored tiles move \(v_3+S_3\) in \(T_1\) and
+\(v_4+S_4\) in \(T_2\) by \(303e_1\). The untranslated \(T_2\)
+covers \(v_3\). Its largest first coordinate is \(267\), whereas
+the moved bump of \(T_1\) begins at \(270\). This contradicts
+the stated test on p.~5, which asks only for avoidance of that
+bump. None of these local placements is asserted to extend to
+a tiling.
+
+For a replacement of Lemma 2.1 take \(T=R_0\) and \(T_j=R_j\),
+with as many positive colors as required. Constant color zero
+gives exactly the grid up to translation. Each representative
+changes by an element of \(mL\), giving
+\(R_j\oplus mL=R_0\oplus mL\). The grid and bit arguments
+prove part (c), also in dimension one. In the notation of
+Theorem 1.1 one can take all the noninitial pieces equal to
+\(R_0\), using the given fundamental domain just for the nonzero
+lifts. A placement at zero fixes the grid. This recovers the
+exact normalized equality there. It leaves open whether the
+particular shell construction has the stated global rigidity.
+
+\subsection{The cost of enforcing a quotient}
+
+Fix \(d\ge1\) and a nonzero subgroup \(L\le\mathbb Z^d\), with
+basis \(w_1,\ldots,w_r\). Let \(m\) be a positive integer.
+Tilings record the index of every placed tile. Call a family
+of \(s=k+1\)
+finite sets \(R_0,\ldots,R_k\subset\mathbb Z^d\), each containing
+zero, rigid at scale \(m\) if its translational tilings are
+exactly the following. Choose a translate \(c+m\mathbb Z^d\)
+and a coloring \(a:\mathbb Z^d\to\{0,\ldots,k\}\) constant
+on cosets of \(L\). At \(c+my\) put shape \(R_{a(y)}\).
+For lattice tilings take \(c\in\mathbb Z^d\). For real tilings
+replace each shape by its union of unit cubes, allow
+\(c\in\mathbb R^d\), and require tiling almost everywhere.
+
+The question of size is left aside in
+\cite[Remark 2.2(i), p.~3]{f155mss}. The next bound and its
+construction are ours. They apply to the rigid
+families themselves, before replacing the points of a tile.
+
+\begin{theorem}[Size of a rigid family]\label{f155:sharp}
+Put \(n=\lceil\log_2 s\rceil\), with \(s\ge2\).
+Every rigid family, in either sense, has
+\[
+  |R_j|=m^d\ge 1+\max\{n,r\}.
+\]
+As \(s\to\infty\), simultaneous rigidity in both senses is
+possible with odd \(m\) and \(m^d=(1+o(1))\log_2 s\).
+The estimate is uniform over \(L\) for fixed \(d\).
+\end{theorem}
+
+\begin{proof}
+\emph{Necessity.}
+For lattice placements the two tiling tests agree by inspection
+of open unit cubes. Constant colorings therefore make each
+\(R_j\) a transversal modulo \(m\mathbb Z^d\). Replace color
+zero on just the coset \(L\) by color \(j\). The unchanged
+tiles have the same complement, so
+\(R_j+mL=R_0+mL\).
+Thus at each residue \(u\) the representative in \(R_j\)
+is that in \(R_0\) plus \(mh_{j,u}\), with \(h_{j,u}\in L\)
+and \(h_{j,0}=0\).
+
+For \(i\ne j\) the differences \(h_{i,u}-h_{j,u}\) generate
+\(L\). Indeed, let \(H\) be their span over \(\mathbb Z\).
+Colour \(H\) by \(i\) and its complement by \(j\).
+In residue \(u\), translating \(H\) by \(h_{i,u}\) and its
+complement by \(h_{j,u}\) still gives a partition, so this is a
+tiling. Rigidity gives \(H=L\). There must be at least \(r\)
+nonzero residues. Moreover for any nonzero homomorphism
+\(\chi:L\to\mathbb F_2\) the strings
+\((\chi(h_{j,u}))_{u\ne0}\) are pairwise distinct.
+This proves the bound.
+
+\emph{Selecting the common part.}
+Write \(G=(\mathbb Z/m\mathbb Z)^d\), \(N=m^d\), and
+\[
+  D=\Big\{\sum_{i=1}^r b_i w_i:b_i\in\{0,1\}\Big\}
+       \setminus\{0\},\qquad q=|D|+1=2^r .
+\]
+For all large odd \(m\) reserve a set \(H\subset G\) of
+\(O_d(N^{1-1/q}(\log N)^{1/q})\) residues including zero.
+We need the following two properties of this choice.
+\begin{enumerate}
+\item Some of the reserved residues have fixed representatives
+forming a common core \(C\subset[-3m/2,3m/2]^d\).
+Every integer vector \(h\notin m\mathbb Z^d\) with
+\(\|h\|_\infty\le2m\) belongs to \(C-C\).
+\item For each signed coordinate vector \(e\) there is a
+set \(P_e\) of protected sites in
+\([-m/8,m/8]^d\cap\mathbb Z^d\).
+Their residues are reserved and disjoint from zero, the core
+and the other such sets. For every tuple
+\((\delta_w)_{w\in D}\in G^D\) there is a \(v\in P_e\) with
+\[
+      v-\delta_w\in H\pmod m\qquad(w\in D).
+\]
+\end{enumerate}
+
+To see this, independently label each nonzero residue by a core
+label or by one of the \(2d\) signed directions, each of these
+\(2d+1\) outcomes having probability
+\(p=(K_d\log N/N)^{1/q}\), and leave it blank otherwise.
+Reserve zero and all labeled residues. For a core label choose
+one of its \(3^d\) representatives in the indicated box uniformly
+and independently. For a direction label use the corresponding
+site if it lies in the small box.
+
+For fixed \(h\), the large box intersects its translate by \(h\)
+in at least \(m\) consecutive integers per coordinate.
+Hence for every residue \(u\) one can prescribe a pair of
+representatives of \(u,u-h\) with difference \(h\).
+Omit pairs meeting zero. At least \((N-2)/4\) pairs can be
+chosen disjointly in residues since each greedy choice eliminates
+at most four candidates. The independent success probabilities
+for these pairs are \(p^2/9^d\).
+For a fixed direction and tuple test the patterns
+\(\{v\}\cup\{v-\delta_w:w\in D\}\) modulo \(m\).
+There are at least \(c_dN\) choices of \(v\) in the small box
+for a constant \(c_d>0\). At most \(q\) patterns meet zero,
+and a greedy choice removes at most \(q^2\) patterns at a time.
+The event that every distinct residue in a pattern has the
+specified direction label has probability at least \(p^q\).
+Events on disjoint patterns are independent.
+Since \(p^2\ge p^q\), each failure probability is at most
+\(\exp(-c'_d Np^q)\) for some \(c'_d>0\) and large \(m\).
+There are at most \((4m+1)^d+2dN^{q-1}\) tests.
+Choose \(K_d\) sufficiently large, so the total failure
+probability tends to zero. The expected number reserved is at
+most \(1+(2d+1)Np\), so with probability at least one half it
+is at most twice that. This gives both properties and the
+claimed size.
+
+\emph{Placing the tags.}
+Use the same representative in every shape on \(H\).
+Keep the core, put \(v-me\) at each protected site \(v\in P_e\),
+and use centered representatives elsewhere on \(H\), including
+zero. Outside \(H\) start with centered representatives in
+\([-m/2,m/2]^d\). Choose \(n+r-1\) of them as tags \(z_t\),
+\(1\le t\le n+r-1\), assuming for now there is room.
+Let \(b_\ell(j)\) be the bits of \(j\) in \(n\) places,
+extended by zero outside \(1\le\ell\le n\).
+In \(R_j\) replace \(z_t\) by
+\[
+ z_t+m h_t(j),\qquad
+ h_t(j)=\sum_{i=1}^r b_{t-i+1}(j) w_i .
+\]
+These shifts lie in \(L\). On a grid colored constantly along
+\(L\), each tag just translates each coset of \(L\) into itself
+bijectively. This proves sufficiency.
+
+\emph{Forcing the grid.}
+Consider an arbitrary real tiling. Two distinct placements
+at distance at most \(2m\) in the sup norm differ by an element
+of \(m\mathbb Z^d\). Otherwise round their displacement in
+each coordinate up or down to an integer, keeping the error
+strictly below one and avoiding \(m\mathbb Z^d\). This is
+possible because \(m>1\). Two core cubes then overlap in
+positive volume. Coincident placements are excluded by the
+common cube at zero.
+
+Fix a placement \(c\) and direction \(e\).
+Choose a single \(x\in(0,1)^d\) such that each
+\(c+v+x\), \(v\in P_e\), is covered by exactly one open unit
+cube. This uses only finitely many full-measure conditions,
+since the placements are countable by disjoint open interiors.
+For a fixed \(w\in D\), consider all donors \(c'\) covering
+these test points by shifted tags \(z_t+mw\).
+Any two such donors are at distance at most \(m/4+m+1<2m\)
+by subtracting their covering relations. Hence they are all
+congruent modulo \(m\mathbb Z^d\). For this \(w\) the covering
+relation gives
+\[
+ z_t=v+\lfloor c-c'+x\rfloor-mw ,
+\]
+where the floor is coordinatewise. Thus all these donors use
+tag residues \(v-\delta_w\) with the same \(\delta_w\in G\).
+Take any \(\delta_w\) if no such donor occurs.
+At the protected site supplied by the second property all
+these residues are reserved. No shifted tag can cover its
+test point. Every other cube corner has norm at most \(3m/2\),
+so its donor lies within \(m/8+3m/2+1<2m\) of \(c\).
+The donor is therefore on the same grid. The only possible
+corner has residue \(v\) and hence equals \(v-me\), forcing
+the placement \(c+me\). Iterating gives the whole grid.
+A nearest grid point rules out any further placement by the
+core test.
+
+\emph{Reading all bits.}
+Write \(a(y)\) for the color at \(c+my\), and
+\(B_\ell(y)=b_\ell(a(y))\).
+Exact coverage in the tag residue \(z_t\) says that
+\[
+       F_t(y)=y+\sum_{i=1}^r B_{t-i+1}(y)w_i
+\]
+is a bijection of \(\mathbb Z^d\). We show successively in \(t\)
+that \(B_{t-i+1}\) is invariant under \(w_i\) for every \(i\).
+For fixed \(t\) the earlier steps already give invariance
+of this bit under \(w_1,\ldots,w_{i-1}\), since for \(j<i\)
+its test in direction \(w_j\) has index \(t-i+j<t\).
+Bits outside the given range vanish.
+
+Restrict to an \(L\)-coset, using the \(w_i\) as coordinates.
+Each output coordinate \(i\) depends only on coordinates
+\(i,\ldots,r\). The induced map on every suffix of coordinates
+is bijective. Surjectivity follows at once. If two distinct
+suffixes had the same image, restrict the omitted \(a\)
+coordinates in each fiber to \([-M,M]^a\).
+Injectivity would imply
+\(2(2M+1)^a\le(2M+2)^a\) because each displacement is zero
+or one in each coordinate. This fails for large \(M\).
+Now fix coordinates \(i+1,\ldots,r\). Bijectivity on this
+suffix and on the suffix starting at \(i\) gives a bijection
+of the \(i\)-th line of the form \(u\mapsto u+B(u)\)
+with \(B(u)\in\{0,1\}\). A change from zero to one omits a
+point, and a change from one to zero repeats one. Hence the
+bit is invariant under \(w_i\). This proves the induction.
+Every bit is tested in every direction, so the coloring is
+constant on each \(L\)-coset.
+
+Finally choose the least sufficiently large odd \(m\) for
+which \(N-A_dN^{1-1/q}(\log N)^{1/q}\ge n+r-1\),
+where \(A_d\) bounds the reservation cost. The subtracted
+quantity is \(o(N)\) and consecutive odd \(d\)-th powers
+have ratio tending to one. Thus \(N=(1+o(1))n\), as required.
+\end{proof}
+
+In applying this construction to \cite[Corollaries 1.2 and 1.3,
+proofs on p.~9]{f155mss}, aperiodicity passes from the quotient
+to the lattice and the decision procedure goes the other way.
+The two closing sentences need the corrections given in the appendix.
+
+\subsection{How many positions detect a forbidden word?}
+
+In the arithmetic part use a prime \(p\ge5\), \(p+1\le N\le p^2\),
+\(I=\{0,\ldots,N-1\}\) and \(\Sigma=\mathbb F_p^\times\).
+In the convention of OpenAI \cite[Definition 2.1]{f155oai},
+a word \(w:I\to\Sigma\) is allowed if some integers \(a,b\),
+not both multiples of \(p\), give \(w(n)\) by the following rule.
+Read \(an+b\) modulo \(p\) when nonzero modulo \(p\). If it
+vanishes, divide by \(p\) and again read the residue when
+nonzero. At multiples of \(p^2\) any letter is possible.
+At width \(p^2\) this is precisely the arithmetic rule of
+Greenfeld and Tao \cite[Definition 4.5, p.~15]{f155gtu}.
+
+The original system tests every forbidden word on the whole
+interval \cite[\S3.4, pp.~9--11]{f155oai}. We can instead test
+short restrictions. Say that a set of observed positions refutes
+a word if no allowed word agrees there.
+
+\begin{theorem}[Four positions]\label{f155:four}
+For every prime \(p\ge5\), every forbidden word on
+\(I=\{0,\ldots,N-1\}\) is refuted by at most four positions.
+For each such prime some forbidden word agrees on every three
+positions with an allowed word depending on those positions.
+\end{theorem}
+
+\begin{proof}
+The primary form is a nonzero affine polynomial over
+\(\mathbb F_p\). If its root is \(r\), taken in
+\(\{0,\ldots,p-1\}\), its slope \(a\) is nonzero and the values
+on \(r+p\ell\) are given by \(a\ell+\gamma\), free at zero.
+Conversely every \(\gamma\) occurs, by lifting the form to
+\(a(n-r)+p\gamma\). For a specified value \(u_\ell\) the test is
+\[
+  \gamma\in\{-a\ell,u_\ell-a\ell\}.
+\]
+
+Suppose first that some residue class \(r\) has two different
+values. These two observations force a root at \(r\).
+Each observation off \(r\) then specifies the slope. A disagreement
+refutes the word in four positions. Otherwise keep one observation
+off \(r\). An empty intersection of the displayed pairs is witnessed
+by at most three pairs, since each element of the first must be
+excluded somewhere. If their labels differ they force the root
+themselves. If the labels all equal \(u\), two of these pairs
+are already disjoint. Indeed, three distinct indices with all
+pairwise differences in \(\{u/a,-u/a\}\) would imply
+\(2u/a=\pm u/a\), impossible. Keep a disjoint pair and add
+one label different from \(u\) on this class to force the root.
+In every case at most four observations suffice.
+
+We may now suppose the word is \(f(n\bmod p)\), with \(f\)
+nonconstant, since constant words are allowed. Pick residues
+\(x,y\) with different values. A primary form fitting these two
+observations takes at each of them either the observed value or
+zero, with simultaneous zeros excluded. This gives three nonconstant
+lines. At each other residue, except possibly the root of the line
+through both observations, at least one of the three lines must
+match the observed value exactly, or we have a refutation on
+three positions. Counting the four exact matches already at
+\(x,y\), there are at least \(4+p-3\) incidences, more than six for \(p\ge7\).
+
+For \(p=5\), if there are only two values, three equal ones
+force a constant and one more refutes it. Otherwise choose
+\(x,y\) with distinct values that are not negatives.
+Normalize the argument to send \(x,y\) to \(0,1\) and divide
+values by \(f(x)\). Write \(h=f(y)/f(x)\). The lines are
+\(1+(h-1)t,1-t,ht\). At \(t=1/(1+h)\), distinct from \(0,1\),
+the last two coincide and the first is nonzero. Thus unless
+there is already a triple refutation, the first has a third
+match or the other two give an extra incidence above the count
+of six.
+
+In all cases still under consideration some line
+matches at three distinct residues. These observations force it,
+since any competing form must agree with at least two of them
+away from its own possible root. A mismatch away from the forced
+root supplies the fourth position.
+
+It remains that \(f(n)=a(n-r)\) off \(r\), with \(f(r)=u\ne0\).
+Take the two residues \(r+t,r+2t\), choosing \(t\ne0\) with
+\(u\ne\pm 2at\). At \(r\) the alternative lines vanishing at
+one of those two residues give \(2at\) or \(-2at\). Thus a
+single observation on \(r\) excludes both alternatives.
+Since the word fails, the secondary pairs on \(r\) have empty
+intersection. By the equal-label argument above, two observations
+on \(r\) have index difference
+\(\ell-\ell'\notin\{0,u/a,-u/a\}\). Their displayed pairs are
+disjoint, excluding the remaining form.
+
+For sharpness take \(r=0,\ a=1,\ u=2\). The root positions
+\(0,p\) have incompatible secondary pairs, and the two other
+positions just constructed exist already at width \(p+1\). With at most one observation
+on \(r\), use the original line and choose the secondary
+parameter to fit. With at least two there, at most one other
+residue occurs in a triple. Interpolate the value \(u\) at \(r\)
+and the other prescribed value by a primary form, or use a
+constant if there is no other residue. Neither prescribed value
+is zero.
+\end{proof}
+
+\subsection{Two columns suffice}
+
+An array \(W:I\times\mathbb Z\to\Sigma\) satisfies the
+\emph{line rule} if the word \(n\mapsto W(n,dn+e)\)
+is allowed for every pair of integers \(d,e\).
+The substitutions \(m\mapsto am+bn+c\), with integer coefficients,
+preserve the rule by composition
+\cite[Proposition~3.4, pp.~12--13]{f155gtu}.
+
+Greenfeld and Tao first obtained nonperiodicity by successively
+deleting rows in a different rule based on powers of two
+\cite[Theorem~7.8, p.~33 and Proposition~9.7, p.~44]{f155gt}.
+For the prime rule their classification
+\cite[Theorem~4.6, pp.~15--16]{f155gtu} takes \(p>48\),
+\(p^2\mid N\) and every column nonconstant. The obstruction in
+\cite[Proposition~2.4, pp.~5--6]{f155oai} takes \(p>200\)
+and \(N=p^2\). Eight columns suffice for the general choice
+of two distinct residues at five. We will also use a six-column
+variant with a specified pair.
+
+\begin{lemma}[First digit]\label{f155:affine}
+For a prime \(p\ge5\) and \(N\ge\max(8,p+1)\), every array satisfying
+the line rule agrees with a unique nonzero affine form
+\(H(n,m)=An+Bm+C\) over \(\mathbb F_p\) wherever \(H\ne0\).
+\end{lemma}
+
+\begin{proof}
+We replace the search for an exception-free square in
+\cite[Lemma~4.8, pp.~18--20]{f155gtu} by a comparison of whole
+row forms. For row \(i\) let \(f_i(n)=a_i n+b_i\) be its
+nonzero primary form. Seek four consecutive rows on which one
+affine form restricts to the given row forms except where its
+restriction vanishes identically. We number rows locally from zero.
+
+First let \(p\ge11\). For each sign \(\epsilon=\pm1\), consider
+the four-vector
+\[
+ V_\epsilon(x)=\big(f_i(x+\epsilon i)\big)_{i=0}^3.
+\]
+At least \(p-2\) start residues \(x\) allow the four cells to fit
+in the strip. Delete at most four residues at which some entry
+vanishes. At the remaining five or more residues these are the
+actual entries. By the diagonal rule each vector lies either in
+the plane \(U\) of affine functions of \(i\), or in one of
+\[
+ U_j=\operatorname{span}\big((i-j)_{i=0}^3,\mathbf e_j\big),
+       \qquad 0\le j<4 ,
+\]
+where \(\mathbf e_j\) is the corresponding coordinate vector.
+Indeed the exceptional position of a nonconstant diagonal form,
+if present, is its root.
+
+For each sign the entire affine line of vectors is in one of
+these planes. Otherwise each plane contains at most one sample,
+so \(U\) must be hit. Projecting modulo \(U\) now puts the
+remaining images on one line through zero. But the images of
+the four \(\mathbf e_j\) span distinct lines, since an affine
+function vanishing in two positions is zero. This is impossible.
+
+Write \(a=(a_i)\), \(b=(b_i)\), \(ia=(i a_i)\).
+The two chosen planes contain \(a\), and respectively contain
+\(b+ia\) and \(b-ia\). If both are \(U\), then \(a,ia\in U\),
+so \(a\) is constant and \(b\in U\).
+Two distinct \(U_j\)'s intersect trivially by the same
+two-position test, so they cannot occur. For the pair \(U,U_j\),
+\(a\) is proportional to \(i-j\). Off \(j\), \(ia\) is affine
+at three indices, forcing that proportionality factor to vanish.
+Then \(b\in U\cap U_j\) gives the impossible \(f_j=0\).
+Finally if both are \(U_j\), off \(j\) both \(a\) and \(ia\)
+are proportional to \(i-j\), so \(a_i=0\) there. Thus off \(j\)
+we have \(b_i=\lambda(i-j)\), as required.
+
+For \(p=5,7\) here is a finite check on five rows and eight
+columns. The table counts surviving lists of row forms by length.
+\[
+ \begin{array}{c|rrrrr}
+ p\backslash\text{length}&1&2&3&4&5\\\hline
+ 5&6&144&667&175&0\\
+ 7&8&384&457&4&0
+ \end{array}
+\]
+The following loops specify the entire check.
+Start with every nonzero pair \((a_0,b_0)\) whose first nonzero
+entry is one, by common scaling. At each step append every
+nonzero pair in \(\mathbb F_p^2\). Discard a list if either
+test applies to any consecutive sublist, reindexed from zero.
+\begin{enumerate}
+\item For a sublist of length four, some
+\((A,B,C)\ne(0,0,0)\) has
+\((A,Bi+C)\in\{(0,0),(a_i,b_i)\}\) at all four indices.
+\item For some sign and some integer \(x\) with
+\(0\le x+\epsilon i<8\) throughout the sublist, no nonzero
+pair \((u,v)\) satisfies
+\[
+      ui+v\in\{0,f_i(x+\epsilon i)\}
+        \quad\text{whenever } f_i(x+\epsilon i)\ne0.
+\]
+\end{enumerate}
+The first test finds the desired rows. The second excludes an
+impossible diagonal. The zero final counts therefore suffice.
+
+Now use the propagation argument of
+\cite[Theorem~4.7, pp.~20--21]{f155gtu}.
+On a diagonal through four successive rows already covered,
+the restriction of \(H\) is either identically zero or agrees
+with the primary form at at least two distinct residues, by
+omitting the two possible roots. Hence the whole diagonal agrees
+where required. Every cell just above or below the four rows can
+use such a diagonal since there is room for four steps in at
+least one horizontal direction. Iteration covers the strip.
+For uniqueness, two such forms agree outside at most \(2p\)
+points of \(\mathbb F_p^2\). Their difference vanishes at more
+than \(p\) points and hence identically.
+\end{proof}
+
+For a nonzero \(p\)-adic integer \(z\), let \(f(z)\) be its
+first nonzero digit, namely the residue of \(p^{-\nu_p(z)}z\),
+and put \(f(0)=1\) \cite[Definition~4.1, pp.~13--14]{f155gtu}.
+
+\begin{theorem}[Sharp strip width]\label{f155:arith}
+Let \(p\ge5\) be prime and \(N\ge\max(8,p+1)\).
+If an array satisfying the line rule has two nonconstant columns
+at indices distinct modulo \(p\), there are unique
+\(B\in\Sigma\) and \(D,E\in\mathbb Z_p\) such that
+\[
+     W(n,m)=B f(m-Dn-E)\qquad(m\ne Dn+E).
+\]
+The remaining entries are arbitrary, subject only to forming
+an allowed word if \(D,E\) are both ordinary integers.
+Conversely all these choices work. In each column and for every
+integer \(M>0\), the proportion of rows \(m\) in \([-T,T]\)
+with \(W(n,m+M)\ne W(n,m)\) tends as \(T\to\infty\) to
+\[
+ p^{-\nu_p(M)}\left(1-\frac{2}{p(p-1)}\right).
+\]
+In particular no column has a positive period. The width bound
+for this obstruction is best possible among widths at least two.
+\end{theorem}
+
+\begin{proof}
+In Lemma~\ref{f155:affine}, \(B=0\) would confine all varying
+columns to one residue. Thus \(B\ne0\), and every column takes
+all nonzero values. Choose digits \(u,v\) such that
+\(A+Bu=C+Bv=0\). As in
+\cite[\S4.2, pp.~22--25]{f155gtu}, shear by replacing
+\(W(n,m)\) with \(W(n,m+un+v)\), denoting the result by \(V\).
+Its first form is \(Bm\). We show that
+\(V_1(n,m)=V(n,pm)\) has first form
+\(A_1n+B_1m+C_1\) with \(B_1=B\).
+At this width we may have only the pair of positions \(0,p\)
+at which to read the next digit.
+
+Choose \(a,b\in\mathbb F_p\), using fixed integer representatives,
+and set \(X_a=V_1(0,a)/B,\ Y_b=V_1(p,b)/B\).
+If \(a\ne b\), sample \(V\) on
+\(m=pa+(b-a)n\). Its primary form must be \(B(b-a)n\),
+by comparison at \(p-2\) or more nonzero positions modulo \(p\).
+Thus the second digits at \(0,p\), divided by \(B\), differ by
+\(b-a\), with freedom at a vanishing digit. Equivalently
+\[
+ Y_b-X_a=b-a,\qquad X_a=a-b,\qquad Y_b=b-a
+\]
+are alternatives, at least one of which holds.
+Consequently the two-element sets
+\[
+        S_a=\{a,a-X_a\},\qquad T_b=\{b,b-Y_b\}
+\]
+meet for every \(a,b\), including \(a=b\).
+
+Two disjoint \(S_a\)'s would force every \(T_b\) inside their
+four-element union, impossible. The pairwise intersecting
+\(S_a\)'s cover the field, so they share a point \(h\).
+Indeed two distinct intersecting pairs give a common point,
+and any pair avoiding it completes a triangle, confining all
+pairs to those three vertices. Hence \(S_a=\{a,h\}\) for
+\(a\ne h\). To meet these \(p-1\) pairs every \(T_b\)
+also contains \(h\). We conclude
+\[
+          X_a=Y_a=a-h\qquad(a\ne h).
+\]
+If \(B_1=0\) and \(C_1\ne0\), these varying values contradict
+the form at \(n=0\). If \(B_1=C_1=0\), then \(A_1\ne0\).
+Every horizontal word of \(V_1\) has primary form \(A_1n\)
+by the same comparison. Equal second letters at \(0,p\)
+would have to be \(A_1\) or \(-A_1\), whereas \(B(a-h)\)
+takes \(p-1\) values. Thus \(B_1\ne0\), and comparison at
+\(n=0\) outside the two possible roots gives \(B_1=B\).
+
+Repeat with \(V_1\). At each step the first form determines
+the two shear digits uniquely. Summing the successive digits
+with weights \(1,p,p^2,\ldots\) gives \(D,E\), respectively.
+After \(j\) steps the residual arguments are exactly
+\((m-D_j n-E_j)/p^j\), where \(D_j,E_j\) are the partial
+sums and we have restricted to cells where this quotient is
+integral. Reading the first nonzero digit proves the formula.
+Conversely any parameters giving that formula determine the
+same first form, then the same first digits and the same
+residual formula with the leading digits removed. This proves
+uniqueness. Compare \cite[Remark~4.11, pp.~26--27]{f155gtu}.
+
+On a test line the argument of \(f\) is
+\((d-D)n+e-E\). If both coefficients vanish the line itself
+must carry an allowed word. Otherwise divide out the highest
+common power of \(p\), multiply the coefficients by an integer
+lifting \(B\), and reduce modulo \(p^2\). This gives a witness,
+even when some entries on the line are arbitrary at exact zeros.
+This proves the converse.
+
+For the density, write \(k=\nu_p(M)\) and \(h'=M/p^k\bmod p\).
+The labels agree unless \(m\equiv Dn+E\pmod{p^k}\).
+Within that progression the next digit is uniform on
+\(\mathbb F_p\) and changes by \(h'\). Unless it is \(0\)
+or \(-h'\) the two labels differ. In either exceptional case
+one digit is fixed and nonzero and the other is the first
+nonzero digit farther along, uniform on \(\Sigma\).
+Indeed each further specified nonzero digit after \(j\)
+additional zeros has relative density \(p^{-j-1}\), and the
+tail after \(J\) zeros has density at most \(p^{-J}\).
+This gives the stated limit, unaffected by isolated exact zeros.
+
+At widths \(2\le N\le p\) take the period-\(p\) array equal
+to \(m\bmod p\) when nonzero and to one otherwise.
+A nonconstant primary form on a line has at most one root
+position, where the second digit can be chosen freely by
+lifting the constant coefficient. A constant primary residue
+gives a constant word. For \(p=5\) and \(N=7\) alternate the rows
+\[
+ (1,1,2,3,4,1,1),\qquad (1,1,4,3,2,1,1),
+\]
+with witnesses \((1,0),(4,1)\). They differ only at \(2,4\),
+so any integer-slope line reads one of the two words.
+Truncate to six columns for the remaining case.
+The prime restriction also matters. At \(p=3,N=9\), alternate
+\[
+ (2,1,1,2,2,1,2,2,1),\qquad (2,2,1,1,2,1,2,2,1)
+\]
+with witnesses \((1,2),(2,6)\). Now only positions \(1,3\)
+differ, again of the same parity. At \(p=2\) the alphabet
+is a singleton.
+\end{proof}
+
+\begin{corollary}[Model and line maps]\label{f155:model}
+The array \(W(n,m)=f(m)\) satisfies the line rule, with
+\(W(n,1)=1,\ W(n,2)=2\). For \(x\in\mathbb Z^2\) put
+\(L_n(x)=x_2+nx_1\) and \(u_n=(1,-n)\).
+Then \(L_n\) is onto with kernel \(\mathbb Zu_n\).
+The word \(n\mapsto f(L_n(x))\) is allowed, and is constant
+\(t\) for \(x\equiv(0,t)\pmod p\), \(t\in\Sigma\).
+\end{corollary}
+
+\begin{proof}
+Take \(B=1,\ D=E=0\), giving the zero row the constant word
+one. This is the model of \cite[Lemma~2.5, p.~6 and (2.1),
+p.~7]{f155oai}, also covered by
+\cite[Theorem~4.6(i), pp.~16--17]{f155gtu}.
+The column values are immediate from the first digit.
+We have \(L_n(0,m)=m\), and \(L_n(x)=0\) forces
+\(x=x_1u_n\). The word reads one test line, with every entry
+of residue \(t\) in the stated case.
+\end{proof}
+
+\subsection{Six columns when the two varying columns are prescribed}
+
+The alternating example at width seven varies in columns two
+and four. The tiling construction can prescribe \emph{which}
+two columns vary. This distinction permits a shorter strip.
+
+\begin{lemma}[Six columns]\label{f155:six}
+For \(p=5\) and \(N=6\), an array satisfying the line rule with nonconstant columns zero and one has no positive vertical period. More generally, if integers \(u,v\) satisfy \(W(n,m+v+nu)=W(n,m)\) for every \(n,m\), then \(u=v=0\).
+\end{lemma}
+
+\begin{proof}
+We first show that a vertically periodic array has a first
+form as in Lemma~\ref{f155:affine}, provided either columns
+zero and one or columns zero and five are both nonconstant.
+The second pair will be needed after a change of scale.
+We use Greenfeld and Tao's rule and affine substitutions
+\cite[Proposition~3.4, pp.~12--13 and Definition~4.5, p.~15]{f155gtu}.
+The finite test uses five consecutive rows.
+
+Let \(\mathcal W\) be the allowed words of length six.
+A window is a list of five words from \(\mathcal W\), indexed
+by rows \(0,\ldots,4\), such that every integer-slope test line
+restricted to the window extends to a member of \(\mathcal W\).
+Call the window affine if there is a nonzero form
+\(An+Bm+C\) over \(\mathbb F_5\) agreeing with the array
+where the form does not vanish. We use two finite facts.
+\begin{enumerate}
+\item An affine and a nonaffine window cannot overlap in four
+successive rows, in either order.
+\item Draw a directed edge for each nonaffine window from its
+first four rows to its last four. Within any strongly connected
+component containing an edge on a cycle, either column zero
+is constant or both columns one and five are constant.
+\end{enumerate}
+Here a column is constant across all words in all vertices of
+the component. A periodic list of windows gives a closed walk.
+The two facts force all its windows to be affine under the
+indicated hypotheses. On four overlapping rows two such forms
+agree after translating their row indices. Indeed each has at
+most five zeros on the twenty residue pairs there. Their
+difference vanishes at ten or more pairs and so is zero.
+This gives a single form on the whole array.
+
+Here are complete finite loops for the two facts.
+\begin{enumerate}
+\item Try \(0\le a,b<25\), excluding \(5\mid a,b\) simultaneously.
+List the words prescribed by \(an+b\), allowing all four choices
+at zeros modulo \(25\), and discard repetitions. There are
+108 words. Every pair of positions takes all sixteen possible
+pairs of letters. Each word has a unique nonzero primary form,
+since two such forms would agree away from their two possible
+roots, at three or more residues.
+\item Start with all words whose first entry is one, by common
+nonzero scaling. Append every member of \(\mathcal W\), until
+there are five rows, discarding lists by the following rule.
+For newest row \(j\), each \(0\le n<6\),
+\(\epsilon\in\{-1,1\}\) and \(d\in\{1,2\}\), read the entries at
+\[
+        (n+\epsilon t,j-dt),\qquad t=0,1,\ldots
+\]
+until leaving the rectangle. Require some word in
+\(\mathcal W\) to agree in all those columns. Only lines
+containing a new entry need testing, and larger absolute slopes
+meet at most two rows of the window. The surviving numbers at
+lengths one through five are
+\[
+               27,\quad2916,\quad31120,\quad25466,\quad132495.
+\]
+\item Restore all four multiples of each remaining window.
+For each nonzero \((A,B,C)\in\mathbb F_5^3\) check whether
+in each row \(j\) the pair \((A,Bj+C)\) is zero or equals
+that row's primary coefficients. This is equivalent to the
+affine test by uniqueness. There are \(526868\) affine and
+\(3112\) nonaffine windows. Intersect the sets of four-row
+primary prefixes of either kind with the corresponding suffixes
+of the other. Both intersections are empty.
+\item Use the actual rows, including letters at roots, for
+the directed graph above. Starting from each vertex close under
+outgoing edges, then separately under incoming edges. Intersect
+the two sets to get its component. Count distinct components
+with at least one internal edge, and count the distinct letters
+in each of the three indicated columns in that component.
+The results are
+\[
+\begin{array}{c|rrrrr}
+\text{internal edges}&2&3&6&12&80\\ \hline
+\text{components}&8&24&32&8&8\\
+\text{violations of the second fact}&0&0&0&0&0 .
+\end{array}
+\]
+\end{enumerate}
+
+Suppose now that columns zero and one vary and the array has
+a positive vertical period \(M\). In its first form \(B\ne0\),
+since a form independent of \(m\) allows variation only in one
+residue class of columns. Comparing at column zero away from
+the two possible roots before and after the shift gives \(5\mid M\).
+
+Apply the shear of Theorem~\ref{f155:arith} to obtain a first
+form \(Bm\) on \(V\), then put \(V_1(n,m)=V(n,5m)\).
+It has period \(M/5\). The two-position argument there up
+to the common point \(h\) uses only columns zero and five,
+the first form of \(V\), and the line rule. In particular
+\[
+ V_1(0,a)=V_1(5,a)=B(a-h)\qquad
+ (0\le a<5,\ a\not\equiv h\bmod 5).
+\]
+Thus both columns vary. By the finite test \(V_1\) has a first
+form \(A_1n+B_1m+C_1\). If \(B_1=0\), variation at zero
+forces \(C_1=0\), hence \(A_1\ne0\). Every horizontal row
+then has primary form \(A_1 n\). Its secondary values at
+zero and five come from \(\gamma,\gamma+A_1\), free at a
+vanishing entry. Equal letters would have to be \(A_1\) or
+\(-A_1\), contradicting the four distinct displayed values.
+So \(B_1\ne0\). This forces variation in every column.
+We have obtained a smaller positive period for another array
+with both first columns varying, an infinite descent.
+
+Finally, if \((u,v)\ne(0,0)\), at most one column has
+\(v+nu=0\). All others have a common positive period.
+If there is an exceptional column, repeat an interval in it
+with length a sufficiently large multiple of that period.
+Choose the interval to include two unequal witnesses if this
+is one of the first two columns. Every test line still reads
+an allowed word. Indeed translate that line vertically by a
+multiple of the chosen length to put its exceptional entry
+inside the interval. All other entries are unchanged by this
+translation. This produces the excluded periodic array.
+\end{proof}
+
+\paragraph{Comparison with earlier AI work.}
+The UnstableMaths notes \cite[Improvement~1]{f155Unstable}
+credit Codex in the first round, reviewed by agy and Claude,
+with a five-row argument for \(p\ge5\) at width \(p^2\).
+Many parallel diagonals in one residue class then cross a band.
+Varying second digits force a shared root, and the two diagonal
+directions force a common row slope. The notes report Wrat checks
+of finite unsatisfiability certificates at \(p=5,7,11\).
+At width six even the five-row test leaves nonaffine windows.
+Here the overlap graph and the locations of the two varying
+columns exclude them in a periodic array. For \(p=3\) at width
+nine the same notes report a different proof with all columns
+varying, using period decompositions by Fable (xhigh), Carbon
+and Claude, including Carbon's Theorems~A and~B.
+
+The size comparison depends on the tests retained.
+At \(p=5\) the bound \(|T|>10^{734}\) in
+\cite[Improvement~5, round~8]{f155Unstable} concerns the original
+cycle family, even when reduced to all single-support tests.
+In round~12 Carbon (high), Proposition~A, uses one generator
+shift on every nonzero input to replace a family of maps by
+one test, and combines dependence tests by the Chinese remainder
+theorem. In round~14 the notes report a \(p=3\) design with
+\(75\) tiles before stacking, stacking prime \(10303\), and a
+\(24\)-cell block under their face condition. With \(L\) equal to
+\(81\) times the product of the first \(42\) primes other than
+\(3\), this gives \(24\cdot10303L<6.89\cdot10^{81}\).
+These are comparisons with reported designs. Our proof requires
+neither their period classification nor their certificates.
+
+\subsection{A cyclic alphabet of coordinates}
+
+We now encode the array by a finite list of tiling equations
+with a common unknown. The graph method goes back to Greenfeld
+and Tao \cite[Proposition 4.1, pp.~16--18]{f155gtn} and
+\cite[Theorem 4.1, pp.~13--14]{f155gt}. We use the cyclic
+coordinate design of OpenAI \cite[\S\S3--5, pp.~7--19]{f155oai}.
+Three changes matter for size. We use six or eight ordinary
+channels, test at most four at once and give a single tile for
+each such test. Two disjoint sets of letters in place of two
+prescribed words allow a smaller seed coordinate.
+
+Take \(p=5,\ N\in\{6,8\}\), and write \(Z_b=\mathbb Z/b\mathbb Z\).
+As above put \(L_n(x)=x_2+nx_1\) and \(u_n=(1,-n)\).
+The channels \(i\) are the members of
+\(\mathcal I=I\sqcup\{\eta_1,\eta_2\}\). The ordinary channel
+\(n\) has labels \(J_n=\Sigma\), and each seed \(\eta_t\) has
+one label \(*\). Put \(S=Z_5^2,\ s(x)=x\bmod5,\ D=25\).
+We shall use the partition
+\[
+  H_1=\{1,2\},\qquad H_2=\{3,4\}
+\]
+of the alphabet. The purpose of seed \(t\) is to require, at some
+point, letters in \(H_t\) in channels \(0,1\).
+
+For each \(i\) choose primes \(a_i,b_i\), all distinct and
+different from five, with \(a_{\eta_1}=2,\ a_{\eta_2}=3\) and
+both seed values of \(b_i\) greater than \(D\). For each \(i,j\)
+choose a new prime
+\[
+   r_{ij}=A_{ij}a_i+B_{ij}b_i,\qquad A_{ij},B_{ij}\ge0
+\]
+with integral coefficients. Indeed, any prime above
+\((a_i-1)b_i\) permits this by first taking \(0\le B_{ij}<a_i\)
+in the right residue class modulo \(a_i\). A prime divisor of
+one plus a factorial supplies a prime beyond any finite bound.
+Put
+\[
+ r_i=\prod_{j\in J_i}r_{ij},\quad
+ K_i=Z_{r_i}=\prod_{j\in J_i} Z_{r_{ij}},\quad
+ P_i=Z_{a_i}\times Z_{b_i},\quad
+ K=\prod_iK_i,\quad P=\prod_iP_i .
+\]
+Here and below the residue map for pairwise coprime moduli
+is bijective because the product divides any simultaneous
+multiple and the two finite sets have equal size. Thus
+\[
+ V=Z_D\times\prod_i(Z_{r_i^2}\times P_i)
+ \quad\text{is cyclic},\qquad G=\mathbb Z^2\times V.
+\]
+Only the \emph{size} of \(S\) occurs in \(V\).
+
+Write points as \((x,z,(v_i,c_i)_i)\). Project to
+\((x,k)\in\mathbb Z^2\times K\) by \(k_i=v_i\bmod r_i\).
+Tiling by the kernel \(H_0\) is exactly the condition that
+our unknown set \(A\) is the graph of one point per fiber.
+Write \(z,c_i\) for the corresponding output functions, and
+parametrize the remaining freedom by \(\beta_i\in K_i\) via
+\[
+ v_i=x_1+[k_i-x_1]_{r_i}+r_i\beta_i\pmod{r_i^2},
+\]
+where the bracket gives the least nonnegative representative.
+This is a bijection on each fiber. Adding \(h\) to \(x\) and
+\(h_1\) to \(v_i\) leaves \(\beta_i\) unchanged.
+
+\begin{lemma}[One tile per cycle]\label{f155:cycle}
+Graph tilings can be required by finitely many further equations
+to satisfy
+\[
+ \begin{aligned}
+ c_n&=g_{n,x}(k_n)\text{ depending only on }(L_n(x),k_n),\\
+ c_{\eta_t}&=g_{\eta_t,x}(k_{\eta_t})
+ \text{ depending only on }(s(x),k_{\eta_t}).
+ \end{aligned}
+\]
+Call a label active at \(x\) if changing just its digit can
+change \(g_{i,x}\). For distinct channels in any nonempty cycle,
+one more tile forbids simultaneous activity of a choice from a
+prescribed nonempty set of labels in each, at every \(x\). These equations leave \(z\) and
+all \(\beta_i\) unrestricted.
+\end{lemma}
+
+\begin{proof}
+For invariance of \(c_i\) under a base shift \(\sigma\), take
+a lift \(g\) with zero \(i\)-output, put
+\(E=\{h\in H_0:c_i(h)=0\}\) using coordinate projection,
+and use the tile \((H_0\setminus E)\sqcup(g+E)\).
+Over any base point the first part fills exactly the outputs
+different from its \(c_i\), and the second fills exactly the
+one at the preceding base point. All other coordinates are free
+once each. Require invariance under the other low digits and
+under \(\mathbb Z u_n\) for ordinary \(n\), or \(5\mathbb Z^2\)
+for a seed. Generators suffice. The kernel of \(L_n\) is
+\(\mathbb Z u_n\), giving precisely the stated dependencies.
+
+For a cycle let \(d_i(e)\) be the simultaneous unit step on the selected
+digits of \(K_i\) when the preceding component of \(e\in P\)
+is nonzero, and zero otherwise. Use zero off the cycle. Take all
+offsets with horizontal component zero, arbitrary \(z\), useful
+output \(e\) and all lifts of \(d_i(e)\) in \(Z_{r_i^2}\).
+Over fixed \((x,k)\) the test is exactly whether
+\[
+     e\longmapsto
+     \big(e_i+g_{i,x}(k_i-d_i(e))\big)_i
+\]
+is a permutation of \(P\), since every remaining coordinate
+can be filled uniquely. At a channel with no selected active digit the output is a
+fixed translation of \(e_i\). Recover that component first,
+then continue around the cycle. The components outside it
+are independent translations.
+
+Conversely, if a selected digit is active then changing the
+selected digits can change the output. The simultaneous unit step
+traverses their entire product by coprimality. Some adjacent pair
+along that orbit must therefore have different values.
+Choose \(k_i\) on the cycle with
+\(\epsilon_i=g_{i,x}(k_i)-g_{i,x}(k_i-d_i^*)\ne0\),
+where \(d_i^*\) is the simultaneous step there. Put \(\epsilon_i=0\)
+elsewhere. Then \(0\) and \(\epsilon\) collide at this \(k\).
+This also works for a cycle of length one. Thus the family of
+all maps in \cite[Lemma 3.2, pp.~9--10]{f155oai} can be
+replaced by the one test above. The single-label test and the simultaneous
+low shifts were already given by Carbon at high effort in the
+UnstableMaths project \cite[Improvement~5, round~12, Proposition~A]{f155Unstable} (2 December 2026).
+Here the same test works for sets of digits.
+\end{proof}
+
+Use the cycles in increasing order for every assignment on at
+most four ordinary positions with no extension to an allowed word.
+The list is finite and can be determined by testing primary forms
+and secondary parameters. For seed \(t\) forbid its activity
+together with any label outside \(H_t\) in either channel \(0,1\).
+Consequently whenever every ordinary active set is nonempty,
+\emph{any} selection from them yields an allowed word at that
+point by Theorem~\ref{f155:four}. This first version uses at most
+\(\sum_{j=1}^4\binom Nj4^j+8\) cycle tiles.
+
+\paragraph{A shorter finite list.}
+Here is a reproducible choice with 108 cycle tests at width eight and 62 at width six. This
+extra count is independent of the existence proof. A box specifies
+a nonempty proper subset of the four letters in each of three or
+four positions, leaving the others free. A cycle forbids the
+whole box. Encode each subset by the sum of \(2^{v-1}\) over its
+letters \(v\). The following loops give a finite certificate.
+\begin{enumerate}
+\item Enumerate words using \(0\le a,b<25\) in the definition
+of allowed words, excluding pairs both divisible by five, and taking every choice at zeros modulo 25.
+Keep distinct words. At width eight there are 156.
+\item For every three or four positions in increasing order
+enumerate masks \(1,\ldots,14\) on all but the last. Retain
+the allowed words meeting those masks. Skip an empty list.
+Use as last mask all letters missing from its last-position
+projection, skipping an empty mask. Reject if adding any omitted
+letter in an earlier mask still avoids all allowed words.
+At width eight there are 672 triples and 18408 quadruples.
+\item Start with all \(4^8-156\) other words. Choose a box
+containing the most remaining words, breaking ties by the
+lexicographically greatest tuple of (position, mask) pairs.
+Remove the words covered. The list empties in 106 steps.
+Traverse the chosen boxes backwards, erasing a box if all
+its words remain covered by other current boxes. Ten triples
+and 94 quadruples remain.
+\end{enumerate}
+For each of the two seeds and two ordinary positions, one more
+box excludes all letters outside the corresponding half. The
+other low digits at any channel need only one common generator,
+by coprimality. With the graph tile, 22 dependence tiles and
+the ten activation tiles below this gives at most 141 equations.
+
+For width six the same loops give 108 allowed words. There
+are 240 maximal triple boxes and 3528 maximal quadruple boxes.
+The greedy list has 58 quadruple boxes, none removed by the
+backward pass. Thus we need \(58+4\) cycles. There are now
+\(6\cdot2+2\cdot3=18\) dependence tiles, eight activation tiles
+and one graph tile, giving at most 89 equations.
+
+\subsection{Forcing activity and building one solution}
+
+We give the activation mechanism in detail. It is the essential
+additional constraint in OpenAI \cite[Lemmas 4.1--4.3 and 5.1,
+pp.~11--18]{f155oai}. A nonuniform list detects constant outputs.
+Its two uniform marginals will let us invert every coverage test.
+
+For \(i\) fixed abbreviate \(a_i,b_i\) to \(a,b\).
+List the elements \(e_\delta=(e_\delta^a,e_\delta^b)\) of \(P_i\)
+with multiplicity
+\[
+  \mu=1+[0,0]-[1,0]-[0,1]+[1,1],
+\]
+where \(1\) is the constant and brackets denote point masses.
+The list has \(ab\) indices \(\delta\in\Delta_i\). For each
+second coordinate \(\xi\), assign the \(a\) indices above it
+bijectively to \(Z_a\), writing the assigned value as
+\(e_\delta^a+\rho_a(\delta)\). Independently assign the \(b\)
+indices over each first coordinate bijectively to \(Z_b\) as
+\(e_\delta^b+\rho_b(\delta)\). These counts follow by summing
+the four corrections in either direction.
+
+For each \(l\in K_i,\ \delta\in\Delta_i\) take a horizontal
+shift \(h\) satisfying
+\[
+ h_1\equiv l\pmod{r_i},\quad
+ h_1\equiv\rho_a(\delta)\pmod a,\quad
+ h_1\equiv\rho_b(\delta)\pmod b.
+\]
+For ordinary \(i\) use \(h=h_1u_i\). For a seed \(i\) make
+one choice for each additional index \(\tau\in S\), requiring
+\(s(h)=\tau\) and \(h_1\equiv0\pmod{a_{i'}}\) where \(i'\)
+is the other seed. All these conditions are compatible by
+coprimality. Make the horizontal shifts within each tile
+distinct by adding multiples of the product of the moduli to
+the first coordinate, adjusting the second to preserve the
+slope for ordinary channels.
+
+Use one tile for \(i\). For each choice above include all
+offsets with this \(h\), with \(v_i\)-offset \(h_1\) and
+\(c_i\)-offset \(e_\delta\). At every other channel vary the
+\(v_j\)-offset over the subgroup of low digit zero and the
+\(c_j\)-offset over \(P_j\). Vary the \(z\)-offset freely
+for an ordinary test and set it to zero for a seed. These are
+ordinary finite sets, since indices with the same \(e_\delta\)
+have distinct shifts.
+
+\begin{lemma}[Activity]\label{f155:activity}
+For a graph with the prescribed dependencies, these tilings
+are equivalent to the following bijections at every target base
+\((x,k)\). Write \(x'=x-h\), \(k'_i=k_i-l\), \(k'_j=k_j\)
+for \(j\ne i\), and indicate evaluation at \((x',k')\)
+by a prime. The required maps are
+\[
+ \begin{aligned}
+ (l,\delta)&\mapsto(c_i'+e_\delta,\beta'_i)
+     &&\text{onto }P_i\times K_i,\\
+ (l,\delta,\tau)&\mapsto(c_i'+e_\delta,\beta'_i,z')
+     &&\text{onto }P_i\times K_i\times Z_D
+ \end{aligned}
+\]
+for an ordinary and a seed test respectively. They force an
+active label at every point of each ordinary channel and
+somewhere in each seed.
+\end{lemma}
+
+\begin{proof}
+For fixed indices, the source base is forced. The shear preserves
+\(\beta'_i\), while the freely varying offsets fill every
+remaining coordinate once. The indicated bijections therefore
+count the exact multiplicity in the entire fiber.
+
+If no digit is active in an ordinary channel at \(x\), then
+\(g_{i,x}\) is constant, say \(c_0\), by changing the digits
+successively. Every source has the same value since
+\(L_i(x-h)=L_i(x)\). Hence the first output \(c\) occurs
+\(r_i\mu(c-c_0)\) times instead of \(r_i\) for all \(c\),
+which is impossible.
+
+If a seed is nowhere active then \(c_i\) is a function on \(S\).
+Let \(Q\) be its histogram on \(P_i\). For fixed \(\delta\)
+the input \((s(x)-\tau,k_i-l)\) runs through \(S\times K_i\).
+The marginal count gives \(Q*\mu=D\) with convolution by
+summation. As \(\sum Q=D\), the mixed first difference of
+\(Q\) vanishes. Thus \(Q(\alpha,\xi)-Q(\alpha-1,\xi)\)
+is independent of \(\xi\). Summing from a minimizer
+\(\alpha_0\) of \(Q(\alpha,0)\) yields
+\[
+ Q(\alpha,\xi)=Q(\alpha,0)-Q(\alpha_0,0)+Q(\alpha_0,\xi).
+\]
+The two summands, the difference and the last term, are
+nonnegative integers. Summing them gives \(D=bU+aW\)
+with \(U,W\ge0\) integral. But \(b>D=25\) and \(a=2\) or
+\(3\), an impossibility.
+\end{proof}
+
+\begin{theorem}[A finite simultaneous system]\label{f155:system}
+These tiles in \(\mathbb Z^2\times V\) have a common tiling
+set. Every common tiling set has trivial period group.
+\end{theorem}
+
+\begin{proof}
+First suppose a common tiling set is given. Choose the least
+active label at every ordinary channel, ordering the letters
+as integers. The choice at \(n\) depends only on \(L_n(x)\);
+call it \(W(n,L_n(x))\). Each \(x\) gives an allowed word by
+the cycle tests, and all integer slopes and intercepts occur.
+For \(n=0,1\) both \(H_1\) and \(H_2\) occur, since the seeds
+are active somewhere and incompatible labels were excluded.
+The two columns are therefore nonconstant.
+A period of the graph with horizontal component \((u,v)\),
+multiplied by \(|V|\), leaves all finite coordinates fixed.
+It therefore gives a period \(|V|(v+nu)\) in column \(n\).
+At width eight, Theorem~\ref{f155:arith} forces each of these
+periods to vanish, so \(u=v=0\) by using \(n=0,1\). At width
+six Lemma~\ref{f155:six} gives \(u=v=0\) directly. Finally any nontrivial
+group of periods inside \(V\) would contain an element of
+prime order. Every such element is in \(H_0\), since in
+\(Z_{r_i^2}\) it is a multiple of \(r_i\) by squarefreeness
+of \(r_i\). A graph with one point per fiber cannot have a
+nonzero period in \(H_0\). This proves the obstruction.
+
+For existence choose the last nonzero digit model of
+\ref{f155:model} and write \(j_n(x)=f(L_n(x))\).
+At width six simply restrict the width-eight model, since every
+allowed word restricts to an allowed word with the same coefficients.
+We explain the inverse calculations because constant marginals
+alone would not guarantee unique coverage.
+
+\smallskip\noindent\emph{The blocks.}
+For each \(i,j\) partition the \(j\)-digit into \(A_{ij}\)
+blocks of size \(a\) and \(B_{ij}\) blocks of size \(b\).
+Label a block of size \(d\) bijectively by \(Z_d\), copying
+the partition for every choice of the other digits. A point
+of \(K_i\) with label \(y\) has output
+\(C_{ij}=(y,0)\) or \((0,y)\) according as \(d=a\) or \(b\).
+The permutation \(T_{ij}(t)\) adds \(t\) to its label within
+the same block. In an ordinary channel use
+\[
+    c_i=C_{ij}(k_i),\qquad \beta_i=T_{ij}(x_1)k_i,
+    \qquad j=j_i(x).
+\]
+Precisely digit \(j\) is active. At the source \(j_i(x')=j\).
+
+To recover \(l,\delta\) from a target \(((\alpha,\xi),\beta)\),
+read off the block of \(\beta\) and its label \(q\). If its
+size is \(a\) the equations force
+\[
+ e_\delta^b=\xi,\qquad
+ e_\delta^a+\rho_a(\delta)=\alpha+x_1-q,\qquad
+ y=\alpha-e_\delta^a .
+\]
+They give exactly one \(\delta\) by the first ordering. The
+label \(y\) in the known block gives \(k'_i\), hence \(l\).
+Conversely its high output has label
+\(y+x_1-h_1=q\), as required. For size \(b\) interchange
+\(a,b\) and \(\alpha,\xi\), using the second ordering. These
+inverses work also with a fixed seed parameter \(\tau\), as
+they use only the three initial congruences.
+
+\smallskip\noindent\emph{One shared coordinate.}
+The map \(s\mapsto(L_0(s),L_1(s))\) is a bijection of
+\(S\) with \(\mathbb F_5^2\). Choose \(S_{\eta_1}\) of size
+three over \(H_1^2\) and \(S_{\eta_2}\) of size four over
+\(H_2^2\). The sets are disjoint. In \(S_{\eta_1}\) label
+points by \(Z_3\). Split \(S_{\eta_2}\) into two copies of
+\(Z_2\) and the remaining eighteen points into three copies
+of \(Z_2\times Z_3\). Thus a point has a label \(y_i\in Z_{a_i}\)
+for each seed \(i\) outside whose region it lies. Write \(R(t)\)
+for addition of \(t\) to all available labels, preserving the
+region and copy. With a fixed bijection \(\lambda:S\to Z_D\)
+set
+\[
+ z=\lambda(R(x_1)s(x)),\qquad
+ (c_i,\beta_i)=
+ \begin{cases}
+ (C_{i,*}(k_i),T_{i,*}(x_1)k_i),&s(x)\in S_i,\\
+ ((y_i(s(x)),0),k_i),&s(x)\notin S_i
+ \end{cases}
+\]
+for the seeds. At an active seed \(t\), the two model letters
+are the nonzero residues of \(L_0,L_1\) and belong to \(H_t\).
+The graph therefore passes all dependence and cycle tests.
+
+For the seed bijection decode the target \(z\) as \(s''=\lambda^{-1}(z)\).
+This tells us the region and copy of \(s'=s(x)-\tau\).
+Any label for the other seed is its label at \(s''\) minus
+\(x_1\), since \(a_{i'}\mid h_1\). If \(s''\in S_i\) this
+recovers all of \(s'\), hence \(\tau\), and the block inverse
+applies. Otherwise the high target \(\beta\) fixes \(k_i'=\beta\)
+and \(l=k_i-\beta\). Apply the three displayed inverse equations
+for size \(a\) with \(q=y_i(s'')\), taking \(y=y_i(s')\).
+They uniquely specify \(\delta\) and the missing label of \(s'\),
+hence \(s'\) and \(\tau\). In both cases the already chosen
+offset with these indices has exactly the residues used in
+the inversion, so the recovered source works. This verifies
+both seed equations for the same graph.
+\end{proof}
+
+\subsection{One tile and its exact group of periods}
+
+\begin{lemma}[Stacking with injective projection]\label{f155:stack}
+Let \(F_1,\ldots,F_s\) be finite nonempty subsets of an
+abelian group \(G\). For any sufficiently large prime \(q\)
+there is a tile candidate \(F\subset G\times Z_q\) such that
+every common solution \(A\oplus F_i=G\) lifts to a tiling by
+\(F\) with translation set \(A\times\{0\}\). Every tiling set
+for \(F\) projects injectively onto a common solution, and
+its period group projects injectively into the period group
+of that solution.
+\end{lemma}
+
+\begin{proof}
+This is the stacking method of Greenfeld and Tao
+\cite[Theorem 3.1 and Lemma 3.2, pp.~10--11]{f155gt},
+with the fresh prime and within-color differences of OpenAI
+\cite[Lemma 6.1 and Proposition 6.2, pp.~19--20]{f155oai}.
+Color \(Z_q\) independently uniformly in \(s\) colors.
+For each nonzero \(d\), take the disjoint pairs
+\((2jd,(2j+1)d)\), \(0\le j<(q-1)/2\). The chance that
+some color misses some nonzero difference is at most
+\[
+  s(q-1)(1-s^{-2})^{(q-1)/2}<1
+\]
+for large odd primes. Thus choose classes \(E_i\) with
+\(E_i-E_i=Z_q\). Put \(F=\bigcup_i F_i\times E_i\).
+The last coordinate selects a unique color in the claimed lift.
+
+Conversely, for a tiling set \(B\), fix \(g\in G\). Each
+\((a,t)\in B,\ f\in F_i,\ a+f=g\) fills \(t+E_i\) in the
+fiber. There is at most one such contribution per color since
+any two translates of \(E_i\) intersect. Exact coverage and
+\(\sum_i|E_i|=q\) force one of each. Two points of \(B\)
+over the same \(a\) would give two contributions at \(a+f\)
+for any \(f\in F_1\). This proves injectivity and the common
+solution assertion. Periods project to periods and a vertical
+period must vanish by injectivity.
+\end{proof}
+
+\begin{proof}[Conclusion of the proof of Theorem~\ref{f155:main}]
+Apply Lemma~\ref{f155:stack} to Theorem~\ref{f155:system}
+with \(q\) prime to \(|V|\). Identifying \(V\times Z_q\)
+with \(Z_Q\), \(Q=q|V|\), gives one tile in
+\(\Gamma=\mathbb Z^2\times Z_Q\) with tilings but no nonzero
+period in any tiling. Translate the tile to include zero, which
+does not affect period groups. Project \(\mathbb Z^3\) onto
+\(\Gamma\) by reducing its third coordinate modulo \(Q\).
+Theorem~\ref{f155:lift} and Example~\ref{f155:eleven} give
+exactly \(11Q\mathbb Z e_3\) as the period group in both
+problems. This rank-one group cannot contain a full-rank
+lattice. The dimension comparison was proved at the beginning
+of the section, with the dimension-zero case immediate since
+the group is trivial. All choices reduce to the finite tests
+specified above or a search with a proved termination bound.
+\end{proof}
+
+For example the shortened list permits \(q=1000003\) with all
+other primes smaller. Trial division through 1000 verifies
+primality. The bound in Lemma~\ref{f155:stack} is less than
+\(141\cdot1000003\,(2/5)^{25}<1\) since
+\(500001>25\cdot141^2\) and \(\exp(1)>5/2\).
+One can take the first twenty primes other than five for
+\(a_i,b_i\), assigning the two largest to the seed \(b_i\)'s.
+At width eight use the first 34 primes above \(73^2\) for the \(r_{ij}\).
+All are below 6000, as division by primes through 77 verifies.
+
+At width six use sixteen primes other than five for the first
+list, again assigning its two largest to the seed second
+coordinates, and 26 primes from the second list. The total
+number of positions in the final lattice tile is
+\(11^3 q D\prod_i a_i b_i r_i\). Indeed, each equation tile
+has size \(D\prod_i a_i b_i r_i\) by counting the free offsets
+and indices. Stacking multiplies that common size by \(q\).
+
+\subsection{Small examples and tests of the construction}
+
+The following calculations collect the examples of
+\cite[exercises of Lessons 1--7]{f155course}. We give the exact
+word count and distinguish two numerical bounds in that account
+from necessary sizes.
+
+\paragraph{Periods in a strip.}
+In an exact sum \(A\oplus F\) in a finite group, counting ordered
+pairs gives \(|A||F|=|G|\). On the integers a period \(h>0\)
+of \(A\) forces \(|F|\mid h\). Indeed, two elements of \(F\)
+congruent modulo \(h\) would give a collision. A residue
+representation lifts uniquely at a specified integer by changing
+the representative in \(A\). Thus the finite count applies modulo
+\(h\). For \(F=\{0,1,3\}\), even one centre \(a\) leaves no
+way to cover \(a+2\), since the candidate centres \(a-1,a+1,a+2\)
+duplicate coverage at \(a,a+1,a+3\), respectively.
+For \(F=\{0,2\}\) the answers are
+\[
+   (4\mathbb Z+2e_0)\cup(4\mathbb Z+1+2e_1),\qquad e_i\in\{0,1\}.
+\]
+Indeed each parity class, after division of its spacing by two,
+requires alternate centres. Equivalently, on each horizontal row
+a unit domino has centre indicator \(u(j)=1-u(j-1)\), allowing
+either parity independently on every row.
+
+Over \(\mathbb Z\times G_0\) with \(G_0\) finite, a tile of
+horizontal diameter \(D\) has a periodic tiling if it tiles.
+Read the subsets of \(G_0\) occupied by successive columns of
+centres. A state consists of \(D\) successive subsets. A transition
+appends a subset when the resulting \(D+1\) columns cover the
+last column exactly once, normalizing the least tile abscissa to
+zero. A repeated state yields a directed cycle of length at most
+\(2^{D|G_0|}\), also for \(D=0\). Repetition gives a period \(h\)
+and a subgroup of index \(h|G_0|\). Other tilings need not be
+periodic. With \(G_0=Z_2\) take the whole vertical fibre for the
+tile and the graph of the indicator of the nonnegative squares
+for the centres. A full period subgroup would give a nonzero
+horizontal period, impossible by the growing gaps.
+
+In the plane even ordinary unit squares with centres translated by
+\((k+\sqrt2\,r^2,r)\), \(k,r\in\mathbb Z\), tile almost everywhere
+by strips. The offsets at rows zero and one rule out a single
+translate of the integer lattice. A period \((u,v)\) has
+\(v\in\mathbb Z\), and subtracting the required offset changes
+on consecutive rows gives \(2\sqrt2\,v\in\mathbb Z\), hence \(v=0\).
+
+\paragraph{Arithmetic tests.}
+In the earlier square argument \cite[proof of Lemma~2.2]{f155oai}
+the positive root of \(p^2-48p-3\) lies between \(48\) and \(49\).
+At \(p=211\) the strict lower bound on the height is
+\(300739346/34390\), so \(8745\) suffices and is the first
+integer allowed by that estimate. Precomposing the second variable
+by \(km+un+c\) preserves the line rule, since it sends slopes
+and intercepts \((d,e)\) to \((kd+u,ke+c)\). In the digit model
+the form is \(m\). Two candidate primary forms on the residue
+plane agree off at most two lines, hence at more than \(p\)
+points, forcing equality. A period \(M\) with nonzero vertical
+coefficient gives \(p\mid M\) by comparing off the zero lines.
+The array at \(pm\) then has period \(M/p\), but to repeat the
+step one must normalize the root first, as the example in the
+appendix shows. For the model itself, \(f(M)\ne f(2M)\) for
+\(M>0\), since their first nonzero digits differ.
+
+\begin{proposition}[Full width]\label{f155:words}
+Using the same two-digit rule at every prime, the number of
+allowed words of length \(p^2\) is \(p-1+p^2(p-1)^2\) for
+odd \(p\), and one for \(p=2\).
+\end{proposition}
+\begin{proof}
+At two there is only one letter. For odd \(p\), there are
+\(p-1\) constant primary forms. The remaining \(p(p-1)\) forms
+each have one root class \(r\). It is the only residue class
+on which the word varies, since on \(r+p\ell\) the secondary
+form has nonzero slope and its forced entries include all
+\(p-1\) letters. Thus the word determines \(r\), and the
+value at \(r+1\) gives the primary slope. The secondary
+form has this same slope,
+with arbitrary intercept obtained by adding a multiple of \(p\)
+to the original constant coefficient. Comparing away from two
+possible zeros distinguishes all \(p\) intercepts. Exactly one
+position is then free and admits \(p-1\) letters. This also
+proves the upper bound \(p^4(p-1)\) from counting witnesses.
+\end{proof}
+
+\paragraph{Tests of the channels.}
+For coprime \(a,b\ge2\) the first impossible value counting
+downwards from infinity is \(ab-a-b\). A representation of
+this number would give \(ab=ua+vb\) with \(u,v>0\), forcing
+\(b\mid u,\ a\mid v\). For every larger number \(r\), choose
+\(0\le j<a\) with \(jb\equiv r\bmod a\). Then \(r-jb>-a\)
+is a nonnegative multiple of \(a\).
+Invariance under generators suffices since the shifts preserving
+a function are closed under sums and negatives.
+For \(K_i=Z_6\), take the two residue digits as integers
+\(z_2,z_3\). The functions \(0,z_2,z_3,z_2+z_3\) in \(Z_5\)
+realize all four possible sets of active labels.
+In a one-channel cycle, inactivity makes the test a translation.
+If \(g(w)-g(w')=e\ne0\) along the chosen digit, the original
+list of tests includes \(d(0)=0,\ d(e)=w-w'\), making \(0,e\)
+collide at \(w\). Constant choices of all the shifts would
+always give translations, hence no restriction.
+
+For \(a=2,b=5\), take twice each of \((0,0),(1,1)\) and once
+each point with second coordinate \(2,3,4\), in lexicographic
+order. Number the entries in every fibre of either projection
+starting at zero. Subtract the varying coordinate from this
+number modulo its size to get the corresponding \(\rho\).
+Replacing \(\mu\) by the constant one would permit a constant
+output \(c\) and \(\beta_i=k_i\), since then
+\((l,\delta)\mapsto(c+e_\delta,k_i-l)\) is a bijection.
+For \(a=2,b=3,D=5\), the histogram
+\([\,\alpha=0\,]+[\,\xi=0\,]\) has mass five and zero mixed
+difference. Here \(D=3+2\) defeats the seed obstruction.
+A period with finite component translates each low digit by
+a constant and adds a constant to the corresponding output.
+Differences detecting activity are therefore unchanged.
+Even for negative \(h_1\) the high digit is unchanged by the
+prescribed lift, since \(k'_i-x'_1\equiv k_i-x_1\bmod r_i\).
+
+If both block sizes occur, the label permutation is the identity
+precisely for steps divisible by \(ab\), by restriction to the
+two types of blocks. In the original \(p^4\)-point parameter set
+at \(p=211\), removing the two seed regions leaves
+\((211^4-7)/6=330353239\) copies of \(Z_2\times Z_3\).
+The first seed is active on exactly its three residue classes
+modulo \(p^2\), since only there does its output vary with its
+digit. Replacing the inactive output by zero would leave the
+target \((1,0)\) uncovered in these inactive fibres, since
+\(\mu(1,0)=0\) and the shared output specifies the region.
+
+\paragraph{Stacking and lifting.}
+A full difference set of size \(e\) requires \(e(e-1)\ge q-1\),
+so \(e>\sqrt q\) for \(q>1\) and a partition into \(s\) such
+sets gives \(s<\sqrt q\). For \(s=2\) the partition at seven
+in the appendix works. The probability bound first succeeds
+at the odd prime \(29\), by checking
+\(2(q-1)3^{(q-1)/2}<4^{(q-1)/2}\) for
+\(q=3,5,7,11,13,17,19,23,29\).
+For \(s=1\) every projected representation fills the entire
+fibre. Thus injectivity of projection and exact coverage below
+are together necessary and sufficient. If the auxiliary prime
+divides \(|V|\), the enlarged finite group is killed by \(|V|\)
+and cannot be cyclic of order \(q|V|\).
+
+For the earlier representative estimate
+\cite[Lemma~7.1]{f155oai} the first admissible scale is \(21\).
+Indeed, setting \(k=\lfloor m^3/3\rfloor-1\), the comparisons
+\((2m+1)^3\,15561^k<15625^k\) fail for \(2\le m\le20\) and
+hold for \(m=21\). The explicit transversal above bypasses this
+bound. Unit cubes at displacement \(v\) overlap in volume
+\(\prod_j\max(0,1-|v_j|)\) by intersecting the intervals in each
+coordinate. Moving the marked point by \(mv\) changes the
+multiplicity at its residue over \(x\) to
+\(1-1_B(x)+1_B(x-v)\), so \(B+v\ne B\) prevents a tiling.
+The difference requirement also matters. Shift alternate rows
+of an \(m\)-cube grid by half a side along the first axis,
+alternating in the second coordinate. The strips still tile,
+and doubling the second period gives a full period lattice,
+but the centres cannot lie in one translate of \(m\mathbb Z^3\).
+Finally, centres at sup distance at least \(m\) in a box of
+side \(R\) number at most \((1+R/m)^3\), by packing disjoint
+open cubes of side \(m\) in the enlarged box of side \(R+m\).
+
+\subsection{The formal tiling theorem}\label{f155:formal}
+
+The target of OpenAI's Lean proof
+\cite[model definitions, lines 11--54, and counterexample,
+lines 8--31]{f155lean} has two conjuncts.
+\begin{enumerate}
+\item There is one nonempty finite \(T\subset\mathbb Z^3\)
+with both of the following properties. Some \(A\subseteq\mathbb Z^3\)
+makes addition \(T\times A\to\mathbb Z^3\) bijective, but no
+such \(A\) is invariant under every element of any subgroup of
+finite index. For \(\Omega=\bigcup_{z\in T}(z+[0,1]^3)\)
+there exists a set \(B\subseteq\mathbb R^3\) such that for
+Lebesgue-almost every \(x\) exactly one \(b\in B\) has
+\(x-b\in\Omega\). No such \(B\) is invariant under the integer
+span of a real basis of \(\mathbb R^3\).
+\item Three is the least natural number \(d\), including zero
+among the candidates, for which the discrete assertion holds
+in \(\mathbb Z^d\).
+\end{enumerate}
+In both cases invariance by \(v\) means membership of \(x+v\)
+is equivalent to membership of \(x\) for every \(x\).
+The translation set in the real assertion is unrestricted.
+Countability follows by taking coordinatewise floors. If two
+translations have the same floors, copies of the same unit cube
+overlap in positive volume. This is the argument of
+\path{AETilingCountable.lean}, lines 13--49.
+
+The first conjunct is Theorem~1.1 of \cite{f155oai}.
+The second incorporates its lower-dimensional discussion on
+pp.~1--2. The solution proves the low-dimensional statements
+internally in \path{LowerDimensions.lean}, lines 10--34.
+In dimension two it obtains a partition into finitely many
+singly periodic parts, then replaces them to produce a fully
+periodic complement. See \path{WeakPeriodicity.lean}, lines
+12--80, and \path{PlanarPeriodicity.lean}, lines 73--111.
+Compare Greenfeld and Tao \cite[Theorems 1.3(i) and 1.5,
+pp.~3--4]{f155gts}. For the periodicity of a polynomial on
+the circle whose values miss an open interval, their Lemma~4.3
+also supplies a quantitative bound. The formal solution
+needs only qualitative periodicity. It proves this in
+\path{ScalarPolynomialPeriodicity.lean}, lines 14--55, by
+reducing to an irrational leading coefficient and applying
+the differencing argument in \path{PolynomialWeyl.lean},
+lines 67--121.
+The assertion concerns existence of a periodic complement.
+It leaves open the possibility of other complements and makes
+no least-dimension assertion for arbitrary Euclidean tiles.
+
+For the upper construction \path{CyclicCounterexample.lean},
+lines 11--31, uses the common solution, the obstruction to
+periodicity, and stacking. Then
+\path{ThreeDimensionalTransfer.lean}, lines 14--41, uses
+a section of scale \(64\), whose difference and cardinality
+properties appear in \path{RigidSectionGeometry.lean}, lines
+9--34. As in Lemma~7.4 of \cite{f155oai}, the grid step of
+\path{MarkedTileDescent.lean}, lines 18--60, assumes a periodic
+assembly in the contradiction argument. The all-tilings result
+of Theorem~\ref{f155:lift} and the asymptotic size bound of
+Theorem~\ref{f155:sharp} are separate mathematical arguments.
+
+Two external inputs illustrate the use of Mathlib in this proof.
+For the planar argument, \path{CircleWeylCriterion.lean}, lines
+25--33 and 94--109, uses the circle characters. Translation by a
+half period of a nonconstant character negates it, giving mean
+zero. Their complex span is a conjugation-closed algebra
+containing constants and separating points, so is uniformly
+dense by Stone--Weierstrass
+\cite[lines 189--196 and 238--248]{f155fourier}.
+For the volume argument, \path{PeriodicVolumeMass.lean}, lines
+58--89, uses the half-open fundamental parallelepiped
+\cite[lines 92, 258--264 and 350--361]{f155lattice}.
+In basis coordinates split each point into integer and
+fractional parts, uniquely. Hence, for this parallelepiped
+\(P\), the period lattice \(\Lambda\) and a measurable piece
+\(E\), countable additivity and translation invariance give
+\[
+ |E|=\sum_{\lambda\in\Lambda}|(E+\lambda)\cap P|,
+\]
+the additive version of \cite[lines 268--276]{f155domain}.
+
+MathVet \cite[8 October 2026, comparator lines 5--21 and
+solution lines 1--46]{fBformal} records acceptance by Lean
+\(4.34.1\), with propositional extensionality, classical choice
+and soundness of the quotient constructor. The admission is in
+the comparison template. The solution and challenge are unchanged
+between the checked revision \texttt{adc7f1241b42} and
+\texttt{fd4aeeb2ee4f}. Mathlib is pinned at
+\path{d13f23b723b8a846827a245b89c10fc7d3f11612}.
+Our static check compares both the definitions and the final
+type. It reaches all \(122\) local modules. Their \(111\)
+distinct named external imports reach \(10744\) external
+modules, including the umbrella Mathlib import.
+These counts are for files. The check neither reruns Lean
+nor identifies every external theorem used in the proof terms.

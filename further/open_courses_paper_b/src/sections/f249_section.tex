@@ -1,0 +1,732 @@
+\section{Eilenberg--Ganea counterexamples from unitary approximations}\label{sec:249}
+
+The geometric dimension of the Bestvina--Brady group is three
+whenever the fundamental group of the acyclic two-dimensional
+seed has a nontrivial finite quotient. Even a single element
+detected by approximately multiplicative unitary matrices suffices.
+Here the matrix sizes can grow.
+
+For a group \(G\), write \(\operatorname{cd}G\) for the projective
+dimension of the trivial left \(\mathbb ZG\)-module \(\mathbb Z\).
+Write \(\operatorname{gd}G\) for the least dimension of a connected
+CW complex with group \(G\) and contractible universal cover.
+There is no bound on cell counts. The Eilenberg--Ganea conjecture
+asks whether the first dimension being two forces the second
+to be two \cite[p.~461]{f249BB}, \cite[Conjecture~5.20, p.~20]{f249LP}.
+
+Let \(L\) be a finite acyclic flag complex of dimension two.
+Thus its reduced integral homology vanishes and every clique
+of vertices spans a simplex. Its right-angled Artin group \(A_L\)
+has generators \(a_v\) indexed by vertices, with commuting relations
+for adjacent pairs. Write \(G_L\) for the kernel of the height
+homomorphism \(\lambda:A_L\to\mathbb Z\) taking every \(a_v\) to \(1\).
+For a sequence of positive integers \(d_j\), put
+\[
+  \mathcal U=\prod_j \mathrm U(d_j)\big/
+   \{(u_j):\|u_j-I\|\longrightarrow0\},
+  \qquad d([u],[v])=\limsup_j\|u_j-v_j\|.
+\]
+All matrix norms in this section are operator norms. The triangle
+inequality and invariance under unitary multiplication make this
+a well-defined bi-invariant metric. For a fixed size \(d_j=d\)
+the group \(\mathrm U(d)\) embeds by constant sequences.
+
+\begin{theorem}[Unitary detection]\label{f249:height}
+If there is a nontrivial homomorphism \(\pi_1 L\to\mathcal U\) for some sequence of sizes, then \(G_L\) is finitely generated and residually finite, with \(\operatorname{cd}G_L=2\) and \(\operatorname{gd}G_L=3\). It has a length-two finite free resolution of the trivial module and is not finitely presented. The hypothesis holds in particular if \(\pi_1L\) has a nontrivial finite quotient.
+\end{theorem}
+
+Indeed a finite group acts faithfully by permutation matrices.
+More generally, on the finite presentation from a spanning tree
+of \(L\), the hypothesis asks for unitary values of the generators
+whose relator errors tend to zero while at least one generator
+stays away from the identity on a subsequence. This follows by
+taking representatives in the product, and conversely by imposing
+the relators in the quotient. Compare Schafhauser's stronger
+approximation requirements \cite[Definition~1.1, p.~608]{f249MF}.
+There is no trace or regular-representation constraint here.
+
+Bestvina and Brady gave these candidates in
+\cite[Example~6.3(3), p.~460]{f249BB}. For the Poincar\'e sphere
+spine their Theorem~8.7, pp.~469--470, left two alternatives.
+Leary and Petrosyan \cite[Corollary~5.21, p.~20]{f249LP} obtained
+the desired dimension from the same conclusion for the
+commutator subgroup of the right-angled Coxeter group.
+Theorem~\ref{f249:height} decides the dimension of the height
+kernel directly. Indeed the sphere spine has a nontrivial
+finite fundamental group. The punctured Poincar\'e sphere retracts by
+deformation onto its spine, and its universal cover is the
+three-sphere with 120 points removed
+\cite[proof of Theorem~8.7, pp.~469--470]{f249BB}.
+No conclusion about the Coxeter subgroup follows by reversing
+the inclusion.
+The obstruction below extends the quaternion argument of
+\cite[Theorem~3.1 and Proposition~5.1, pp.~7, 19]{f249O}.
+Its constants are independent of matrix size. We give the
+comparison in a finite form, so that there is no need to choose
+one matrix representative satisfying bounds over an infinite graph.
+
+\subsection{The degree on a selected region}
+
+Gerstenhaber and Rothaus \cite[Theorem~1(i), p.~1532]{f256GR}
+compute the degree on the whole group. See also Fr{\o}yshov
+\cite[Proposition~2.1, pp.~4--5]{f249Fr}.
+The following localization extends \cite[Lemma~2.1 and
+Remark~2.2, pp.~5--6]{f249O}. All words in this lemma are
+coefficient-free.
+\begin{lemma}[Localized degree]\label{f249:degree}
+Let \(H=\mathrm U(d)\) or \(\mathrm{SU}(d)\) have diagonal torus \(T\) of dimension \(a\). Let \(f:H^m\to H^m\) be a word map with nonsingular exponent matrix \(B\). For any open set \(O\) invariant under simultaneous diagonal conjugation with \(1\notin f(\partial O)\), the degree at \(1\) on \(O\) equals \(b\,\operatorname{sign}(\det B)^a\), where \(b=\#(O\cap T^m\cap f^{-1}(1))\).
+\end{lemma}
+\begin{proof}
+Use the same invariant orientation on both copies of the group
+power. The degree is the image of the orientation class supported
+at the compact selected fibre under the map on local homology at
+the target point \cite[Lemma~3.27(a), p.~236]{f249H}.
+At regular roots excision splits the class into local generators,
+so one sums the orientation signs, as in
+\cite[Proposition~2.30, p.~136]{f249H}. Under a homotopy avoiding
+the point on the boundary the integer is locally constant in time.
+Indeed near any fixed time there is a common compact neighbourhood
+inside \(O\) containing all selected roots in its interior, by
+compactness of \(\overline O\) and boundary avoidance. Use its one
+orientation class throughout that interval and homotopy invariance
+on pairs. A nonzero degree consequently forces a root.
+
+On the diagonal torus the map is given by \(a\) copies of \(B\)
+in circle coordinates. Its kernel has \(|\det B|^a\) points.
+Indeed integral row and column additions, swaps and sign changes
+are torus automorphisms. Euclidean division in the first column
+and row reduces the absolute pivot whenever it does not divide
+an entry there, after which those off-diagonal entries can be
+cleared. Induct on the remaining block. For a diagonal matrix
+the count follows from the degrees of the circle powers.
+The derivative there
+has the indicated tangent sign. Conjugate by
+\[
+  \operatorname{diag}\bigl(\omega^{2j-d-1}\bigr)_{j=1}^d,
+  \qquad \omega=\exp(2\pi i/p),
+\]
+for any prime \(p>2d+1\). This has determinant one, with distinct
+eigenvalues, so the cyclic action fixes exactly \(T^m\) and is free
+elsewhere. In left exponential coordinates at a diagonal root and
+at its image, the normal directions are the strict upper triangular
+entries of the skew-Hermitian matrices. Each is a complex coordinate
+of character \(2(j-k)\) for \(j<k\). No two of these characters
+are opposite modulo \(p\). Hence any equivariant derivative
+preserves the tangent and normal blocks and is complex linear
+on the latter. Indeed a conjugate-linear coefficient would have
+to pair opposite characters.
+
+At each torus root in a disjoint invariant chart add a small real
+multiple of the normal coordinate to the normal output, using
+an invariant bump equal to one near the centre. This leaves the
+torus restriction fixed. Only finitely many multiples make a
+normal determinant zero. Every fixed root is now regular with
+the claimed sign since a complex isomorphism preserves orientation.
+Protect smaller closed neighbourhoods of the roots containing
+no other roots. The remaining roots form a compact set in the
+free locus. Cover them by finitely many open patches, each having
+a larger patch disjoint from its own nonidentity translates and
+mapping into a logarithm chart. Add a vector parameter times a
+bump in each larger patch, positive on the smaller one, propagating
+the change equivariantly to its translates in these target
+coordinates. Different families may overlap. At every remaining
+root a parameter derivative is onto. Compactness keeps this true
+at every unprotected root for small parameters and permits all
+perturbations through maps avoiding \(1\) on \(\partial O\).
+The parameter transversality theorem
+\cite[Theorem~15.18, p.~97]{f249Freed} gives arbitrarily small
+parameters with all roots regular. In fact the exceptional
+parameters form a null set. In the proof of that theorem,
+the zero manifold projects to the parameter space, and the
+projection is regular exactly when the derivative in the
+original variables is onto. Apply
+\cite[Theorems~8.1 and 11.38, pp.~36, 65]{f249Freed}.
+Nonfixed roots occur in orbits
+of length \(p\) with equal signs, since conjugation preserves
+orientation. The desired equality thus holds modulo every such
+prime, hence integrally. A point as domain and target uses degree
+one when selected.
+\end{proof}
+
+\subsection{Comparison on finite sets}
+
+Call a group locally embeddable in finite groups if on each
+finite subset it has an injection into a finite group preserving
+every product present in the subset \cite[Definition~2.1, p.~4]{f249Brad}.
+This applies to a residually finite group by separating finitely many
+differences in a product of finite quotients.
+
+Take a finite generating alphabet \(S\) of \(\Gamma\), retaining
+letters even if their values coincide. Use right-going edges
+\(g\to gs\), with left translations. Write \([w]\) for the integral
+edge chain of a word starting at \(1\), and \(\bar w\) for its
+endpoint. Thus \([uv]=[u]+\bar u[v]\), Fox's product rule
+\cite[formula (1.2) prime, p.~549 and theorem at (2.1), p.~550]{f249F}.
+For labels in a metric
+group, use inverse labels on reverse edges, and write \(P_g(w)\)
+for the ordered product along the path from \(g\). Write \(P(w)\)
+when \(w\) already denotes a path with its starting point.
+A parenthesized index on a module denotes a direct sum.
+
+\begin{theorem}[Finite comparison]\label{f249:compare}
+Suppose \(\Gamma\) is locally embeddable in finite groups and \(\operatorname{gd}\Gamma\le2\). Let \(D\) be a finite list of null words whose chains freely generate the cycle module over \(\Lambda=\mathbb Z\Gamma\). There is an \(\eta>0\) such that, for every based closed path \(w\) and positive integer \(k\), a finite set \(F_k\) of translates of words of \(D\) suffices for the estimate
+\[
+ d(P(w),1)\ \le\ M_w\left(2\max_{u\in F_k}d(P(u),1)+2^{-k}\right)
+\]
+whenever all edge labels have distance less than \(\eta\) from \(1\). Here labels may lie in any \(\mathrm U(d)\) or in \(\mathcal U\), the constant \(M_w\) is independent of \(k\) and the labels, and an empty maximum is zero. In particular flatness on all translates of \(D\) forces trivial holonomy.
+\end{theorem}
+\begin{proof}
+We first align the presentation following
+\cite[Lemmas~3.2--3.4, pp.~7--10]{f249O}, keeping track of
+finite supports. Collapse a maximal tree in a classifying
+two-complex and use edge words for the attaching loops
+\cite[Propositions~0.17--0.18, 1.26, pp.~15--16, 50]{f249H}.
+The ordinary presentation thus obtained may have arbitrary
+cardinality. By cellular homology of the contractible cover
+\cite[Theorem~2.35, pp.~139--140]{f249H}, the relator boundaries
+are a basis of cycles. Adjoin the letters of \(S\) with definitions
+in old generators. Their boundaries split off by projection to the
+new edges. Replace each old generator \(x\) by \(t_xw_x(S)\),
+where \(w_x\) represents its value, so \(t_x\) has value \(1\).
+This invertible substitution has invertible triangular chain map,
+since it sends \(e_x\) to \(e_{t_x}+[w_x]\).
+With \(T\) the resulting extra letters and \(R\) the current
+relators, the boundary is an isomorphism
+\(A:\Lambda^{(R)}\to\Lambda^{(I)}\), where \(I=D\sqcup T\)
+indexes the prescribed cycles and extra loops.
+
+Adjoin one trivial generator and defining relator for each
+\(i\in I\). Precompose the enlarged boundary with three shears:
+\[
+ \begin{pmatrix}A&0\\0&1\end{pmatrix}
+ \begin{pmatrix}1&A^{-1}\\0&1\end{pmatrix}
+ \begin{pmatrix}1&0\\-A&1\end{pmatrix}
+ \begin{pmatrix}1&A^{-1}\\0&1\end{pmatrix}
+ =\begin{pmatrix}0&1\\-A&0\end{pmatrix}.
+\]
+Use Fox's transformation (III)
+\cite[\S2, pp.~199--200]{f249F2} with relators indexed by
+columns in the display. In each shear multiply each changing relator by a finite product
+of conjugates of unchanged relators or their inverses. A conjugating
+word of value \(g\) supplies the coefficient \(g\) on chains.
+All columns are finite because these are direct sums. The
+unchanged block allows the multiplications to be undone, preserving
+normal closure even for infinite lists. Hence there is an actual
+presentation with distinguished relators \(\rho_z\) having
+\([\rho_z]=[z]\), \(z\in D\). For the remaining relators \(r\)
+projection of boundaries to all extra letters gives an isomorphism
+\(J\), the sum of the identity on the old extra loops and \(-A\).
+
+Choose for each \(z\in D\) a word identity
+\(z=\prod_i u_i r_i^{\epsilon_i}u_i^{-1}\) with \(r_i\) any
+final relators, including distinguished ones, and
+\(\epsilon_i=\pm1\). Equality of chains and the full basis give
+the exact count
+\[
+ \sum_i\epsilon_i\bar u_i e_{r_i}=e_{\rho_z}.
+\]
+For each extra letter in these conjugators choose such an expression
+for the letter itself. Let \(B_0\) contain all ordinary relators used
+in these finitely many identities.
+
+First work on a finite group with images of the letters, keeping
+extra letters trivial, on which the indicated relators close and
+the count holds. Assume the ordinary equations from \(B_0\) hold
+at all vertices. Suppose the prescribed \(S\)-labels in \(\mathrm U(d)\)
+have distance at most \(\eta\) from \(1\). Put
+\(h(g,z)=\|P_g(\rho_z)-I\|\).
+There is a finite list \(N(g,z)\) of distinguished occurrences,
+obtained by translating a fixed list at \(1\), such that, with
+\(H=\max_{N(g,z)} h\),
+\[
+ \|P_g(z)-P_g(\rho_z)\|\le C(\eta+H)H.
+\]
+Indeed use all distinguished occurrences in the identity and
+also in the extra-letter expressions needed to evaluate each
+conjugator. Include \((g,z)\). The extra letters have distance
+at most a fixed multiple of \(H\) by bi-invariance. Each
+conjugator thus has distance at most \(K(\eta+H)\). Dropping
+one conjugation costs at most \(2K(\eta+H)H\) by
+\(\|UV-VU\|\le2\|U-I\|\|V-I\|\), obtained by expanding the
+commutator of the differences. Interchanging adjacent terms
+costs at most \(2H^2\). After grouping by relator and translated
+vertex the exact count leaves precisely \(P_g(\rho_z)\).
+The number of factors is bounded, so one \(C\ge1\) works,
+independently of the finite group and \(d\).
+Choose \(0<\delta<1\) and then \(0<\eta<1\) with
+\(C(\eta+\delta)<1/2\) and \(\eta\max_{z\in D}|z|<\delta/2\).
+A global maximum of \(h\) equal to \(\delta\) is impossible by
+the estimate at a maximizing occurrence and telescoping along \(z\).
+
+Fix a finite set \(B\supset B_0\) of ordinary relators.
+We can require independence of their translated projected
+boundaries in the finite group by preserving just finitely many
+products in \(\Gamma\). Indeed keep all coefficients of \(Je_r\)
+for \(r\in B\) and of \(J^{-1}e_t\) for the extra coordinates
+\(t\) appearing there. Include the products in
+\(J^{-1}Je_r=e_r\) and every prefix needed to evaluate these
+relators. A local embedding preserves these column identities
+over the finite group ring, so all translates of the columns
+are independent over \(\mathbb Q\). Also preserve the prefixes,
+endpoints and products in the finitely many count identities,
+including inverses of letters. This ensures exactly the closure
+and count requirements used above at every finite-group vertex.
+
+Take one unknown unitary for each extra edge used by these
+systems, including the distinguished products and all word
+identities being used, at every vertex. Unused edges can be
+assigned the identity.
+The ordinary equations for \(B\) have as exponent rows precisely
+the independent projected boundaries. Complete them to a square
+nonsingular matrix by coordinate rows, adding equations setting
+the corresponding unknowns to \(1\). With all prescribed labels
+initially \(1\), this gives a coefficient-free word map. In the
+open set \(\max h<\delta\) the selected degree is nonzero by
+Lemma~\ref{f249:degree}. The set is conjugation invariant initially
+and contains the identity tuple. Move each prescribed label to
+its final value by scaling the principal arguments in a unitary
+diagonalization, never increasing the distance beyond its final
+value. The degree stays constant even though the open set moves.
+Indeed at any time the compact root set splits into the two
+parts \(\max h<\delta\) and \(\max h>\delta\). Choose disjoint
+neighbourhoods with closures on the respective sides. For nearby
+times the same strict inequalities hold on those closures and all
+roots stay in their union, by compactness. Use excision on the
+first neighbourhood. Thus at the final time all prescribed
+ordinary equations can be solved with \(\max h<\delta\).
+The case of empty \(D\) has no barrier condition.
+
+Finally express \(w\) by conjugates of final relators, including
+their inverses, and include all ordinary ones in \(B\).
+Let \(M_w\) count the distinguished occurrences. Starting from
+those occurrences at the given basepoint, follow the lists
+\(N(g,z)\) for \(k\) steps. Take \(F_k\) to consist of the words
+\(z\) at the occurrences of depths \(0,\ldots,k-1\).
+Include the entire finite calculation, its prefixes and all
+vertices of the original path in the local embedding. Copy
+the prescribed labels on the path and the words in \(F_k\) to
+the finite group and fill all other prescribed edges with \(1\).
+For a reversed letter copy the positive edge from its other
+endpoint. Injectivity prevents conflicts. After solving, the
+local estimate gives \(h(g,z)\le e+H/2\) at each such occurrence,
+where \(e\) is the displayed maximum of the original defects.
+At the last depth we have \(h<1\). Iteration toward the roots
+of these lists yields \(h\le 2e+2^{-k}\). Bi-invariance in the
+expression for \(w\) proves the stated inequality.
+
+For \(\mathcal U\) choose representatives only on this finite
+collection of prescribed edges. At all sufficiently large indices
+they simultaneously satisfy the strict size bound. The estimate
+passes to the limit superior since the maximum is finite. Under
+flatness let \(k\) tend to infinity.
+\end{proof}
+
+\subsection{Free actions and resolutions}
+
+We use Brown's free cellular chains
+\cite[(1.3), p.~4]{f249Brown}. Brown takes freeness on cells as
+a hypothesis. The pointwise version appearing in
+\cite[Lesson~1, after Lemma~2.2 and Exercise~5.5]{f249Course}
+also suffices.
+
+\begin{lemma}\label{f249:free}
+A group acting by homeomorphisms on a CW complex, freely on points
+and permuting the open cells, acts freely on the set of open cells.
+If the complex is nonempty and acyclic of dimension \(n\), then the group has
+integral cohomological dimension at most \(n\).
+\end{lemma}
+\begin{proof}
+Recall the comparison argument in
+\cite[pp.~4--5]{f249Brown} and
+\cite[Theorem~4.10, pp.~23--24]{f249Potter}.
+An augmented complex of projectives over \(M\) maps to any
+exact augmented complex over \(M\), lifting the identity.
+In each degree lift through the surjection onto the cycles
+one degree lower, starting with the augmentation. This works
+by lifting on a free basis and restricting to a summand.
+For two such maps \(f,g\), lift
+\(f_i-g_i-h_{i-1}\partial_i\) to \(h_i\) one degree higher
+in the target, starting with \(h_{-1}=0\). Its boundary is zero
+by induction, giving the chain homotopy. Projective resolutions
+are therefore homotopy equivalent. Applying coinvariants or
+\(\operatorname{Hom}(-,A)\) preserves the homotopies, so nonzero
+homology or cohomology in degree \(k\) rules out length below \(k\).
+
+Suppose an element fixes an open cell setwise. The smallest
+subcomplex containing that cell is finite, by compactness of the
+closure and \cite[Proposition~A.1, p.~520]{f249H}. This subcomplex
+is invariant, so a positive power fixes a vertex. The element has
+finite order by pointwise freeness. If it is nonidentity, a power of
+prime order \(p\) acts freely on the open cell \(\mathbb R^r\).
+We can assume \(r>0\). This gives a covering of a connected
+\(r\)-manifold by \cite[Proposition~1.40, p.~72]{f249H}, since
+a point has disjoint neighbourhood translates under the finite group.
+The manifold is noncompact, as a finite-sheeted cover of a compact
+manifold is compact by taking finitely many closed evenly covered
+neighbourhoods.
+
+The augmented singular chains upstairs resolve \(\mathbb Z\)
+freely over \(\mathbb ZC_p\). Taking coinvariants gives exactly
+the singular chains downstairs, by lifting simplices. Compare
+Brown's periodic resolution
+\cite[(1.9), p.~6 and Examples~2.4(d)--(e), p.~9]{f249Brown}.
+For a generator \(t\), alternate \(t-1\) and
+\(1+t+\cdots+t^{p-1}\), starting with \(t-1\) in degree one.
+Exactness follows since the kernel of \(t-1\) consists of constant
+coefficient vectors and the kernel of the sum consists of
+vectors with total zero. On coinvariants the maps alternate
+between zero and \(p\), giving \(\mathbb Z/p\) in all odd
+positive degrees. This contradicts
+\cite[Proposition~3.29, p.~239]{f249H}. Thus every stabilizer
+is trivial. Orient the cells orbit by orbit. For an acyclic
+complex their augmented chains now give the required free resolution.
+\end{proof}
+
+For the dimension calculations below recall Brown's inequalities
+\cite[(2.1)--(2.2), p.~8]{f249Brown}. A contractible universal
+cover gives \(\operatorname{cd}\le\operatorname{gd}\).
+Restriction to a subgroup preserves projective resolutions
+by the coset decomposition. For \(\mathbb Z^r\) the torus gives
+equality with \(r\), as its top homology survives on coinvariants.
+In rank two, for generators \(x,y\), the map on the two edges
+is \((x-1,y-1)\) and the kernel is freely generated by
+\((1-y,x-1)\) from the oriented square. A group with torsion
+has infinite cohomological dimension by the cyclic computation.
+
+\subsection{The homology represented by shadows}
+
+For this subsection let \(L\) be any nonempty finite flag complex.
+In the product of circles indexed by the vertices take the union
+of the coordinate subtori indexed by simplices. Bestvina and Brady
+\cite[Theorem~5.12, pp.~457--458]{f249BB} identify its fundamental
+group with \(A_L\). Its universal cover \(E\) is contractible with
+finite links. Lift the coordinate map to \(\mathbb R^V\), where \(V\)
+is the vertex set of \(L\). It takes each cube onto an embedded unit
+grid cube. If two lifted cubes meet, their coordinate cubes meet in
+a face and the lifts on this face agree by uniqueness of lifting at
+a common point. The height is the sum of the coordinates, normalized
+to be zero at \(1\). Put \(X=\lambda^{-1}(0)\).
+
+Bestvina and Brady \cite[Theorem~8.6, p.~468 and Definition~8.8,
+p.~469]{f249BB} identify the homotopy type of the level as a wedge
+of copies of \(L\) and define shadows on the level. We give a direct
+calculation on integral homology retaining each shadow map and the
+module action. For each vertex \(v\) off the level, let
+\(n=|\lambda(v)|\) and choose the coordinate directions toward zero,
+all negative if \(v\) has positive height and all positive otherwise.
+For each simplex of \(L\), the corresponding flat at \(v\) consists
+of lifts of a coordinate torus. It has ordinary Euclidean coordinates
+since the torus group is a retract of \(A_L\), by killing generators
+outside the simplex. In these coordinates the points
+\(t_i\ge0\), \(\sum_i t_i=n\), taken over all simplices, give the
+shadow \(s_v:L\to X\). Face restrictions agree by lifting.
+
+\begin{proposition}[Equivariant homology of the level]\label{f249:levels}
+For every \(i\ge0\) the sum of the maps \((s_v)_*\) is an isomorphism
+\[
+  \bigoplus_{\lambda(v)\ne0}\widetilde H_i(L;\mathbb Z)
+  \ \xrightarrow{\ \cong\ }\ \widetilde H_i(X;\mathbb Z)
+\]
+of \(\mathbb ZG_L\)-modules, with \(G_L\) permuting the copies by
+left multiplication and acting trivially on the coordinates within
+each copy.
+\end{proposition}
+\begin{proof}
+Start with \(Y_0=X\). In \(Y_n\) include also the nonnegative
+portions of all cubes of maximal height at most \(n\), and the
+nonpositive portions of all cubes of minimal height at least
+\(-n\). These are subcomplexes of the locally finite polyhedral
+decomposition obtained by cutting the cubes at height zero.
+Indeed the cuts agree on faces. Coning subdivided boundaries
+from interior points triangulates all the polytopes compatibly,
+as in barycentric subdivision \cite[pp.~119--120]{f249H}.
+Local finiteness ensures the resulting topology agrees with the
+original one.
+
+At step \(n>0\), for each \(v\) of absolute height \(n\) we add
+one clipped star \(S_v\) given in the coordinates above by
+\[
+ 0\le t_i\le1,\qquad \sum_i t_i\le n,
+ \qquad \operatorname{supp}(t)\text{ contained in a simplex of }L.
+\]
+It meets the preceding stage precisely where \(\max t_i=1\)
+or \(\sum t_i=n\). Indeed away from the zero level the smallest
+cube containing the point still has \(v\) as its extreme vertex
+unless some coordinate equals \(1\). This also shows that distinct
+new stars meet only in the preceding stage.
+For \(t=ru\), \(\sum u_i=1\), this star is a cone of radius
+\(R(u)=\min(n,1/\max u_i)\) attached along its base.
+Consequently
+\[
+ H_{i+1}(Y_n,Y_{n-1})\cong
+ \bigoplus_{|\lambda(v)|=n} \widetilde H_i(L),
+\]
+by splitting the relative simplicial chains
+\cite[Theorem~2.27, p.~128]{f249H}.
+
+The full cone to the shadow allows \(0\le r\le n\).
+It maps into \(Y_n\), since each traversed grid cube can be
+chosen in the indicated orthant and has its extreme height toward
+\(v\) of absolute size at most \(n\) whenever it meets that half
+space. Its base lies in \(X\). On passing to relative groups
+the map from this cone pair to the new star pair collapses the
+outer shell. In normalized radii on the quotients it sends
+\(s\in[0,1]\) to \(\min(ns/R(u),1)\). Straight interpolation
+to \(s\) fixes apex and collapsed base and proves that the map
+induces the standard isomorphism, by
+\cite[Proposition~2.22, p.~124]{f249H}.
+Thus the cones give right inverses to
+\(H_{i+1}(Y_n,X)\to H_{i+1}(Y_n,Y_{n-1})\) in all positive
+degrees. The exact sequence of the triple
+\cite[p.~118]{f249H} splits at each step. Passing to the union
+is valid by finite chain support
+\cite[Proposition~3.33, p.~244]{f249H}. Since \(E\) is contractible,
+the boundary \(H_{i+1}(E,X)\to\widetilde H_i(X)\) is an
+isomorphism. The cone boundary is exactly its shadow map.
+All the constructions commute with left translation by \(G_L\).
+\end{proof}
+
+For the cubical and simplicial calculations of
+\cite[Lessons~7--8]{f249Course}, order the directions of each
+cube by a fixed order of the vertices of \(L\). The cubical
+boundary formula on the free \(\mathbb ZA_L\)-basis of cliques is
+\[
+ \partial [v_1,\ldots,v_r]=
+ \sum_{j=1}^r(-1)^{j-1}(a_{v_j}-1)
+ [v_1,\ldots,\widehat v_j,\ldots,v_r].
+\]
+Indeed, with the outward normal first, the upper \(j\)-face has
+sign \((-1)^{j-1}\) and the lower face its opposite.
+Multiple faces mapping to one cell contribute their signed sum by
+local degrees \cite[Theorem~2.35 and cellular boundary formula,
+pp.~139--140]{f249H}. This proves the same boundary formula with
+upper minus lower faces for general cubical characteristic maps
+preserving the order on faces. In the displayed complex each pair
+of deletions cancels by commutation, and contractibility gives
+exactness after augmentation.
+
+In the chain triangulation, sort coordinates
+\(x_{i_1}\ge\cdots\ge x_{i_r}\). The successive differences,
+including the endpoints \(1,0\), are barycentric coordinates on
+the chain of increasing initial subsets. Ties give zero weights,
+so restrictions agree across faces and distinct heights occur in
+each simplex. The ascending link at a vertex consists of chains
+of nonempty cliques, and so is the subdivision of \(L\), as is the
+descending link by reversing directions. If \(L\) is acyclic,
+the full subcomplex on vertices of height at least \(-n\) has
+unchanged homology when the threshold drops one unit. Indeed
+the relative chains split over the new vertices as cones on
+their ascending links relative to the bases. Exhausting \(E\)
+gives acyclicity, and reversing heights gives the other half.
+On the closed upper half space delete the negative barycentric
+terms and renormalize. The denominator is positive by affinity
+of height, and the straight homotopy stays in the half space.
+This retracts it onto the nonnegative vertex subcomplex.
+The reversed construction works below. In the cut triangulation,
+the two half spaces cover \(E\) by subcomplexes. The difference
+inclusion from their intersection and addition into the union
+give a short exact sequence on augmented chains, simplex by
+simplex, hence reduced Mayer--Vietoris
+\cite[pp.~149--150]{f249H}. This recovers acyclicity of \(X\).
+
+\subsection{Transport on the level}
+
+\begin{proof}[Proof of Theorem~\ref{f249:height}]
+Return to a finite acyclic flag two-complex \(L\).
+The universal cover \(E\) has dimension three.
+Proposition~\ref{f249:levels} gives acyclicity of \(X\).
+Equivalently apply \cite[Corollary~2.6(1), pp.~449--450 and proof
+of Theorem~4.1(2), p.~453]{f249BB} to
+\(\{0\}\subset[-n,n]\) and exhaust \(E\).
+
+The vertices of \(X\) are \(G_L\). Its edges are square diagonals,
+and its two-cells are triangles from slicing unit three-cubes
+at relative heights \(1,2\). The free action by left translation
+has one vertex orbit and finitely many cell orbits since a clique
+and the initial height determine a cube orbit. Connectivity gives
+finite generation. The edges give exactly the generators
+\(a_va_w^{-1}\) of Dicks and Leary
+\cite[Theorem~1 and Proposition~2, pp.~1, 3]{f249DL}, up to reversal.
+The triangular boundaries give the free cycle basis required
+in Theorem~\ref{f249:compare}, by exactness of augmented cellular
+chains. This is a finite free resolution of length two.
+A triangle of \(L\) gives a copy of \(\mathbb Z^3\) by coordinate
+retraction, with kernel \(\mathbb Z^2\) for the restricted height.
+Restriction of a projective resolution to this subgroup preserves
+projectivity by the coset decomposition. Torus homology therefore
+forces cohomological dimension two. The quotient \(E/G_L\)
+supplies geometric dimension at most three
+\cite[Propositions~1.36 and 1.40, pp.~66, 72]{f249H}.
+For the standard lifting of CW structures
+\cite[Appendix, Exercise~1, p.~529]{f249H}, lift each
+characteristic disk from one interior point on each sheet.
+The interiors are the lifted cells, closure finiteness follows
+from the compact attaching images in the lifted lower skeleta,
+and the weak topology follows locally on evenly covered sets by
+testing on those disks. The finite presentation
+criterion \cite[Main Theorem~(3), p.~460]{f249BB} excludes finite
+presentability since \(\pi_1L\ne1\).
+
+Residual finiteness is Green's
+\cite[Corollary~5.4, p.~88]{f249Green}, also
+\cite[Theorem~3.7, p.~254]{f249HW}. We give a short argument
+using the retract separation of Hsu and Wise
+\cite[Lemma~3.9(1), p.~255]{f249HW}. Delete a vertex \(v\), leaving group \(P\)
+with neighbour subgroup \(C\) and retraction \(r:P\to C\).
+Then \(A_L\) is the semidirect product of the free group on \(P/C\)
+with \(P\) permuting indices. The basis element indexed by \(gC\)
+goes to \(ga_vg^{-1}\). The inverse sends \(a_v\) to the letter
+at \(C\) and fixes \(P\), verifying the description. Induct on
+the vertex count. For each \(x\notin C\) a finite quotient \(q\)
+of \(P\) distinguishes \(x\) from \(r(x)\), so \((q,qr)\)
+separates \(x\) from \(C\). Products of these maps preserve the
+distinct cosets occurring in any fixed reduced word. Hence a
+nontrivial element with trivial projection to \(P\) survives in a
+free group extended by a finite group. Separate a reduced word in
+that free group by reading it along a simple path on distinct
+points. Each letter gives an injective partial permutation since
+there is no immediate cancellation. Extend these to permutations,
+then intersect the kernel with all its translates under the finite
+acting group to get an invariant finite-index kernel. Nontrivial
+projections are separated directly, completing the induction.
+This proves residual finiteness also for \(G_L\).
+The graph-group argument even applies to infinite defining graphs,
+since each word lies in a retract on finitely many vertices.
+
+We describe the geometry behind the large shadows of
+\cite[Definition~8.8, p.~469]{f249BB}, using the reduced traces
+of \cite[Lemmas~5.2--5.3, pp.~20--21]{f249O}.
+The exchange relation is Cartier and Foata's
+\cite[Chapter~I, \S2, p.~6]{f249CF}. The occurrence order is the
+heap of Viennot as described by Krattenthaler
+\cite[Definition~2.2, p.~3 and \S3, pp.~4--5]{f249Kra}.
+Compare Green's normal form
+\cite[Theorem~3.9, pp.~27--28]{f249Green}.
+Identify words in signed vertex letters under exchanges of
+adjacent letters in distinct commuting directions. Order occurrences
+by the transitive closure of precedence in dependent directions,
+where dependence means equal or nonadjacent. Linear extensions
+differ by allowed exchanges, by moving the desired first letter
+forward and inducting. Inverse pairs separated only by independent
+directions can be deleted. Disjoint deletions commute and overlapping
+ones have the form \(xBx^{-1}Cx\) with all letters of \(B,C\)
+independent of \(x\). Either deletion gives the same trace.
+Induction on length gives a unique reduced trace, invariant also
+under insertion of inverse pairs, hence determined by the element.
+Its length is minimal. Right multiplication by a letter adds
+a maximal occurrence or deletes one. In the latter case a deletion
+involves the new letter and the remaining length is minimal by
+the triangle inequality.
+
+Fix an ordering of directions. For \(g\ne1\) assign each occurrence
+to the first direction among its minimal predecessors, allowing
+the occurrence itself. The proportions define a point \(b(g)\)
+in the simplex of minimal directions in \(L\). On adding a maximal
+occurrence all previous assignments persist. Any new minimal
+direction commutes with and differs from every old one, so
+the two points share a simplex and differ by at most \(2/n\)
+in the \(\ell^1\) metric, with \(n\) the larger length.
+
+Choose \(\lambda(d)=N\ge2\) and map \(g\in X^{(0)}\) to
+\(b(d^{-1}g)\). Across each diagonal edge use the two generator
+steps through the square's height-one vertex and map these
+linearly between successive points. Each step has larger length
+at least \(N\) after translation by \(d^{-1}\). When the endpoint
+images share a simplex use their direct segment instead. Thus edge
+images have diameter at most \(4/N\), triangle boundaries at most
+\(8/N\). For any edge \([v,w]\subset L\), the level path
+\[
+  d a_v^{-(N-j)}a_w^{-j},\qquad 0\le j\le N,
+\]
+uses consecutive square diagonals and maps precisely to the
+equal subdivision of that edge. Indeed the two chains in the
+trace assign their occurrences to their own directions.
+These paths concatenate for every edge loop of \(L\).
+
+For the given homomorphism \(\alpha:\pi_1L\to\mathcal U\) we
+need an equivariant continuous map
+\(D:\widetilde L\to\mathcal U\) with
+\(D(\gamma x)=\alpha(\gamma)D(x)\). The target is path connected.
+Every unitary admits a skew-Hermitian logarithm of norm at most
+\(\pi\) by diagonalization, so the coordinate exponential paths
+give a uniformly Lipschitz path in the quotient. Choose vertex
+images and edge paths on orbit representatives and translate.
+The loop classes on boundaries of lifted triangles define a
+two-cochain with constant coefficients \(\pi_1(\mathcal U,1)\).
+Indeed translate the initial value to \(1\) on the left. Translation
+of the whole path gives exactly the same normalization.
+Loop concatenation and pointwise multiplication induce the same
+abelian operation by the interchange law, the standard argument
+for \cite[\S3.C, Exercise~5, p.~291]{f249H}. A loop inserted along
+one edge therefore changes the boundary classes by its cellular
+coboundary, with the reverse traversal contributing its negative.
+Equivalently, a prefix transports a normalized loop class to
+itself by shrinking the prefix while left-translating the loop
+with its moving endpoint. The integral boundary from two-chains
+is an isomorphism onto the cycles in degree one, a direct summand
+since the image of the first boundary is free. The coboundary
+from degree one is therefore onto for these coefficients.
+Insert loops cancelling the cochain. Each lifted triangle can
+now be filled, extending equivariantly as required.
+
+Cover \(L\) by evenly covered open sets on each of whose sheets
+\(D\) has diameter less than \(\eta\). It suffices to do this
+on one sheet by equivariance. Take \(8/N\) below a Lebesgue
+number. For every oriented level edge lift its image path from
+\(x\) to \(y\) and label it by \(D(x)^{-1}D(y)\), independent
+of lift. The labels are small, and triangle boundaries lift
+closed in single sheets so their products telescope to \(1\).
+A loop detected by \(\alpha\) can be taken in the one-skeleton.
+Along its subdivided level realization the product is conjugate
+to its nonidentity image. Theorem~\ref{f249:compare} thus rules
+out geometric dimension at most two.
+\end{proof}
+
+\begin{corollary}[The explicit example]\label{f249:seed}
+For the order complex of the subdivided presentation complex of \(\langle x,y\mid x^2=y^5,\ x^2=(xy^{-1})^3\rangle\) described below, the height kernel has cohomological dimension two and geometric dimension three.
+\end{corollary}
+\begin{proof}
+This is the seed of \cite[Theorem~1.1, p.~1]{f249O}.
+The exponent rows \((2,-5),(-1,3)\) have determinant one.
+The displayed powers are central since \(x^2=y^5\).
+Putting \(a=y,\ b=y^{-1}x\) gives \(a^5=b^3=(ab)^2\),
+as \(b\) is conjugate to \(xy^{-1}\). Hatcher
+\cite[Example~2.38, p.~142]{f249H} supplies a nontrivial
+dodecahedral quotient. The quaternion representation in
+\cite[Lemma~4.1, pp.~13--14]{f249O} gives a second test.
+Take \(\theta=\pi/5\) and imaginary units \(u,v\) with
+\(u\cdot v=1/(2\sin\theta)<1\).
+For \(x=u\) and \(y=\cos\theta+v\sin\theta\), both \(x^2\)
+and \(y^5\) equal \(-1\), and \(xy^{-1}\) has real part \(1/2\),
+so its cube also equals \(-1\). In this case the transport
+construction can stay in \(\mathrm{SU}(2)\) throughout since
+this group is path connected.
+
+Subdivide each generator circle into
+three edges and cone the two boundary polygons from separate
+centres. Keep distinct radial edges for distinct occurrences.
+Each closed sector embeds since its outer edge embeds and its
+radial edges have disjoint interiors. This regular cell structure
+has \(7\) vertices, \(51\) edges and \(45\) sectors. Coning the
+subdivided boundaries recursively gives its order complex,
+which is flag since pairwise comparable cells form a chain.
+The order complex has \(103\) vertices,
+\(2\cdot51+6\cdot45=372\) edges and \(6\cdot45=270\) triangles.
+Apply Theorem~\ref{f249:height}.
+\end{proof}
+
+\paragraph{Formal scope.}
+The public comparison declaration
+\cite[lines~11--118]{f249Challenge} uses the last example
+with the two signed words above, three edges per circle, and
+the graph of strict face comparability. It asks for finite
+generation, residual finiteness, integral projective dimension
+two, a model of dimension at most three and exclusion of models
+of dimension at most two in every universe. The published solution
+\cite[lines~16--36]{f249Main} has this scope.
+The external comparator log \cite[comparator lines~5--21, solution
+line~6]{f249Mathvet} reports kernel acceptance with propositional
+extensionality, choice and quotient soundness. The placeholder
+warning is in the challenge statement. These records concern
+Corollary~\ref{f249:seed}. The variable-dimensional unitary
+criterion and the finite error bound have the ordinary proofs above.

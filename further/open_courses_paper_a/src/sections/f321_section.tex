@@ -1,0 +1,516 @@
+\section{Howie's towers and Mannan's construction give counterexamples to Wall's \(D(2)\) problem}\label{f321:sec}
+
+Wall \cite[pp.~57, 62 and 64]{f321W} introduced the dimension
+conditions and left the two-dimensional case open.
+The finite problem asks whether every finite connected CW complex \(X\) satisfying \(D(2)\), that is,
+\[
+  H_{>2}(\widetilde X;\mathbb Z)=0,\qquad
+  H^3(X;M)=0\quad\text{for all left }\mathbb Z[\pi_1X]\text{-modules } M,
+\]
+has a finite two-dimensional homotopy model. We allow dimension less
+than two. See Mannan \cite[p.~1399]{f321M} for the three-dimensional formulation.
+For finite \(X\), testing finitely generated \(M\) suffices since the images
+of the finitely many basis cells under any cocycle generate a submodule in
+which it is still a cocycle.
+
+The negative answer of OpenAI \cite[Theorem~1.1, pp.~1, 8--9]{f321O}
+comes from two operations with different effects on torsion.
+Mannan's finite form of Quillen's plus construction can create
+torsion without changing homology for coefficients from the quotient.
+A cyclic tower detects torsion that would make such homology impossible
+in dimension two. We prove the obstruction for arbitrary finite rank
+and allow infinite two-dimensional models. We then apply it to the
+six-cell examples of Bartholdi, Bridson, Mikhailov and Nicholson
+\cite[Corollary~B, pp.~2--3]{f321B}, where the authors explicitly leave the
+tower assertion as an input. We give the general calculation they omit
+after treating \(p=3,q=2\). We also vary the three exponents independently.
+For \(x^m\) and a commutator between two conjugated powers of \(x\),
+the two cyclic orders after imposing \(x^m=1\) determine both
+minimum Euler characteristics. These minima differ exactly when
+the two orders are coprime and both exceed one.
+
+\subsection{Local coefficients and towers}
+For a connected CW complex \(Y\) put \(R=\mathbb Z[\pi_1Y]\).
+Use the left deck action on cellular chains \(C=C_*(\widetilde Y)\),
+the complexes \(V\otimes_R C\) for right modules and
+\(\operatorname{Hom}_R(C,M)\) for left modules
+\cite[\S3.H, pp.~328, 333--334]{f321H}. We convert Hatcher's left
+coefficient action to a right one by inversion and interchange the
+tensor factors. Lifted cells of a subcomplex,
+chosen by mapping lifts in its own universal cover to \(\widetilde Y\),
+give the restricted boundary coefficients after applying the map on
+fundamental groups. Thus after tensoring we get a subcomplex spanned by
+a subset of cells, even when that group map has a kernel. In dimension
+at most two this gives an injection on \(H_2\).
+
+\begin{lemma}\label{f321:transport}
+A homotopy equivalence of connected CW complexes induces a chain homotopy equivalence on cellular chains of universal covers after transport along the induced group isomorphism. Consequently it preserves homology and cohomology with all corresponding local coefficients.
+\end{lemma}
+\begin{proof}
+This gives the homotopy invariance used as an assumption in
+\cite[Lesson~1, \S2, TOP5]{f321C}. By cellular approximation
+\cite[Theorem~4.8, p.~349]{f321H}, choose a cellular representative.
+Its lift is equivariant after transport. It is an ordinary homotopy
+equivalence since a lifted homotopy inverse gives composites homotopic to
+deck transformations by lifting the two homotopies. Both composites
+are therefore invertible in the homotopy category. The lifted cellular
+map induces an integral homology isomorphism
+\cite[Theorems~2.10 and 2.35, pp.~111, 139--140]{f321H}.
+Its chain cone is thus an acyclic bounded-below complex of free \(R\)-modules.
+Starting at the bottom, each surjection onto the preceding cycles
+splits, since those cycles are projective by induction. The splittings
+contract the cone. In the convention
+\(d(y,x)=(dy+fx,-dx)\), the lower left block of the contraction
+is a chain inverse up to homotopy to \(f\), as the diagonal blocks of
+\(dh+hd=1\) show. Both coefficient functors preserve these homotopies.
+\end{proof}
+
+\begin{theorem}[Twisted tower obstruction]\label{f321:tower}
+Let \(Y\) be a connected CW complex of dimension at most two and let \(V\) be a nonzero local system of finite rank over a field \(k\). If \(H_2(Y;V)=0\), every finitely generated subgroup of \(\pi_1Y\) with finite abelianization acts trivially on \(V\). In particular all torsion elements act trivially.
+\end{theorem}
+\begin{proof}
+Howie \cite[\S3, Lemmas~3.1--3.2, pp.~169--171]{f321J} proves
+termination for combinatorial maps and persistence of top homology
+vanishing with constant coefficients, crediting J.~F.~Adams for the
+absolute two-dimensional covering case on p.~171. See also Louder and Wilton
+\cite[Definition~14 and Lemma~15, p.~7]{f321L}. OpenAI
+\cite[Lemma~2.1, Theorem~2.2 and Corollary~2.3, pp.~3--6]{f321O}
+applies twisted injectivity. In higher rank the dimension of
+coinvariants need only drop strictly.
+
+Let \(h_1,\ldots,h_m\) generate the subgroup \(H\).
+For each \(i\), express some positive power of \(h_i\) as a product of
+commutators of words in these generators. Use the resulting equalities
+as relators of a presentation complex \(F\). The chosen loops in \(Y\)
+extend over its discs and \(H_1(F;\mathbb Q)=0\) by abelianizing
+\cite[Theorem~2A.1, p.~166]{f321H}. This avoids assuming that \(H\)
+is finitely presented. By Lemma~\ref{f321:transport} and
+\cite[Theorems~2C.5 and 2C.1, pp.~182, 177]{f321H} we can use simplicial
+models of the same dimensions and fix a sufficiently fine iterated subdivision of the domain once and for all.
+The image \(A\) is finite and \(H_2(A;V)=0\).
+
+Suppose the image acts nontrivially. With \(d=\dim_k V\), we have
+\(\dim_k H_0(A;V)<d\) since the zeroth homology is the quotient of
+a fibre by all differences under loop transport, as one sees by
+identifying fibres along a spanning tree. Counting dimensions of chains
+and cancelling the boundary ranks gives
+\[
+ d\chi(A)=\dim_k H_0(A;V)-\dim_k H_1(A;V)<d .
+\]
+Thus \(\chi(A)\le0\), and \(1-b_1(A)+b_2(A)=\chi(A)\) over
+\(\mathbb Q\) gives an epimorphism \(\pi_1 A\to\mathbb Z\).
+Indeed the rank of the finitely generated abelianization is \(b_1\),
+so a map onto \(\mathbb Z\) exists precisely for \(b_1>0\).
+The map from \(F\) lifts to the connected cover associated to the kernel,
+since its composite to \(\mathbb Z\) vanishes
+\cite[Proposition~1.33, Theorem~1.38 and Proposition~1.39, pp.~61, 67, 71]{f321H}.
+
+In the cover the twisted cellular chains are free over \(k[z,z^{-1}]\):
+translate each chosen lift by deck transformations, keeping its
+coefficient in the fibre downstairs. In particular reduction modulo
+\(z-1\) gives precisely the boundary downstairs. A nonzero cycle
+in degree two would be divisible by \(z-1\) by injectivity downstairs.
+Dividing by this factor still gives a cycle by freeness in degree one.
+This cannot continue indefinitely for a nonzero Laurent polynomial.
+
+We can therefore replace \(A\) by the image of the lift with the same
+two properties. Each lifted simplex uses the fixed subdivision of \(F\).
+The new image has strictly more simplices, for otherwise it would
+project bijectively on simplices and its inverse would give a section
+of a connected nontrivial cover. Such a section would force surjectivity
+on fundamental groups. The number of simplices of \(F\) bounds all
+these counts, a contradiction.
+\end{proof}
+
+This includes the statement for maps from any finite connected
+simplicial complex with zero first rational Betti number, since the
+image group is finitely generated with finite abelianization. If \(Y\) and its
+fundamental group are finite, the claim follows from the Euler count, since
+\(b_1=0\). For the cyclic cover of a circle with monodromy \(c\)
+the lifted edge has boundary \(cz-1\), nonzero even for \(c=1\).
+
+Two tests explain the restrictions on the cover and dimension
+\cite[Lesson~1, Exercise~6.1 and Lesson~2, Exercises~4.1--4.5]{f321C}.
+In the projective cell structure
+\cite[Example~2.42, p.~144]{f321H} the two hemispheres give
+\(1+(-1)^jg\) in degree \(j\), up to a unit, with \(g\) antipodal.
+With ordinary complex coefficients the projective plane therefore
+has zero second homology, while its double cover is a sphere.
+With sign coefficients it has one-dimensional second homology,
+killed by the third cell of \(\mathbb{RP}^3\) despite the same involution.
+
+\subsection{The four relations}
+\begin{proposition}[Finite plus construction]\label{f321:plus}
+Suppose \(B\) is finite, connected and of dimension at most two. Let \(K\) be the perfect normal closure of \(r\) elements of \(P=\pi_1B\) and put \(G=P/K\). Attaching \(r\) cells each in dimensions two and three gives \(X\) satisfying \(D(2)\), with fundamental group map \(P\to G\) and \(H_*(B;N)\cong H_*(X;N)\) by inclusion for every right \(\mathbb ZG\)-module \(N\).
+\end{proposition}
+\begin{proof}
+Quillen \cite[\S3, p.~50]{f321Q} describes killing a perfect
+subgroup by two- and three-cells in algebraic \(K\)-theory. For
+finite complexes Mannan
+\cite[\S2, Lemmas~2.2--2.4 and Corollary~2.5, pp.~1401--1402]{f321M}
+uses commutator words. For arbitrary representatives the following
+relative argument is useful \cite[Proposition~3.1, pp.~6--7]{f321O}.
+Attach two-cells along the chosen elements to get \(B'\) with group
+\(G\) by \cite[Proposition~1.26, p.~50]{f321H}. In \(\widetilde B'\)
+the preimage \(\bar B\) is connected by surjectivity and has
+\(H_1(\bar B;\mathbb Z)=K_{\rm ab}=0\). Thus each new lifted disc
+can be completed to a two-cycle by subtracting a chain in \(\bar B\).
+By Hurewicz \cite[Theorem~4.32, p.~366]{f321H} these cycles are
+spherical. Project one representative per orbit of discs and attach a
+three-cell along each. This preserves the group, and projection \(q\)
+onto the new two-cells satisfies \(q\partial_3=1\) by the cellular
+boundary formula \cite[p.~140]{f321H}. Hence \(\partial_3\) is injective
+and every cochain \(\phi\) in degree three is the coboundary of \(\phi q\).
+The relative complex upstairs has only the identity on
+\((\mathbb ZG)^r\) in degrees three to two. The sequence of complexes
+is split degree by degree and its quotient stays contractible after
+tensoring. The subcomplex computes the indicated homology of \(B\)
+because \(K\) acts trivially on \(N\). Otherwise the action would
+not descend to \(G\). In degree two the old chains are precisely
+\(\ker q\), complementary to \(\operatorname{im}\partial_3\).
+The two batches of cells cancel in the Euler characteristic.
+\end{proof}
+
+Perfectness is essential. Killing the generator of a circle by
+a disc gives a boundary generating the original first homology.
+No old chain can complete that disc to a cycle
+\cite[Lesson~3, Exercises~4.1--4.5]{f321C}.
+
+\begin{theorem}[OpenAI, 6 October 2026, with arbitrary models excluded]\label{f321:wall}
+There is a connected \(D(2)\) complex \(X\) with cell counts \((1,5,6,2)\) in degrees zero through three and infinite fundamental group that is not homotopy equivalent to any two-dimensional CW complex, finite or infinite.
+\end{theorem}
+\begin{proof}
+Following \cite[\S4, pp.~7--9]{f321O}, we arrange coprime
+annihilators in a normal subgroup's abelianization, an idea from
+Bridson and Tweedale \cite[Lemma~3.2 and Proposition~3.3, p.~4]{f321T}.
+Let \(B\) present \(P\) on \(x_1,a_1,x_2,a_2,s\), in this order, with
+relations
+\[
+ x_1 a_1 x_1^{-1}=a_1^4,\qquad x_2 a_2 x_2^{-1}=a_2^3,\qquad
+ x_1=a_2^{13},\qquad sx_2s^{-1}=a_1^5 .
+\]
+Take \(K\) normally generated by \(t_1=x_1^2,t_2=x_2^3\).
+In \(P\) we have
+\[
+ t_1=a_2^{26}=[t_2,a_2],\qquad st_2s^{-1}=a_1^{15}=[t_1,a_1]
+\]
+since \(3^3-1=26\) and \(4^2-1=15\), using
+\([g,h]=ghg^{-1}h^{-1}\). In \(K_{\rm ab}\) conjugation factors
+through \(G=P/K\), since conjugating by \(K\) changes elements
+only by commutators in \(K\). The classes of \(t_1,t_2\) satisfy
+\(u_1=(1-a_2)u_2,\ su_2=(1-a_1)u_1\) under conjugation.
+Summing the first equality over powers \(0,\ldots,25\) of \(a_2\)
+gives \(26u_1=0\) since \(a_2\) fixes \(u_1\) and \(a_2^{26}\in K\).
+Likewise \(15su_2=0\), whence \(15u_2=15u_1=0\).
+Coprimality kills \(u_1\) and then \(u_2\), which generate together
+as a module. Proposition~\ref{f321:plus} gives the claimed cells
+and group \(G=P/K\), which maps onto \(\mathbb Z\) by the exponent of \(s\).
+
+For a primitive cube root \(\zeta\), the tuple
+\((-1,\zeta,\zeta^2,-1,1)\) defines a character \(\rho\) of \(G\):
+\(\zeta^4=\zeta,\ \zeta^5=\zeta^2\), the odd powers of \(-1\)
+remain \(-1\), and both new powers have value one.
+Compute with Fox's rule in the left deck convention
+\cite[formulas (1.2)\({}'\) and (1.6), theorem at formula (2.1), pp.~549--550]{f321F}.
+Mannan \cite[p.~1401]{f321M} uses the opposite convention.
+Each positive traversal contributes its prefix, each negative one
+minus its prefix including that inverse letter, by lifting the edge.
+Thus a lifted edge has boundary \(x-1\), and each lifted relator
+has its Fox derivatives as coefficients. After evaluation the second
+homology of a presentation complex vanishes exactly for independent rows.
+On a torus the commutator gives \((1-\rho(b),\rho(a)-1)\), so a
+nontrivial character kills all homology by the Euler count
+\cite[Lesson~1, Lemma~5.1 and Exercises~6.2--6.3]{f321C}.
+For \(xax^{-1}a^{-n}\) the derivatives are \(1-xax^{-1}\) and
+\(x-xax^{-1}\sum_{l=1}^n a^{-l}\). At a character of the group
+they give \((1-\rho(a),\rho(x)-\sum_{j=0}^{n-1}\rho(a)^j)\).
+Using left sides times inverse right sides gives the rows
+\[
+ \begin{pmatrix}
+  1-\zeta&-2&0&0&0\\
+  0&0&2&\zeta^2-1&0\\
+  1&0&0&-1&0\\
+  0&-(1+\zeta)&1&0&1-\zeta^2
+ \end{pmatrix}.
+\]
+Deleting the fourth column gives determinant \(-4(1-\zeta^2)\ne0\).
+Deleting the first gives the opposite by expansion along the last column.
+Hence \(H_2(B;\mathbb C_\rho)=0\), and the same holds for \(X\).
+In fact the character is nontrivial and \(\chi(B)=0\), so all
+twisted homology vanishes on \(B\) and on \(X\)
+\cite[Lesson~4, Exercises~5.1--5.5]{f321C}.
+The image of \(x_1\) has order two since its square is trivial and
+its value is \(-1\). This contradicts Theorem~\ref{f321:tower} in
+any two-dimensional model by Lemma~\ref{f321:transport}.
+\end{proof}
+
+\subsection{The six-cell complexes of Bartholdi, Bridson, Mikhailov and Nicholson}
+Bartholdi, Bridson, Mikhailov and Nicholson
+\cite[Theorem~A and Corollary~B, pp.~1--3]{f321B}
+give a generator for all coprime \(p,q\) and work out generation
+for \(p=3,q=2\). We verify their general formula directly on the two
+boundary rows. This avoids passing to a projected ideal. Their
+Euler characteristic bound then follows from the tower theorem.
+
+\begin{corollary}[Bartholdi, Bridson, Mikhailov and Nicholson]\label{f321:six}
+For coprime integers \(p,q\ge2\) take the presentation
+\[
+  G_{p,q}=\langle x,t\mid x^{pq},[x^p,tx^qt^{-1}]\rangle.
+\]
+One three-cell added to its presentation complex gives a six-cell \(D(2)\) complex of Euler characteristic zero admitting no two-dimensional homotopy model. Every finite connected two-dimensional complex with this fundamental group has Euler characteristic at least one.
+\end{corollary}
+\begin{proof}
+Write \(R=\mathbb Z G_{p,q}\), \(a=x^p\), \(b=tx^qt^{-1}\),
+\(S_j(c)=1+c+\cdots+c^{j-1}\), \(A=S_q(a)\), \(B=S_p(b)\),
+\(C=S_q(b)\). Thus \(a^q=b^p=1\) and \(ab=ba\).
+The trick is to multiply the proposed generator by \(A\) and \(B\)
+before eliminating either row. The former gives \(C\) times the
+first row. Coprimality eventually removes \(C\).
+
+In the lifted cellular complex the two boundary rows are
+\[
+ D=(S_{pq}(x),0),\qquad
+ E=\big((1-b)S_p(x)+(a-1)tS_q(x),(a-1)(1-b)\big)
+\]
+by the prefix rule. In particular
+\(AE=(1-b)D\) and \(BE=(a-1)tD\), using
+\(Bt=tS_p(x^q)\). Choose \(\ell\) with \(q\mid 1+\ell p\) and put
+\[
+ \Delta=\sum_{\substack{i,j\ge0\\i+j\le q-2}}a^i b^j,\qquad
+ v=D-\Delta(1+\ell B)E .
+\]
+Since \(aD=D\), \(AD=qD\).
+Telescoping gives \((a-b)\Delta=A-C\) and
+\((1-b)\Delta D=(A-C)D\). It follows that
+\[
+ Av=CD,\qquad Bv=BD-(1+\ell p)\Delta(a-1)tD .
+\]
+Now work in \((RD+RE)/Rv\). Since \(CD=0\), multiplication by
+\(1-b\) yields \(b^q D=D\), hence \(bD=D\) by coprimality.
+Thus \(qD=0\). The second identity gives \(BD=0\), hence \(pD=0\)
+and \(D=0\). We now have \(AE=BE=0\) and thus \(\Delta E=0\).
+Multiplying by \(a-b\) gives \(CE=0\), so the same argument gives
+\(bE=E,\ qE=pE=0\), whence \(E=0\). This proves generation.
+
+The three-cell realization follows the Dyer--Harlander method
+as reported by Bridson and Tweedale
+\cite[Theorem~4.1 and construction, p.~6]{f321T},
+here with the explicit basis change of \cite[pp.~2--3]{f321B}.
+For the two lifted discs \(e_1,e_2\), replace \(e_1\) by
+\(e'_1=e_1-\Delta(1+\ell B)e_2\). Write \(E=\lambda v\) and replace
+\(e_2\) by \(e'_2=e_2-\lambda e'_1\). These elementary basis changes
+make \(e'_2\) a cycle. Hurewicz and projection as in
+Proposition~\ref{f321:plus} realize \(e'_2\) as the boundary of one
+three-cell, a split injection that proves \(D(2)\).
+
+Let \(x\) act on \(\mathbb C\) by a primitive \(pq\)-th root \(\xi\)
+and \(t\) by one. This character detects \(x\) of order \(pq\).
+Row \(D\) vanishes and \(E\) becomes
+\((0,(\xi^p-1)(1-\xi^q))\), since the boundary of each row is zero
+and the first edge has boundary \(\xi-1\).
+Thus the twisted second homology of the presentation complex has
+dimension one and the twisted homology in degrees zero and one vanishes.
+The split three-cell kills that one dimension. Theorem~\ref{f321:tower}
+and Lemma~\ref{f321:transport} exclude even an infinite model.
+
+The calculation in degrees zero and one holds for every connected
+complex with this fundamental group. Indeed the augmented universal
+chains through degree two are free and exact at degrees zero and one by
+simple connectivity. Between any two such complexes lift the identity
+of the augmentation module successively in degrees zero, one and two
+by freeness and exactness. In both directions each composite minus the
+identity is null-homotopic through degree one by lifting the difference
+in degree zero and then the remaining cycle-valued difference in
+degree one. Tensoring preserves the identities. Thus in any finite
+two-dimensional model of the group, the Euler characteristic equals
+the twisted second Betti number, positive by Theorem~\ref{f321:tower}.
+\end{proof}
+
+There is a limit to this method. Ivanov's different six-cell example has
+abelianization \(\mathbb Z\), so no character detects torsion.
+Ivanov \cite[Theorem~A, p.~2 and Proposition~5.4, pp.~21--22]{f321I}
+also treats arbitrary finite ranks on finite covers. The higher-rank
+form of Theorem~\ref{f321:tower} does not replace his separate
+almost-acyclicity argument.
+
+\subsection{When is coprimality necessary?}
+The coprime family in \cite[Theorem~A and Corollary~B, pp.~1--3]{f321B}
+stops at a sharp boundary. The last coordinate of the commutator
+row detects the obstruction in all remaining cases. We use the
+relation module and partial resolution argument of Bridson and
+Tweedale \cite[Lemmas~2.1--2.2, p.~3]{f321T}.
+
+\begin{theorem}\label{f321:minimum}
+For \(m\ge1\) and \(u,v\in\mathbb Z\), let \(G=\langle x,t\mid x^m,[x^u,tx^vt^{-1}]\rangle\), \(q=m/\gcd(m,u)\), \(p=m/\gcd(m,v)\), \(d=\gcd(p,q)\). Its relation module \(M\) has coinvariants \(\mathbb Z\oplus\mathbb Z/d\) and \(H_2(G;\mathbb Z)\cong\mathbb Z/d\). The module is cyclic exactly for \(d=1\). The relator subgroup requires two normal generators exactly for \(p,q>1\), in which case \(G\) is not a one-relator group. Among finite connected complexes with this group, the minimum Euler characteristic in dimension at most two is one for \(p,q>1\) and zero otherwise. Among those satisfying \(D(2)\) it is zero for \(d=1\) and one otherwise. For \(p,q>1\) and \(d=1\) a six-cell complex realizes the latter minimum and admits no two-dimensional homotopy model.
+\end{theorem}
+\begin{proof}
+We first determine the coinvariants by a calculation on cosets of
+a finite subgroup. Their torsion controls the minimum for \(D(2)\).
+The character from Corollary~\ref{f321:six} gives the stronger
+lower bound in dimension two.
+
+With \(x^m=1\), the subgroup generated by \(x^u\) is generated
+by \(x^{m/q}\), and likewise \(x^v\) can be replaced by \(x^{m/p}\).
+Commutation of generators is equivalent to commutation of their
+cyclic subgroups. These replacements therefore preserve the
+relator subgroup in the same free group. This covers zero and
+negative exponents. Work with this normalized presentation and put
+\(R=\mathbb ZG\),
+\(e=m/q,\ f=m/p,\ a=x^e,\ b=tx^ft^{-1}\).
+
+The inverse image of the rose in the universal
+cover is its regular cover associated with the relator subgroup.
+Its first homology is both the abelianization of that subgroup and
+\(\ker\partial_1=\operatorname{im}\partial_2\), since the full
+cover is simply connected. Thus \(M=RD+RE\) with rows
+\[
+ D=(S_m(x),0),\qquad
+ E=\big((1-b)S_e(x)+(a-1)tS_f(x),(a-1)(1-b)\big).
+\]
+Again \(A=S_q(a)\), \(B=S_p(b)\) give
+\(AE=(1-b)D,\ BE=(a-1)tD\), since
+\(AS_e(x)=S_m(x)\) and \(BtS_f(x)=tS_m(x)\).
+In \(M_G\) these identities give \(q[E]=p[E]=0\).
+
+Conversely, let \(\alpha D+\beta E=0\). Augmenting the first
+coordinate gives \(m\,\epsilon(\alpha)=0\), hence
+\(\epsilon(\alpha)=0\). The second gives
+\[
+  \beta(a-1)(1-b)=0.
+\]
+The commuting elements \(a,b\) generate \(C_q\times C_p\).
+Indeed, map \(G\) into \((C_m\times C_m)\rtimes C_2\), sending \(x\)
+to a generator of the first factor and \(t\) to the swap.
+The images of \(a,b\) generate independent cyclic factors of the
+required orders. In each left coset of \(\langle a,b\rangle\) let
+\(c_{ij}\) be the coefficient of \(ga^ib^j\) in \(\beta\).
+The equation says \(c_{ij}-c_{i-1,j}=c_{i,j-1}-c_{i-1,j-1}\).
+Summing shows
+\[
+ c_{ij}=c_{i0}+c_{0j}-c_{00},\qquad
+ \sum_{i,j}c_{ij}=p\sum_i c_{i0}+q\sum_j c_{0j}-pq c_{00}.
+\]
+Thus \(d\) divides \(\epsilon(\beta)\). The assignment
+\(\alpha D+\beta E\mapsto
+(\epsilon(\alpha),\epsilon(\beta)\bmod d)\)
+is well defined and factors through \(M_G\), giving the inverse
+to the surjection onto \(M_G\) just obtained. For \(d>1\) this
+rules out cyclicity.
+
+Continue the augmented cellular chains of the presentation complex
+upstairs to a free resolution by taking a free module surjecting
+onto each next kernel. This computes group homology after taking
+coinvariants, by comparison with the universal cover of a \(K(G,1)\)
+\cite[p.~148, Lemma~3A.2 p.~263 and its module version p.~267]{f321H}.
+Right exactness identifies the cokernel of the third differential
+after taking coinvariants with \(M_G\). The next map sends \([D]\)
+to \((m,0)\) and \([E]\) to zero. This proves the claimed formula
+for \(H_2(G;\mathbb Z)\). For any connected complex \(Z\) with group
+\(G\), the same continuation through degree two can use its own
+universal chains and enlarge degree three by a free summand to hit all
+cycles. Consequently \(H_2(Z;\mathbb Z)\) surjects onto
+\(H_2(G;\mathbb Z)\).
+
+For a finite \(D(2)\) complex \(Z\), apply Wall's splitting
+\cite[Lemma~2.1 and complement, pp.~62--63]{f321W}.
+In its universal chains \(U=\operatorname{im}\partial_3\) splits off
+\(C_2\), since \(\partial_3\) with codomain \(U\) is a cocycle and
+therefore a coboundary. The resulting retraction makes \(U\)
+projective. The exact tail ending in \(U\) then splits successively.
+After taking coinvariants there is no homology above two, and
+\(H_2(Z;\mathbb Z)\) embeds in the free abelian group
+\((C_2/U)_G\). Since \(G_{\rm ab}=\mathbb Z\oplus\mathbb Z/m\),
+we have \(\chi(Z)=\operatorname{rank} H_2(Z;\mathbb Z)\).
+This is at least one if \(d>1\), by the surjection just proved.
+
+If \(p=1\) or \(q=1\), the commutator is redundant. The nontrivial
+word \(x^m\) alone normally generates the kernel. Its class
+generates \(M\) and the one-relator complex realizes zero for
+both minima, including \(m=1\).
+
+Now let \(p,q>1\). The two-relator presentation complex realizes
+one. For \(d=1\) repeat the row argument of
+Corollary~\ref{f321:six}. It uses only the two identities for
+\(AE,BE\), commutation, \(a^q=b^p=1\), \(aD=D\) and coprimality.
+With \(C=S_q(b)\), the triangular sum above gives the generator
+\(D-\Delta(1+\ell B)E\). The same two elementary changes of basis
+and attachment of one three-cell realize zero in this coprime case.
+For all \(p,q>1\) and any primitive
+\(m\)-th root \(\xi\), send \(x\) to \(\xi\) and \(t\) to one.
+The evaluated rows are zero and
+\((0,(\xi^e-1)(1-\xi^f))\) respectively. The second entry is
+nonzero because the two powers have orders \(q,p>1\).
+Thus the same twisted homology argument excludes any two-dimensional
+homotopy model for the six-cell complex when \(d=1\), and forces Euler
+characteristic at least one for every finite connected
+two-dimensional complex with this group. Since the abelianization
+is noncyclic for \(m>1\), any finite one-relator presentation would
+use at least two generators and have Euler characteristic at most
+zero. An infinite generating set with only one relator would give
+infinitely generated abelianization. In particular there can be no
+single normal generator on the given pair.
+\end{proof}
+
+\subsection{What the separate formalization proves}
+The OpenAI entry for this problem has no Lean link
+\cite[\texttt{CONTENTS.md}, lines 7865--7874]{f321Catalog}.
+We found no corresponding entry in the same revision's
+\texttt{lean/formalization.yaml}. The separate project below
+uses Lean and Mathlib 4.33.0 \cite[toolchain and
+\texttt{lake-manifest.json}, lines 4--10]{f321P}.
+In this third-party development by Pyronis
+\cite[revision \texttt{5c01b38}, README lines 97--117]{f321P},
+the algebraic statements
+include perfectness of \(K\), the order of the class of \(x_1\) (using
+the sign character \((-1,1,1,-1,1)\)), and row independence for
+every complex \(\zeta\ne1\) with \(\zeta^3=1\) \emph{given} the twenty
+matrix entries above, using \(\zeta^2=-(1+\zeta)\). Row independence
+is separate from the final implication. The distinction matters
+because the sign character gives rank three on the four old discs.
+Changing \(a_1\) alone to value one would violate
+\(sx_2s^{-1}=a_1^5\), so \(x_2\) must change too.
+The first three rows become
+\((0,-5,0,0,0)\), \((0,0,2,0,0)\), \((1,0,0,-1,0)\),
+and the fourth is the first plus half the second.
+
+\begin{proposition}[The predicate in the formal obstruction]\label{f321:predicate}
+The two additional axioms \texttt{plus\_assembly} and \texttt{howie\_tower} in \cite[\texttt{WallD2.lean}, lines 150--158, 191--219]{f321P} admit no interpretation of the group predicate \texttt{IsAssemblyGroup} satisfying both.
+\end{proposition}
+\begin{proof}
+Write \(A(Q)\) for that predicate. The first axiom gives \(A(Q)\)
+whenever \(Q\cong R/N\) with \(R\) finitely presented and \(N\)
+perfect, normal and finitely normally generated. The second gives
+\[
+  A(Q)\ \land\ D(Q)\quad\Longrightarrow\quad
+  (\forall g\in Q)\ (g^2=1\Longrightarrow g=1)
+\]
+for \emph{every} predicate \(D\) on groups. Take \(R=Q=C_2\),
+\(N=1\), and \(D\) constantly true. The generator is a contradiction.
+Equivalently the concrete conclusion of \cite[\texttt{Lemma41Assembly.lean}, lines 61--64]{f321P} asserts
+\(\neg D(G)\) for every \(D\), again contradicted by that predicate.
+For this substitution we compiled all eight modules with selected
+Mathlib imports in place of the aggregate import, keeping the
+declarations unchanged. The resulting proof of \texttt{False}
+depends, by \texttt{\#print axioms}, on the three named declarations
+above together with \texttt{propext}, \texttt{Classical.choice}
+and \texttt{Quot.sound}.
+\end{proof}
+
+The correction is to retain the space, the local system, its vanishing
+second homology and the detection of torsion, as in
+Theorem~\ref{f321:wall}. Mannan's construction is in
+\cite[\S2, pp.~1401--1402]{f321M}, while his Theorem~3.4 on
+p.~1406 runs in the converse direction. Neither the algebra checked
+separately nor the mathematical proof above uses the two extra axioms.
+
+For comparison, the algebraic files use ordinary presentations
+and normal closure \cite[Propositions~1.15, 1.40--1.43, 2.3 and 2.8,
+pp.~12--13, 20--21, 33, 35--37]{f031GT}. Conjugation induces
+the action on the abelianization by functoriality of commutators
+\cite[pp.~58, 92, Proposition~6.9]{f031GT}.
+The cube root in \cite[\texttt{WallD2.lean}, lines 54--57]{f321P}
+is Milne's exponential with \(n=3\) \cite[p.~27]{f031GT}.
+The finite independence criterion at line~78 agrees with
+Axler's Definition~6.54 \cite[p.~174]{f050ax} by discarding zero
+coefficients. None of these facts supplies the missing geometric
+hypotheses.

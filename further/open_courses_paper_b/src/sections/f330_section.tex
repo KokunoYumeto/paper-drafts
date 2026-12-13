@@ -1,0 +1,718 @@
+\section{The approximation constant of a free space after a change of metric}
+
+Kalton asked whether the free space of every uniformly discrete metric space has
+the bounded approximation property \cite[Proposition~4.4 and remarks, p.~185]{f330ka}.
+OpenAI's September 26, 2026 manuscript \cite[Theorems~1.1 and 1.2, pp.~1--2]{f330oa}
+answers no. Its key discovery is that finitely many evaluations in a bounded
+space can obstruct \emph{every} finite-rank approximation at a given norm bound.
+We vary the metric in that construction and compute the least bound exactly.
+In particular one countable space retains the obstruction under every
+unbounded increasing subadditive change of scale.
+
+\subsection{Approximation on finite sets}
+
+Work over the reals. Write $\mathcal F(M)$ for the closed span of the evaluations
+$\delta_x$ in the dual of the space of real Lipschitz functions vanishing
+at $o\in M$, normed by the Lipschitz constant. Thus $\delta_o=0$ and
+$\|\delta_x-\delta_y\|=d(x,y)$ by testing against $d(\cdot,y)-d(o,y)$.
+The original molecules are finite signed measures of mass zero
+\cite[\S2, pp.~398--399]{f330ae}. We use the evaluation form and linearization
+of \cite[\S2, pp.~123--124]{f330gk} in the metric generality of
+\cite[Lemmas~3.1--3.2, pp.~179--180]{f330ka}. A pointed Lipschitz map
+$g:M\to X$ into a Banach space induces the unique bounded linear map
+$\delta_x\mapsto g(x)$ into $X$ of norm $\operatorname{Lip}(g)$.
+Inclusions of pointed subspaces induce isometries, and pointed
+nonexpansive retractions induce contractive retractions.
+
+For $u\ge0$ put
+\[
+ e_u(X)=\sup_{\substack{\varnothing\ne E\subset B_X\\ E\ {\rm finite}}}
+ \ \inf_{\substack{T:X\to X\ {\rm linear}\\
+                  {\rm rank}\,T<\infty,\ \|T\|\le u}}
+ \ \max_{z\in E}\|Tz-z\|
+\]
+where $B_X$ is the closed unit ball. Vanishing means $u$-bounded approximation
+($u$-BAP). Indeed one first scales a compact set into the unit ball, then
+uses a finite $\epsilon$-net, losing at most $(1+u)\epsilon$. The metric
+approximation property (MAP) is $1$-BAP, BAP allows any one finite bound,
+and the approximation property (AP) allows the bound to depend on the
+compact set and the tolerance. Denote the infimum of BAP bounds by $\beta(X)$,
+with value $\infty$ when BAP fails. For bounds at least one these are the conventions of
+\cite[p.~1]{f330oa} and \cite[p.~2]{f330smith}.
+A contractive linear inclusion followed by a contractive left inverse
+transfers upper estimates on $e_u$ from the larger space to the smaller one,
+by composing the approximants on both sides.
+
+\begin{lemma}[Coefficients and tests]\label{f330:coeff}
+Suppose distinct points of $M$ have distance at least one and
+$\operatorname{diam}M\le b<\infty$. The coefficient map
+$c\mapsto \sum_{x\ne o} c_x\delta_x$ is an isomorphism from
+$\ell_1(M\setminus\{o\})$ onto $\mathcal F(M)$ with lower bound $1/2$
+and upper bound $b$. For a finitely supported signed measure $\nu$
+of mass zero one also has
+$\|\nu\|_{\rm TV}\le 2\|\sum_x\nu(x)\delta_x\|$.
+\end{lemma}
+\begin{proof}
+These are the sign estimates behind
+\cite[Proposition~4.4, p.~185]{f330ka} and
+\cite[Theorem~4.14 and the following estimate, p.~17]{f330ac},
+in the normalization of \cite[Proposition~2.1, pp.~4--5]{f330oa}.
+For finite support test with $\frac12\operatorname{sgn}c_x$, taking
+$c_o=0$, or with $\frac12\operatorname{sgn}\nu(x)$ minus its value at $o$.
+Both have Lipschitz constant at most one. The triangle inequality gives
+the upper bound, hence the extension from finite sequences has closed dense
+range. In particular coordinate truncations along any enumeration for
+countably infinite $M$ give $2b$-BAP by the finite-net argument.
+\end{proof}
+
+A change of scale is a nondecreasing subadditive
+$f:[0,\infty)\to[0,\infty)$ with $f(0)=0$ and $f(1)=1$.
+It preserves the metric axioms and unit separation in our spaces.
+Write $\mathcal F_f(M)$ for the space defined with distance $f(d)$.
+
+\begin{theorem}[Exact constants]\label{f330:exact}
+For each pair of real numbers $1\le R\le D$ there is a countably infinite
+pointed metric space $N(R,D)$, of diameter $D$ and separation one,
+with the following constants. For the identity scale,
+\[
+ \beta(\mathcal F(N(R,D)))=\max\{1,RD/(D+R^2)\}.
+\]
+For $R\ge4$, $D\ge2R$ and $0<s\le1$ with $R^s\ge2$, the snowflake
+$f(t)=t^s$ satisfies
+\[
+ \beta(\mathcal F_f(N(R,D)))=
+ \frac{R^sD^s}{D^s+R^s((R+1)^s-1)} .
+\]
+In each case the displayed constant $c$ is attained by commuting
+finite-rank projections with nested ranges, and
+$e_u=(1-u/c)_+$ for $u\ge0$, with $t_+=\max(t,0)$.
+In particular $\beta=\sqrt D/2$ at $R=\sqrt D\ge2$ in the original metric.
+\end{theorem}
+
+\begin{theorem}[One space for all unbounded scales]\label{f330:all}
+There is a countable pointed space $M$ of separation one, unbounded and
+nonproper, for which $\mathcal F_f(M)$ always has AP. It has BAP exactly when $f$ is bounded. In the unbounded case
+$e_u=1$ for every finite $u$.
+\end{theorem}
+
+The nearest comparison for bounded snowflakes is
+\cite[Remark~6.4, p.~22]{f330bl}. There the snowflakes considered near
+exponent one fail to be isometric duals but retain MAP. Theorem~\ref{f330:exact}
+gives intervals of exponents with explicit constants greater than one.
+For countable proper spaces Dalet proves MAP
+\cite[Theorem~2.6, p.~6]{f330dal}. Smith's discrete examples with AP
+and no BAP in \cite[Theorem~1.3 and discussion, p.~3]{f330smith} require
+no uniform lower bound on distances. C\'uth and Kalenda's
+$3$-Schur theorem \cite[Theorem~1.1, p.~2]{f330ck} applies to all our
+metrics. In particular weak convergence of sequences still implies
+norm convergence. For the identity scale Theorem~\ref{f330:all} includes
+the conclusion of \cite[Theorem~1.1]{f330oa}.
+
+\subsection{A finite set which defeats arbitrary finite ranges}
+
+A related problem fixes a finite pair $A\subset N$ and asks for a linear
+extension of Lipschitz functions from $A$ to $N$. After fixing an origin
+in $A$, transposition gives a projection of $\mathcal F(N)$ onto
+$\mathcal F(A)$ with the same norm, and conversely. The finite extension
+constants can grow at least as $\sqrt n$ in integer $\ell_1^n$ cubes
+\cite[Lemma~10.5, pp.~46--47]{f330bb}. See also
+\cite[Proposition~7, pp.~5--6, and Question~1, p.~6]{f330go} for a proof
+of unboundedness and the distinction from Kalton's question. The identity
+on any finite space would evade an obstruction allowing arbitrary finite
+ranges. Accordingly we work with infinite spaces.
+
+\begin{lemma}[Exact colored balls]\label{f330:graphs}
+For integers $\Delta\ge 3$ and $k\ge1$ there are nonempty finite
+$\Delta$-regular simple graphs $G_m$ with $k$ vertex colors for which,
+at every radius $t\le m$, the induced ball about a uniform vertex has
+exactly the law of the radius-$t$ ball in the $\Delta$-regular tree
+with independent uniform colors.
+\end{lemma}
+\begin{proof}
+Take a finite $\Delta$-regular graph of girth greater than $2m+1$,
+as in Alon's finite-tree construction \cite[\S2, pp.~2--3]{f330al}.
+Two different shortest paths or an extra edge inside a radius-$m$ ball
+would give a cycle of length at most $2m+1$. Take the disjoint union of
+one copy for each coloring of the entire graph. A uniform root first
+selects a uniform coloring and then a uniform vertex, proving the assertion.
+OpenAI's formal proof already
+uses the complete set of colorings \cite{f330formal}.
+For its even degree $2a$, an alternative finite graph is the Cayley
+graph obtained by completing the partial right translations of the
+$a$ generators on the finite ball of reduced words of radius $2m+1$.
+Each partial injection there extends to a permutation by matching
+the two complements. Each reduced word of length at most $2m+1$
+acts on the empty word by tracing its prefixes, since inverse steps
+on the ball reverse the assigned translations. Hence no nonempty
+such word represents the identity permutation. The generated finite
+group therefore has a simple $2a$-regular Cayley graph of the required
+girth. This realizes the local distributions of Benjamini and Schramm
+\cite[\S1.2, pp.~2--3]{f330bs} on the rooted component. It strengthens
+the convergence of \cite[Lemma~3.1, pp.~9--10]{f330oa}, whose proof uses
+Friedman's independent permutations \cite[\S1, p.~2]{f330fr}.
+\end{proof}
+
+We first isolate the argument of \cite[Lemmas~4.1--6.1 and Remark~6.2,
+pp.~13--20]{f330oa}. We allow loops and parallel edges. Every edge
+has two oriented incidences exchanged by reversal, even at a loop.
+A nonbacktracking walk never follows an incidence by its reverse.
+
+\begin{lemma}[Finite-anchor estimate]\label{f330:estimate}
+Let $(P,\rho,o)$ have separation at least one and diameter at most $b$.
+Suppose it contains the disjoint vertex sets of finite $\Delta$-regular
+multigraphs, $\Delta\ge3$, with source edges of $\rho$-length at most
+one, whose uniform rooted colored balls converge in law at every fixed
+radius to those in Lemma~\ref{f330:graphs}. Each vertex $x$ has an anchor
+$a(x)$ in a fixed finite set $A\ni o$, with $\rho(x,a(x))\le r$.
+For constants $L,\sigma>0$ assume the following.
+\begin{enumerate}[label=(\roman*)]
+\item Each $j\in P$ has at most $Q$ neighbors $j'$ with $\rho(j,j')<2L$,
+counting itself. Each pair $(x,j)$ is declared compatible or incompatible.
+Compatibility requires the color of $x$ to belong to a fixed set
+$C_j$ of at most $H$ colors, and $k>\Delta QH$.
+\item There are $\sigma$-Lipschitz functions $b_x:P\to[0,L]$ with
+$b_x(a(x))=L$ and $\sigma\le1$. For any source edge $xy$, if
+$b_x(j)+b_y(j')>\rho(j,j')$, then $(x,j)$ and $(y,j')$ are compatible.
+\end{enumerate}
+For every finite-rank operator $T$ on $\mathcal F(P)$ of norm at most $u$,
+\[
+ \max_{a\in A}\|T\delta_a-\delta_a\|\ \ge\
+ \frac{L-u/2-2L(1+2ub)/\Delta}{\sigma}-ur .
+\]
+\end{lemma}
+\begin{proof}
+A finite-rank operator is a finite sum of bounded coordinate functionals
+times vectors, by using a basis of its finite-dimensional range.
+Approximating those vectors by finite evaluation sums changes the operator
+norm by at most the sum of functional norms times the individual errors.
+Thus we may work with a common finite support $S\ni o$, then let the
+perturbation tend to zero in both $u$ and the maximal anchor error $E$.
+
+Write $T\delta_x$ as a signed measure of mass zero on $S$ by adding a
+coefficient at $o$. Add one further unit mass there to get $\mu_x$.
+Lemma~\ref{f330:coeff} gives
+\[
+ |\mu_x|(S)\le V:=1+2ub,\qquad
+ \int g\,d\mu_x=g(o)+(T\delta_x)(g-g(o)).
+\]
+Here $|\mu_x|$ denotes total variation. Compare the signed-measure
+criterion and its convex variant in \cite[Proposition~6 and Remark~7,
+pp.~4--5]{f330naor}. We cannot assume positivity. Since
+$\|T\delta_x-\delta_{a(x)}\|\le ur+E$, we obtain
+\[
+ \int b_x\,d\mu_x\ge L-\sigma(ur+E).
+\]
+
+A match assigns a state in $S$ to each visited vertex, allowing a fresh
+choice on each visit, so that each pair is compatible and successive
+states have distance strictly below $2L$. Call a vertex bad if it starts
+a matched nonbacktracking walk of length $n\ge2$.
+The limiting upper fraction of bad vertices is at most
+\[
+ |S|\frac Hk\left(\frac{\Delta QH}{k}\right)^n .
+\]
+Indeed replace compatibility by the necessary color test. The resulting
+event depends only on the induced colored radius-$n$ ball and the already
+fixed data on $S$, so its frequency tends to its tree probability.
+At most $\Delta^n$ walks and $|S|Q^n$ state sequences are possible there.
+The walk visits distinct vertices, hence the tests have joint probability
+at most $(H/k)^{n+1}$ even for repeated states. A union bound proves
+the estimate. Thus we can make the bad fraction $\eta$ arbitrarily
+small by choosing $n$ and then the graph. The same holds if we also
+declare non-tree balls of any one fixed radius bad. We use no independence
+between $T$ and the graphs.
+
+At a good vertex $x$, let $m(e,j)$ be the longest matched length starting
+in direction $e$ with state $j$, with zero for no such walk. It is less
+than $n$. Put $j\in E_e$ if this record strictly exceeds all records
+for the same state in the other directions at $x$. At bad vertices put
+$E_e=S$. Compare the parent test of Ben-David and coauthors
+\cite[\S6.1.2, Algorithm~1, pp.~28--29]{f330bd}. The dependence on the
+state and the opposing scalar prescriptions are the ideas of
+\cite[\S\S5.2--6.1]{f330oa}.
+
+If $e:x\to y$ and two compatible states $j,j'$ at $x,y$ have distance
+less than $2L$, then $j\in E_e$ or $j'\in E_{\bar e}$.
+For two good endpoints let $m_x,m_y$ be the respective maxima excluding
+$e,\bar e$. Prepending the edge gives
+$m(e,j)\ge1+m_y$ and $m(\bar e,j')\ge1+m_x$, using just the edge for
+a zero continuation. Failure of both strict maxima would imply
+$m_x\ge2+m_x$. Distinct incidences make the argument valid also at loops.
+
+Prescribe $b_x$ on $S\setminus E_e$ and $-b_y$ on
+$S\setminus E_{\bar e}$. A violation across the two sets would force
+compatible states at distance less than $2L$, which was just excluded.
+This includes consistency on their intersection. By the scalar
+McShane extension formula in \cite[pp.~179--180]{f330ka}, extend the data
+$v$ by $\min_j(v(j)+\rho(\cdot,j))$ over prescribed points, clipping
+to $[-L,L]$, or take zero for empty data. This yields a $1$-Lipschitz
+function $g_e$. The affine formula now gives
+\[
+\begin{aligned}
+ u&\ge\int g_e\,d(\mu_x-\mu_y)\\
+  &\ge2L-2\sigma(ur+E)
+       -2L\bigl(|\mu_x|(E_e)+|\mu_y|(E_{\bar e})\bigr).
+\end{aligned}
+\]
+The first bound uses $\rho(x,y)\le1$. The last loss uses the maximum
+possible change on each exceptional set. Choose a uniform vertex and
+a uniform outgoing incidence. Each good vertex charges a state at most
+once in $\Delta$ choices, so the first variation term has mean at most
+$V(1/\Delta+\eta)$. Reversal preserves the uniform law on incidences
+and gives the same estimate for the second. Let $\eta$ tend to zero
+to obtain the claim.
+\end{proof}
+
+\begin{proposition}[Spaces with two distance parameters]\label{f330:block}
+For every $1\le R\le D$ and integer $\Delta\ge3$ there is a bounded
+countably infinite space $P_\Delta$ of separation one and diameter $D$
+with a finite set $A$ of anchors including the basepoint. For every $f$
+as above, writing $b=f(D)$ and $r=f(R)$, every finite-rank $T$ on
+$\mathcal F_f(P_\Delta)$ of norm at most $u$ satisfies
+\[
+ \max_{a\in A}\|T\delta_a-\delta_a\|
+ \ \ge\ b-u(r+b/r)-2b(1+2ub)/\Delta .
+\]
+At the identity scale the bound $\max\{1,RD/(D+R^2)\}$ holds
+for a sequence of nested commuting finite-rank projections eventually
+fixing each evaluation.
+\end{proposition}
+\begin{proof}
+Set $Q=H=\Delta^{\lceil D\rceil+2}$ and take an integer $k>\Delta QH$.
+Use the graphs of Lemma~\ref{f330:graphs}. At each vertex $x$ let
+\[
+ h_i(x)=\min\{D,(\operatorname{dist}_{G_m}(x,\text{color }i)-1)_+\}
+       \qquad(1\le i\le k),
+\]
+taking $D$ for a missing color. There are finitely many labels $h(x)$
+since all uncapped entries are integers. Add one anchor $a_v$ with
+label $v$ for each realized label $v$, and choose any anchor as $o$.
+Keep the unit graph edges, join $x$ to $a(x)=a_{h(x)}$ by length $R$,
+and join distinct anchors by length
+$F(\|v-w\|_\infty)$, where $F(t)=\max\{R,t\}$ except
+when $R\ge4$ and $D\ge2R$. In that case use
+\[
+ F(t)=\min\{D,R+(D-R)(t-1)_+/(D-2)\}.
+\]
+In either case $F$ is nondecreasing and $1$-Lipschitz with
+$F(t)\ge\max\{R,t\}$ for $0\le t\le D$ and $F(1)=R$. Use path distance on vertices truncated
+at $D$. This is a metric since truncation is subadditive. Every edge
+controls the sup distance of the labels and truncation preserves this,
+so $h$ is nonexpansive. Every vertex-to-anchor path costs at least $R$.
+The attachment lengths are
+therefore exact. From an anchor $a_v$ to any other point $j$ the distance
+is at least $F(\|v-h(j)\|_\infty)$. Indeed the first step to an anchor
+already satisfies this, as does a first attachment of length $F(0)$,
+and each subsequent step costs at least the increase of this quantity.
+Thus distances between anchors are exact and
+\[
+ d(a(x),o)\le d(x,o).
+\]
+Two monochromatic components in different colors realize label distance
+$D$, proving the diameter assertion. The space is countably infinite
+and unit edges realize its separation.
+
+Use $\rho=f(d)$ and $2L=r$ in Lemma~\ref{f330:estimate}.
+A step with $\rho<r$ has $d<R$, so stays at one anchor or inside a
+single graph. The number of such successors is bounded by $Q$, since
+the number of graph vertices within $t$ integer steps is at most
+$1+\Delta+\cdots+\Delta^t$. Each label has at most $H$ coordinates
+below $D$ by the same count out to radius $\lceil D\rceil$.
+Write $v_i(j)=f(h_i(j))$. Subadditivity gives
+$|f(t)-f(s)|\le f(|t-s|)$, so $v$ is nonexpansive for $\rho$.
+Take
+\[
+ C_j=\{i:v_i(j)<b\},\qquad
+ b_x(j)=L\left(1-\|v(x)-v(j)\|_\infty/b\right).
+\]
+Declare $(x,j)$ compatible precisely for colors of $x$ in $C_j$.
+The slope is at most $\sigma=L/b\le1/2$. If $(x,j)$ is incompatible
+and $i$ is the color of $x$, then $v_i(j)=b$ but $v_i(x)=v_i(y)=0$
+for every neighbor $y$. Thus $b_x(j)=0$ and
+$b_y(j')\le (L/b)\rho(j,j')$. Interchanging ends handles the other
+incompatibility. This use of the closed one-neighborhood of a color
+class permits the full label radius $b$ in the bump. Substitution
+proves the lower bound.
+
+For the identity scale fix the anchors and the first $m$ graphs on
+evaluations. Send every remaining $\delta_x$ to
+$\lambda\delta_{a(x)}$ where $\lambda=D/(D+R^2)$. The images of
+adjacent omitted vertices have distance at most $\lambda R$ since
+their distinct anchors are exactly $R$ apart. Across an omitted
+attachment the cost is at most $(1-\lambda)D=\lambda R^2$.
+All other edges are fixed. Hence the bound holds along paths, and also
+after truncation since the images belong to the convex hull of a set
+of diameter $D$. Linearization gives the desired operators. Their
+ranges are finite and they fix their ranges. Applying any two, in
+either order, gives the earlier one since all anchors are always fixed.
+\end{proof}
+
+\subsection{Neighboring anchors and snowflakes}
+
+The edge calculation does not automatically pass to a concave power
+of the distance. A path has many unit steps, whose total cost can be
+much larger than the transformed distance of its endpoints. A test
+against a neighbor's anchor gives the missing lower bound.
+
+\begin{lemma}[Neighbor test]\label{f330:snow}
+Suppose $R\ge4$, $D\ge2R$, $0<s\le1$ and
+$r=R^s\ge2$. Put $b=D^s$, $h=(R+1)^s$ in the following formulas,
+using $h_i$ as before for the label coordinates. With
+$c=rb/(b+r(h-1))$, the blocks of Proposition~\ref{f330:block} can
+be chosen so that
+\[
+ e_u(\mathcal F(P_\Delta,d^s))\ \ge\
+ 1-u/c-4(1+2ub)/\Delta .
+\]
+The upper projections in that proposition work for the snowflake with
+weight $\lambda=c/r$ and bound $c$.
+\end{lemma}
+\begin{proof}
+Choose $k$ so large, also, that the probability of repeated colors in
+a tree ball of radius three is at most $1/\Delta$. For instance it
+suffices to exceed $\Delta$ times the square of the number of vertices
+in the ball. Outside this event all neighbors $y$ of a vertex $x$
+have distinct anchors. Indeed a child of $y$ away from $x$ has a color
+at label coordinate zero for $y$, and at positive coordinate for the
+other neighbors.
+
+For $t_x(j)=\|(h_i(x)-h_i(j))_i\|_\infty$ put
+\[
+ w_x(j)=\frac{(t_x(j)-2)_+}{D-2},\qquad
+ B_x(j)=\frac r2(1-w_x(j)),\qquad
+ g_x(j)=r+(b-r)w_x(j).
+\]
+The two functions $B_x,g_x$ are $1$-Lipschitz for $d^s$. Indeed
+$d^s\ge(b/D)d$, $b/D\le r/R$, and
+$\max\{r/2,b-r\}\le b(D-2)/D$. Use the same color test as before.
+If $(x,j)$ is incompatible, then $B_x(j)=B_y(j)=0$ for every neighbor
+$y$. Thus the opposing prescriptions still work with $L=r/2$.
+As in Lemma~\ref{f330:estimate} first work with finite support.
+Averaging the incidence inequality there before estimating the mean
+bump gives
+\[
+ \mathbb E\int B_x\,d\mu_x\le u/2+2L V(1/\Delta+\eta).
+\]
+
+For each incidence $x\to y$ change $g_x$ to zero at $a(y)$ alone.
+This remains $1$-Lipschitz for $d^s$. Indeed, for $j\ne a(y)$ the
+anchor bound gives
+\[
+ d(j,a(y))\ge F(t_y(j))\ge R+(D-R)w_x(j),
+\]
+since $t_y(j)\ge t_x(j)-1$. Concavity now gives $d(j,a(y))^s\ge g_x(j)$.
+The changed test, applied to $T\delta_x-\delta_{a(y)}$, yields
+\[
+ \int g_x\,d\mu_x\le uh+E+b|\mu_x|(\{a(y)\}),
+\]
+where $E$ is the largest anchor error. Here $d(x,a(y))\le R+1$ by
+the source edge and attachment. For a uniform incidence the final
+variation has mean at most $2V/\Delta$, by distinctness of the
+neighboring anchors except at the indicated fraction of roots.
+Take the graph beyond radius three and let $\eta$ tend to zero.
+As $g_x=b-(b-r)B_x/L$, we obtain
+\[
+ E\ge b-u(h+(b-r)/r)-4bV/\Delta .
+\]
+The support perturbation again tends to zero. Test on the finite set of
+anchor evaluations divided by $b$.
+
+For the converse note $c>1$. Indeed
+$2^s r-r>2(h-r)$ since $\sqrt2>1+1/R$ and the arithmetic mean
+dominates the geometric mean. As $r\ge2$, this gives
+$(r-1)(b-r)>r(h-r)$. Also
+$(1-\lambda)b=\lambda r(h-1)$.
+For two omitted vertices use $F(t)=R$ on $[0,1]$ and
+$F(t)\le R+(t-1)_+\le Rt$ for $t\ge1$.
+Thus for distinct omitted vertices the bound is always
+$\lambda r\,d(x,y)^s$.
+
+Let $x$ be omitted, $y$ retained, and write $t=d(x,y)$,
+$z=d(a(x),y)$. For $y=a(x)$ the ratio is at most
+$(1-\lambda)b/r\le c$, using $h\le r+1$. Otherwise the image
+distance is at most $\lambda z^s+(1-\lambda)b$, so it suffices to show
+\[
+ z^s-r\le r(t^s-h).
+\]
+We have $z\le t$. In any path from $x$ to $y$ the first anchor
+is reached after $j$ graph steps and one attachment. Replace this
+prefix by a move between anchors of cost at most $R+j$, preserving
+the bound after truncation. For $t\ge2R$ the inequality follows from
+$t^s-r\ge 2(h-r)$ and $r\ge2$. For $t<2R$ only an anchor $y$
+can be reached. A shortest path then consists of $j\ge1$ graph steps
+followed by one attachment, so $t=R+j$ and $z\le R+j-1$.
+For $a\ge R$ the derivative of $a^s$ is at most
+$(1+1/R)^{1-s}\le r$ times that at $a+1$. Integration from $R$
+to $R+j-1$ gives the assertion. This verifies all pairs and proves
+the lemma.
+\end{proof}
+
+\subsection{Assembling the spaces}
+
+\begin{proof}[Proof of Theorem~\ref{f330:exact}]
+Identify the origins of $P_\Delta$ for $\Delta=3,4,\dots$,
+taking distance through the origin between different blocks, truncated
+at $D$ throughout. This gives $N(R,D)$. The triangle inequality before
+truncation follows by adding the two distances to the origin and using
+the triangle inequality inside each block. All retractions collapsing
+the other blocks to the origin remain nonexpansive after every
+change of scale.
+
+On the first $m$ blocks use the projections just constructed, keeping
+their first $m$ graphs, and on all others use zero. These assignments
+on evaluations preserve the same bound across blocks. Each image is
+a convex combination of evaluations in its own block, all at points
+no farther from the origin than the original one. Thus any cross
+distance between those points is bounded by the initial cross distance,
+also after truncation and transformation. Averaging the differences
+using the product weights proves the claim. These finite-rank projections
+commute, have nested ranges and eventually fix each evaluation.
+They converge strongly by density and the common norm bound $c$,
+and uniformly on each compact set by finite nets.
+Scaling them by $\min\{1,u/c\}$ gives $e_u\le(1-u/c)_+$.
+
+Conversely, test on the anchor evaluations divided by the transformed
+diameter in one block and use its retraction. Letting $\Delta$ increase
+gives the reverse inequality by Proposition~\ref{f330:block} or
+Lemma~\ref{f330:snow}. The additional lower bound $1-u$ follows by
+testing on a unit vector. This proves both formulas.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{f330:all}]
+Now identify the origins of the spaces $N(R,D)$, one for each integer
+pair $1\le R\le D$, again adding distances through the origin but
+without global truncation. Diameters are unbounded and each block
+contains an infinite separated set in a bounded ball. The retractions
+onto any initial finite union of blocks induce contractions eventually
+fixing every evaluation and hence converging uniformly on compact sets.
+Each finite union in a transformed metric is bounded and unit separated,
+so Lemma~\ref{f330:coeff} gives BAP there. Composing with an initial
+retraction whose error is less than half the tolerance, then approximating
+on the compact image within the other half, proves AP.
+If $f$ is bounded the whole space has BAP by the same coefficient estimate.
+Otherwise Proposition~\ref{f330:block}, retraction and the degree limit
+give $e_u\ge1-u(1/r+r/b)$. First take $R$ arbitrarily large, then
+$D$ so large that $b\ge r^2$. The lower bound tends to one, and the
+zero operator gives the reverse inequality.
+\end{proof}
+
+\subsection{Renormings, the original parameters and nonlinear maps}
+
+\begin{corollary}[Quantitative renorming]\label{f330:renorm}
+For each real $\gamma\ge1$ there is an equivalent complete norm on real
+$\ell_1$, between $\tfrac12\|\cdot\|_1$ and $4\gamma^2\|\cdot\|_1$,
+of least BAP constant $\gamma$. For each integer $p\ge1$ the
+finite-anchor obstruction of \cite[Theorem~1.2]{f330oa} holds
+already at diameter $4p^2+1$.
+\end{corollary}
+\begin{proof}
+Enumerate the nonzero points of $N(2\gamma,4\gamma^2)$ and transport
+its free norm by Lemma~\ref{f330:coeff}. Apply Theorem~\ref{f330:exact}.
+For the second assertion take $D=4p^2+1$ and $R=\sqrt D$ in
+Proposition~\ref{f330:block}. Then $D-2p\sqrt D=\sqrt D/(\sqrt D+2p)>1/2$.
+Choose one degree large enough that the variation loss at $u=p$ is
+smaller than the excess over $1/2$. This gives a fixed finite set
+with error at least $1/2$, and the same enumeration of this block gives
+$2D$-BAP but no $p$-BAP, strengthening \cite[Corollary~1.3, p.~3]{f330oa}.
+\end{proof}
+
+A subsequent application, Ma's \cite[Theorem~1.1 and \S2, pp.~1--3]{f330ma},
+takes the $c_0$-sum of such equivalent norms failing $n$-BAP at coordinate
+$n$ to obtain failure of BAP with AP on both sides of a dual pair.
+Our norms supply exactly that input. Sun, Wei, Xu and Zhang
+\cite[Theorems~1.1--1.2, p.~4]{f330du} instead construct dual examples
+with MAP preduals. Both articles disclose AI use. Neither dual-space
+argument is needed here.
+
+\begin{corollary}[The release blocks]\label{f330:old}
+On the actual blocks of \cite[\S3.2]{f330oa}, and under its sufficient
+conditions in Remark~6.2, an operator as in Theorem~1.2 there has
+maximum anchor error greater than $239p^2+8p$.
+\end{corollary}
+\begin{proof}
+For this calculation only restore the scale names of that paper. Put
+\[
+ L=10p,\quad R=30p,\quad K=10p(R+1),\quad D=K+2L+5,
+ \quad B=4R+D=300p^2+150p+5.
+\]
+Take even $\Delta>20V$ where $V=1+4pB$, $Q=\Delta^{2L+1}$,
+$H=\Delta^{D+1}$ and $k>2\Delta QH$. The release uses distance to
+each color capped at $D$, without subtracting one. Each vertex is
+attached by length $R$ to the anchor for its label, and distinct
+anchors have edge lengths $2R$ plus the sup distance of the labels.
+The path metric has integer distances and diameter at most $4R+D$ by
+travel through the two anchors. Every path from a vertex to an anchor
+costs at least $R$, with equality at the attached one, and every edge
+bounds the label change. A closed ball of radius $2L<R$ is a singleton
+at an anchor and lies entirely inside the original graph at a vertex,
+with distances from its center given by graph distance. Hence it has
+size at most $Q$. At most $H$ coordinates of a label
+are below $D$ by counting graph vertices to radius $D$. There are
+finitely many anchors and countably infinitely many vertices.
+These are also the bounds needed from Remark~6.2.
+
+With $t_x$ the sup distance from the label of $x$, take
+$b_x=L(1-t_x/K)_+$, $\sigma=L/K$ and compatibility $t_x\le K+2L+1<D$.
+A positive bump forces compatibility also at the other end of an edge
+with a state within $2L$, since the increase in $t_x$ is at most
+$1+2L$. Thus Lemma~\ref{f330:estimate} applies, equally with closed
+state steps of length at most $2L$. It gives the lower bound
+\[
+ K\left(1-\frac1{20}-\frac{2(1+2pB)}{\Delta}\right)-30p^2.
+\]
+The last fraction is below $(1+1/V)/20$ and $V\ge1821$.
+Thus the factor of $K$ exceeds $0.899$, proving the claim.
+In particular $\beta>p$ since bounds tending down to $p$ can always
+be scaled to $p$ with vanishing additional error on each compact set.
+Coordinate truncations give $\beta\le2B$ and have norms exceeding $p$
+once they fix every anchor.
+\end{proof}
+
+\begin{proposition}[Nonlinear obstruction]\label{f330:nonlin}
+If $P$ is countable of separation at least one and $\mathcal F(P)$
+fails BAP, then $X=\mathcal F(P)$ is separable and not approximable
+in Kalton's sense. This applies to every unbounded change of scale
+in Theorem~\ref{f330:all}.
+\end{proposition}
+\begin{proof}
+Separability follows from the countable evaluation span.
+Kalton's definition \cite[\S4, p.~1255 and Problem~1, p.~1260]{f330kb}
+would give equi-uniformly continuous $\psi_n:X\to X$ with relatively
+compact images converging pointwise to the identity.
+Choose $\delta>0$ giving oscillation at most one at distance below
+$\delta$, simultaneously for all $n$. Subdivision of the line segment
+gives
+\[
+ \|\psi_n(v)-\psi_n(w)\|\le1+2\|v-w\|/\delta .
+\]
+Round $\psi_n(\delta_x)$ to within $1/n$ in a finite net of its image,
+and subtract the rounded value at $o$. These pointed maps have finite
+range and Lipschitz constant at most $3+2/\delta$ on $P$ by separation.
+Linearizing gives finite-rank operators converging to the identity on
+the evaluations. The uniform bound extends convergence from their span
+to compact sets, a contradiction.
+This proves the implication of \cite[\S2.4, p.~8]{f330oa} directly.
+In particular it avoids the rounding slip in the net criterion
+\cite[Theorem~4.4, p.~1257]{f330kb}, repaired in the appendix.
+\end{proof}
+
+\subsection{Checks on the course examples}
+
+We include the variations in \cite[Lessons~1--5]{f330course}.
+Changing origin from $o$ to $o'$ sends a scalar test to
+$g-g(o')$, isometrically with inverse subtraction at $o$.
+The adjoint sends evaluations to $\delta_x-\delta_{o'}$, spanning
+densely in the old space. On an $(n+1)$-point space singleton indicators
+separate the $n$ nonzero evaluations, which thus form a basis.
+On a unit equilateral triple the difference and sum of the two evaluations
+have norms $1$ and $2$, the latter by the constant value one off the
+origin. Both factors in Lemma~\ref{f330:coeff} are attained. On the
+nonnegative integers with origin zero, successive differences
+$\delta_j-\delta_{j-1}$ form the isometric $\ell_1$ basis, since
+scalar tests of norm at most one have precisely the arbitrary
+increments in $[-1,1]$ by telescoping.
+
+A common operator bound extends convergence from a dense set to
+each compact set by choosing a finite net there with centers in the
+dense set. Conversely, in separable spaces with $u$-BAP choose approximants
+within $1/m$ on the first $m$ elements of a dense sequence. Conjugation
+by an isomorphism $J$ multiplies the bound by at most
+$\|J\|\|J^{-1}\|$, since the relevant compact sets pull back to
+compact sets. Compression by a projection $P$ similarly costs
+at most $\max\{1,\|P\|\}$. The usual $\ell_1$ has MAP by contractive
+coordinate truncation, so the free spaces of
+Theorem~\ref{f330:all} for unbounded scales cannot be isomorphic to it.
+On an untruncated wedge with distance added through the origin,
+a scalar test has norm the supremum of its block norms by the triangle
+inequality at the origin. Independent tests therefore give the sum
+of the block norms on finite sums of free vectors by taking each
+test arbitrarily close to its supremum. This extends to the $\ell_1$-sum
+by density. Two copies of $[0,1]$ joined at zero give $[-1,1]$
+by reversing sign on the second.
+
+\begin{lemma}[Permutation version]\label{f330:perm}
+In Friedman's model with even $\Delta\ge4$, $q$ the probability of
+one colored radius-$t$ type on the tree and $Z$ its empirical frequency
+on $n$ independently colored vertices, set
+$C=2\sum_{j=0}^{t+1}\Delta^j$. For $n>C$,
+$\mathbb E(Z-q)^2\le 1/n+C^2/(n-C)$.
+\end{lemma}
+\begin{proof}
+Each of $\Delta/2$ independent uniform permutations supplies an edge
+from each vertex to its image. Each permutation has mean one fixed
+point since each vertex is fixed with probability $1/n$.
+Explore the incidences of two distinct roots breadth first, revealing
+all images and preimages through depth $t$, including at the boundary.
+After $a$ prescribed pairs of a permutation, there are $(n-a)!$
+completions and $(n-a-1)!$ for each allowed fresh answer. The same
+count holds for an inverse query and is unchanged by the history of the
+other permutations. Until the first collision with a known vertex,
+there are at most $C$ known vertices and at most $C$ fresh questions.
+Previously answered questions then just traverse a parent edge.
+The collision probability is at most $C^2/(n-C)$ by summing conditional
+bounds. Without collision we have disjoint induced tree balls, and the
+conditional color indicators are independent of mean $q$. Thus each
+off-diagonal term in the variance about $q$ contributes at most the
+collision probability, and diagonal terms cost at most $1/n$ in total.
+In particular all finitely many types at radii up to $m$ simultaneously
+have frequency errors below $1/m$ for some arbitrarily large graph,
+by summing $m^2$ times the second moment bounds. This gives another
+sequence with the required limit, also for every union of types.
+\end{proof}
+
+In a unit-separated space a relatively compact set is finite since
+finitely many balls of radius $1/3$ cover it and each contains at most one
+point. For the radius-one event that only the root has color one the limiting
+frequency is $k^{-1}(1-1/k)^\Delta$ by independence. Walks of length
+$n\ge1$ have $\Delta^n$ choices, reduced to $\Delta(\Delta-1)^{n-1}$
+by forbidding immediate reversals. In Corollary~\ref{f330:old} the
+case $p=1$ gives $L,R,K,D,B,V=10,30,310,335,455,1821$ respectively.
+The least even degree is $36422$, with $Q=\Delta^{21}$,
+$H=\Delta^{336}$ and $k>2\Delta^{358}$. Large $k$ makes the matching
+ratio smaller than $1/2$, and the degree bounds the good-vertex
+variation loss by $V/\Delta<1/20$.
+If an evaluation is fixed, uniqueness of its coefficients gives the
+point mass itself as the affine measure, also at $o$. All-zero records
+have no strict maximum. For the scalar extension, the minimum is
+already at least $-L$. The maximum of $v(j)-\rho(\cdot,j)$ is another
+$1$-Lipschitz extension by sign reversal, below the minimum by the triangle
+inequality. In the release bounds $\|T\|\le2p$, $E\le1$,
+the mean of each bump against its own signed measure is at least
+$L(1-(2pR+1)/K)\ge3L/4$. Each state with positive bump belongs
+to $E_e\cup E_{\bar e}$ by the continuation argument with equal states.
+Thus that union carries variation at least $3/4$.
+
+\subsection{The two formal statements}
+
+The free-space comparison in \cite{f330formal} uses the closed
+evaluation span above. Its scalar function norm is the supremum of
+absolute difference quotients over all ordered pairs, with zero
+on the diagonal. The compact approximation predicates use continuous
+real linear maps with finitely generated range and one error bound
+$\eta<\epsilon$ valid on the entire compact set. This agrees with our
+definitions, since a continuous error attains its maximum on a nonempty
+compact set and the empty set imposes no constraint.
+
+The first target includes \emph{both} statements of
+\cite[Theorems~1.1 and 1.2]{f330oa}. For every integer $p\ge1$ it
+asserts a countable pointed unit-separated block of diameter at most
+$B_p=300p^2+150p+5$ with a finite anchor set containing the origin.
+Every bounded finite-rank operator of norm at most $p$ has error at
+least $1/2$ on some anchor evaluation. Infinitude follows since the
+identity would work on a finite block. It also asserts a countable
+unbounded unit-separated pointed space, with some noncompact closed
+ball, whose free space has AP and fails $u$-BAP for every real
+$u\ge1$. The second target gives for each such $p$ a complete norm
+on real absolutely summable sequences, preserving the original real
+vector operations, between half the usual norm and $B_p$ times that
+norm, having $2B_p$-BAP and failing $p$-BAP. It explicitly includes
+failure of MAP at $p=1$.
+
+MathVet's October 8 solution records \cite{fBformal} list propositional
+extensionality, classical choice and quotient soundness in both cases.
+These are the public Lean 4.34.1 checks with Mathlib revision
+\texttt{d13f23b723b8}. We inspected the statements and all 34 local
+solution modules at the source level, without a new kernel run or an
+exhaustive account of the lemmas selected during elaboration. The
+targets do not assert the nonlinear consequence, the improved constants
+or the changes of scale proved here.

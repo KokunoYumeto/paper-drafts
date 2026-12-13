@@ -1,0 +1,505 @@
+\section{One compact set for every geometric ratio}\label{sec:084}
+
+In the geometric case of Erd\H{o}s's similarity question \cite[4.33.7*, p.~204]{f084erdos} we can
+choose the exceptional open set before specifying the ratio. In fact
+one can vary every term of the progression independently, subject to a
+common prescribed rate of convergence of the relative errors.
+
+\begin{theorem}[Simultaneous avoidance]\label{f084:all}
+Let \(\epsilon_n\ge0\) tend to zero and let \(0<\eta<1\).
+There is a compact \(E\subset[0,1]\) of Lebesgue measure greater
+than \(1-\eta\) such that, for every \(x\in\mathbb R\),
+\(s\in\mathbb R\setminus\{0\}\) and \(0<q<1\), infinitely many
+positive integers \(n\) satisfy
+\[
+ \operatorname{dist}(x+sq^n,E)>\epsilon_n |s|q^n.
+\]
+\end{theorem}
+
+With \(\epsilon_n=0\) this answers Question~1 of Burgin,
+Goldberg, Keleti, MacMahon and Wang \cite[p.~1]{f084bgkmw}
+in the negative. They allow the ratio and center to be chosen
+after the set is given. Their Theorem~1.1 on p.~2 excludes
+progressions centered at the origin while retaining the origin
+as a density point.
+
+Zhang \cite[Theorem~1.2 and Corollaries~1.3--1.4, pp.~1--2]{f084zh}
+already obtained the simultaneous conclusion at zero tolerance.
+Indeed he allows a continuum of power exponents on each of a
+countable family of input sets with bounded gaps
+between occupied logarithmic scales sufficiently near zero, with a power gain
+in the remainder. Take \(a=2^{-n}\), \(s=-\log_2q\) in his
+notation. His error \(O(a^{s+\alpha})\), \(\alpha>0\), permits
+exponentially decaying relative errors. His manuscript explicitly
+reports AI assistance in research, formalization and writing.
+The related project manuscript \cite[Theorem~3.1]{f084mx} allows
+arbitrary prescribed null moduli for countably many prescribed
+profiles, with a weaker density requirement on the inputs.
+Zhang's Lemma~2.1, p.~3, also implies the normalized statement
+below. Use the dyadic inputs and zero error. Cover \(0\le u\le h\)
+by the unit bands \(k\le u\le k+1\), writing \(2^u=2^kt\).
+Use exponent range \([1,h+1]\) and take a union with a budget
+smaller than \(p/h\) per band. Thus the geometric conclusion for
+prescribed relative errors follows also from his lemma by the
+compactness and rescaling argument below. We include the direct
+finite count to exhibit how the tests depend on their parameters.
+In particular even \(\epsilon_n=1/\log(n+2)\) is permitted for the entire
+continuum of ratios at once. Theorem~\ref{f084:drift} will also
+let the logarithmic decrements change.
+
+OpenAI's two manuscripts \cite{f084dyad,f084geom} prove the exact
+avoidance statement first for \(q=1/2\) and then for each fixed \(q\).
+Iosevich and Yavicoli \cite[Theorem~1.1, p.~2, and \S\S4--9]{f084iy} give a detailed
+exposition of the finite tree argument. Jiang and Xi
+\cite[Theorem~1.1 and Corollary~6.1, pp.~1 and~9]{f084jx}
+treat a countable family of positive null sequences with adjacent
+ratios bounded away from zero in each sequence. That improvement in
+the shapes allowed leaves the uncountable choice of ratio here.
+Our two changes are to select exponents by the size of the
+displacement and to rescale a finite open cover after the required
+tolerance has been determined.
+
+\begin{lemma}[Normalized parameters]\label{f084:uniform}
+For every integer \(h\ge1\) and \(0<p<1\) there is an open
+\(1\)-periodic set \(H\) of measure at most \(6p\) per period
+such that for all \(x\in\mathbb R\), \(1\le\lambda\le h\) and
+\(0\le u\le h\), some \(n\ge1\) satisfies \(x+2^{u-\lambda n}\in H\).
+\end{lemma}
+\begin{proof}
+Put \(L=2h+3\). For each integer \(j\ge1\) use the exponent
+\(n_j=\lceil Lj/\lambda\rceil\). The corresponding displacement
+\(z_j=2^{u-\lambda n_j}\) lies between \(2^{-Lj-h}\) and
+\(2^{-Lj+h}\). The largest displacement is less than \(1/4\).
+The upper bound at \(j+1\) is one eighth the lower bound at \(j\).
+Use the nested grids of \(N_j=2^{Lj+h+2}\) equal half-open cells
+on the circle, with left endpoints included. For indices \(j\le b\)
+the points \(x+z_j\) and \(x\) occupy pairwise distinct cells of
+grid \(b\). Indeed their pairwise circular distances are at least
+\((7/8)2^{-Lb-h}\).
+
+We describe the part of the tree construction which allows these
+variable indices. Compare \cite[Lemmas~3.1--3.3, pp.~4--5,
+and \S4, pp.~6--7]{f084jx}. Take an ordered tree of depth \(d\)
+with \(M\) children at each internal vertex. List an edge, then
+all the edges below it recursively, before proceeding to its next
+sibling. Assign consecutive windows of indices starting at one,
+with \(g\) unused indices between successive windows. Each edge
+leaving a vertex of height \(a\) receives a window of length \(r_a\).
+Put \(r_1=R\). Having constructed the subtree of height \(a-1\)
+with span \(\sigma_{a-1}\), including internal gaps, put
+\(r_a=R+g+\sigma_{a-1}\) for \(a>1\).
+An edge with window \([b-r+1,b]\) and its descendants thus occupy
+at most \(2r\) consecutive indices. For fixed \(M,d,g\), the entire
+span is \(O(R)\), by induction.
+
+Use grid \(b\) on this edge. Except on a set of centers of measure
+at most \(K2^{2h+2-L(g+1)}\), where \(K\) counts the edges,
+every shift from a later window preserves the cell of \(x\)
+on this grid, simultaneously for all edges. Indeed a cell can
+change only within \(2^{-L(b+g+1)+h}\) to the left of one of
+the \(N_b\) boundaries. We call the remaining centers stable.
+
+For each of the first \(M-1\) edges out of every vertex give
+each cell an independent fair bit. A point follows the first edge
+showing one at its cell, or the last edge by default. Give each
+leaf a further independent table on its incoming grid with one
+of probability \(p\) in each cell, all entries independent. The set
+\(B\) accepted by the final bit has expected measure \(p\) per period,
+by conditioning on all routing bits.
+
+Fix a stable center. Expose only its own entry at every routing
+table. The chance of never taking a default is
+\((1-2^{1-M})^d\), by independence at successive vertices.
+Otherwise consider its first default vertex. For each of the
+first \(M-1\) children test the \(r\) shifts belonging to that
+edge's window. A shifted point sees the same preceding decisions as
+the center, including the zeros at earlier siblings. If its bit on
+the current edge is one, it enters that child's subtree. For fixed
+parameters the \((M-1)r\) bits so tested are independent fair
+bits even after the exposure, by separation and distinct tables.
+Condition now on all routing bits. The successful entries lead to
+distinct final table addresses, since distinct cells stay distinct
+under refinement and different subtrees have different leaves.
+Averaging the chance that all their final bits vanish gives
+\((1-p/2)^{(M-1)r}\). This argument requires no independence
+of the routes inside the subtrees.
+
+We count the parameter choices needed for this conditional estimate.
+For each tested \(j\) let \(b^*\) be the last index below or on
+its edge. Its local test is determined by the cell on grid \(b^*\).
+For \(n_j\) there are \(O(R)\) possible integers, selected by
+linear comparisons in \(\lambda\). For a candidate \(n\), the
+only grid boundaries \(v\) to consider on the real line satisfy
+\[
+  2^{-Lj-h}\le v-x\le 2^{-Lj+h},\qquad N_{b^*}v\in\mathbb Z .
+\]
+There are at most \(1+2^{2h+2+2Lr}\) of them by the span bound.
+Crossing such a boundary is the linear test
+\(u-\lambda n\ge\log_2(v-x)\). Include both signs of each
+comparison to keep equality cases. In total at most
+\(C r^2 2^{2Lr}\) affine inequalities suffice, since \(R\le r\).
+Here and below the constants may depend on the fixed tree, \(g\)
+and \(h\). By Burgin and Yip \cite[Lemma~3.1, p.~7]{f084by}
+there are at most \(3C^2 r^4 2^{4Lr}\) truth patterns.
+One representative per realized pattern is chosen before any more
+bits are exposed. A miss at every exponent entails failure of
+all local tests at one such representative.
+
+Choose \(M\) with \(p(M-1)/2>4L\log 2\), then \(d\) making
+the probability of no default less than \(p\), then \(g\) making
+the measure of unstable centers less than \(p\). Finally take
+\(R\) so large that for every \(r\ge R\)
+\[
+  3C^2r^4 2^{4Lr}\exp(-p(M-1)r/2)<p .
+\]
+This bounds the conditional union of failures.
+
+Enlarge each realization of \(B\) to an open periodic \(B^+\)
+at cost less than \(p\) per period by outer regularity \cite[2.71(e), p.~52]{f084ax}. The centers admitting some
+parameters for which every exponent misses \(B^+\) form a compact
+set on the circle, by projection of a closed set from the product
+with the compact parameter rectangle. Its expected measure is at
+most \(3p\) by the two failure bounds and the unstable centers.
+Choose a realization with the sum of this measure and that of
+\(B^+\) at most \(5p\). Add an open neighborhood of the exceptional
+centers at extra cost at most \(p\) over their measure. At each
+such center the shifted points converge to it, giving the required
+hit. This is the repair in \cite[proof of Proposition~2.2, pp.~8--9]{f084jx}.
+\end{proof}
+
+The open set in the lemma has a useful margin. On a bounded range
+of parameters only finitely many exponents are needed. We can
+therefore allow a sequence to imitate a geometric progression for
+a finite number of steps. For a sequence which decays very slowly
+we use a different clock, taking the first step past each successive
+integer on the logarithmic scale.
+
+\begin{theorem}[Varying ratios]\label{f084:drift}
+Let \(0<\eta<1\) and prescribe two nonnegative sequences
+\(\epsilon_n,\gamma_n\to0\). There is a compact
+\(E\subset[0,1]\) of measure greater than \(1-\eta\) with the
+following property. Suppose \(a_n>0\), \(a_n\to0\), and put
+\[
+ \ell_n=\log_2(a_n/a_{n+1}),\qquad p_n=\max(\ell_n,0).
+\]
+Suppose the \(p_n\) are bounded and
+\(|p_{n+1}-p_n|\le\gamma_n\) eventually. For every real \(x\)
+and each sign \(\sigma\in\{-1,1\}\) there are infinitely many
+\(n\) with
+\[
+ \operatorname{dist}(x+\sigma a_n,E)>\epsilon_n a_n.
+\]
+\end{theorem}
+\begin{proof}
+For each integer \(h\ge2\) take Lemma~\ref{f084:uniform} with
+bound \(h+1\) and \(p=\eta 2^{-h}/24\). For all allowed
+\((x,\lambda,u)\) some \(1\le n\le K\) gives a point
+\(x+2^{u-\lambda n}\) whose closed \(\delta\)-neighborhood lies in
+\(H\), with \(K\) and \(\delta>0\) independent of the triple.
+Indeed the sets where the distance to the complement exceeds \(1/k\),
+for positive integers \(k,n\), cover the product of the circle with
+the parameter rectangle. Take a finite subcover.
+
+Choose \(0<\tau<1\) with \(2^{h+1}(2^{2\tau}-1)<\delta\).
+Write \(M=\lceil1/\tau\rceil\). Take \(N\ge h\) so large that
+\(g=\sup_{i\ge N}\max(\epsilon_i,\gamma_i)\) satisfies
+\[
+ g<\frac{\tau^2}{K+1},\qquad gMK<\tau/2,\qquad
+ g(MK)^2<2\tau,\qquad 2^{h+1}(2^{2\tau}-1+g2^{2\tau})<\delta .
+\]
+For an integer \(J\ge hN+h^2\) remove \(2^{-J}H\) and
+\(-2^{-J}H\) from the unit interval. This costs at most \(12p\)
+by periodicity. The closed remainder \(E\) after all stages has lost
+at most \(\eta/4\) in measure.
+
+Fix an allowed sequence. For all sufficiently large \(h\) the
+variation bound holds from \(h\) on, \(p_i\le h\) for \(i\ge h\)
+and \(a_h\ge2^{-h^2}\), since bounded \(p_i\) allow at most
+linear growth of \(-\log_2 a_h\). Hence \(2^J a_N\ge1\).
+Take the \emph{last} \(b\ge N\) with \(2^J a_b\ge1\). Put
+\[
+ u=J+\log_2 a_b,\qquad S_j=\log_2(a_b/a_{b+j}).
+\]
+Then \(0\le u<\ell_b=p_b\le h\), \(S_0=0\) and \(S_j>u\)
+for every \(j>0\), even if some terms of the sequence increase.
+
+We find \(1\le\lambda\le h+1\) and positive \(j_n\) with
+\(\lvert S_{j_n}-\lambda n\rvert<2\tau\) for \(1\le n\le K\).
+If \(p_b\ge\tau\), set \(m=\lceil1/p_b\rceil\),
+\(\lambda=mp_b\) and \(j_n=mn\). We have \(m\le M\) and
+\(p_{b+i}\ge\tau-ig>\tau/2\) for \(0\le i\le mK\).
+The actual increments are thus their positive parts. Summing the
+errors gives \(\lvert S_{mn}-\lambda n\rvert\le g(MK)^2\).
+
+If \(p_b<\tau\), take \(\lambda=1\) and let \(j=j_n\) be
+the first index with \(S_j\ge n\). It exists as \(a_i\to0\).
+The overshoot is less than \(p_{b+j-1}\). If this were at least
+\(2\tau\), we would have \(g>0\) and \(j-1>\tau/g\).
+The preceding \(t=\lceil\tau/g\rceil-1\) increments would each
+be at least \(\tau\). Thus
+\(S_{j-1}\ge S_{j-1-t}+t\tau\ge t\tau>K\), contrary to
+first passage. This is where the last choice of \(b\) matters.
+
+Apply the margin estimate at \(2^J\sigma x,\lambda,u\). For its
+chosen \(n\), the actual scaled displacement is
+\(2^J a_{b+j_n}=2^{u-S_{j_n}}\). Its difference from
+\(2^{u-\lambda n}\), plus its product with \(\epsilon_{b+j_n}\),
+is at most \(2^{h+1}(2^{2\tau}-1+g2^{2\tau})<\delta\).
+After reflection and rescaling we obtain the strict distance bound
+at index \(b+j_n>h\). This works at every sufficiently large stage.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{f084:all}]
+Use \(a_n=|s|q^n\), \(\sigma=\operatorname{sgn}(s)\) and
+\(\gamma_n=0\) in Theorem~\ref{f084:drift}.
+\end{proof}
+
+\begin{corollary}[Analytic germs]\label{f084:analytic}
+For each \(0<\eta<1\) a single compact subset of \([0,1]\)
+of measure greater than \(1-\eta\) misses infinitely many terms of
+\((f(q^n))\) for every \(0<|q|<1\) and every nonconstant real
+analytic germ \(f\) at zero.
+\end{corollary}
+\begin{proof}
+As in Burgin and Yip \cite[proof of Theorem~1.3, p.~6]{f084by},
+isolate the first nonconstant Taylor term. Their hypothesis on
+adjacent ratios there excludes a fixed geometric ratio.
+Use \(\epsilon_n=1/n\) and the even terms. Write
+\(f(t)=x+st^k+O(t^{k+1})\) with \(s\ne0\) and \(k\ge1\).
+The relative error at \(t=q^{2n}\) is \(O(|q|^{2n})\), eventually
+less than \(1/n\). Apply the theorem to ratio \(q^{2k}\).
+This conclusion also follows directly from Zhang
+\cite[Theorem~1.2, p.~1]{f084zh}. On the single input \(a=2^{-n}\)
+take the exponent \(-2k\log_2|q|\) and the extra power
+\(-2\log_2|q|\). Compare also the Puiseux conclusion
+\cite[Corollary~5.1]{f084mx} for fixed inputs.
+\end{proof}
+
+The rate in Theorem~\ref{f084:all} cannot be left to the sequence.
+Indeed, for any set of positive measure and any of its density points
+\cite[4.24, p.~113]{f084ax}
+\(x\), every fixed \(s\ne0\), \(0<q<1\), satisfies
+\(\operatorname{dist}(x+sq^n,E)=o(|s|q^n)\).
+A contrary subsequence would leave an interval of length a fixed
+positive fraction of \(|s|q^n\) empty within distance \(2|s|q^n\)
+of \(x\), contradicting density.
+Nor can one drop the common modulus in Theorem~\ref{f084:drift}
+and require only that \(p_{n+1}-p_n\to0\). With \(s=1\) choose
+\(x+a_n\in E\) with \(a_n/q^n\to1\), using the distance
+estimate and taking any point of \(E\) to the right of \(x\)
+for the first few terms. Then \(p_n\to-\log_2 q\), while even
+the conclusion with zero tolerance fails.
+
+\subsection{The exceptional set on the whole line}
+
+The random mesh of Kolountzakis \cite[Theorem~3, pp.~9--11]{f084kol}
+tests the scales at which some point changes cell. Include the
+initial dilation as Chleb\'ik does in
+\cite[Theorem~15, pp.~14--16]{f084ch}. In the related construction
+for unbounded sets by Kolountzakis and Papageorgiou
+\cite[(3.7)--(3.10), pp.~10--11]{f084kp}, stationary points must
+be omitted from this crossing count. Details for both proofs
+appear in the corrections. A single mesh cannot exploit the
+relative-gap criterion of Chleb\'ik here. Among \(m\) successive
+or nonconsecutive powers, the second smallest is at most
+\(q^{m-2}\) times the largest, and their diameter is at least
+\(1-q\) times the largest. Thus the negative logarithm of the
+minimum gap divided by the diameter, with the ratio taken inside
+the logarithm, grows at least linearly. We can nevertheless obtain
+the global conclusion of his theorem.
+
+\begin{corollary}[Open exceptional set]\label{f084:line}
+In Theorem~\ref{f084:drift} we can instead require \(E\) to be
+closed in \(\mathbb R\) with complement of measure less than
+\(\eta\). In particular one open set of arbitrarily small measure
+intersects every signed affine geometric progression infinitely often.
+\end{corollary}
+\begin{proof}
+For each \(k\in\mathbb Z\) use the theorem with
+\(\eta_k=\eta 2^{-|k|}/12\) and carry the compact set to
+\([k-1,k+2]\) by \(z\mapsto k-1+3z\). Remove its complement
+inside the open interval \((k-1,k+2)\). The total loss is at
+most \(3\sum_k\eta_k=3\eta/4\). For \(x\in[k,k+1]\) apply the
+theorem in the original coordinates to the sequence \(a_n/3\).
+Its decrements are unchanged. For all sufficiently large \(n\)
+the entire test interval lies inside \((k-1,k+2)\). Thus every
+late hit persists, with the required margin.
+\end{proof}
+
+The finite scale lists in Solymosi
+\cite[\S3.2, pp.~2--3]{f084sol} use a different device, shrinking
+the cells before rounding the dilation upwards. The report's
+indexing corrections are given in the appendix. Tom
+\cite[Lemmas~0.2--0.4, p.~2]{f084tom} uses a nested grid with
+variable depths. The use of a neighborhood of bad centers in
+Lemma~\ref{f084:uniform} is the principle of his Lemma~0.2,
+also in Kolountzakis \cite[\S2.2, p.~6]{f084kol}. The grid itself
+gives an exact test correcting Tom's Lemma~0.4.
+
+\begin{proposition}[Depths on Tom's grid]\label{f084:digits}
+Subdivide the unit interval into the intervals
+\((2^{-j},2^{1-j})\), \(j\ge1\), and repeat by increasing affine
+rescaling inside each interval. Ignore all subdivision endpoints.
+Write \(a_n(x)\) for the index of the chosen child at depth \(n\).
+For deterministic nonnegative \(N_n\), almost every \(x\) satisfies
+\(a_n(x)>N_n\) infinitely often if
+\(\sum_n2^{-\lfloor N_n\rfloor}=\infty\), and almost none do if
+the sum converges.
+\end{proposition}
+\begin{proof}
+A cylinder of indices \(j_1,\ldots,j_r\) has length
+\(2^{-j_1-\cdots-j_r}\). The indices are therefore independent
+with \(\Pr(a_n=j)=2^{-j}\). Sum the geometric tail and use both
+Borel--Cantelli lemmas \cite[12.6 and 12.10, pp.~383 and~385]{f084ax}.
+In particular \(N_n=2\log_2 n\) gives a convergent series although
+it satisfies Tom's \(O(\log(n\log n))\) hypothesis.
+For \(N_n=\log_2(n\log n)\), \(n\ge2\), the sum diverges.
+\end{proof}
+
+\subsection{Finite patterns and the constants for one ratio}
+
+The argument isolates what changes between the two releases.
+A set is measure universal if every measurable set of positive
+measure contains a translate of a nonzero real multiple of it.
+Subsets and nonsingular affine images inherit universality, by
+restriction and composition. Thus a universal infinite set would
+contain, after an affine change, a universal strictly decreasing
+positive null sequence. Indeed it is bounded since a copy fits
+inside the unit interval. Take a sequence of distinct points
+converging to a limit, pass to one side, subtract the limit,
+adjust the sign and thin in order of decreasing distance.
+Compare Erd\H{o}s \cite[4.33.7*, p.~204]{f084erdos}.
+
+Finite patterns are universal, even in the part of a measurable set
+inside any interval on which it has positive measure. In fact for
+each sufficiently small dilation the set of translating centers has
+positive measure. This is the translation-continuity calculation
+of Iosevich and Yavicoli \cite[pp.~2--3]{f084iy}. In density-point
+form \cite[\S0.1, p.~1]{f084kol}, for a finite pattern
+\(F\subset[-R,R]\), \(R>0\), take a point of density one in the
+specified part \cite[4.24, p.~113]{f084ax}. In the interval of
+radius \(R|s|\) about it, at most \(o(|s|)\) centers are forbidden
+by each test \(x+sf\), by density in the interval of twice the
+radius. Summation over \(F\) gives the assertion. Conversely,
+each set from Theorem~\ref{f084:all} has empty interior, since
+a small positive copy starting at the midpoint fits in any open
+interval. We use subadditivity, translation invariance, outer
+regularity and scaling in the forms of Fremlin
+\cite[112C, pp.~10--11, 134A, p.~14, 134F(a), p.~17, and 263A,
+pp.~22--23 of the respective chapters]{f084fr}.
+
+\begin{proposition}[Scale lists for a fixed ratio]\label{f084:fixed}
+For \(0<q,p<1\) a periodic open set of measure at most \(6p\)
+per unit period hits every \(x+tq^n\) sequence with \(1\le t\le2\),
+\(n\ge1\). In the tree proof one can take
+\[
+ c=4/(1-q),\qquad N_b=2^{\lceil\log_2(cq^{-b})\rceil}
+\]
+and, on an edge window of length \(r\) at the first default,
+bound the conditional probability of a miss over all scales by
+\[
+ [1+(M-1)r(1+2c q^{-2r})](1-p/2)^{(M-1)r}.
+\]
+\end{proposition}
+\begin{proof}
+We give the more economical one-sided count for the construction of
+OpenAI \cite[Lemmas~3.1--3.3, 4.1--4.3 and 5.1]{f084geom}.
+Begin at \(n_0\) with \(2q^{n_0}\le1/4\). For height one set
+\(r_1=r_0\) and \(\sigma_1=Mr_1+(M-1)g\). At greater heights put
+\[
+ r_a=\max(r_0,g+\sigma_{a-1}),\qquad
+ \sigma_a=M(r_a+g+\sigma_{a-1})+(M-1)g .
+\]
+This is the length including gaps, by concatenating the \(M\)
+blocks. Each block spans at most \(2r_a\) positions. The number
+of edges is \(K=\sum_{i=1}^d M^i=(M^{d+1}-M)/(M-1)\).
+The grids refine because their sizes are powers of two. For a
+positive integer \(k\), writing \(y\) as its integer and fractional
+parts shows
+\(\lfloor\lfloor y\rfloor/k\rfloor=\lfloor y/k\rfloor\).
+This fails for \(y=k=1/2\). At the end \(b\) of each window,
+all its shifted points and the center have mutual distances at least
+\((1-q)q^b\) on the circle, exceeding the cell width. An earlier
+grid loses its center key only within \(2q^{b+g+1}\) to the left
+of one of its boundaries, costing at most \(4c q^{g+1}\) per edge.
+Thus increasing the gap decreases the exceptional measure even
+though it increases the higher window lengths.
+
+Now use exactly the conditional tables of
+Lemma~\ref{f084:uniform}. For a test with index \(n\), on the
+last grid \(b^*\) of its own block, the integer
+\(\lfloor N_{b^*}(x+tq^n)\rfloor\) increases at most
+\(1+N_{b^*}q^n\le1+2c q^{-2r}\) times as \(t\) runs from one to
+two. Each step already gives the value on its right. Use the
+initial scale and all steps, including any at the right endpoint.
+This proves the bound, since the exposure fixes the first default
+before the remaining bits are sampled. The same calculation gives
+the stable-center bound after averaging, adding
+\((1-2^{1-M})^d\) for no default. For \(M=2\) the latter event
+means taking the first child every time and has probability
+\(2^{-d}\). Without separation two tests using identical selector
+and terminal cells would both fail with probability \(1-p/2\)
+instead of its square.
+
+Choose \(p(M-1)/2>2\log(1/q)\), then choose \(d,g\) so the
+no-default probability and \(4Kc q^{g+1}\) are each below \(p\).
+The inequality \(1-v\le e^{-v}\) makes the displayed bound less
+than \(p\) for all sufficiently large \(r\). At equality of
+the two exponents the exponential upper estimate would still grow
+linearly. Finish by the same averaging and enlargement as before.
+The finite sum over the table outcomes commutes with integration.
+In the repair one may project just the closed set of misses at
+the finitely many window indices. Every center then has either a
+window hit in the enlarged random set or all sufficiently late
+shifts in the neighborhood added at the end.
+\end{proof}
+
+For the original dyadic choice in
+\cite[(1)--(9), (16) and Proposition~5.2]{f084dyad}, the coarser
+grid \(N_b=2^{b+2}\) still separates since the distance is at least
+\(2^{-b}\). The loss is at most \(K2^{2-g}\), and the scale list
+above with \(2c\) replaced by \(4\) has at most
+\(20Mr(1+2^{2r+2})\) entries. In the general geometric proof
+the signed dilations \(2^k H_k\) have combined cost on the unit
+interval at most \(12\sum_{k\in\mathbb Z}p_k\max(1,2^k)\),
+by counting full periods or bounding one partial period. With
+\(p_k=\eta4^{-|k|}/64\) the sum before the factor twelve is
+\((4/3+1)\eta/64=7\eta/192\). Every real scale of nonzero
+magnitude lies in a signed dyadic band, as required.
+
+Here are two numerical checks from the exercises in
+\cite[lessons 2 and 4, Exercise 5.3]{f084course}.
+For \(M=2,d=3,g=r_0=n_0=1\) and \(q\le1/8\), the recurrences
+give \(r=(1,4,18)\) and \(\sigma=(3,17,73)\). The first block
+occupies indices \(1\) through \(36\), with windows
+\([1,18],[20,23],\{25\},\{27\},[29,32],\{34\},\{36\}\).
+The second is its translate by \(37\). In particular the windows
+span \(73\) positions but occupy \(60\) after removing the
+thirteen gaps. For \(q=1/2\) the general grid has \(2^{b+3}\)
+cells. With \(p=1/10\) the least branching for the strict exponential
+test is \(29\), and the least depth for the no-default test is
+\[
+ 1+\left\lfloor\frac{\log 10}{-\log(1-2^{-28})}\right\rfloor
+ =618095479 .
+\]
+Indeed the quotient lies between \(618095478.26\) and
+\(618095478.27\). One can bound \(-\log(1-z)\) by the first
+three terms and a remainder at most \(z^4/(4(1-z))\), and
+\(\log 10\) by the first hundred terms of
+\(2\sum_{j\ge0}(9/11)^{2j+1}/(2j+1)\) with the geometric tail.
+
+\subsection{The formal dyadic statement}
+
+The checked declaration in \cite[DyadicAvoidance, solution and
+comparator]{fBformal} asserts precisely the conclusion of
+Theorem~\ref{f084:all} with \(q=1/2\), zero errors and at least
+one positive integer \(n\) for each translation and nonzero real
+scale. The compact subset of the closed unit interval has Lebesgue
+measure strictly greater than \(1-\eta\) for \(0<\eta<1\). This
+also excludes every tail, by replacing \(s\) with \(2^{-m}s\).
+The internal periodic result uses \(1\le t\le2\) and period
+measure at most \(6p\). Its final budget uses
+\(p_j=\eta 2^{-j}/48\) for \(j\ge0\), hence
+\(12\sum_j p_j=\eta/2\). The report lists propositional
+extensionality, classical choice and the quotient soundness axiom.
+It makes no assertion for a variable ratio.

@@ -1,0 +1,266 @@
+\subsection{Equations, covers and finite witnesses}
+
+Two readers checked the source passages and corrections in the
+following notes on equations over groups.
+
+Kawauchi \cite[Lemma~4, p.~4]{f256Kaw}\cite[p.~2]{f256KawJ}
+uses a collapse of a cone \(Q\) relative to a prescribed \(P\).
+Example~\ref{f256:collapse} supplies a legitimate trefoil spine
+for which the first free face does not exist.
+Corollary~\ref{f256:knot} gives the intended fundamental group
+without that step.
+
+In Gerstenhaber and Rothaus \cite[Theorem~2, p.~1532]{f256GR},
+condition (iii) excluding primes must refer to a
+\emph{nonidentity} element. Otherwise the identity excludes
+every prime. For each nonidentity matrix choose one nonzero entry
+of its difference from the identity. Away from the denominator
+primes, only finitely many primes divide any of the chosen entries.
+Reduction is then faithful as required.
+
+In Klyachko and Thom \cite[Remarks~1.2--1.3, pp.~3--4]{f256KT},
+the assertion for at most three occurrences needs the nonsingular
+qualification, as the order-six example in
+Example~\ref{f256:ex1} shows. Levin's conjecture excludes words
+conjugate into the coefficient group
+\cite[p.~1]{f256Levin}. An equation \(xax^{-1}=1\)
+with nonidentity \(a\) is impossible even over an infinite cyclic
+group. These qualifications leave the nontrivial-content assertion
+addressed in Theorem~\ref{f256:lift} intact.
+
+For Nitsche and Thom \cite[Lemma~2.1, p.~3]{f256NT}, the
+accumulation point must be joint. Take \(xy=1\) and countably
+many equations \(z_i=1\) in \(U(1)\). Choose
+\(x=y=(-1)^{|F|}\) for each finite request \(F\), setting
+all \(z_i=1\). Each sign occurs cofinally. Separate choices of
+opposite signs fail. Compactness of the product gives a joint
+choice as in Theorem~\ref{f256:lift}. In Remark~2.2 only existence
+of an overgroup carries over. If the starting group is not
+Connes-embeddable, then neither is any group containing it,
+by restriction of embeddings. Theorem~\ref{f256:howie} suffices
+for the unrestricted conclusion.
+
+In Remark~2.4, p.~5, require the permutation set to be nonempty.
+The empty set gives zero chains even for the simply connected
+presentation \(\langle x\mid x,x^2\rangle\), where the boundary
+\((1,2)\) has kernel \(\mathbb Z\) and no nonempty cover kills it.
+Nonempty orbits give ordinary connected covers, with chain groups
+summing over the orbits. In \S3(3), p.~6, nontriviality means
+nontrivial \emph{content}. The word \(xax^{-1}\) above has
+trivial content and the two-cell attached along it after deleting
+coefficients contributes a sphere. On p.~2 the paragraph after
+Theorem~1.3 repeats the article “the”.
+
+In Suciu and Wang \cite[\S2.2, p.~5]{f256SW} the Fox derivatives
+are additive maps with the stated product rule. Calling them
+ring morphisms contradicts
+\(\partial_i(x_i^2)=1+x_i\ne1=\partial_i(x_i)^2\).
+Only the prefix rule is used in Theorem~\ref{f256:lift}.
+
+\subsection{Trace, phase and the approximation metric}
+
+Jones \cite[\S3.3, p.~14]{f256Jones} prints two diagonal
+conventions and asks for their resolution in Exercise~3.3.5.
+For left translations the row \(x\), column \(y\) convention
+gives \(xy^{-1}\) by Lemma~\ref{f256:trace}. For example
+\((1,a)\) and \((b,ba)\) have the same \(x^{-1}y\)
+but different \(xy^{-1}\) if \(a,b\) do not commute.
+In Antezana, Larotonda and Varela \cite[pp.~1, 3]{f256ALV}
+the second summand in the Thompson exponent uses \(VYV^*\)
+where \(B\) is printed in place of \(Y\). At \(X=0\) the
+left side already varies with \(Y\). On p.~3 the Hermitian
+matrices form a real vector space. They fail closure under
+ordinary multiplication, as the product of the first diagonal
+projection with the two-coordinate exchange is not Hermitian.
+The phase calculation uses only Hermitian sums.
+
+For Arzhantseva, Berlai, Finn-Sell and Glebsky
+\cite[\S4.1, pp.~6--7]{f256ABFG}, the direct sum in the
+hyperlinear construction has dimension \(|B|+n|B|\), whereas
+the error estimate uses \(|B|+n^{|B|}\).
+More seriously, subtract the proposed images of
+\((e_b,v)\) and \((e_b,0)\). The resulting image of \((0,v)\)
+would act on \(v_i\) by \(\vartheta_G(g_{b^{-1}i})\),
+depending on \(b\). Take two indices and a function \(g\)
+taking values represented by opposite signs in the faithful
+one-dimensional representation of the group of order two.
+The same input then has two different outputs.
+Use the block permutation construction of Brude and Sasyk
+\cite[pp.~7--9]{f256BS} as in Theorem~\ref{f256:lift}.
+The statement of Theorem B survives. On p.~7 read “an
+orthonormal basis”.
+
+The equivalence asserted for an individual approximation in
+Brude and Sasyk \cite[Remark~4.5, p.~8]{f256BS}
+also needs correction. For normalized trace,
+\(\|U-I\|_2^2=2-2\Re\operatorname{tr}U\).
+A generator of the cyclic group of order four represented by
+\(i\) has distance exactly \(\sqrt2\) yet trace modulus one.
+Take the finite test set consisting of the identity and this
+generator. The two-sided estimate controls only the real part.
+The direct proof on p.~9 uses the trace itself, and the tensor
+amplification in Theorem~\ref{f256:lift} controls its modulus.
+In the same remark read “matter” and “Cauchy--Schwarz”.
+
+\subsection{Unitary and exercise notation}
+
+Singhof \cite[p.~112]{f256Sing} means Proposition 1.10 in the
+line before Lemma~1. Nicolaescu \cite[p.~32]{f256Nic}
+requires \(\nu\in\{1,\ldots,n\}\) in the definition preceding
+Theorem~6.1 and in that theorem, since the degree is \(2\nu-1\).
+Neither misprint affects the incidence calculation. In K1,
+Exercise 6.3 \cite{f256Kcourse}, take \(A\) residually finite,
+using finiteness for the separating quotient. In H3,
+Exercise 5.2 \cite{f256Hcourse}, read “no nonzero fixed
+vector”. Zero is always fixed.
+
+\subsection{Powered relations, lower central terms and intersections}
+
+In Klyachko and Lurye \cite[p.~2, second footnote]{f256Power}
+the conclusion from a powered relation is \(w(h)^k=1\).
+Take \(w=t\) and \(h\) of order \(k>1\) to see why one cannot
+drop the power. The unpowered existence conclusion follows
+separately by Theorem~\ref{f256:lift}.
+In Klyachko, Mikheenko and Olshanskii
+\cite[p.~2, paragraph on Osin]{f256KMO} use depths
+\(\gamma_{n_i}(F)\) and relators \(w_i(\widetilde x_i)\)
+to implement the choices of \(n_i\) and the separate words.
+Read “equations” after “all unimodular” in Theorem~2, p.~4,
+and “are solvable” on p.~5.
+
+For Hutchings \cite[Theorem~1.1, pp.~1--2]{f256Hutch}
+take closed oriented submanifolds when using ordinary fundamental
+classes. An open arc in a circle has zero ordinary first homology.
+At a negative complementary intersection the orientation basis
+test on p.~1 has no adjustable vectors in the intersection.
+Use the explicit sign on p.~2, comparing the concatenated
+oriented bases with the ambient orientation. The ambient space
+of the duality map there is \(X\).
+
+\subsection{The domain and the metric for power series}
+
+In Ramirez-C\^ot\'e and Wise \cite[pp.~1--2]{f256Wise}
+the nontriviality assertion needs \(G\ne1\), as \(W=t\) shows.
+On \(U(n)\) the word map of exponent sum \(r\) has degree \(r^n\).
+Homotope the constants to the identity and apply
+Lemma~\ref{f256:generators} to the product of all \(n\)
+generators. Thus \(r=n=2\) gives four, and the surjectivity
+application stands.
+
+Integral full units include \(-1\), so are neither torsion-free
+nor orderable. In Remark~8, p.~5, \(t^2=1\) admits \(-1\),
+giving an embedding of the order-two quotient. For exponent one
+the trivial quotient itself embeds. With \(g=1+x\) in
+\(\mathbb Z[[x]]\), the equations \(g^2t^2=1\) and
+\(gtg^{-1}t=1\) have respectively the full-unit solutions
+\(\pm g^{-1}\) and \(\pm1\). Restrict uniqueness to \(1+K\).
+Its integral torsion-freeness follows since raising a nonidentity
+element to a positive integer power multiplies its first
+nonconstant homogeneous part by that integer.
+The alternating example needs odd \(n\) for exponent sum one.
+
+On p.~2, \S2.2, only
+\(d(mx,my)\le 2^{-\deg m}d(x,y)\) holds in general.
+In \(\langle a,b,c\mid ab=ac\rangle\) with all three monoid
+generators of degree one, left multiplication by \(a\) identifies
+\(b\) and \(c\). On p.~4 the first strict bound concluding
+Theorem~5 should be weak. With \(W(t)=(1+x)t\), the arguments
+\(x,0\) give equality. For (1) use partial sums
+\(\sum_{i=0}^N\binom ai x^i\) with coefficients defined in
+the ring. Theorem~7 requires a coefficient hypothesis. Already
+\(t^2=1+x\) fails integrally by the linear term. Invert \(r\)
+as in Theorem~10.
+
+In Theorems~9--11, pp.~5--7, the equations index columns in the
+printed matrix, so operations on equations act on columns.
+Over \(\mathbb F_p\) one may lift scaling by a nonzero residue
+to raising a relator to an exponent prime to \(p\). No nonidentity
+principal unit has such order by the first nonconstant term.
+Use the maximum metric of \S2.2 throughout and cut both inputs
+at their first differing degree. The two tails need only have
+degree at least that large, since one can vanish. Use a common
+positive lower bound for all nonconstant degrees of the
+coefficients and inputs. Degree one need not be a lower bound
+for a real grading.
+
+In fact the sum metric on p.~5 can fail to give strict contraction.
+Take free series in \(x,y\), \(g=1+x\), \(W_1=g t_1\) and
+\(W_2=[g,t_1]t_2\). At inputs \((y,0),(0,0)\), the differences
+of the two outputs of \(T\) start with \(-xy\) and \(yx-xy\).
+Their distances thus sum to \(1/2\), the input distance.
+
+In \S5, pp.~8--9, the ideal of variables need not be maximal,
+as the quotient over \(\mathbb Z\) shows. Maximality is unnecessary.
+In Lemma~15 interpret the power of \(K/K^2\) as a tensor power.
+Multiplication maps it onto \(K^i/K^{i+1}\) and an invertible linear
+substitution acts invertibly on each such layer. Degree-by-degree
+inversion gives the automorphism.
+
+Definition~14 bounds images. Banach's theorem needs a bound on
+differences relative to the input distance. For self-maps of
+\(K=t\mathbb Z[[t]]\), the map \(k\mapsto k-([t]k)t+t^2\),
+where \([t]k\) is the linear coefficient, takes values in \(K^2\)
+but has no fixed point by the quadratic coefficient. Even the
+additive version omitting \(t^2\) fixes all of \(K^2\).
+For continuous coefficient-preserving substitutions in ordinary
+power series, images of generators in \(K^2\) would give genuine
+contraction on \(K\) by comparison of monomials. The map used in
+Lemma~18 need not be such a substitution, since even its value
+at zero may be nonzero.
+
+Moreover a fixed point of the displayed map in Lemma~18 gives
+\(W(1+k)=1+(J-I)k\), for the linear part \(J\).
+Determinant one does not remove this extra term. Take
+\(W_1=(1+x)t_2,\ W_2=t_1^{-1}\), with linear matrix
+\(\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)\).
+The solution \(k=(0,(1+x)^{-1}-1)\) is not fixed.
+Use \(k-J^{-1}(W(1+k)-1)\) instead. The central-layer proof
+of Theorem~\ref{f256:filtered} supplies all these finite existence
+and uniqueness conclusions without invoking that fixed-point step.
+Example~\ref{f256:small} locates a separate obstruction for
+infinite systems.
+
+On p.~9 apply substitutions in the correct direction.
+If \(W''=W'\circ S\) and \(k\) solves the composed system in
+increment coordinates, use \(S(k)\) for \(W'\).
+Take \(g=1+x\), \(W'=(g t_3,t_1,t_2)\) and
+\(S(u,v,w)=(v,w,u)\). Then \(W''=(g t_1,t_2,t_3)\)
+has solution \(k=(g^{-1}-1,0,0)\), and only \(S(k)\)
+places the nonzero increment in the third coordinate.
+The printed \(S^{-1}(k)\) puts it in the second.
+
+\paragraph{Coefficient embeddings.}
+In \cite[Theorem~5.2.10, first proof, p.~70]{f256WChen}
+the conjugacy assertion needs \emph{the same trace triple}.
+Over \(\mathbb F_{11}\) take \(X,Y\) from the table
+for Theorem~\ref{f256:fourA}. The pairs \(X,Y\) and \(-X,Y\)
+have triples \((0,1,-7)\) and \((0,1,7)\).
+Both are nonsingular by the discriminant
+\(3-7^2\ne0\) in this field. The different product traces
+exclude conjugacy. The theorem itself fixes the triple.
+
+In \cite[Computations, correction of 16 October]{f256Unstable} the claim
+of two conjugacy classes exchanged by an automorphism of \(A_5\)
+needs a distinction. Precomposition cannot change the image
+subgroup. For \(q=4\) the image already has full order \(60\).
+What matters here is the pair of labelled maps up to change
+of basis in the ambient two-dimensional space. This correction
+follows directly from Lemma~\ref{f256:mapsA} and the order calculation.
+A second AI reader checked both distinctions.
+
+\paragraph{Least fields.}
+In the same AI account the prime powers tested omit \(25\).
+Two of the six three-block classes assigned to \(29\) first
+occur at \(25\), as shown by the exhaustive table.
+With the letter numbering in Theorem~\ref{f256:fourA},
+take \((-2,1,2)\) with \((1,15,25)\) and twist zero, or
+\((-2,2,1)\) with \((16,2,15)\) and twist one.
+In each case \(T\) has entries \((0,7,8,21)\) in row order.
+Also, among primes, \(5\) must be counted before \(11\).
+The table gives \(3304\) classes of length at most three at
+\(4\). Since the two groups for \(q=4,5\) both have order
+\(60\) and admit the displayed embeddings, both realize
+exactly the solutions internal to \(A_5\). Rerunning the table
+on \(5,11\) alone leaves one two-block and \(264\) three-block
+classes. Thus \(1694\) first occur at the prime \(11\).
+Two AI readers checked the missing fields and both examples.

@@ -1,0 +1,105 @@
+\subsection{Approximation constants and nets}
+
+In \cite[p.~179]{f330ka} the suprema defining the large and little
+Lipschitz spaces on $M$ range over pairs from $M$, printed $X$.
+In the norm description one takes finite signed measures modulo
+multiples of the mass at zero, or measures of mass zero. Otherwise
+that mass is nonzero and has norm zero. In Proposition~4.4 on p.~185
+the sequence space for the ball $M_k$ is
+$\ell_1(M_k\setminus\{0\})$ by Lemma~\ref{f330:coeff} after scaling.
+It may be finite-dimensional or zero. The same proof works and
+\emph{is has} should read \emph{has}.
+
+Here are repairs to \cite[Theorem~4.4, pp.~1256--1258]{f330kb}.
+Let $N$ be a net containing zero with separation $a>0$ and every point
+within $2b$ of the net, for $b$ the covering radius bound.
+In (ii) to (v) the rounding function at a point $z$ of the approximating
+range must use $d(z,N)$ in place of $d(f(z),N)$. A map sending $z$
+to a net point could not satisfy the printed bound if $z\notin N$ and
+$f(z)\in N$. For example, take $N=\mathbb Z$ and the piecewise linear
+function equal to zero outside $[1/2,1]$ and linear on both sides of
+the peak $f(3/4)=1/4$. It fixes zero and $f(1/4)=0$.
+More directly, given a finite set to fix, approximate it to within
+$\min(a/4,b)$ by the given maps. Round a finite $b$-net of the
+relatively compact image to $N$, with displacement at most $2b$ each,
+and send each value to the rounded representative of a nearby center.
+Override this rule on the prescribed finite input set by fixing it.
+The resulting map on $N$ has finite range and each value moves at most
+$3b$ from the approximant. A modulus $Lt+\epsilon$ becomes a Lipschitz
+bound $L+(6b+\epsilon)/a$ there. This is the implication used in
+\cite[\S2.4]{f330oa} and Lesson~2 of \cite{f330course}.
+The same argument with the segment estimate of
+Proposition~\ref{f330:nonlin} works directly from approximability.
+
+In (iv) to (v) the printed estimate silently treats the finite support
+$G$ as a net for the image of the barycentric map applied after $T$.
+On $\mathcal F(\mathbb Z)$ the contraction $\delta_n\mapsto n\delta_1$
+fixes the evaluations at $0,1$ and has support in $G=\{0,1\}$, but
+its barycentric image is all of $\mathbb Z$. Instead, apply BAP on
+$\mathcal F(N)$ to approximate the prescribed evaluations within $b$,
+and compose with the linearization of the inclusion $N\to X$.
+Retract radially onto a ball containing the prescribed points and their
+images. The radial retraction $x\mapsto x/\max(1,\|x\|/A)$ of radius
+$A>0$ has Lipschitz constant at most two by subtracting first at the
+larger denominator, then estimating the change of denominators by
+$\|x-y\|/A$. The new image is bounded and finite-dimensional, hence
+relatively compact. Round as above. Conversely, for (v) to (iv)
+include zero among the points fixed before linearizing.
+On p.~1260 the resulting formula for an evaluation on $M$ reads
+$T\delta_x=f(\delta_x)$.
+
+In (v) to (ii) the two errors of size $\epsilon/3$ give at most
+$2\epsilon/3$ in place of the claimed $\epsilon/2$. The final estimate
+uses the ambient map $h$ where a map into $X$ is needed.
+Here is a direct replacement. Given a finite $K\subset X$, choose
+$\theta>0$ large and fix net points within $2b$ of each point of
+$\theta K$ by an $L$-Lipschitz map $g:N\to N$ with finite image.
+For $z$ in that image take weights
+$(3b-d(x,g^{-1}(z)))_+$ and normalize to sum one.
+Their sum before normalization is at least $b$, so the weighted
+average $P(x)$ of the finitely many $z$ is uniformly continuous
+with relatively compact range in $X$. Active values at $x,y$ come
+from net points within $3b$ of $x,y$ respectively. Averaging over
+pairs gives $\|P(x)-P(y)\|\le L(\|x-y\|+6b)$.
+On $\theta K$ comparison with the chosen fixed point gives error
+at most $5Lb+2b$. Thus $\theta^{-1}P(\theta\,\cdot)$ has both
+additive errors arbitrarily small. Lemma~4.1 there proves (ii).
+
+For Proposition~4.3 on p.~1256, in applying Lemma~4.2 take the compact
+closure of each image, a sufficiently fine finite net in that closure
+and its convex hull inside $M$. A linear span alone need not be compact.
+In Lemma~4.5 on p.~1259 the printed
+$x/\min(2^n,\|x\|)$ is undefined at zero and unbounded. For
+$X=Y=\mathbb R$, $T_n=I$ it precludes (4.1) with relatively compact
+range. Use the radial retraction above with $A=2^n$.
+Then the closure of $S_n r_n(X)$ is compact by finite rank and at
+distance at most $2^n\|QS_n\|<\epsilon_n/2$ from $X$ pointwise.
+By compactness finitely many open balls of radius $\epsilon_n/2$
+centered in $X$ cover it. Use the convex hull of these centers and
+tolerance $\epsilon_n/2$ in Lemma~4.2. This gives (4.1) and (4.2).
+Since $r_n$ eventually fixes each point, the convergence and
+equicontinuity conclusions are unchanged.
+
+In the radius definition in \cite[\S1.2, p.~2]{f330bs} set the supremum
+of matching radii to zero when the degrees differ, or allow radius zero.
+On p.~2 of \cite{f330al} the count $d\sum_{j=0}^{k-1}(d-1)^j$
+for girth above $2k$ omits the root. Add one for the full ball.
+The displayed upper estimate still follows. The finite tree on p.~3 is
+a ball in the regular tree, so its leaves have degree one.
+On p.~4 of \cite{f330naor} read \emph{polytope}. In Remark~7 on the same page
+the target is the convex hull of $f(\Omega)$ and each $\omega\in\Omega$
+is fixed in the zero-error case. In \cite[Remark~6.4, p.~22]{f330bl}
+read \emph{snowflaked} and \emph{Proposition}. The short title in
+the source of \cite{f330ck} needs \emph{uniformly}. In the publisher's
+copy of \cite{f330ae}, p.~397, read \emph{isometric with}.
+Its cover prints \emph{BadMonth} in the date.
+
+Two statements need the usual nonzero-space qualification.
+The nowhere G\^ateaux differentiability assertion in
+\cite[Proposition~2.1, p.~123]{f330gk} uses a nonzero direction.
+On the zero Banach space the evaluation map is constant with derivative
+zero. Its isometry assertion still holds.
+In \cite[Lesson~1, Lemma~3.2]{f330course}, if both spaces are zero
+the proof divides by $\|J^{-1}\|=0$ and the stated new bound is zero,
+outside the lesson's convention that the bound is at least one.
+The identity has rank zero in this case, so take bound one.

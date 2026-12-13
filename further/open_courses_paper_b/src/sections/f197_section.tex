@@ -1,0 +1,2118 @@
+\section{One-sided inverses in group rings}\label{f197:sec}
+
+We use the rank argument of Elek and Szab\'o and the finite
+pattern count of Gromov and Weiss. A defect \(I-BA\) of a one-sided
+inverse \(AB=I\) gives two obstructions. It specifies a forbidden
+pattern for the shift, and its coefficient spaces give a lower
+bound for the proportion of faulty points in a finite model.
+The second test works over a division ring, with no bound on its size.
+
+\subsection{The cost of a one-sided inverse}
+
+A unital ring is directly finite if \(ab=1\) forces \(ba=1\),
+and stably finite if every square matrix ring over it is directly
+finite. Kaplansky's question for group rings and Gottschalk's
+question for shifts are recorded together in
+\cite[Conjectures 1 and 2, p.~2]{f197es}.
+Let \(G\) be a group and \(K\) a division ring. Group letters commute
+with coefficients in \(K[G]\). Write \(C=\sum C_t t\) for a matrix
+of order \(d\) over \(K[G]\), with coefficient matrices over \(K\).
+The right-neighbour rule on column configurations is
+\[
+ (T_C x)(g)=\sum_t C_t x(gt),\qquad x\in(K^d)^G .
+\]
+Finite support of \(C\) gives \(T_C T_E=T_{CE}\) by grouping
+products, even for infinitely supported configurations. Testing a
+single coordinate at \(t\) and reading at \(1\) recovers \(C_t\).
+For \(AB=I\), therefore,
+\[
+ T_A T_B=I,\qquad
+ \operatorname{im} T_B=\ker T_{I-BA}.
+\]
+Indeed \(T_BT_A\) is the projection onto that image. If
+\((I-BA)_t z\ne0\), the configuration supported at \(t\) with
+value \(z\) is missed. This is the matrix form of the finite-field
+argument of Elek and Szab\'o
+\cite[p.~2]{f197es}, with the explicit image equation of
+\cite[Proposition 7.2, p.~26]{f197two}. The identification with
+linear cellular automata over fields is also used in
+\cite[Theorem 6.3, p.~11]{f197weak}. A list of terms, even with
+repeated group elements, suffices to specify the rule.
+
+For a finite nonempty set \(V\), write \(v\cdot t\) for the value
+of a permutation of \(V\) indexed by \(t\in G\). No action is
+assumed. Given finite \(E\subset G\), call \(v\) good if
+\[
+ v\cdot 1=v,\qquad (v\cdot t)\cdot u=v\cdot(tu)
+ \quad(t,u\in E),\qquad
+ t\longmapsto v\cdot t\text{ is injective on } E .
+\]
+A group is sofic when such models with arbitrarily small proportion
+of bad points exist for every \(E\).
+
+This agrees with \cite[Definition 4.2, p.~5]{f197es}, where maps
+need not be permutations and act on the left. Replace \(t\) by
+\(t^{-1}\) to pass between the conventions. In right notation the
+three requirements there are approximate multiplication, approximate
+identity, and few fixed points for each tested nonidentity element.
+Impose them with error at most \(\epsilon\) for all letters and
+products used below. On at least \(1-2\epsilon\) of the points the
+map for \(t^{-1}\) undoes the map for \(t\), by the first two
+requirements. Extend the latter map from those points to a permutation.
+For a fixed pair \(t,u\), the old product identity survives except
+on a fraction at most \(7\epsilon\), counting changes of the
+three maps and using the new permutation for the intermediate
+point. Identity and fixed-point errors are at most \(3\epsilon\).
+If \(v\cdot t=v\cdot u\) for distinct \(t,u\), applying the
+permutation for \(u^{-1}\) violates one of the two product tests,
+the identity test or the fixed-point test for \(tu^{-1}\).
+A finite union bound suffices. Conversely, enlarge \(E\) by \(1\)
+and use the good points.
+
+\begin{theorem}[A finite rank obstruction]\label{f197:defect}
+Suppose \(AB=I\) in \(M_d(K[G])\), \(d\ge1\), and \(D=I-BA\ne0\). Put \(s=|\operatorname{supp}D|\) and let \(q\) be the dimension over \(K\) of the left span of all rows of all \(D_t\). In any permutation model for \(E\) containing \(1\) and the supports of \(A,B,D\), the fraction of bad points is at least \(q/(ds+q)\). In particular all sofic groups have stably finite group rings over division rings.
+\end{theorem}
+\begin{proof}
+The last assertion is Elek and Szab\'o's
+\cite[Corollary 4.7, p.~8]{f197es}. Their proof embeds the group
+algebra using normalized ranks of finite models. We compare the
+two finite ranks before taking a limit. The support count for
+a scalar matrix is also in Jaikin-Zapirain's AI-assisted treatment
+\cite[\S2.2, pp.~6--7]{f197jz}. Here several different coefficients
+may be needed to see the full dimension \(q\).
+
+Form the matrices \(A_V,B_V\) by replacing \(gt\) by \(v\cdot t\)
+in the right-neighbour rule. On every good block row, \(I-A_VB_V\)
+vanishes and \(I-B_VA_V\) agrees with \(D_V\).
+The two defect matrices have equal rank. Indeed \(B_V\) and \(A_V\)
+give inverse isomorphisms of their right kernels. If \(m\) of the
+\(n=|V|\) points are good, this common rank is at most \(d(n-m)\).
+
+Restrict \(I-B_VA_V\) to its good block rows and write \(h\) for
+its rank. For each column block take the dimension of the projection
+of this row space to that block. The sum of these dimensions is at
+most \(sh\), since a basis selected from the rows uses at most
+\(s\) blocks per row. Conversely choose a basis for the coefficient
+span from the actual rows of the \(D_t\). Each selected vector
+occurs in the projections to \(m\) different blocks. Indeed the
+\(m\) values \(v\cdot t\) are different for fixed \(t\), and at
+each \(v\) no other coefficient collides with it. In each block
+the selected vectors that occur there are independent. Thus
+\(mq\le sh\le sd(n-m)\). Row rank and column rank agree by
+elimination over \(K\). This proves the claimed proportion.
+\end{proof}
+
+\subsection{Finite alphabets}
+
+A cellular automaton on \(A^G\) applies a single function
+\(A^M\to A\), for some finite memory \(M\subseteq G\), to the
+pattern \(t\mapsto x(gt)\) at each \(g\). Here \(A\) is finite
+and nonempty. The group is surjunctive if every injective such map
+is surjective. A one-sided inverse with nonzero reverse defect
+over a finite field gives a failure of surjunctivity on the
+alphabet \(K^d\), by the image equation above. The scalar case
+uses \(K\) itself. The assertion survives any group embedding,
+since the defect coefficients survive.
+
+\begin{theorem}[Gromov and Weiss]\label{f197:shift}
+Every sofic group is surjunctive.
+\end{theorem}
+\begin{proof}
+We use the disjoint pattern count, as in Phung's extension to
+perturbed rules \cite[Theorem A, p.~3 and Theorem 4.2,
+pp.~10--14]{f197general}. For the uniform rule the following
+calculation retains the size of the forbidden pattern.
+
+Let \(\tau\) be injective. On left cosets of the subgroup generated
+by \(M\) the rules act independently. Injectivity passes to its
+shift by taking identical configurations on the other cosets, and
+surjectivity on it suffices by choosing preimages on each coset.
+Soficity restricts by retaining only the tested permutations. Thus
+\(G\) can be taken countable. Then \(A^G\) is compact by diagonal
+subsequence extraction. The continuous inverse on the compact
+image determines the input at \(1\) from a finite output window
+\(N\), by taking a finite cover by cylinders. Extend this decoding
+rule arbitrarily to all \(N\)-patterns. By translation it recovers
+every input coordinate. If the image is proper, closedness gives
+a missing pattern on a finite nonempty set \(P\).
+
+Choose \(E\) containing \(1,M,N,P\), and apply the local rule on
+a finite permutation model at every point. Decoding at a good
+point recovers its input, since the finite computation there
+uses the correct products \(NM\). Also the outputs on \(v\cdot P\)
+at a good \(v\) avoid the missing pattern. For both assertions
+one may take the actual configuration \(t\mapsto x(v\cdot t)\)
+on \(G\), for the model input \(x\). With \(m,n\) as before,
+at least \(|A|^m\) distinct outputs occur. Each of the \(m\)
+windows \(v\cdot P\) meets at most \(|P|^2\) windows counting
+itself, since each letter acts by a permutation. Greedy selection
+gives at least \(m/|P|^2\) disjoint windows of size \(|P|\).
+Consequently for \(|A|>1\)
+\[
+ |A|^m\le |A|^n(1-|A|^{-|P|})^{m/|P|^2}.
+\]
+Taking \(n\)-th roots and letting \(m/n\) tend to one is
+impossible. The singleton alphabet is immediate.
+\end{proof}
+
+\subsection{The coefficient field and the shift convention}
+
+The first two lessons of \cite{f197course} also ask about
+ordinary inverses, changes of field and the order of the shifts.
+The characteristic-zero argument goes back to Kaplansky, as
+reported by Montgomery \cite[pp.~539--540, Lemma 2 and
+theorem]{f197mon}. Montgomery treats the operator-norm closure
+and explains the matrix extension. Here we work in the
+commutant of right translations.
+
+\begin{proposition}[Field and size restrictions]\label{f197:course}
+For matrices of sizes \(n\times m\) and \(m\times n\) over
+\(K[G]\) with \(K\) a field, \(AB=I_n\) implies \(n\le m\).
+If \(n=m\) and \(BA\ne I_m\), then \(G\) is infinite, \(K\)
+has positive characteristic, and the defect persists over some
+finite field after specialization of the coefficients. In
+particular \(G\) is neither sofic nor surjunctive.
+\end{proposition}
+\begin{proof}
+Augmentation gives the size inequality over the field.
+For finite \(G\) the matrix ring is a finite-dimensional
+algebra. Left multiplication then turns a right inverse into
+an inverse by ordinary linear algebra, and this action is
+faithful by evaluation at one.
+
+In characteristic zero the entries use just a finitely generated
+extension of \(\mathbb Q\), which embeds in \(\mathbb C\).
+Adjoin the generators successively, choosing a complex root
+of the transported minimal polynomial in the algebraic case.
+In the transcendental case the previously generated field is
+countable and the union of root sets of its nonzero polynomials
+is countable, so a transcendental choice exists.
+Represent \(\mathbb C[G]\) faithfully by left convolution on
+\(\ell^2(G)\), testing on the mass at the identity.
+On the commutant of right translations take the trace
+\(\tau(T)=\langle T\delta_1,\delta_1\rangle\) with inner
+product linear in its first argument. In \(\tau(ST)\) the
+summands are the coefficients of \(T\delta_1\) at \(g\)
+times those of \(S\delta_1\) at \(g^{-1}\), absolutely
+summable by Cauchy's inequality. Inversion proves cyclicity,
+also for the sum of diagonal traces on matrices.
+The range of an idempotent \(E\) in this matrix algebra is
+closed as \(\ker(I-E)\), and invariant under every right
+translation and its inverse. Its orthogonal projection \(P\)
+therefore commutes with them. Since \(PE=E,\ EP=P\), their
+traces agree. With \(E=I-BA\), the trace vanishes by cyclicity.
+Thus the sum of squared norms of \(P\) on the component masses
+at the identity is zero. Commutation then gives vanishing on
+every basis vector, so \(P=E=0\).
+
+In positive characteristic generate a subalgebra over the prime
+field with the entries' coefficients and the inverse of one
+nonzero coefficient of \(BA-I\). Reduce modulo a maximal ideal.
+The residue is finite by Zariski's lemma
+\cite[Lemma 2.12, p.~40]{f197ag}. The selected coefficient
+remains a unit and the equality survives. This specialization
+also appears in \cite[Proposition 2.3, pp.~4--5]{f197jz}.
+Apply Theorem~\ref{f197:defect} and the image equation with a
+finite vector alphabet.
+\end{proof}
+
+All products in this proposition stay inside the subgroup
+generated by their finite supports. Passing to a larger group
+or coefficient field leaves the original sums distinct. In an
+arbitrary unital ring a left inverse \(c\) of \(a\) must equal
+any right inverse \(b\), since \(c=cab=b\). Commutativity
+alone already gives \(ba=ab\), in particular for abelian group
+algebras over fields. If \(xy=f\) in an idempotent corner
+\(fRf\), adding \(1-f\) to both factors gives product one
+and reverse product \(yx+1-f\). Thus direct finiteness passes
+to corners. Prepending a zero to a finitely
+supported sequence has a left inverse deleting the first
+entry, and the reverse composition kills the first basis
+vector.
+
+For the other exercises, a residually finite group has finite
+quotients separating any given finite set together with the
+identity. Take a product of
+quotients separating its pairwise differences from the
+identity, omitting equal pairs. The regular action then gives
+an exact model on that set \cite[Examples 4.1--4.2, p.~11,
+Theorem 6.3, p.~15]{f197pest}. On \([-R,R]\subset\mathbb Z\)
+reduction modulo any \(N>2R\) suffices. The binary rule
+\(x(n)+x(n+1)\) on \(\mathbb Z\) kills constants but reaches
+every output by choosing \(x(0)\) and solving outwards in
+both directions. In general \(T_C\) commutes with left
+translation because \(h^{-1}(gt)=(h^{-1}g)t\), and a left
+inverse of \(C\) gives one of \(T_C\).
+For a left permutation model \(\sigma\), reading a second
+letter \(u\) after \(g\) with inverses uses
+\(u^{-1}g^{-1}=(gu)^{-1}\). Omitting inverses would use
+\(ug\), which need not equal \(gu\). On the regular set of
+\(S_3\) take two noncommuting transpositions and an input
+distinguishing these products. The rule reading the single
+coordinate \(u\) detects the difference.
+
+\subsection{Small determinants of single elements}
+
+L\"uck's determinant conjecture asks for a lower bound of one
+for the Fuglede--Kadison determinant of an integral group-ring
+matrix \cite[Conjecture 3.10, p.~17]{f197luck}. We will obtain
+arbitrarily small positive values with one row and one column,
+over a fixed finitely presented group. The starting point is
+the modular factorization and expansion by shears in
+\cite[\S\S2--4]{f197det}. Three features will matter here.
+The argument works at every prime, uses only finitely many
+relations between lamps, and allows a congruence to the identity.
+That congruence lets us insert the entire matrix in a finite
+group algebra while keeping integral coefficients.
+
+On matrices over \(\mathbb C[G]\), represented by left convolution,
+put \(\tau_n(C)=\sum_i[1]C_{ii}\), using the identity coefficient.
+For invertible operators in the norm closure write
+\[
+ \log\Delta(C)=\tfrac12\tau_n(\log(C^*C)).
+\]
+The trace extends continuously since \(|\tau_n(C)|\le n\|C\|\).
+Cyclicity follows by pairing terms indexed by \(g,g^{-1}\) and
+then by continuity. For an integral square matrix, inversion of
+the group index and transposition of column vectors into rows
+intertwine this convention with right multiplication by \(C^*\).
+This preserves the identity vectors. Accordingly the singular
+value distribution in \cite[Definitions 2.10 and 2.13,
+pp.~8--9]{f197luck} is obtained by taking square roots of the
+spectral variable for \(C^*C\), with total mass \(n\). With the
+probability measure \(\mu_C\) for \(C^*C\) in
+\cite[(1.2), p.~1]{f197det},
+\[
+ \int\log t\,d\mu_C(t)=\frac{2}{n}\log\Delta(C).
+\]
+Indeed the spectral measure summed over the identity vectors
+represents the trace on continuous functions of \(C^*C\).
+Divide this sum by \(n\). For a bounded inverse the interval
+\([\|C^{-1}\|^{-2},\|C\|^2]\) contains the support, hence no
+issue at zero arises.
+
+\begin{lemma}[Congruence control]\label{f197:lift}
+Let \(p\) be prime and \(P=P^2=P^*\in M_m(\mathbb Q[G])\) with \(DP\) integral for some positive integer \(D\) prime to \(p\). Suppose \(P\bmod p\) factors through \(r\) columns, \(r\ge1\). Given \(N\ge1\) prime to \(p\), for each \(q=p^k>1\) with \(q\equiv1\bmod ND\) there is an integral matrix \(A\) of order \(r+m\), invertible over \(\mathbb Q[G]\), satisfying
+\[
+ A\equiv I\bmod N,\qquad
+ \Delta(A)=q^{\,r-\tau_m(P)} .
+\]
+\end{lemma}
+\begin{proof}
+Reduce over \(\mathbb Z[1/D]\). Write \(e=P\bmod q\), lift
+the factors arbitrarily to \(u,v\) modulo \(q\), and set
+\(W=e-euve\). In the corner with identity \(e\), \(W^k=0\)
+because \(W\) has all coefficients divisible by \(p\). Thus
+\((e+W+\cdots+W^{k-1})eu\) and \(ve\) multiply to \(e\), where
+the sum is \(e\) for \(k=1\). Take integral lifts \(U,V\) of these
+new factors divisible by \(N\), possible coefficientwise by
+coprimality. With \(J=q^{-1}P+I-P\), put
+\[
+ A=
+ \begin{pmatrix} I&0\\ U/q&I\end{pmatrix}
+ \begin{pmatrix} qI_r&0\\0&J\end{pmatrix}
+ \begin{pmatrix} I&-V/q\\0&I\end{pmatrix}.
+\]
+The lower right block is \(I+((1-q)P-UV)/q\). The numerator
+of the correction is integral and divisible by \(N\). Modulo
+\(q\) it is \(e-e=0\), so the correction is integral and
+divisible by \(N\). The other blocks are \(qI_r,-V,U\).
+All three factors are rationally invertible, since
+\(J^{-1}=qP+I-P\). The opposite signs on the two shears give
+the positive diagonal needed for the congruence. To recover
+exactly \cite[Lemma 3.2]{f197det} at \(N=1\), negate the last
+\(m\) columns of \(A\). This only conjugates the positive square
+by a unitary.
+
+Here is the analytic argument, with the factor hypothesis
+of Fuglede and Kadison \cite[Lemmas 2--3, pp.~522--524]{f197fk}
+removed for this calculation. Compare the trace integral of
+de la Harpe and Skandalis \cite[Lemma 1 and Proposition 2(d),
+pp.~243--246]{f197hs}. For an invertible continuously
+differentiable path \(M(x)\) on a compact interval, put
+\(H=M^*M\). Choose \(c>0\) with \(\|I-H/c\|\le\rho<1\)
+uniformly, using the bounds on \(M,M^{-1}\). In the logarithm
+series for \(H=c(I-Z)\), \(Z=I-H/c\), the derivative of
+\(Z^j/j\) is bounded by \(\rho^{j-1}\sup\|Z'\|\).
+Cyclicity identifies the traces of all the product-rule terms.
+Thus
+\[
+ (\tau_n\log H)'=\tau_n(H^{-1}H')
+              =2\operatorname{Re}\tau_n(M'M^{-1}).
+\]
+Multiply both off-diagonal shear entries by \(x\) and vary
+\(x\) from zero to one. The two terms in \(M'M^{-1}\) are
+one strictly lower block matrix and a conjugate of one strictly
+upper block matrix. Their traces vanish. At zero the positive
+square is \(\operatorname{diag}(q^2I_r,q^{-2}P+I-P)\).
+This gives the formula.
+\end{proof}
+
+\begin{theorem}[Integral scalar determinants]\label{f197:scalar}
+Suppose some group ring over a finite field fails stable finiteness. There is a finitely presented group \(G\) and a sequence \(a_j\in\mathbb Z[G]\) invertible in \(\mathbb Q[G]\) with \(0<\Delta(a_j)\to0\). In particular the existence statement of \cite[Theorem 1.2]{f197det} suffices.
+\end{theorem}
+\begin{proof}
+Let \(p\) be the characteristic. Represent the field faithfully
+over \(\mathbb F_p\) by multiplication on itself and expand the
+matrices in blocks. This gives
+\(XY=I_d\ne YX\) over \(\mathbb F_p[H]\) for some \(d\).
+We may take \(H\) finitely presented. Use the cancellation
+partition of Dykema, Heister and Juschenko
+\cite[Definitions 4.1--4.2, p.~9]{f197dhj}, here applied to
+matrix entries. Use a generator for each
+support element in \(X,Y\), and impose the finitely many
+equalities between products in \(XY\) and the identity that
+hold in the original group, including equalities of products
+with one another. The first equation persists by collection of
+terms. The map to the original group preserves the inequality
+in the required direction.
+
+Write \(C=I-YX\), so \(C^2=C\), \(XC=CY=0\). Choosing a
+nonzero coefficient, there are \(h\in H\), a nonzero scalar
+\(b\), indices \(i,j\), and a finite \(S\subset H\setminus\{1\}\)
+such that
+\[
+ b h^{-1} C_{ij}=1+\sum_{s\in S} b_s s .
+\]
+Choose an integer \(l>1\) prime to \(p\), put \(L=\{1\}\cup S\)
+and adjoin \(z\) to \(H\) subject to
+\[
+ z^l=1,\qquad [z_g,z_t]=1 \quad(g,t\in L),\qquad z_g=gzg^{-1}.
+\]
+Denote this finitely presented group by \(H'\). Mapping onto
+the wreath product \(C_l\wr H\), sending \(z\) to the lamp at
+\(1\), proves that \(H\) embeds and the \(L\)-lamps generate a
+direct product of copies of \(C_l\).
+
+Use the commuting projections of Dicks and Schick
+\cite[Lemmas 3.1 and 3.4, p.~4]{f197ds} and of Lehner,
+Neuhauser and Woess \cite[Proposition (2.4), p.~9]{f197lnw}
+as in \cite[Proposition 2.2]{f197det}. For \(e_g\) the average
+of the powers of \(z_g\) set
+\[
+ R=e_1\prod_{s\in S}(1-e_s),\qquad
+ \theta=[1]R=l^{-1}(1-l^{-1})^{|S|}.
+\]
+This is an orthogonal projection by commutation, with trace as
+displayed by independence of the \(L\)-lamps. We have
+\(RsR=Re_s sR=0\), since \(e_s s=s e_1\). No commutations
+on \(sL\cup L\) beyond those imposed are needed. Reducing
+modulo \(p\), put \(f_i=b\overline R h^{-1}\), \(w_j=\overline R\)
+in a row \(f\) and column \(w\) of length \(d\), otherwise zero.
+Then \(fCw=\overline R\) and
+\[
+ P=\operatorname{diag}(I_d,R),\qquad
+ \overline P=\begin{pmatrix}X\\fC\end{pmatrix}
+                    \begin{pmatrix}Y&Cw\end{pmatrix}.
+\]
+Lemma~\ref{f197:lift} gives matrices of size \(n=2d+1\)
+with determinant \(q^{-\theta}\), using \(D=l^{1+|S|}\).
+For \(p=2,l=3\) and the full wreath product this is the
+matrix conclusion of \cite[Theorem 1.1 and (5.1)]{f197det}.
+
+It remains to pass from matrices to single elements. Compare
+the finite Heisenberg encoding over fields in
+\cite[Proposition 7.1 and Corollary 7.3, pp.~20--22]{f197odd} and
+the complex convolution units of
+\cite[(2.15), p.~14]{f197lnw}. We need rational units with a
+denominator prime to \(p\). Use Jespers, Olteanu and del R\'io's
+construction \(t^{-1}\beta t'\) for nilpotent groups
+\cite[Corollary 4.10, p.~12]{f197jor}. We verify the formula
+directly in the following group. Choose a prime \(u\ne p\) with
+\(u\ge n\). In the upper unitriangular group \(B\) of order
+\(u^3\) over \(\mathbb F_u\), write \(x,y,c\) for the elementary
+matrices with one above the diagonal in positions
+\((1,2),(2,3),(1,3)\), respectively. Thus \(c\) is central and
+\(xyx^{-1}=yc\). Let \(E(v)\) denote the average on
+\(\langle v\rangle\) and put
+\[
+ e=E(y)(1-E(c)),\qquad e_{ab}=x^a e x^{-b}\quad(1\le a,b\le n).
+\]
+For \(t\not\equiv0\bmod u\) the subgroups generated by \(y\)
+and \(yc^t\) are independent lines in the plane generated by
+\(y,c\). Their averages multiply to \(E(y)E(c)\), giving
+\(ex^t e=0\). Hence these are matrix units with
+\(e_{ab}^*=e_{ba}\). Their traces are
+\(\delta_{ab}(u-1)/u^2\), by cyclicity and the formula for \(e\).
+All denominators divide \(u^2\).
+
+Take \(G=H'\times B\). The map
+\(\iota(T)=\sum_{a,b} T_{ab}e_{ab}\) is a star homomorphism
+into the corner with identity \(F=\iota(I_n)\). Its trace is
+\((u-1)\tau_n(T)/u^2\). Choose \(N=u^2\) above. Then
+\[
+ a=1-F+\iota(A)=1+\iota(A-I_n)
+\]
+is integral with inverse \(1-F+\iota(A^{-1})\) over the
+rational group ring. For every polynomial \(w\),
+\(w(a^*a)=w(1)(1-F)+\iota(w(A^*A))\). Approximate the
+logarithm uniformly on a positive compact interval containing
+both spectra and \(1\), for example by the series above. Taking
+traces and passing to the limit gives
+\[
+ \Delta(a)=q^{-\theta(u-1)/u^2}.
+\]
+Arbitrarily large powers \(q\equiv1\bmod ND\) exist by
+finiteness of the unit group modulo \(ND\), and \(G\) is fixed.
+\end{proof}
+
+\subsection{The exceptional vertex}
+
+Use the immersed graphs, letters \(T\), outgoing sets \(S_x\),
+roots \(x_A,x_B\) and cone group \(G\) of
+Lemma~\ref{f196:steps}. Mineyev's signatures compare opposite
+signs on paired products \cite[\S2.2, p.~6 and \S3.6,
+pp.~14--15]{f197mine}. Here a product can occur at many steps.
+Ivanov's signed count \cite[Lemma 2.2, pp.~3--4]{f196Ivanov}
+accounts for all of them. In characteristic two the count reduces
+to OpenAI's parity test \cite[Proposition 2.1, pp.~3--4]{f197free}.
+In odd characteristic we use Mghirbi and Douglas's application
+to the root component paired with itself
+\cite[Proposition 7.11]{f196MD}. Ivanov credits Claude for help with
+the sign argument. Mghirbi and Douglas report that they proposed
+the designs and chose the results, with models doing most of the
+exploration, derivation, computation and drafting.
+
+\begin{lemma}[One exceptional self-intersection]\label{f197:root}
+Over \(\mathbb F_p\) suppose \(s(x_A)=1\) and \(s\) changes sign across each edge of \(A'\). Suppose the sizes of all intersections on \(A'\times B'\) and \(A'\times A'\) are one modulo \(p\), except at \((x_A,x_A)\), where the residue is \(1+\eta\) with \(\eta\ne0\). Suppose the paths from \(x_B\) to other vertices have nontrivial labels in \(G\). Then
+\[
+ a=\sum_{x\in A'}s(x)g_x,\qquad
+ b=-\eta^{-1}\sum_{x\in A'}g_x^{-1},\qquad
+ c=\sum_{y\in B'}h_y^{-1}
+\]
+satisfy \(ab=1\), \(ac=0\) and \(c\ne0\). In particular \(ba\ne1\).
+\end{lemma}
+\begin{proof}
+The cross-product vanishes by Lemma~\ref{f196:steps}, and
+\([1]c=1\). On pairing \(A'\) with itself, each term of
+\(a\sum_{x\in A'}g_x^{-1}\), weighted by its intersection size,
+again cancels with the opposite step. The weighted sum differs
+from the unweighted one by \(\eta\) at the identity. Thus the
+unweighted sum is \(-\eta\), proving \(ab=1\). Finally
+\((1-ba)c=c\).
+\end{proof}
+
+\begin{theorem}[A binary example with \(140\) generators]\label{f197:binary}
+For each \(R>0\) there are infinitely many pairwise nonisomorphic finitely presented torsion-free hyperbolic groups generated by \(140\) elements, admitting a finite two-dimensional classifying space, with no nonempty freely reduced relation of length at most \(R\) on this list, and with elements \(a,b,c\in\mathbb F_2[G]\) as in Lemma~\ref{f197:root}. They are neither sofic nor surjunctive.
+\end{theorem}
+\begin{proof}
+Use the two planes from \cite[\S3.1, pp.~4--6]{f197free}, with
+\(q=32\) in place of \(128\). We check both parameters.
+Let \(v=q^2+q+1\), \(\lambda=(q+1)/v\). Take as ordinary letters
+the points of the projective plane over \(\mathbb F_q\), and as
+extra letters the seven points of the binary plane. Pair each
+extra with a distinct ordinary letter and pair the remaining
+ordinary letters arbitrarily. In the binary plane use the seven
+line complements as blocks. Each has size four, each point is
+in four blocks and two distinct points are in two common blocks.
+Two different blocks meet in two points. These counts follow
+from the line incidences in Proposition~\ref{f196:split}.
+
+Let \(m\to\infty\) through \(1\bmod4\) and take \(m\) vertices
+per ordinary line on side \(A\), \(m-1\) on side \(B\). Their
+ordinary letters are those on their line. Give \(x_A\) all seven
+extras. Give each block, as the entire extra part, to
+\[
+ \frac{(q+1)m-1}{4}\quad\text{vertices on }A,\qquad
+ \frac{(q+1)(m-1)}4\quad\text{on }B .
+\]
+Distribute each block as evenly as possible among lines, never
+reusing a vertex. There is room for this since
+\(7(q+1)/(4v)<1\), with bounded rounding errors per line. All
+other extra parts are empty. Each letter occurs on the fraction
+\(\lambda\) of each side. All intersections required in
+Lemma~\ref{f197:root} have odd size except the distinguished
+self-intersection, since ordinary lines contribute an odd number
+and only the full extra set paired with itself contributes odd
+parity.
+
+Choose both roots before matching. Match inverse letters separately
+on each side. As \(n=vm\to\infty\), the conditional frequencies for
+a reduced turn \(t,u\) differ by \(O(1/n)\) from
+\[
+ w(t,u)=
+ \begin{cases}
+  1/(q+1)&\bar t,u\text{ both ordinary},\\
+  1/2&\bar t,u\text{ both extra},\\
+  \lambda&\text{otherwise}.
+ \end{cases}
+\]
+Indeed two ordinary letters determine a line, two extras share
+two of their four blocks, and an extra has frequency
+\(\lambda+O(1/n)\) on each line. For the squared turn matrix
+\(M\) put \(f(t)=4\) when \(\bar t\) is extra and \(1\) otherwise.
+Then
+\[
+ (Mf)(t)\le
+ \begin{cases}
+ q/(q+1)+7\lambda^2+21/(q+1)^2&\bar t\text{ ordinary},\\
+ 3/2+(v+21)\lambda^2&\bar t\text{ extra}.
+ \end{cases}
+\]
+These bounds are strictly below \(1\) and \(4\) respectively
+for both parameters. For example at \(q=32\) the first gap
+is \(12/1089-7(33/1057)^2>0\), and the second bound is less
+than three. Thus the squared word sum decays exponentially.
+The frequency perturbation satisfies the run bound of
+Theorem~\ref{f196:model} since all reduced turn bounds are positive.
+For the original girth constants of \cite[(3.9), p.~7]{f197free}
+one may use the same switching proof. A cycle lies on a single
+side, giving at most \(2n^k|T|^k\) descriptions for length \(k\)
+and a minimum pool size \((n-v)\lambda\). This gives the required
+base \(2|T|/\lambda\) in the geometric estimate, with the factor
+two for the side outside the sum.
+
+\emph{The collinear case.}
+Take \(q=16\), so \(v=273\). Pair the extras with a set \(J\)
+of seven ordinary points on a single line \(l_0\).
+Give the ordinary lines weights \(w_l=10-|J\cap l|\).
+The line \(l_0\) has weight three, \(112\) lines have weight
+nine and the other \(160\) lines weight ten. The sum is
+\(N=2611\). Through a point \(x\) the sum is \(163-16z\),
+where \(z=[x\in J]\). Write \(\lambda_0=163/N\),
+\(\lambda_1=147/N\). Independently of the ordinary line choose
+one extra block, each with probability \(\lambda_1/4\), or none
+with the remaining probability. Every extra has marginal
+\(\lambda_1\). Thus every letter has the marginal of its inverse.
+
+On each side take the same increasing integral multiples of
+this rational law. Add to \(A\) only the preceding uniform
+construction on five vertices per line, with \(21\) vertices for
+each block and one root carrying all extras. There is room even
+using a different line for each of these \(148\) choices.
+Each added letter count is \(85\), so balance is exact.
+The parity calculation is unchanged. Choose \(x_B\) as before.
+
+Put \(b=519/200\) and set \(f=b\) on \(J\), \(f=1\) elsewhere.
+Use the limiting conditional turn probabilities. When \(\bar t\)
+is extra, independence gives
+\[
+  \frac{(Mf)(t)}{f(t)}
+    =\frac{266\lambda_0^2+7b\lambda_1^2+6/4}{b}.
+\]
+When \(x=\bar t\) is ordinary, put
+\(a_l=|J\cap(l\setminus\{x\})|\) for \(l\ni x\).
+The ratio is now
+\[
+  7\lambda_1^2+
+  \frac{\sum_{l\ni x}(16+(b-1)a_l)(10-z-a_l)^2}
+       {(163-16z)^2}.
+\]
+Off \(l_0\) the nonzero \(a_l\) are seven ones. On \(l_0\)
+there is just one nonzero entry, \(7-z\). Substituting, the
+four ratios in order, putting \(z=0\) before \(z=1\), are
+\[
+ \frac{505310371}{505455657},\quad
+ \frac{739216837817}{739303680200},\quad
+ \frac{735547171313}{739303680200},\quad
+ \frac{33152263153}{33404872900}.
+\]
+All are less than one. The correction changes turn frequencies
+by \(O(1/n)\), with \(n\) the size of the uncorrected class.
+Since limiting reduced turns are positive the same argument
+applies. Here there are \((273+7)/2=140\) petals and the minimum
+degree is \(17\).
+
+Theorems~\ref{f196:model} and \ref{f196:cone} now apply, with
+probability tending to one. In particular root protection and
+the length cutoff hold simultaneously for all sufficiently large
+\(m\) in the uniform constructions, and for all sufficiently large multiples of the collinear law, on suitable outcomes. At \(q=32\) there are
+\((1057+7)/2=532\) petals. The Euler characteristic grows
+without bound by the cone count in Theorem~\ref{f196:four},
+since every vertex has degree at least \(17\).
+Take the constant sign one in Lemma~\ref{f197:root}.
+Theorem~\ref{f197:defect} and the binary shift image equation
+give the final assertions.
+\end{proof}
+
+Proposition~\ref{f196:eight} explains the lower limit on the
+order of the plane for the stated turn test.
+
+In particular the input of Theorem~\ref{f197:scalar} can have
+\(p=2\), \(d=1\) and a torsion-free group. The resulting determinant
+example does acquire torsion from the lamps.
+
+\subsection{An odd-prime construction with a smaller first plane}
+
+Bunina, Lee, Miasnikov and Muliarchyk \cite[Lemma 3, p.~4]{f197bl}
+and Lee and Miasnikov \cite[Proposition 9.12, p.~69 and
+Corollary 9.13, p.~70]{f196LM} use the case \(\eta=-1\)
+of Lemma~\ref{f197:root}. The former report extensive ChatGPT
+assistance, the latter mathematical exploration with Claude and
+GPT-6, also using Claude for checking and writing. Mghirbi and
+Douglas use \(\eta=1\) and planes of orders \(p^5\) and \(p\)
+\cite[Theorem C, p.~6 and \S7, pp.~24--30]{f196MD}.
+They attribute the design and signed self-pair to the authors
+and the exact balancing, residue and contraction calculations to
+AI models \cite[p.~42]{f196MD}.
+
+There is an obstruction to just lowering \(p^5\) to \(p^4\).
+Miah \cite[Proposition C.1, p.~34]{f197miah} shows that the
+unchanged squared turn matrix then has spectral radius greater
+than one. Miah uses Hadamard designs to change the extra letters,
+obtaining a plane of order \(p^3\) for \(p\ge5\) under a Hadamard
+hypothesis and unconditionally for \(p\ge2^{23}\), as well as a
+separate construction with \(6654\) letters for \(p=3\)
+\cite[Theorem 1.1 and Corollary 1.2, pp.~2--3]{f197miah}.
+The author credits GPT-6 Pro for substantial contributions to the
+constructions and arguments. We retain the two projective planes
+and change the law of the ordinary lines. Lines meeting many
+inverse partners of extra letters receive less weight. This works
+uniformly at order \(p^4\).
+
+\begin{theorem}[Two weighted planes]\label{f197:oddall}
+For every odd prime \(p\) and \(R>0\), infinitely many pairwise nonisomorphic finitely presented torsion-free hyperbolic groups have a finite two-dimensional classifying space and a generating list of length \((p^8+p^4+p^2+p+2)/2\) without a nonempty freely reduced relation of length at most \(R\). Each has \(a,b,c\in\mathbb F_p[G]\) with \(ab=1\), \(ac=0\) and \(c\ne0\), and hence fails direct finiteness over every field of characteristic \(p\). Each is neither sofic nor surjunctive.
+\end{theorem}
+\begin{proof}
+\emph{The types and their integral multiplicities.}
+Put \(q=p^4\), \(d=q+1\), \(v=q^2+q+1\), \(s=p^2+p+1\).
+Use the \(v\) points \(O\) of the plane over \(\mathbb F_q\)
+and the \(s\) points \(E\) of the plane over \(\mathbb F_p\).
+For finite fields see Milne \cite[Proposition 4.20, p.~53]{f197ft}.
+An ordinary vertex carries a line of \(O\), possibly together
+with a block of \(E\), meaning the complement of a line.
+The root in \(A_+\) carries one line \(\ell_0\) and all of \(E\).
+Two blocks meet in \(p^2\) or \(p^2-p\) letters. Thus the
+root exception is exactly \(\eta=1\).
+
+We recall the integer argument of
+\cite[Lemmas 7.3--7.5 and Proposition 7.6, pp.~25--26]{f196MD}
+to verify that the change of \(q\) and the weights below are
+compatible with it. Let \(L\subset\mathbb Z^{O\sqcup E}\)
+be generated by the non-root type indicators. It contains line
+indicators on \(O\) and block indicators on \(E\) by subtraction.
+We need an inverse pairing, with every extra paired to an ordinary
+letter, for which the root indicator belongs to \(L+\bar L\).
+Here a bar permutes coordinates by the pairing.
+
+First \(p^2\mathbf1_e\in L\) for \(e\in E\). Indeed summing
+the block indicators gives \(p^2\mathbf1_E\), and summing just
+those missing \(e\) gives \(p(\mathbf1_E-\mathbf1_e)\).
+On \(O\) subtract two sums of lines through individual points
+to get \(q(\mathbf1_i-\mathbf1_j)\). Hence any such pairing
+gives \(q\mathbb Z^{O\sqcup E}\subseteq L+\bar L\).
+Also \(\mathbf1_O\in L+\bar L\), by summing all lines and
+subtracting \(q\mathbf1_O\).
+
+To obtain \(\mathbf1_E\) in the same sum, choose \(z\in L\) on
+\(E\) as follows. Put \(u=(p-1)/2\), \(h=u+1\), \(k=pu\), and
+denote by \(\langle\cdot\rangle\) the representative in
+\([-u,u]\). In homogeneous coordinates use
+\[
+ z([i:j:1])=\langle i-h[j=0]\rangle,\quad
+ z([i:1:0])=h,\quad z([1:0:0])=k .
+\]
+Each horizontal row sums to zero, and the total is \(ph+k=p^2\).
+Every line sum is divisible by \(p\). For \(X=aY+bZ\) the
+affine sum is \(-h\bmod p\) and the point at infinity contributes
+\(h\). The horizontal and infinite lines give multiples of \(p\)
+directly. Thus the block complementary to each line \(l\) may
+be given the integer coefficient \(1-p^{-1}\sum_{e\in l}z(e)\).
+Summing over lines missing a given point recovers its value,
+since each other point occurs in \(p\) of them. This proves
+membership in \(L\).
+
+Put \(H=(q+1)/2\). Choose a bijection
+\(\theta:\mathbb F_q\to\{0,\ldots,q-1\}\). Add to \(z\) the
+line indicators on \(O\) with coefficients \(\theta(i)\) on
+\(X=iZ\), \(1-k-H\) on \(Y=0\), and \(H\) on \(Z=0\),
+giving \(\xi\in L\). Modulo \(q\), every affine row contains
+each residue once. On the infinite line there are \(q\) copies
+of \(H\), since \(\sum_i\theta(i)\equiv0\bmod q\), and one
+value \(1-k\). The values of \(z\) are \(p\) copies of each
+integer from \(-u\) through \(h\) and one value \(k\). Hence
+the multiset is invariant under \(r\mapsto1-r\), with even
+multiplicity of its only fixed point \(H\). Pair each extra
+first with a complementary affine point, possible since \(q>s\),
+then pair what remains. This gives
+\(\xi+\bar\xi\equiv\mathbf1_{O\sqcup E}\bmod q\).
+Subtracting \(\mathbf1_O\) proves the assertion for \(E\), and
+adding \(\mathbf1_{\ell_0}\) gives the root indicator \(U+\bar V\)
+with \(U,V\in L\).
+
+\emph{The changed law.}
+Mark the \(s\) points \(J=\bar E\subset O\). Give a line \(l\)
+unnormalized weight \(w_l=1-\delta |l\cap J|\), where
+\(\delta=2/q\). All weights are positive. Their sum and the
+total weight through a point \(x\) with \(z=[x\in J]\) are
+\[
+ N=v-\delta ds,\qquad
+ M_z=d-\delta(s+qz),\qquad \lambda_z=M_z/N .
+\]
+Independently of the line, attach each particular block with
+probability \(\lambda_1/p^2\), leaving the extra part empty
+otherwise. These choices give a positive rational law on all
+non-root types, since \(dM_1<N\) and \(s<p^2d\).
+Every extra belongs to \(p^2\) blocks and thus has marginal
+\(\lambda_1\), exactly that of its inverse partner. All other
+inverse pairs have marginal \(\lambda_0\).
+
+Take the same growing integral multiple of this law in
+\(A_+,A_-,B\). On \(A_+\) subtract the fixed integer combination
+of types representing \(U\), and add the root. On \(A_-\) add
+the combination representing \(V\). For sufficiently large
+multiples all counts remain positive, and the changes on \(A_+\)
+and \(A_-\) have incidence vectors \(\bar V,V\), respectively.
+Pair across the two signs and internally in \(B\). Choose the
+second root in \(B\) before matching.
+
+\emph{Squared turn probabilities.}
+Let \(M\) be the matrix of squared conditional probabilities in
+the limiting law, with inverse turns set to zero.
+Choose \(f(t)=b\) for \(t\in J\), and \(f(t)=1\) otherwise, with
+\[
+ b=p^2-p+1/p+2/q .
+\]
+We prove \(Mf<f\). Throughout, \(s/q\le13/81<1/6\),
+\(s\le d(1-\delta)/6\), \(N>3d\), and
+\[
+ s b=d+1/p+2s/q,\qquad d-s<s(b-1)<d-s/2 .
+\]
+These follow by substitution using \(p\ge3\).
+
+If \(\bar t\in E\), each of the other extras has conditional
+probability \(1-1/p\), by the common block count. The ordinary
+contribution is
+\[
+ \begin{aligned}
+ (v-s)\lambda_0^2+sb\lambda_1^2
+ &=d^2/v+\frac{s(v-s)}{v}(\lambda_0-\lambda_1)^2
+    +s(b-1)\lambda_1^2\\
+ &<1+1/q+4s/N^2+(d-s/2)/d^2<1+2/q .
+ \end{aligned}
+\]
+Indeed the ordinary marginals sum to \(d\) and differ by \(2/N\).
+Adding \((s-1)(1-1/p)^2=b-1-2/q\) gives the claim.
+
+Suppose now that \(x=\bar t\in O\) and \(z=[x\in J]\).
+For a line \(l\) through \(x\) put \(a_l=|J\cap(l\setminus\{x\})|\).
+Then \(\sum_{l\ni x}a_l=s-z\), \(w_l=1-\delta z-\delta a_l\).
+The ordinary contribution is
+\[
+ M_z^{-2}\sum_{l\ni x}\big(q+(b-1)a_l\big)w_l^2 .
+\]
+The term from \(q\) in the numerator is at most
+\(qM_z^2/d+q\delta^2\sum a_l^2\) by subtracting the mean.
+In the rest, expand \(w_l^2\) and use \(a_l^3\le(s-z)a_l^2\).
+The combined coefficient of \(\sum a_l^2\) is at most
+\[
+ q\delta^2-(b-1)\delta(2-\delta(s+z))
+ \le -(b-1)\delta ,
+\]
+since \(q\delta=2\le(b-1)(1-\delta(s+1))\).
+As \(a_l^2\ge a_l\), the ordinary contribution is bounded by
+\[
+ \frac qd+
+ \frac{(b-1)(s-z)((1-\delta z)^2-\delta)}{M_z^2}
+ \ \le\ \frac qd+\frac{(b-1)s}{d^2}(1-2\delta/3).
+\]
+Here \(M_z\ge d(1-\delta z)(1-\delta/6)\) and
+\((1-\delta)/(1-\delta/6)^2\le1-2\delta/3\).
+The extras add \(s\lambda_1^2<s/d^2\).
+The resulting bound is below one, because
+\[
+ s b-d=1/p+2s/q<2/3<
+       \frac{4s(b-1)}{3q}=\frac{2\delta s(b-1)}3.
+\]
+This finishes the strict decay test.
+
+The fixed corrections change the conditional probabilities by
+\(O(1/n)\) when each class has size \(n+O(1)\), and every
+limiting reduced turn is positive. Thus Theorem~\ref{f196:model}
+applies, followed by Theorem~\ref{f196:cone}. The signs on the
+two classes supply Lemma~\ref{f197:root}. The petal count is
+\((v+s)/2\). The Euler characteristic tends to infinity by the
+same cell count as before. Extending coefficients preserves the
+defect, and the shift and finite rank arguments finish the proof.
+\end{proof}
+
+\subsection{Effective witnesses}
+
+\begin{corollary}[A terminating search in every positive characteristic]\label{f197:effective}
+Given a prime \(p\), a positive integer \(j\) and a finite group \(D\) specified by its table, a finite search gives a field \(K\) of order \(p^j\), a finite presentation of a group \(H\) with a finite two-dimensional classifying space, and \(a,b,c\in K[H]\) as in Lemma~\ref{f197:root}. They give the same obstruction in \(K[H\times D]\). Both groups are nonsofic and nonsurjunctive.
+\end{corollary}
+\begin{proof}
+Enumerate finite field tables using Milne
+\cite[Proposition 4.20, p.~53]{f197ft} for termination.
+We explain why the asymptotic graph results give a search
+without using a threshold for the probability estimates.
+In Theorem~\ref{f196:cone} take integers \(d,\lambda\ge1\),
+\(\varepsilon=1/v\) for an integer \(v\ge1\) and \(\tau=1/8\).
+Compute \(D_0=d+4\lambda+12\). Choose integers \(U\ge6,J\ge1\)
+so that \(2D_0v/U+12/J<1/8\), then a perfect square \(K_0\)
+so large that
+\[
+  (1+v)32U/\sqrt{K_0}+2D_0v/U+12/J\le1/8 .
+\]
+These choices work in the separation proof since its
+\(C_2<16\). Use \(K_0\) as path cap, \(C=K_0(U+D_0)\),
+\(I=JC\). Enumerate the parameters and all finite labelled
+graph pairs with roots, signs and integers \(L\ge3\), in order
+of total encoding length. Test the immersion, signs,
+intersection residues, girth, diameters and size bound
+\(|V|\le2^{\lambda L}\). Require both sides nonempty and all
+degrees at least three. Enumerate all path lists of total length
+at most \(CL\) and all their interval comparisons, rejecting
+precisely the forbidden systems at the chosen bounds.
+All these tests are finite. A graph pair passes for some
+parameters by Theorems~\ref{f197:binary} and~\ref{f197:oddall}
+and their proofs, rounding \(d,\lambda\) upwards and
+\(\varepsilon\) downwards before fixing the bounds.
+Compute fundamental cycle relators and root paths from
+spanning trees. Their words specify the sums without any
+equality test in the group. Lemma~\ref{f197:root} proves the
+claims on \(H\). Adjoin the multiplication table and all cross
+commutations to present the product. The inclusion of the first
+factor preserves the defect. Apply Theorem~\ref{f197:defect}
+and the image equation in both cases.
+\end{proof}
+
+For the existence assertions of
+\cite[Theorem 1.1 and Corollaries 7.3--7.4]{f197two}, use
+\(p=2\), arbitrary \(j\) and \(D=C_3\) for the odd torsion.
+The first factor already has type \(F_\infty\), meaning a
+classifying space with finite skeleta. This gives Corollary 7.4
+even for the particular field there by extending coefficients
+from \(\mathbb F_2\). For \cite[Theorem 1.1]{f197odd} take
+\(m=\binom{1200}{600}\). The least divisor \(p>1\) of
+\((m!)^2+1\) is prime and exceeds \(m\), since no prime at most
+\(m\) divides it. Use \(j=4\), \(D=C_2\).
+These are alternative constructions of the requested objects.
+The papers also give specific incidence and modular constructions.
+
+\subsection{How small can a finite matrix encoding be?}
+
+For a division ring \(K\), Dykema and Juschenko
+\cite[Lemma 2.1, Theorem 2.2, pp.~45--47]{f197dj} proved that
+stable finiteness of \(K[L]\) is equivalent to direct finiteness of
+\(K[L\times D]\) for all finite groups \(D\). In one direction use
+the faithful regular matrices of \(D\) over the prime field. In the
+other they obtain matrix units from powers of a symmetric or
+dihedral group. See also the earlier joint proof with Heister
+\cite[Lemma 3.1 and Theorem 3.3, pp.~7--8]{f197dhj}.
+Here is the precise minimum at matrix orders one
+less than a prime power, subject to the characteristic restriction.
+The lower bound concerns embeddings of the whole matrix algebra.
+
+\begin{theorem}[Size and equality for a finite factor]\label{f197:factor}
+Let \(r\ge2\), let \(k\) be a field and \(D\) a finite group. An injective \(k\)-algebra map \(M_r(k)\to k[D]\), allowed to be nonunital, requires \(|D|\ge r(r+1)\). At order \(r(r+1)\) it exists exactly when \(D\) acts sharply doubly transitively on \(r+1\) letters and \(r+1\ne0\) in \(k\). The construction works over any nonzero unital coefficient ring in which \(r+1\) is invertible.
+\end{theorem}
+\begin{proof}
+\emph{Construction.}
+Write \(q=r+1\). Sharp double transitivity means there is exactly
+one group element sending a prescribed ordered pair of distinct
+letters to another such pair. Fix a letter \(0\), and put
+\[
+ S_{bx}=\sum_{g x=b}g,\qquad
+ E_{bx}=q^{-1}(S_{bx}-S_{0x})\quad(b,x\ne0).
+\]
+In the coefficient of \(g\) in \(S_{bx}S_{cy}\), the right
+factor sends \(y\) to \(c\) and \(g^{-1}b\) to \(x\).
+Counting with equal or distinct inputs gives
+\[
+ S_{bx}S_{cy}=(q[x=c]-1)S_{by}+(1-[x=c])\sum_{g\in D}g.
+\]
+Subtraction twice proves \(E_{bx}E_{cy}=[x=c]E_{by}\).
+Sandwiching a relation between diagonal units isolates each
+entry. Each \(E_{bx}\) has a unit coefficient, so independence
+holds even with zero divisors. These units commute with coefficients.
+Affine permutations \(t\mapsto at+b\) of a field of order \(q\)
+with \(a\ne0\) give examples whenever \(q\) is a prime power.
+
+\emph{Passage to characteristic zero.}
+Suppose we have matrix units in \(k[D]\). Adjoin their
+coefficients and the inverse of one nonzero coefficient of
+\(E_{11}\) to the prime field, and reduce modulo any maximal
+ideal of the resulting ring. The residue field is finite over
+the prime field by Zariski's lemma
+\cite[Lemma 2.12, p.~40]{f197ag}. The units still form a
+nonzero system and are independent by sandwiching. In characteristic
+zero embed this number field into \(\mathbb C\).
+
+In characteristic \(p>0\) present the finite residue field as
+\(\mathbb F_p[T]/(\phi)\) with \(\phi\) monic irreducible, using
+a generator of the multiplicative group
+\cite[Exercise 1-3(e), p.~26]{f197ft}. Lift \(\phi\) to a monic
+integer polynomial \(\Phi\) of the same degree. Put
+\[
+ R=\varprojlim_j(\mathbb Z/p^j)[T]/(\Phi).
+\]
+Every element has a unique polynomial representative of degree
+below \(\deg\Phi\) with \(p\)-adic integer coefficients. Every
+nonzero element is \(p^i\) times a unit. Indeed divide out the
+common power and invert modulo \(p\), correcting by a geometric
+series. Thus \(R\) is a characteristic-zero domain.
+
+Lift the diagonal units as orthogonal idempotents in \(R[D]\),
+one power of \(p\) at a time, including their complementary
+idempotent. This is the method of
+\cite[Proposition 7.3 and Corollary 7.5, pp.~106--107]{f197et}.
+For a square-zero step, if \(t^2-t=a\) is in the kernel, take
+\(t+(1-2t)a\). The sign here corrects the printed proof.
+Indeed the new defect is \(a-(2t-1)^2a=0\).
+Continue in the complementary corner, which maps onto the
+smaller corner since one can sandwich any lift. Take inverse
+limits. For the lifted diagonal units \(e_i\), choose lifts
+\(x_i,y_i\) of \(E_{i1},E_{1i}\) in the corresponding corners
+\(e_iR[D]e_1,e_1R[D]e_i\), with \(x_1=y_1=e_1\).
+Both products are invertible in their respective corners by
+geometric series. Replace \(y_i\) by \((y_ix_i)^{-1}y_i\)
+to make \(y_ix_i=e_1\) and \(x_iy_i=e_i\). Then \(x_i y_j\)
+are matrix units in characteristic zero. Applying the same
+residue-field argument to the fraction field gives complex units.
+
+\emph{Lower bound and equality.}
+In \(\mathbb C[D]\), write \(e\) for the sum of the diagonal
+units. The augmentation of every matrix unit is zero since
+\(r\ge2\). Thus the complementary corner is nonzero.
+The dimensions of the \(r^2\) spaces \(E_{ii}\mathbb C[D]E_{jj}\)
+are the same, by multiplication by matrix units. Each of the
+two off-diagonal spaces between \(e\) and \(1-e\) has dimension
+divisible by \(r\) for the same reason. If \(|D|\le r(r+1)\),
+the common dimension must therefore be one and both off-diagonal
+spaces must vanish. Consequently \(e\) is central and its summand
+is \(M_r(\mathbb C)\). This yields an irreducible complex
+representation of degree \(r\). Frobenius divisibility
+\cite[Theorem 4.16, pp.~51--52]{f197et} gives \(r\mid |D|\),
+so \(|D|=r(r+1)\).
+Snyder's characterization
+\cite[Proposition 2.1 and Lemma 2.3, pp.~2--4]{f197sny}
+gives a normal elementary abelian group of order \(r+1\)
+and a complement acting regularly on its nonidentity elements.
+Acting by translations and these automorphisms gives sharp double
+transitivity. Here one first uses the conjugacy in the whole
+group to obtain commutativity of the kernel. Conjugation on that
+kernel then factors through the complement. The induced character
+description there uses a nontrivial character, as in the
+proposition statement.
+
+The same dimension count in the original \(k[D]\) shows that
+left multiplication by \(E_{11}\) has rank \(r\). Its trace is
+\(r\) in \(k\), but also \(|D|[1]E_{11}\) by the group basis.
+If \(r+1\) vanished in \(k\), this would give \(-1=0\).
+\end{proof}
+
+\begin{corollary}[Scalar encoding without roots of unity]\label{f197:encode}
+Let \(r\ge1\) and \(A,B\in M_r(R[L])\) satisfy \(AB=I\ne BA\), where \(L\) is a group and \(R\) is a nonzero unital ring. If \(q\ge r+1\) is a prime power invertible in \(R\), then \(R[L\times D]\) contains a strict one-sided inverse for the affine group \(D\) of order \(q(q-1)\). Also, for every integer \(M\ge2\) invertible in \(R\) one may take a group of order \(Mn^2\), where \(n\) is any power of \(M\) with \(n\ge r\), including \(1\).
+\end{corollary}
+\begin{proof}
+Use any \(r\) of the row and column indices in the affine
+matrix units in Theorem~\ref{f197:factor}. For \(r=1\)
+the transfer is immediate. The map
+\(\Phi(Z)=\sum Z_{ij}E_{ij}\) embeds \(M_r(R[L])\) by the
+same proof since the \(D\)-coordinates are distinct from the
+\(L\)-coordinates. Put \(g=\Phi(I)\). Then
+\[
+ a=1-g+\Phi(A),\qquad b=1-g+\Phi(B)
+\]
+satisfy \(ab=1\), \(ba-1=\Phi(BA-I)\ne0\). This only uses a
+ring embedding. The complement \(1-g\) annihilates the image
+on both sides \cite[Theorem 2.2, pp.~46--47]{f197dj}.
+Over a division ring, choose the least power \(q\ge r+1\)
+of \(2\) outside characteristic two and of \(3\) in
+characteristic two. This gives orders below \(4(r+1)^2\)
+and \(9(r+1)^2\), respectively.
+
+For the other assertion write \(n=M^h\),
+\(V=(\mathbb Z/M)^h\). Use triples on
+\(V\times V\times\mathbb Z/M\) with product
+\[
+ (x,y,k)(u,v,l)=(x+u,y+v,k+l+y\cdot u).
+\]
+Bilinearity gives associativity, the zero triple is the identity
+and the inverse is \((-x,-y,-k+y\cdot x)\).
+Write \(X_x,Y_y,z\) for the corresponding coordinate inclusions,
+using \(1\) for the last coordinate. Thus \(z\) is central and
+\(Y_yX_x=z^{y\cdot x}X_xY_y\).
+This is the group in \cite[Proposition 7.1, pp.~20--21]{f197odd}.
+The shift and multiplication operators over the complex numbers in
+prime degree appear in Gurevich and Hadani
+\cite[\S\S1.1--1.2.1, p.~4]{f197gh}.
+
+For a finite subgroup with invertible order denote its average
+by \(E\). Use the cyclic idempotent and translates from the
+rational construction of Jespers, Olteanu and del R\'io
+\cite[\S2, p.~3 and Corollary 4.10, p.~12]{f197jor} in the form
+\[
+ P=\prod_{\ell\mid M,\ \ell\ {\rm prime}}
+ (1-E(\langle z^{M/\ell}\rangle)),\qquad
+ e=P E(Y),\qquad E_{uv}=X_u e X_{-v}.
+\]
+The prime-order central subgroups form a direct product.
+Consequently \(e\) has a unit coefficient at
+\(\prod_{\ell\mid M,\ \ell\ {\rm prime}}z^{M/\ell}\),
+even if its identity coefficient vanishes. For nonzero \(x\)
+the image of \(y\mapsto y\cdot x\) contains \(M/\ell\) for
+some prime \(\ell\mid M\). In
+\(E(Y)X_xE(Y)\) the average of \(z^{y\cdot x}\) therefore has
+a factor killed by \(P\). Thus \(eX_xe=0\). For \(x=0\)
+the product is \(e\). This proves the matrix unit identities
+and the same isolation argument proves injectivity.
+
+Over a field with a primitive \(M\)-th root \(\zeta\), instead
+use \(P=M^{-1}\sum_{k=0}^{M-1}\zeta^{-k}z^k\).
+This is central idempotent with \(zP=\zeta P\) and its product
+with each of those prime-order averages is zero. Now
+\(X_u e X_{-v}=X_{u-v}P\,n^{-1}\sum_y\zeta^{-y\cdot v}Y_y\).
+These \(n^2\) independent units span the sector \(P R[D]\),
+since \(P X_xY_y\) already span it. Their diagonal sum is
+therefore \(P\). This recovers the exact formula including the
+composite case and \(h=0\). Taking the least admissible \(h\)
+and padding \(A,B\) by identities gives
+\cite[Corollary 7.3, p.~22]{f197odd}.
+
+For the other finite factor
+\cite[(4.18)--(4.24), p.~13]{f197two}, take
+\(D=(\mathbb Z/\ell)^r\rtimes S_r\) with coordinate
+permutations and a primitive \(\ell\)-th root \(\zeta\).
+The coordinate averages \(p_i=\ell^{-r}\sum_w\zeta^{-w_i}w\)
+are orthogonal idempotents. Indeed multiplying by \(w\)
+acts on \(p_i\) by \(\zeta^{w_i}\), and distinct coordinates
+give distinct characters. If \(\sigma_i\) exchanges positions
+\(1,i\), then \(\sigma_i p_1\sigma_i^{-1}=p_i\).
+This gives the matrix units
+\(\sigma_i p_1\sigma_j^{-1}\), again with a unit coefficient,
+without dividing by \(r!\).
+\end{proof}
+
+\subsection{One gluing argument for both torsion constructions}
+
+Prytu{\l}a's graphical complexes of groups give strict
+developability, meaning that all the local groups embed in the
+colimit \cite[Definitions 3.1--3.4, p.~6, Theorem 4.1,
+pp.~8--9]{f197pr}. His incidence graph has girth at least
+twelve there. Section 8, p.~22, discusses girth eight with
+the additional local restriction \(T(4)\).
+The maps of interest are inclusions at strict incidences,
+different smaller neighbours must have images meeting only at
+the identity, and in the colimit each element is identified
+with its image. In Definition~8.1 exclude identity elements
+and use three distinct smaller neighbours. The appendix explains
+these qualifications. We give one direct proof that also allows
+nonabelian smaller groups and a range of local lengths.
+
+\begin{theorem}[Gluing along a bipartite graph]\label{f197:glue}
+Let a countable simple bipartite graph with parts \(I,J\) have girth at least \(g>0\). Give the vertices countable groups \(D_i,C_j\) respectively, with injections \(C_j\to D_i\) for \(i\sim j\). Suppose every product of nonidentity elements from the incident \(C_j\) that has cyclically consecutive labels distinct and evaluates to one in \(D_i\) has length at least \(m\). Here products are nonempty and a singleton imposes no label test. If
+\[
+ m\ge3,\qquad \frac1m+\frac12+\frac2g\le1,
+\]
+all groups embed in the quotient of their free product identifying each \(C_j\) with its images. For a finite graph of finite groups this is a finite presentation by multiplication tables and identifications.
+\end{theorem}
+\begin{proof}
+First use only the subgroups \(D_i^0\) generated by the
+incident groups. Ignore isolated vertices until the end.
+Use letters for all nonidentity elements of the \(C_j\),
+with relators all signed words incident at one \(i\) evaluating
+to one there. This presentation gives the same colimit, since
+it imposes exactly the relations of the generated subgroups
+and consistently identifies the shared letters. Denote it by
+\(L\). The argument combines the word strips of
+\cite[Lemma 3.2, pp.~7--9]{f197two} with the cyclic products of
+\cite[Lemma 4.1, pp.~9--13]{f197odd}.
+
+If injection fails at \(i\), choose a word representing a
+nonidentity element of \(D_i^0\) trivial in \(L\). It reduces
+to the empty word by insertions and deletions of relators.
+Indeed inverse pairs are relators, and one can insert a conjugate
+by first inserting the conjugating word next to its inverse.
+Draw successive words on horizontal levels. Join unchanged
+letters in order. At each change, join the new or deleted
+consecutive block to one black vertex labelled \(i'\) witnessing
+the relation. The consecutive block lies within a gap of the
+unchanged strands. Cap the initial word by one black vertex
+labelled \(i\). Subdivide every strand by a white vertex
+labelled by its \(j\). This gives a planar bipartite graph.
+
+Read the cyclic order in a common orientation. At a creation
+end place the signed letter value and at deletion its inverse,
+choosing the orientation so that creation reads left to right.
+At the white end of each incidence place the inverse of the
+black value, in \(C_j\). The two white values cancel. The cyclic
+product at each black vertex, formed in its own group, is one
+except at the initial vertex. Indeed a deletion reads in reverse
+order. Identity of a product is independent of the cyclic start.
+
+Among all connected plane bipartite graphs with these incidence
+labels, nonidentity values inverse across each edge and precisely
+one nonidentity vertex product, choose one minimizing vertices,
+then edges. The exception may be of either colour. Such graphs
+exist by retaining the initial exceptional component. There is
+at least one edge. Use the rotation, contraction and Euler rules
+in Erickson \cite[\S\S9.4--9.5, pp.~3--5]{f197er9},
+\cite[\S10.4, pp.~3--4 and \S10.6, p.~6]{f197er10}.
+
+A subgraph with edges on each side cannot split at a single
+vertex into two connected parts occupying successive intervals
+of its rotation. Indeed, if the exception is that vertex then
+at least one interval product is nonidentity. Retain its part.
+Otherwise examine the interval of the part away from the exception.
+If its product is nonidentity retain that part, and if it is one
+retain the other. In every case this gives a smaller graph with
+one exception.
+
+At a vertex of degree at least two, suppose two consecutive edges
+lead to neighbours of the same label. If the neighbours are
+different, draw an arc between them in the corner and contract
+it. This concatenates cyclic lists after suitable rotations and
+therefore preserves the single exception. The neighbours are
+nonadjacent by bipartiteness, so no loop forms. If instead both
+edges go to the same neighbour, they bound a simple closed curve.
+Any edges on the side of the empty corner attach to the rest only
+at that neighbour, in an interval there. The preceding splitting
+argument excludes them. Hence the edges bound an empty digon.
+Replace the two values there by their product in \(C_j\),
+deleting both edges if it is one. At the other endpoint the
+inverse values occur in reverse order, so its product is preserved
+as well, up to cyclic start. Retain the exceptional component.
+This again contradicts minimality. Thus consecutive neighbour
+labels are distinct.
+
+Write \(E\) for the number of edges. Ordinary black degrees are
+at least \(m\), ordinary white degrees at least two. The exception
+has degree at least one, so the vertex count is strictly less
+than \(E/m+E/2+1\). Every facial walk projects to a walk in the
+incidence graph with no immediate reversal except possibly at a
+degree-one exception. Such an exception affects just one face,
+even with bridges. Every other facial walk contains a cycle,
+by taking a shortest nonempty segment between equal vertices.
+It has length at least \(g\). Thus there are at most \(2E/g+1\)
+faces. The assumed inequality contradicts Euler's formula.
+
+This proves injectivity for \(D_i^0\), hence for each incident
+\(C_j\). On \(L\times\mathbb N\) let \(L\) act on the first
+coordinate by left translation. Restricted to \(D_i^0\) this
+is a disjoint union of countably many regular actions, just as
+on \(D_i\times\mathbb N\). Pairing orbits and representatives
+transports the full \(D_i\)-action to this same set, extending
+the prescribed restriction. The transported actions agree on all
+incidences and are faithful on each group. Isolated groups can
+also act by copies of their regular actions. This proves the
+claim for the full colimit.
+\end{proof}
+
+For the characteristic-two construction use \(m=3,\ g=12\),
+with \(D_i=(\mathbb F_\ell)^2\) and incident images the distinct
+lines. These lines intersect only at zero, precluding two
+nontrivial factors of distinct labels with zero sum. Every
+nonzero vector is represented by a letter, so relators of length
+at most three suffice by the local multiplication tables. A
+four-cycle in the incidence graph is exactly a pair of different
+lines sharing two points. The need to merge labels is visible
+already on a square, both black vertices of the same type,
+both white vertices of the same type, with weights alternating
+between a nonzero element and its negative. Every sum vanishes,
+yet the degrees are two. Merging one pair of opposite vertices
+destroys this obstruction to the degree estimate.
+
+For the odd construction subdivide each edge of a triangle-free
+simple graph once. This gives \(g=8\) with the edge groups at
+the new vertices. The length test \(m=4\) is exactly the local
+condition of \cite[Lemma 4.1]{f197odd}.
+
+\subsection{The incidence criterion before and after extension}
+
+In \cite[Theorem 3.1 and \S4, pp.~6--14]{f197two}, OpenAI uses
+a rank-one matrix per point and distinct characters in each
+slot. Jaikin-Zapirain \cite[Proposition 3.2, pp.~10--11,
+Theorem 3.6, p.~14, Lemmas 3.8--3.9, pp.~17--19]{f197jz}
+uses the sum of the ranks for a strict obstruction on the
+glued group, and an unused slot for the defect after extension.
+His p.~2 reports AI assistance in developing the extensions to
+all characteristics and to hyperbolic groups. The following
+argument on finite models covers equality in the rank bound
+already on the glued group. A cyclic average replaces the
+choice of a scalar character.
+
+\begin{theorem}[Ranks at the incidence bound]\label{f197:incidence}
+Let \(l\) be a power of a prime \(\rho\), \(\kappa=l^2\).
+Suppose each point of a finite set \(V\) lies on exactly \(l+1\)
+members of a family of nonempty subsets called lines. Require
+incidence girth at least twelve. Over a field \(K\), let
+\(W_v\in M_m(K)\), \(m>0\), satisfy
+\[
+ \sum_v W_v=-I_m,\qquad
+ \sum_{v\in f}W_v=0\quad\text{for every line }f,\qquad
+ r=\sum_v\operatorname{rank}W_v\le m\kappa .
+\]
+Then the group \(N\) formed by gluing the additive planes
+\(K_v=\mathbb F_l^2\) by their one-dimensional subspaces
+as below is nonsofic. It embeds in a finitely presented group
+\(G\) with an element of order \(\rho\) and a scalar one-sided
+inverse over \(K[G]\) with nonzero reverse defect.
+\end{theorem}
+\begin{proof}
+Summing by lines gives \(l=-1\) and \(\kappa=1\) as scalars.
+In particular \(\rho\) is invertible. Give each line \(f\) a
+copy \(L_f\) of the additive group of \(\mathbb F_l\). At each
+\(v\) pair the incident lines with the one-dimensional
+subspaces of \(K_v\) and identify each \(L_f\) with its assigned
+subspace. These groups embed in their colimit \(N\) by
+Theorem~\ref{f197:glue}. Put \(P_v=\kappa^{-1}\sum_{u\in K_v}u\).
+Translation by any element of \(K_v\) preserves the average on
+either side, proving \(P_v^2=P_v\). Partitioning the nonidentity
+elements in the plane gives
+\[
+ \kappa P_v=1+\sum_{f\ni v}\left(\sum_{u\in L_f}u-1\right).
+\]
+No intersections between different planes enter this equality.
+
+Factor each \(W_v\) as a sum of \(\operatorname{rank}W_v\)
+outer products \(x_i y_i\) by taking a basis of its column
+space and the coordinate rows. Index all these pairs by
+\(1\le i\le r\), write \(v(i)\) for their points, and let
+\(X,Y\) be the matrices with columns \(x_i\) and rows \(y_i\).
+Then \(XY=-I_m\), so \(r\ge m\). Equality would make \(X\)
+invertible. Applying \(X^{-1}\) to the left of each line sum
+would then give \(y_i=0\) for all its indices, impossible since
+the lines cover \(V\).
+
+Set \(P=\operatorname{diag}(P_{v(i)})\) and define matrices
+\(U,T\) over \(K[N]\) by columns and rows
+\[
+ U_{-,i}=-\kappa x_iP_{v(i)},\qquad T_{i,-}=P_{v(i)}y_i .
+\]
+Thus \(UP=U,\ PT=T\) and
+\[
+ UT=-\kappa\sum_v W_v P_v=I_m ,
+\]
+since all line terms vanish. Put \(R=P-TU\).
+It is an idempotent and \(UR=RT=0\). Under augmentation
+\(R\) goes to \(I_r+\kappa YX\), the identity on the nonzero
+kernel of \(X\), hence \(R\ne0\).
+
+For the first conclusion use Elek and Szab\'o's finite-rank
+method \cite[proof of Theorem 1 and Corollary 4.7,
+pp.~7--8]{f197es}. Write
+\[
+ L=\begin{pmatrix}U\\R\end{pmatrix},\qquad M=(T\ \ R).
+ \qquad LP=L,\qquad LM=\operatorname{diag}(I_m,R).
+\]
+In a permutation model on \(n\) points test all the planes,
+the identity and the supports of \(L,M,P\). Let \(b\) be the
+number of bad points, \(s=|\operatorname{supp}R|\).
+In each plane average the row at a good point is constant
+along its orbit of \(\kappa\) distinct translates, since
+multiplication within that plane is exact there. Distinct such
+sets are disjoint, since at any common point both equal its
+set of translates. Thus the model of \(P\) has rank at most
+\(r(n/\kappa+b)\). Restrict the model of \(L\) to good rows.
+By \(LP=L\) these rows factor through the model of \(P\).
+Multiplication by the model of \(M\) gives on them exactly the
+good rows of the model of \(\operatorname{diag}(I_m,R)\).
+The support count of Theorem~\ref{f197:defect} for a nonzero
+row coefficient of \(R\) therefore gives
+\[
+ (n-b)(m+1/s)\le r(n/\kappa+b).
+\]
+As \(r\le m\kappa\), the bad proportion is bounded away from
+zero for these fixed data.
+
+To construct \(G\), take \(H=N\times\langle z\rangle\) with
+\(z\) of order \(\rho\). Identify each \(K_{v(i)}\) with a
+fixed plane \(K_*\) among them by an isomorphism \(\phi_i\).
+Choose distinct pairs \((s(i),\alpha_i)\) of a slot
+\(1\le s(i)\le m\) and a linear form \(K_*\to\mathbb F_\rho\)
+over the prime field. There are exactly \(m\kappa\) such pairs.
+Following Higman and the Neumanns \cite[Theorem II, p.~250]{f197hnn},
+adjoin one stable letter \(\tau_i\) per pair used, imposing
+\[
+ \tau_i(uz^a)\tau_i^{-1}
+ =\phi_i(u)z^{a+\alpha_i(\phi_i(u))}
+ \qquad (u\in K_{v(i)},\ a\in\mathbb F_\rho).
+\]
+This is an isomorphism between the corresponding subgroups,
+with inverse given by subtracting the twist and applying
+\(\phi_i^{-1}\). In the left action of \(H\) on
+\(H\times\mathbb N\) both subgroups have countably many
+regular orbits. Pairing them and sending a translate of a
+representative to the corresponding translate by the indicated
+isomorphism gives a permutation for each \(\tau_i\) separately.
+The original action stays faithful. Thus \(H\) embeds in the
+presented group \(L'\), and \(z\) stays central.
+
+Use the cyclic projection of \cite[\S2, p.~3]{f197jor} in
+the form
+\[
+ e=1-\rho^{-1}\sum_{a=0}^{\rho-1}z^a,\qquad
+ Q_\alpha=\kappa^{-1}\sum_{u\in K_*}u z^{\alpha(u)} .
+\]
+These are idempotents, with \(e\) central. The conjugate of
+\(eP_{v(i)}\) by \(\tau_i\) is \(eQ_{\alpha_i}\).
+The \(eQ_\alpha\) are nonzero by the coefficient at \(z\).
+For different forms the average over their difference in the
+product \(Q_\alpha Q_\beta\) is the uniform average over
+\(\langle z\rangle\), killed by \(e\). Likewise
+\(\sum_\alpha eQ_\alpha=e\), since for each \(u\ne1\)
+evaluation of the forms at \(u\) is onto.
+
+Use the following entries only, setting others to zero,
+\[
+ C_{s(i),i}=\tau_i eP_{v(i)},\qquad
+ (J_0)_{i,s(i)}=eP_{v(i)}\tau_i^{-1}.
+\]
+Thus \(J_0 C=eP\). Indeed different slots do not interact,
+and with equal slots the cross product is
+\(\tau_i^{-1}eQ_{\alpha_i}eQ_{\alpha_j}\tau_j\), zero for
+\(i\ne j\). Reusing an identical pair would leave a nonzero
+cross product. For
+\[
+ A=UJ_0+(1-e)I_m,\qquad B=CT+(1-e)I_m
+\]
+the mixed products vanish in both orders by centrality.
+The complementary product is \((1-e)I_m\), so
+\[
+ AB=I_m,\qquad BA-I_m=CTUJ_0-eI_m,\qquad
+ J_0(BA-I_m)C=-eR .
+\]
+The right side already belongs to \(M_r(K[H])\). Its coefficient
+at \(z\), with coefficients in \(K[N]\), is \(\rho^{-1}R\ne0\).
+Corollary~\ref{f197:encode} gives scalar factors on a product
+of \(L'\) with a finite group. The presentation remains finite
+by the multiplication tables, the finitely many stable-letter
+relations and generator commutators across direct factors.
+The original planes give the required torsion.
+\end{proof}
+
+For \cite[Theorem 3.1]{f197two} take \(l=\rho=\ell\) prime
+and one pair \(x_v,x_v^{\mathsf T}\) at each point, allowing
+zero pairs since \(m<t=|V|\le m\kappa\) is given. To recover
+its actual formulas over a splitting field take instead
+\(e=\ell^{-1}\sum_a\zeta^{-a}z^a\). Then \(ez=\zeta e\),
+\(e^2=e\), and \(eQ_\alpha\) is \(e\) times
+\(\kappa^{-1}\sum_u\zeta^{\alpha(u)}u\). These latter character
+averages sum to one and are pairwise orthogonal by the same
+uniform-difference calculation. In characteristic two
+\(\ell=\kappa=1\) as scalars and \(\ell=3\) over
+\(\mathbb F_4\) gives \(e=1+\zeta^2z+\zeta z^2\), unchanged
+by squaring, with \(ez=\zeta+z+\zeta^2z^2\).
+Sending \(N\) to \(1\) and \(z\) to \(\zeta\) in \(K[H]\)
+sends \(eR\) to \(I_t-X^{\mathsf T}X\), whose first nonzero
+column lies in \(\ker X\) by \(XX^{\mathsf T}=I_m\).
+No extension of this specialization past \(H\) is used.
+The coordinate-permutation choice in Corollary~\ref{f197:encode}
+gives the original scalar formulas. Its block identity has
+augmentation zero by the nontrivial coordinate characters,
+hence differs from \(1\), even at \(m=1\).
+
+\subsection{Two occupancy bounds for the affine lines}
+
+The following proof of \cite[Theorem 5.1, pp.~15--22]{f197two}
+also allows a smaller exponent in the prime progression. The
+change is to count holes in a single coset separately from
+holes in a coset enlarged by a plane. The proof uses the ordinary
+girth-twelve requirement. Compare the AI-assisted girth-fourteen
+version in \cite[Proposition 4.1, p.~21]{f197jz}.
+
+\begin{theorem}[Affine lines with a smaller ambient dimension]\label{f197:slots}
+Take a large prime power \(q\), \(Q=\mathbb F_q\). For either
+\((a,c)=(6,14)\) or \((100,20)\) put
+\[
+ l=\min\{t\text{ prime}:t\equiv-1\bmod q^a\},
+ \quad D=l+1,\quad s=\lfloor\log_q D\rfloor,\quad
+ b=s+c,\quad n=10b .
+\]
+In any enumeration \(u_0,\ldots,u_{q-1}\) of \(Q\), put
+\[
+ d=\lfloor(q-2)/2\rfloor,\quad
+ S=\{(u_{i_1},\ldots,u_{i_n}):\textstyle\sum i_j\le d\}.
+\]
+There are holes \(O\subset S\), \(2q^n/D^2\le |O|\le7q^n/D^2\),
+and a family of full affine lines disjoint from \(O\) giving
+degree \(D\) everywhere else and incidence girth at least twelve.
+They yield the hypotheses of Theorem~\ref{f197:incidence} over
+\(Q\). In the first case \(n\le450\) for large \(q\).
+\end{theorem}
+\begin{proof}
+Linnik's bound \cite[theorem, (2), p.~347]{f197lin}, in
+Xylouris's form \cite[pp.~6, 9, Theorem 1.1]{f197xy}, gives
+\(q^a\le D\le 1+Cq^{5.2a}\), since \(q^a-1\) is coprime to
+\(q^a\). Hence \(s\ge a\) is bounded, at most \(31\) eventually
+when \(a=6\). Write \(A=Q^n,\ N=q^n,\ M=N/D^2\).
+Stars and bars gives
+\[
+ |S|=\binom{d+n}{n}\ge d^n/n!\ge N/(3^n n!)
+\]
+for large \(q\). Thus \(|S|\) has positive density uniformly.
+
+\emph{Directions.}
+Bundle \(D\) indices \(j\) in sets of \(q\), with bundle map
+\(\rho(j)\). Choose planes \(W_i\) for the bundles and spaces
+\(E_j\) of dimension \(b-1\) for the indices, any ten or fewer
+in direct sum. Indeed identify \(A\) with ten copies of
+\(\mathbb F_{q^b}\) \cite[Proposition 4.20 and Corollary 4.21,
+pp.~53--54]{f197ft}. Give each space its own parameter \(t\)
+since \(D+D/q<q^{s+2}\le q^b\). Take the desired dimensions
+inside the extension-field lines on \((1,t,\ldots,t^9)\).
+The first \(k\) coordinates for any \(k\le10\) have Vandermonde
+determinant, a product of nonzero differences.
+In each plane reserve one direction \(e_i\) and distribute the
+others \(d_j\) bijectively to the bundle. Indeed in dimension
+\(h\) the count is \((q^h-1)/(q-1)\) by counting nonzero vectors.
+The spaces \(U_j=d_j\oplus E_j\) and directions \(e_i\) meet
+pairwise only in zero by directness and the distinct directions.
+Moreover \(U_j\cap W_i\) equals \(d_j\) for the own bundle,
+zero otherwise.
+
+\emph{Holes.}
+Select points of \(S\) independently with probability
+\(\theta=5M/|S|=O(D^{-2})\).
+The size is between \(4M\) and \(6M\) with probability tending
+to one, since \(M\to\infty\) and its variance is at most \(5M\).
+For cosets \(C\) of the \(U_j\), impose
+\[
+ |O\cap C|\le H_0,\qquad |O\cap(C+W_i)|\le H_2
+ \quad\text{for all }i.
+\]
+At \(a=100\) use \(H_0=H_2=100\). Even a union bound over
+choices of \(100\) points in enlarged spaces gives
+\[
+ D^2N(\theta q^{b+2})^{100}
+ =O(q^{12s+202+100(22-s)})=O(q^{2402-88s})=o(1).
+\]
+At \(a=6\) use
+\(H_j=\lceil q^{1/4+\max(0,b+j-2s)}\rceil\) for \(j=0,2\).
+For any one such space the probability of at least \(H_j\)
+points is at most
+\((\theta q^{b+j})^{H_j}/H_j!\le (C' q^{-1/4})^{H_j}\)
+by \(k!\ge(k/e)^k\), from integrating \(\log x\).
+The number of spaces is polynomially bounded.
+
+Delete both points of any collision in a translate of \(W_i\).
+Also delete all four members of any tuple of distinct selected
+witnesses for a rectangle with sides in directions \(e_i,e_{i'}\),
+\(i\ne i'\). A witness is a point off the side line but in
+the translate of its bundle plane containing that side.
+There are at most \(ND^2\) rectangle descriptions, choosing
+a base point, two bundles and two nonzero steps, and at most
+\(q^8\) witness choices. Expected deletions divided by \(M\)
+are bounded by
+\[
+ \big(2N(D/q)q^2\theta^2+4ND^2q^8\theta^4\big)/M
+ =O(q/D+q^8/D^4)=o(1).
+\]
+Thus some outcome loses at most \(M\) and meets all counts.
+
+Write \(T_i=\bigcup_{o\in O}(o+W_i)\). In each such plane
+reserve as replacements all parallels to \(e_i\) except the
+one through \(o\). Within one label they are disjoint and avoid
+the holes. They cannot form a full rectangle of the indicated
+kind. Its holes would give distinct witnesses, since opposite
+side planes are disjoint and adjacent ones intersect only at
+the corner, which is on both lines.
+
+\emph{Random subspaces.}
+For each \(j,C\) independently choose a uniform plane
+\(P_{j,C}\) in \(E_j\). Its sum with \(d_j\) gives the directions
+of the three-dimensional slabs partitioning \(C\). In dimension
+\(h=b-1\) the plane count is
+\((q^h-1)(q^h-q)/((q^2-1)(q^2-q))\) by ordered bases.
+Every nonzero vector has inclusion probability
+\(p_*=(q^2-1)/(q^{b-1}-1)\le2q^{3-b}\) by symmetry.
+Forbid a pair of holes in the same slab. Each pair in \(C\)
+gives an event of probability \(p_*\) since its difference
+cannot belong to \(d_j\).
+
+Consider cyclically labelled closed sequences of three to five
+nonzero steps, with adjacent labels distinct. A generic step
+\(G_j\) lies in \(U_j\) with nonzero \(E_j\)-component.
+A replacement step \(R_i\) lies in \(e_i\) with endpoints
+in \(T_i\). For each sequence having generic steps forbid the
+event that every such component lies in the corresponding
+\(P_{j,C}\). At most ten constituent spaces occur. Thus each
+generic label occurs twice, by cancellation in \(E_j\) and
+cyclic nonadjacency. With a single generic label, its direction
+and all occurring reserved directions are independent, so each
+replacement label also occurs twice. This gives a mixed
+alternating rectangle. Two generic labels give an alternating
+rectangle with opposite steps paired, by \(U_j\cap U_{j'}=0\),
+or a pentagon with one replacement step. In the pentagon
+both generic labels must be in the replacement bundle, since
+one ordinary direction alone cannot cancel the reserved step.
+One vector of each label determines the remaining two by
+directness of \(U_j,U_{j'}\). Each generic pair has a single
+intervening step on one cyclic side. Its vector is outside
+\(U_j\), so the two occurrences use different cosets. Hence
+events with one or two generic labels have probabilities
+\(p_*^2,p_*^4\), respectively.
+
+At a fixed \(P_{j,C}\) the sum of event probabilities is at most
+a constant times
+\[
+ H_0^2p_*+Dq^{3b}p_*^4+H_2^2(D+q^3)p_*^2+q^{3b+2}p_*^4 .
+\]
+The first term counts hole pairs. Start each polygon on its
+specified generic step. For a generic rectangle choose the
+other label, start point and one vector per label. In a mixed
+rectangle both endpoints are in \(C\cap T_i\), of size at most
+\(H_2 q\) in the own bundle and \(H_2\) otherwise by the
+intersection formula. Choose these endpoints and one of at
+most \(q\) replacement vectors. For a pentagon the second label
+has at most \(q\) choices and the extra vector at most \(q\).
+There are boundedly many orders.
+At \(a=100\) the five powers of \(q\) have exponents
+\(-s-17,-7,-s-33,-2s-31,-s-6\).
+At \(a=6\) the exponents are bounded above, in the same order, by
+\[
+ 16.5-s-11,\quad -1,\quad
+ 20.5-s-21,\quad 20.5-2s-19,\quad -s .
+\]
+Indeed \(H_0=O(q^{8.25})\), \(H_2=O(q^{10.25})\).
+These powers all tend to zero.
+
+For completeness use the conditional proof of Erd\H{o}s and
+Lov\'asz \cite[Lemma, pp.~616--617]{f197el} with the product
+condition in Moser and Tardos \cite[Theorem 1.1, p.~1]{f197mt}.
+If events use between one and \(k\) independent variables each,
+meaning subsets of one independent family, a probability sum
+at most \(1/(4k)\) per variable suffices. Omit null events,
+set \(x_B=2\Pr(B)\) and join distinct events sharing a variable.
+The product of \(1-x_B\) over neighbours of an event is at
+least \(1-\sum x_B\ge1/2\). Inductively the probability of an
+event \(B\) given avoidance of any list of other events is
+at most \(x_B<1\). Positivity of the conditioning follows by
+exposing that list in order using shorter bounds. Condition
+first on avoiding nonneighbours, which leaves \(\Pr(B)\)
+unchanged. Conditioning further on avoidance of the neighbours
+in the list increases this by at most the reciprocal of the
+corresponding product, by the shorter bounds applied successively.
+This proves the induction and positive probability of avoiding
+all events. Here \(k=4\).
+
+\emph{Lines and trades.}
+In slabs without a hole use one fixed direction in \(P=P_{j,C}\).
+In a slab through \(o\), take the axis \(o+d_j\). Choose
+\(0\ne\delta\in d_j\) and let \(J\) multiply by an element
+of \(\mathbb F_{q^2}\setminus Q\) on \(P\). The other lines are
+\[
+ \{o+x+\gamma(Jx)\delta:\gamma(x)=1,\ x\in P\}
+ \qquad(0\ne\gamma\in P^*).
+\]
+Each projects bijectively to an affine line, and \(x,Jx\)
+are a basis for \(x\ne0\), giving one form for each prescribed
+height. For \(q=2\), basis \(1,\omega\), \(\omega^2=\omega+1\),
+take \(J\) multiplication by \(\omega\). Relative to \(o\)
+the coordinate forms and their sum give respectively
+\(\{1,\omega^2+\delta\},\{\omega+\delta,\omega^2\},
+\{1+\delta,\omega\}\).
+
+In each \(o+W_i\) replace the \(q\) axes by the \(q-1\) reserved
+lines. Every point off \(o+e_i\) loses and gains one line.
+The hole loses \(q\), others on \(o+e_i\) are untouched.
+No axis is removed twice by the slab condition and directions
+in different labels cannot coincide. Degrees are therefore as
+claimed. Two distinct points determine a unique affine line,
+excluding a four-cycle. A shorter-than-twelve incidence cycle
+would now give a polygon as tested above since lines of the
+same label are disjoint. With no generic step, independence
+of the reserved directions forces paired opposite steps and
+hence a forbidden rectangle. Otherwise the chosen planes
+exclude it.
+
+\emph{Pairing.}
+For lower-set interpolation compare Floater and Gillette
+\cite[Theorem 1, p.~3]{f197fg}, over the reals. For any total
+degree bound \(d'<q\), the polynomials
+\(\prod_j\prod_{k<i_j}(X_j-u_k)\), \(\sum i_j\le d'\),
+evaluate triangularly on the corresponding simplex in order
+of increasing index sum. All diagonal entries are nonzero and
+their count equals the dimension. Take \(d'=d\) and let \(x_v\)
+be the column of values at \(v\) of the interpolants of the
+individual hole indicators on \(S\). Products have degree at
+most \(q-2\). Such polynomials sum to zero on every full line,
+hence on \(A\), since a positive power below \(q-1\) sums to
+zero by rescaling by a nonroot of \(X^j-1\), and constants sum
+to zero. Power \(q-1\) instead sums to \(-1\). At \(q=4\) on
+the one-dimensional simplex \(u_0=0,u_1=1\) the two interpolants \(1+X,X\)
+give product \(X+X^2\) with zero sum. Removing the holes
+subtracts precisely \(I_m\), \(m=|O|\), from the global sum
+of \(x_v x_v^{\mathsf T}\), leaving all line sums zero.
+Furthermore \(m<N/2\) and
+\((N-m)/m\le D^2/2-1\le(D-1)^2\).
+This supplies the criterion. For any regular degree \(D\)
+the two identities force \(D=0\) in the field by double counting.
+\end{proof}
+
+To recover \cite[\S6, pp.~22--24]{f197two}, increase \(h\)
+from two with \(q=2^h,\ a=100\). Take the first irreducible
+binary monic polynomial of degree \(h(l-1)\), ordering
+coefficient lists in increasing degree. It exists since the
+multiplicative group of the field of that size is cyclic, so a
+generator generates the field \cite[Exercise 1-3(e), p.~26,
+Corollary 4.21, pp.~53--54]{f197ft}. Use the subfield of
+\(q\) elements and the first element of order \(l\), which
+exists since \(l\mid 2^{l-1}-1\). Enumerate hole sets and line
+families by binary indicators in the induced orders, and test
+sizes, avoidance, degrees and girth directly. The theorem
+guarantees eventual success independently of the enumeration.
+The first successful pair, ordered direction identifications
+sending \(1\) to the first nonzero vector and first available
+slot pairs give the specified formulas. None of the auxiliary
+random variables need be enumerated.
+
+\subsection{The odd-characteristic construction with smaller parameters}
+
+The ordered products in \cite[\S\S2--6]{f197odd} use a
+different group at each vertex from the additive planes of
+Theorem~\ref{f197:incidence}. The rank of a projection in one
+matrix representation is insufficient here. We need the rank
+of left multiplication on the entire finite group algebra.
+We retain singular diagonal pairings by taking invertible
+minors, use the inclusion-matrix improvement of Haviv, and
+label incidences separately at each vertex. Together these
+changes give the following bounds.
+
+\begin{theorem}[A prime-field version with local labels]\label{f197:projection}
+Let \(p\) be an odd prime. Either of the following parameter
+choices yields a finitely presented group containing an element
+of order \(p\), with a scalar one-sided inverse over its group
+ring over \(\mathbb F_p\) having nonzero reverse defect.
+Here \(n\) is the ground-set size of the graph and \(M\) the
+order of each cyclic coordinate in the auxiliary groups.
+\[
+ \begin{array}{c|c|c}
+ n&M&\text{lower bound on }p\\\hline
+ 62&p-1&2\,443\,261\,800\,926\,419\\
+ 74&2&4\,301\,117\,149\,767\,234\,316
+ \end{array}
+\]
+The same method with the original field, graph and nonsingular
+pairings gives the prescribed formulas of \cite{f197odd}.
+\end{theorem}
+
+We first prove the local rank estimate. The formulas use only
+\(M\ge2\) coprime to \(p\) and a field \(K\) of characteristic
+\(p\) with an element \(\zeta\) of order \(M\).
+In both rows use \(K=\mathbb F_p\), by cyclicity
+\cite[Exercise 1-3(e), p.~26]{f197ft}.
+In the original construction \(m=\binom{1200}{600}\) and
+the least prime divisor \(p\) of \((m!)^2+1\) exceeds \(m\),
+since smaller primes and any prime equal to \(m\) divide
+\(m!\). Thus \(-1\) is square in \(\mathbb F_p\).
+For a nonsquare \(\eta\) take \(\xi^2=\eta\). The norm of
+\(\xi\) in the quadratic extension is \(-\eta\), nonsquare,
+so \(\xi\) is not square there. Adjoining \(\nu^2=\xi\)
+gives the stipulated field of size \(p^4\). Take \(M=p^4-1\).
+Nonsquares exist because the map from nonzero elements to
+squares is two-to-one.
+
+\emph{Orbits and matrices.}
+Recall the orbit description in Clifford's theorem as given
+by Webb \cite[Theorem 5.3.2, pp.~79--80]{f197webb}.
+Here is the algebra calculation we use. Suppose a finite
+group \(H\) acts on \(B=(\mathbb Z/M)^E\) by permuting
+coordinates. For each character \(\chi:B\to K^*\), put
+\[
+ p_\chi=|B|^{-1}\sum_{a\in B}\chi(a)^{-1}a .
+\]
+There are \(|B|\) characters by independent exponents of
+\(\zeta\). Their projections form a basis, since translation
+acts by \(\chi\), distinct characters separate some translation
+and each \(p_\chi\) acts identically on itself. Their sum
+is the identity. Conjugation by \(h\) sends \(p_\chi\) to
+\(p_{h\chi}\) with \((h\chi)(a)=\chi(h^{-1}a)\), where the
+argument uses the action. Each orbit sum is central.
+For an orbit representative \(\theta\) let \(T\) be its
+stabilizer and \(h_i\) representatives of the cosets \(h_iT\).
+The block of \(K[B\rtimes H]\) for this orbit has basis
+\[
+ p_{h_i\theta} h_i t h_j^{-1}\quad(t\in T),
+ \qquad\text{corresponding to }E_{ij}t
+ \text{ in }M_{[H:T]}(K[T]).
+\]
+Indeed the products with a second basis element vanish unless
+its first index is \(j\), when the middle factors in \(T\)
+multiply in order. With \(i\) fixed, \(h_i t h_j^{-1}\)
+runs through \(H\) once. Equivalently, on the free right
+\(K[T]\)-module \(K[H]\) with this coset basis, \(H\) acts
+by left multiplication and \(a\in B\) acts diagonally on
+\(h\in H\) by \((h\theta)(a)\). This gives both the block
+isomorphism and its inverse without semisimplicity of \(K[H]\).
+
+\emph{A large annihilated subspace.}
+Put \(P=\mathbb F_p^3\), \(A_0=(\mathbb Z/M)^P\),
+\(H=A_0\rtimes P\) with translation of coordinates,
+\(w=|H|=M^{p^3}p^3\). Write \(c\) for the coordinate generator
+at zero, \(u(s)\) for translation by \(s\) and
+\(v(s)=cu(s)c^{-1}\). The subgroups \(U,V\) given by \(u,v\)
+meet trivially since exactly the zero translation fixes \(c\).
+On \(K^P\) write \(L_s e_x=e_{x+s}\).
+Use the elementary abelian case of Jennings's basis
+\cite[Theorem 6.4.1, pp.~95--96]{f197webb}.
+Indeed \(X_i=L_{\epsilon_i}-I\) for the three coordinate
+directions commute and satisfy \(X_i^p=0\). The \(p^3\)
+monomials \(X^a e_0\), \(0\le a_i<p\), span by expanding
+translations in the \(I+X_i\), hence form a basis.
+Take \(\ell=(p-1)/2\) and let \(B\) now denote the matrix
+of columns of degree \(>3(p-1)-\ell\). By replacing each
+\(a_i\) by \(p-1-a_i\) the column count is
+\[
+ h=\binom{\ell+2}3,\qquad
+ \frac h{p^3}=\frac{(p-1)(p+1)(p+3)}{48p^3}
+ \ge\frac{1+2/p}{48}.
+\]
+Each \(L_s-I\) raises degree. Consequently
+\((L_s-I)^\ell B=0=B^{\mathsf T}(L_s-I)^\ell\), the second
+identity by transposing the assertion for \(-s\).
+
+\emph{Average rank instead of a nonsingularity test.}
+For each character \(\lambda\) of \(A_0\) put
+\[
+ D_\lambda=\operatorname{diag}\big((x\lambda)(c):x\in P\big),
+ \qquad N_\lambda=B^{\mathsf T}D_\lambda^{-1}B .
+\]
+The inverse diagonal entries are independent uniform powers
+of \(\zeta\) for a uniform character, since translation tests
+the coordinate \(-x\). The determinant as a polynomial of these
+entries has degree \(h\) and is nonzero. Expanding by rows gives
+the coefficient \(\det(B_J)^2\) on the squarefree monomial
+for each \(h\)-set \(J\), where \(B_J\) consists of the
+corresponding rows. Indeed, repeated rows contribute zero
+and summing the orders of each set gives the second determinant.
+Some maximal minor is nonzero.
+
+The grid bound of Schwartz \cite[Lemma 1 and Corollary 1,
+p.~702]{f197sch} limits the singular fraction by \(h/M\).
+To use small \(M\), apply the multiplicity form of Dvir,
+Kopparty, Saraf and Sudan \cite[Lemma 8, pp.~9--10]{f197dkss}.
+For clarity, the expected order of vanishing of a nonzero
+polynomial of degree at most \(h\) on a product grid with
+\(M\) choices per coordinate is at most \(h/M\).
+For one variable sum root multiplicities. Otherwise take
+degree \(b\) in the last variable and fix earlier coordinates.
+If the leading coefficient vanishes there to order \(a\),
+translate those coordinates and choose a degree-\(a\) monomial
+witnessing it. Its coefficient in the full polynomial has
+degree \(b\) in the last variable. Thus average order in the
+last variable is at most \(a+b/M\), and induction bounds the
+mean of \(a\) by \((h-b)/M\). This proves the assertion.
+At any matrix of corank \(j\), invertible row operations
+give \(j\) rows vanishing at that point, so the determinant
+has order at least \(j\). Hence
+\[
+ \mathbb E_\lambda\operatorname{rank}N_\lambda\ge h(1-1/M).
+\]
+
+A nonzero translation fixes a fraction \(M^{p^2-p^3}\) of
+characters by its \(p^2\) cycles. Thus the nonfree fraction
+is at most \(\delta=(p^3-1)M^{-p^2(p-1)}<1/p^2\),
+since \(2^{p^2(p-1)}>p^5\) for \(p\ge3\).
+In each free orbit take a representative of maximal pairing
+rank \(k\), allowing zero. For \(k>0\) select an invertible
+\(k\)-row, \(k\)-column submatrix \((N_\lambda)_{I,J}\),
+writing \(B_{-,J}\) for the specified columns. Use the block
+\[
+ T_\lambda=B_{-,J}\big((N_\lambda)_{I,J}\big)^{-1}
+                  B_{-,I}^{\mathsf T}D_\lambda^{-1}.
+\]
+This projection fixes its column space, of dimension \(k\).
+Put zero in all other blocks. In a free orbit the basis
+formula above becomes \(p_{x\lambda}u(x-y)\), with \(u(s),c\)
+acting by \(L_s,D_\lambda\). Thus the resulting idempotent
+\(e\in K[H]\) satisfies
+\[
+ (u(s)-1)^\ell e=0,\qquad e(v(s)-1)^\ell=0.
+\]
+The second equality uses
+\(D_\lambda^{-1}(D_\lambda L_sD_\lambda^{-1}-I)^\ell
+ =(L_s-I)^\ell D_\lambda^{-1}\).
+A block of rank \(k\) contributes \(kp^3\) to the rank \(d\)
+of left multiplication, by its \(p^3\) columns. Free orbits
+have size \(p^3\), so
+\[
+ \frac dw\ge\frac h{p^3}(1-1/M-\delta)>
+ \frac{1-1/M}{48},
+\]
+using \(1-1/M\ge1/2\) and \(p\ge3\).
+In the original parameters one may discard all singular
+pairings, as in \cite[Lemma 3.2 and Proposition 3.1,
+pp.~5--8]{f197odd}. Indeed \(h/M<1/4\) and
+\(\delta<1/4\) for \(p>600\), so more than half of the
+characters qualify. Taking the first qualifying representative
+per orbit gives \(d/w>1/96\).
+
+\emph{Graph and ordered products.}
+Let \(s=n/2,\ j=\lfloor n/3\rfloor,\ m=\binom ns\).
+Take the \(s\)-subsets of \([n]\), adjacent when their
+intersection has size less than \(s-j\). A triangle would
+have union of size at least \(3(j+1)>n\).
+For comparison see Golovnev and Haviv
+\cite[Theorem 3.2 and Lemma 3.5, pp.~14--15]{f197goh}.
+Here the direct integer bound permits rounding the intersection
+threshold upwards. Following Haviv \cite[Propositions 13 and 20,
+pp.~13:6--7, 13:10]{f197hav}, form the matrix
+\[
+ F_{ab}=\prod_{k=s-j}^{s-1}
+ \frac{|I_a\cap I_b|-k}{s-k}.
+\]
+Our primes exceed \(s\). This matrix is one on the diagonal
+and zero on distinct nonedges. Substituting
+\(\sum_{i\in I_b} X_i\) for the intersection and reducing
+positive powers to first powers on binary inputs factors \(F\)
+through the inclusion columns for all subsets of size at most
+\(j\). For any subset of size \(u<j\), summing the columns of
+all containing \(j\)-sets gives its column times
+\(\binom{s-u}{j-u}\), a unit. Thus \(F=\alpha\beta\) with
+inner size \(t=\binom nj\). For \(n=62,74\), respectively,
+\[
+ \frac tm=
+ \frac{9206478467454345}{465428353255261088}<\frac1{50},
+ \qquad
+ \frac{17529515713716297876}{1746130564335626209832}
+ <\frac1{96}.
+\]
+Both are below \(d/w\), since \(p>26\) in the first case.
+For \(n=1200\) keep all original columns through size \(400\).
+Their fraction is at most \(401\binom{1200}{400}/\binom{1200}{600}
+\le401(5/7)^{100}<1/100\), since the first hundred factors
+\(u/(1201-u)\) for \(401\le u\le600\) are at most \(5/7\).
+
+The degree \(\sum_{a=0}^{s-j-1}\binom sa^2\) gives the two
+displayed bounds on \(p\). At each vertex independently give
+its incidences distinct parameters \(x\in\mathbb F_p\).
+For \(n=1200\) use the neighbour indices themselves.
+Glue a cyclic group of order \(p\) across each edge, using
+the generator \(v(1,x,x^2)\) in the earlier vertex group and
+\(u(1,x',x'^2)\) in the later one. At any vertex up to three
+distinct parameters give independent vectors by Vandermonde.
+A mixed relation of length at most three with distinct labels
+would put a nonidentity syllable in \(U\cap V\) by cyclic
+rotation. Theorem~\ref{f197:glue} therefore embeds each
+\(H_i\) in the colimit \(G_0\).
+For the identified generator \(y\) put \(Z=y-1\).
+The cyclic algebra is \(K[Z]/(Z^p)\), so in the earlier
+group \(e_i Z^\ell=0\) implies \(e_i\in K[H_i]Z^{p-\ell}\)
+by the right module basis given by left coset representatives.
+In the later group \(Z^\ell e_j=0\). Thus \(e_i e_j=0\)
+for each edge \(i<j\), since \(p-\ell>\ell\).
+This completes all inputs to the next lemma, which will finish
+the proof of the theorem.
+
+\begin{lemma}[Compression with the reduced denominators]\label{f197:compression}
+Let a countable group \(G_0\) contain finite groups \(H_i\)
+of orders \(w_i\), \(1\le i\le m\). Let \(e_i\in K[H_i]\)
+be idempotents of regular ranks \(d_i>0\). Suppose
+\(\alpha\in K^{m\times t},\ \beta\in K^{t\times m}\) satisfy
+\[
+ F=\alpha\beta,\qquad F_{ii}=1,\qquad
+ F_{ij}e_i e_j=0\quad(i<j),\qquad
+ \sigma=\sum_i d_i/w_i>t .
+\]
+Then \(G_0\) is nonsofic. Suppose also that \(K\) has positive
+characteristic \(p\) and contains an element of order \(M\ge1\).
+Suppose every prime divisor other than \(p\) of any \(w_i\)
+divides \(M\). Put \(b=\operatorname{lcm}_i(w_i/\gcd(w_i,d_i))\).
+A group \(G_1\) containing \(G_0\) then has a matrix one-sided
+inverse of size \(bt\) over \(K[G_1]\) with nonzero reverse
+defect. If \(G_0\) has a finite presentation so does \(G_1\).
+\end{lemma}
+\begin{proof}
+First work over \(K[G_0]\). Set
+\((C_0)_{aj}=\beta_{aj}e_j,\ (D_0)_{ia}=\alpha_{ia}e_i\).
+Then \(D_0 C_0=P+N\) with \(P=\operatorname{diag}(e_i)\),
+\(N\) strictly lower triangular and \(PN=NP=N\). Thus
+\[
+ D_1=(P+\textstyle\sum_{k=1}^{m-1}(-N)^k)D_0
+ \quad\text{satisfies}\quad D_1C_0=P .
+\]
+This triangular argument of \cite[Lemma 6.1, pp.~18--19]{f197odd}
+works over any unital \(K\)-algebra with those product identities.
+For nonsoficity test the supports and all \(H_i\) in a
+permutation model with \(n\) points, \(a\) bad. For each \(H_i\)
+the translates of every good point form a free regular orbit
+with all products within \(H_i\) exact on that orbit by the
+product test at the initial point. Disjoint such orbits cover
+the good points. The rank of the model of \(P\) is therefore
+at least \((n-a)\sigma\), by restricting each diagonal block
+to these orbits, independently for each \(i\). Right shifts
+on functions are the left regular representation after
+inverting the argument. On good rows this model agrees with
+the product of the models of \(D_1,C_0\), of rank at most
+\(nt\). Thus \((n-a)\sigma\le nt+ma\), a strict obstruction.
+
+For exact compression start with \(G_0\times\langle z\rangle\),
+\(z\) of order \(M\), and attach
+\[
+ L_i=(\mathbb Z/M)^{H_i}\rtimes H_i
+\]
+using left translation. Identify \(H_i\) and identify \(z\)
+with the constant function of value \(1\) at each attachment.
+The common subgroup embeds since constants are central and
+intersect \(H_i\) trivially. The countable regular-action
+construction at the end of Theorem~\ref{f197:glue}, with this
+common subgroup at each attachment, embeds the base and each
+\(L_i\). This defines \(G_1\), keeping finite presentation
+when given. Put \(R=K[G_1]\) and take the nonzero central
+projection
+\(f=M^{-1}\sum_{a=0}^{M-1}\zeta^{-a}z^a\)
+for a root of exact order \(M\). Write \(S=fR,\ P_i=fe_i\).
+
+In the orbit calculation above, the blocks of \(fK[L_i]\)
+correspond to characters whose exponents sum to \(1\bmod M\),
+since \(z\) acts by \(\zeta\). Each stabilizer \(T\) is a
+\(p\)-group. Indeed its left orbits on \(H_i\) have size
+\(|T|\), and exponents are constant on them, so \(|T|\)
+is coprime to \(M\). For \(H_i=A_0\rtimes P\) from the theorem,
+\(T\cap A_0=1\) and \(T\) embeds in \(P\). This gives the
+elementary abelian assertion of \cite[Lemma 5.2, p.~15]{f197odd},
+including \(M=1\) in that lemma.
+
+In each block \(P_i\) acts on \(K[H_i]\) as left multiplication
+by \(e_i\), of \(K\)-rank \(d_i\). Over \(D=K[T]\) this is
+a projection in size \(s=w_i/|T|\). Its reduction modulo
+the augmentation ideal has some rank \(d_0\).
+For the commutative local case compare
+\cite[Tags 00JJ and 0593]{f197st}. Here is the full argument.
+The ideal is nilpotent. For nontrivial \(T\) its centre has
+order divisible by \(p\) by the conjugacy class equation.
+A central element \(u\) of order \(p\) gives the central
+element \(u-1\) with \(p\)-th power zero. Factoring it out
+gives \(K[T/\langle u\rangle]\), so induction proves nilpotence.
+For elementary abelian \(T\) of rank at most three the earlier
+monomial argument gives exponent \(3(p-1)+1\).
+Lift a basis of the reduced image by the corresponding
+projection columns and a basis of the reduced kernel by
+complementary projection columns. The resulting square
+matrix is invertible, since after removing its scalar reduction
+it is identity plus a matrix over a nilpotent ideal, inverted
+by a finite geometric sum. These columns diagonalize the
+projection to \(d_0\) ones and the remaining zeros. Hence
+\(d_0|T|=d_i\).
+
+It follows that \(b\) copies of the projection have precisely
+\(bd_0=s b_i\) ones with \(b_i=b d_i/w_i\).
+Matching these coordinates with \(b_i\) free copies of size
+\(s\), taking the coordinate inverse on their image and zero
+on its complement, then undoing the block isomorphisms gives
+\[
+ J_i\in M_{b\times b_i}(S),\quad Y_i\in M_{b_i\times b}(S),
+ \qquad Y_iJ_i=fI_{b_i},\quad J_iY_i=P_i I_b .
+\]
+All entries lie in \(fK[L_i]\).
+This works without any fitting assumption. Conversely, ranks
+in any block force \(b_i/b=d_i/w_i\) for such identities in
+these finite algebras. Thus the least simultaneous repetition
+count here is exactly \(b\).
+For common \(w,d\), using \(w\) repetitions instead recovers
+\cite[Proposition 5.1, pp.~14--18]{f197odd} with \(b_i=d\).
+
+Now multiply the triangular factors by \(f\) and take \(b\)
+copies, ordered by vertex in the intermediate space. Denote the
+two factors by \(\widetilde D,\widetilde C\), with product
+\(\operatorname{diag}_i(P_i I_b)\). With block diagonals \(J,Y\)
+of \(J_i,Y_i\) put \(D'=Y\widetilde D,\ C'=\widetilde C J\).
+Then \(D'C'=fI_{b\sigma}\) and \(C'\) has \(r=bt<b\sigma\)
+rows. Write \(\iota,\pi\) for inclusion and projection onto
+the first \(r\) coordinates over \(S\). In \(M_r(R)\) put
+\[
+ A=\pi D'+(1-f)I_r,\qquad B=C'\iota+(1-f)I_r .
+\]
+Their product is \(I_r\). For the last coordinate vector \(u\)
+with entry \(f\), \(C'u\ne0\) since \(D'C'u=u\), whereas
+\(AC'u=0\). Thus \((BA-I_r)C'u=-C'u\ne0\), as required.
+\end{proof}
+
+\begin{proof}[Conclusion of Theorem~\ref{f197:projection}]
+The finite groups have order \(M^{p^3}p^3\), so the lemma
+applies with \(\sigma=md/w>t\). Apply
+Corollary~\ref{f197:encode}, retaining the embedded element
+of order \(p\). This also gives nonsoficity before the two
+enlargements. For the original formulas choose the first
+permitted objects in the orders of \cite[\S2, p.~4]{f197odd}
+using coefficient lists on \(1,\xi,\nu,\xi\nu\), exponent lists
+for characters, lexicographic subsets, and first independent
+columns for bases. Take \(w\) repetitions, match the retained
+coordinates in order and use the least power \(M^h\ge wt\)
+in the split Heisenberg formula. The nonzero certificate gives
+the shift assertion by the image calculation at the start of
+this section. All choices use finite operations, including the
+inverse maps for the orbit blocks.
+\end{proof}
+
+\begin{corollary}[Using all even binary words]\label{f197:binarywords}
+The first row of Theorem~\ref{f197:projection} also works for
+\(p\ge911\,137\,377\,456\) using words of length \(47\)
+as vertices. For the second row, length \(59\) gives the
+bound \(p\ge1\,719\,026\,098\,532\,296\).
+\end{corollary}
+\begin{proof}
+Take all \(m=2^{n-1}\) binary words of even weight and join
+those at distance greater than \(2n/3\). A triangle would
+have total distance greater than \(2n\), but each coordinate
+contributes at most two. The degree is
+\(\sum_{i>j}\binom n{2i}\), \(j=\lfloor n/3\rfloor\), giving
+the two bounds above. For words \(x,y\), use the matrix
+\[
+ F_{xy}=\prod_{i=1}^{j}\left(1-
+ \frac{\sum_k(x_k+y_k-2x_ky_k)}{2i}\right).
+\]
+Its diagonal is one and distinct nonadjacent pairs have
+positive even distance at most \(2j\), so their entry vanishes.
+The denominators are units. Multilinearization as in
+\cite[Proposition 13, pp.~13:6--7]{f197hav} in the first
+word factors the matrix through
+\(t=\sum_{i=0}^j\binom ni\) columns. At \(47\) and \(59\)
+the counts are respectively \(1\,310\,535\,994\,368\)
+and \(2\,490\,742\,704\,227\,192\), giving \(t/m<1/50\)
+and \(t/m<1/96\). The remainder of the proof uses only
+the degree, the triangle exclusion and this fitting bound.
+\end{proof}
+
+\subsection{Which conclusions are formalized?}
+
+The four official comparisons in \cite{f197formal} have different
+targets. In each of the first three the group algebra consists of
+finite formal sums, and the witness satisfies \(ab=1\ne ba\).
+\begin{enumerate}
+\item The first target for \cite[Theorem 1.1]{f197two} requires
+a finite field of characteristic two and a group generated by
+finitely many elements. The second requires a finite field of
+characteristic two and a group given by finitely many generators
+and relations, containing an element of odd prime order. Each is
+an existence statement. Neither asserts nonsoficity or mentions
+automata. Apply Theorem~\ref{f197:defect} and the image equation
+for these conclusions.
+\item In the target for \cite[Theorem 1.1]{f197odd}, put
+\(m=\binom{1200}{600}\) and take the least prime divisor \(p\)
+of \((m!)^2+1\). The statement includes primality and oddness,
+a field of characteristic \(p\) and cardinality \(p^4\), and a
+finitely generated group with a nonidentity element of finite
+order. It asserts also that \(T_b\) on the full configuration
+space is injective and nonsurjective.
+\item For \cite{f197det} the target gives a finitely generated
+group, \(n\ge1\), and \(A\in M_n(\mathbb Z[G])\) invertible
+after coefficient extension to \(\mathbb Q[G]\). On
+\(\ell^2(G)^n\) the bounded complex linear map
+\[
+ (T\xi)_i(h)=\sum_{j,g}(A_{ij})_g\,\xi_j(g^{-1}h)
+\]
+has a bounded inverse. For \(e_i\) the unit mass at the identity
+in component \(i\), the target asserts
+\[
+ 0<\exp\left(\tfrac12\operatorname{Re}
+ \sum_i\langle e_i,\log(T^*T)e_i\rangle\right)<1.
+\]
+The logarithm uses continuous functional calculus. The matrix
+trace is unnormalized. The separate spectral integral statement
+is outside this comparison.
+\end{enumerate}
+None of these four targets asserts the torsion-free construction
+of \cite[Theorem 1.1]{f197free}, with \(a,b,c\in\mathbb F_2[G]\),
+\(ab=1,\ ac=0,\ c\ne0\) and a finite two-dimensional classifying
+complex. In that construction \(ba=1\) would give \(c=b(ac)=0\).
+
+The MathVet solution records \cite{f197mathvet} print exactly
+\texttt{[propext, Classical.choice, Quot.sound]} for each target,
+respectively propositional extensionality, choice from an inhabited
+type and equality of quotient images of related representatives.
+They concern Lean 4.34.1 with the OpenAI revision
+\texttt{adc7f1241b42} and Mathlib \texttt{d13f23b723b8}.
+The four solution roots jointly reach \(246\) of the \(247\)
+files in the three solution directories. The remaining file
+\path{OddKaplansky/GeneralTransfer.lean}, lines 10--27, imports
+the odd main file and gives the fixed-field transfer with the
+primitive-root assumption, the least \(h\) and the precise order
+\(M(M^h)^2\) above. This auxiliary result is outside the four
+comparisons. The determinant main file, lines 8--13, directly
+invokes the characteristic-two solution.
+The checks reported here compare those statements and definitions
+to the manuscripts. We have not rebuilt these developments locally.

@@ -1,0 +1,256 @@
+\subsection{Separation in finite models}
+
+In the proof of Theorem~1 in \cite[p.~8]{f197es}, the maximal
+set \(X_\alpha\) used to detect a sum with support \(S\) has all
+its labelled translates disjoint, including different labels at
+the same point. Maximality need not imply that each outside point
+has a translate meeting one of them. Let a group of order two act
+on arbitrarily many free orbits and one fixed point, and take both
+labels. The fixed point cannot enter the set and has no translate
+meeting it. The model satisfies the prescribed bounds for any
+fixed positive error once there are sufficiently many free orbits.
+
+In the same passage write \(T_\alpha(s)(p)\) for the value of the
+map labelled \(s\) at the point \(p\), and likewise on the right.
+Condition (b) controls only the identity. For a general label the
+inverse test needs (a) as well, and gives an exceptional fraction at
+most \(2\epsilon\). Restrict the maximality argument to points
+with pairwise distinct images, after changing the maps to
+permutations as above. In the original maps one may instead
+restrict to points satisfying all the inverse and separation
+tests. Their proportion tends to one, and each point of the
+packing then accounts for at most \(|S|^2\) of those points.
+This repairs the injectivity argument, leaving the theorem and
+Corollary~4.7 intact. Two AI readers checked the passage and
+the fixed-point test.
+
+In the notation of \cite[proof of Theorem 4.2, pp.~10--11]{f197general}
+the radius defining \(B_\Delta(n)\) is \(n\), and the generating
+alphabet in (4.1) and the graph labels is \(\Delta\).
+The letter \(S\) there denotes a set of local functions. This
+notation correction was checked by two AI readers.
+
+Equation (4.9) in the same proof needs the background rule \(c\)
+on the right. Take the integer line with radius one, alphabet
+\(\{0,1\}\), identity background and the rule flipping just the
+symbol at the origin. On a cycle of length \(40k\), take centres
+spaced ten apart, with the origin a centre. The radius-four balls
+are disjoint and the radius-eight balls cover. At vertex five the
+all-zero input gives zero at the centre of the output window,
+whereas the printed right side gives one. In (4.10) the argument
+of both rules is the restriction of \(z\), as \(\Psi\) takes
+output patterns. Accordingly Case~2 uses
+\(\sigma_d\sigma_c=I\) for the backgrounds. For infinite groups,
+translate the finite computation window off both finite exceptional
+sets and apply the original left-inverse identity. On finite groups
+injectivity suffices by counting. This repairs the local argument.
+Two AI readers checked the substitution and the cycle test.
+
+\subsection{Convolution and matrix entries}
+
+In Lehner, Neuhauser and Woess \cite[p.~14]{f197lnw}, read
+\(\mathbb C\Gamma\) for the space in the scalar product before
+(2.12), with point masses indexed by \(x\in\Gamma\).
+For \(a_\pi=d_\pi/|\Gamma|\), the orthonormal coefficients
+\(\sqrt{a_\pi}\,\pi_{ij}\) have to be scaled once more by
+\(\sqrt{a_\pi}\) to be convolution matrix units, by (2.15).
+The Fourier transform on p.~13 is unitary with Hilbert--Schmidt
+squared norms weighted by \(a_\pi\). In (2.16) one needs
+\(\delta_e=\sum_{\pi,i}a_\pi\pi_{ii}\) by Fourier inversion.
+Already on a group of order two the unweighted sum is \(2\delta_e\)
+and the normalized constant vector squares under convolution to
+\(\sqrt2\) times itself.
+
+In the block formula below (2.16), the sum with \(p(a_l,za_k)\)
+defines \(m^{(\pi)}_{lt,ks}\), as is seen from the preceding inner
+product. For the simple walk on \(C_3\times\mathbb Z\) with steps
+\(\pm(1,1),\pm(1,0)\), take \(A=C_3\times\{0,1\}\) and orbit
+representatives \((0,0),(0,1)\). For the stabilizer character
+sending \(1\) to a primitive cube root \(\omega\), the entry in
+row two and column one is \(\omega^{-1}/4\), since only \(z=-1\)
+contributes. The transpose gives \(\omega/4\). These corrections
+concern coordinates, leaving the projected subspaces and the
+orthogonality calculation on p.~9 unchanged. Two AI readers
+checked the preprint and both examples.
+
+In the same source, p.~9, the two-by-two matrix in the proof
+of Proposition~(2.4)(b) compresses \(\psi\), and the second
+index must differ from the identity \((\iota,e)\). With this
+notation positive semidefiniteness gives the asserted bound on
+the off-diagonal entry. Two AI readers checked the indices.
+
+\subsection{Spectral distribution below zero}
+
+In L\"uck \cite[Definition 2.10 and Example 2.11,
+pp.~8--9]{f197luck}, use the projection at \(\lambda^2\)
+only for \(\lambda\ge0\), extending the distribution by zero
+to negative arguments. Otherwise the identity of the trivial
+group on one coordinate has \(F(-1)=1\) and \(F(\lambda)=0\)
+for \(-1<\lambda\le0\), violating both monotonicity and right
+continuity. The description in terms of \(|f|\) in Example 2.11
+does give the corrected function. The determinant integral and
+Conjecture~3.10 are unaffected. Some wording on the same pages
+can be repaired by reading \emph{a morphism} in Definition~2.10,
+\emph{source and target} and \emph{Fuglede--Kadison determinant}
+after Definition~2.13, and \emph{if} for \emph{of} before the zero case
+in Example~2.14. Two AI readers checked the formulas and the
+test at \(-1\).
+
+\subsection{The sign of the unpaired product}
+
+For Mineyev \cite[\S\S2.2 and 3.6, pp.~6 and 14--15]{f197mine}
+the signature rule fixes signs only on pairs. In the odd partition
+the product as written is \(\sigma(a_1)\sigma(b_1)\), since the
+singleton has this coefficient. Over \(\mathbb Z\), two one-element
+sets with opposite signs give \(-1\). Multiply all signs on one side
+by this coefficient to obtain product one. Call this a one-sided
+inverse unless the reverse product is established too. For the even
+partition the second sum should run over \(j=1,\ldots,n\), as in
+the following expansion. Two AI readers checked the source and
+the singleton example.
+
+\subsection{Lifting the matrix units}
+
+The square-zero calculation of Etingof et al.
+\cite[Proposition 7.3, pp.~106--107]{f197et}
+uses \(e=e_*+b\), \(a=e_*^2-e_*\).
+Then \(e_0 b+b e_0-b=-a\), so use \(b=(1-2e_0)a\).
+In \(\mathbb Z/9\) with \(I=(3)\), taking \(e_*=3\) gives
+\(e_0=0,\ a=6\). The printed correction gives \(b=3\) and
+the resulting \(6\) has defect \(3\). The corrected lift is zero.
+
+In the induction on p.~107 conjugacy by \(1+I^k\) holds for a
+fixed preceding lift. In \(M_2(k[t]/(t^3))\) with \(I=(t)\)
+both \(E_{11}\) and \(E_{11}+tE_{12}\) lift the same idempotent
+modulo \(I\) but are distinct modulo \(I^2\), so conjugation by
+\(1+I^2\) cannot suffice. First align the reductions modulo
+\(I^k\) by lifting their conjugator in \(1+I\), which is a unit
+by nilpotence. Now conjugate by \(1+I^k\) in the square-zero
+step. Proposition~7.3 and Corollary~7.5 hold. Two AI readers
+independently checked the source and both counterexamples.
+
+In Snyder \cite[Proposition 2.1, pp.~2--4]{f197sny}, use the
+first two sentences on p.~4 before asserting at the end of
+p.~3 that \(H\) acts transitively. Once \(N\) is abelian,
+conjugation by \(G=NH\) on \(N\) reduces to conjugation by \(H\).
+In the choice of \(V'\) on p.~4 require a nontrivial character,
+as in the statement. In \(S_3\) with \(N=C_3\), inducing the
+trivial character gives the sum of the trivial and sign characters.
+The ensuing order discussion retains \(n=d(d+1)\), since for
+example \(C_3\) has a degree-one character. The proposition is
+unaffected. Two AI readers checked these readings.
+
+In Dykema and Juschenko \cite[pp.~45, 47]{f197dj}, read
+“to testing the DFC” in the opening line on p.~45 and
+“For a division ring \(K\)” in Corollary~2.3. These wording
+slips, checked by two AI readers, do not affect the results.
+
+The same wording change applies in the earlier joint paper
+with Heister \cite[Corollary 3.4, p.~9]{f197dhj}.
+Gurevich and Hadani \cite[\S1.1 and Theorem 1.1, p.~4]{f197gh}
+should read “acts by automorphisms” and “Stone--von Neumann”.
+Two AI readers checked these readings against the TeX and PDF.
+
+\subsection{Local inclusions and planar counts}
+
+In Prytu{\l}a \cite[Definitions 3.1 and 3.3, p.~6]{f197pr},
+proper inclusions apply to \(v<w\). A finite group cannot be a
+proper subgroup of itself. Trivial intersections require distinct
+small neighbours, since the intersection of one image with itself
+is nontrivial. The defining relations of the colimit identify
+\(s\in G_v\) with \(\psi_{vw}(s)\) in the factor \(G_w\).
+For \(C_2\hookrightarrow C_4\) the colimit is \(C_4\), whereas
+the image of \(C_2\) has order two. In Definition~8.1, p.~22,
+take distinct small neighbours \(v_1,v_2,v_3\) and nonidentity
+elements in the first two subgroups. With both elements equal
+to the identity their quotient belongs to every subgroup.
+Allowing \(v_3=w\) would also make the exclusion impossible.
+
+Definition~3.7, p.~7, uses two overlapping clauses at large
+vertices. As implications both are vacuous off the base and
+would identify all indices there, contrary to \S3.1. Test the
+difference of indices against \(G_w\) at a large vertex,
+\(G_v\) elsewhere in the star of a small vertex and the trivial
+group off the base.
+
+In Lemma~6.8, p.~15, \(g_i\in G_w\) requires a common
+left translation, since the intersection gives \(g_iG_w=g_1G_w\).
+For example take three internally disjoint paths of length six
+between large vertices \(w,w'\). Put a Klein four group at each
+large vertex and an order-two group at each small one.
+Label the small vertices next to \(w\) by \(a,b,a+b\) and those
+next to \(w'\) by \(c,d,c+d\), with a new label on the middle
+small vertex of each path. Take \(a,b,c,d\) and the three new
+labels independent over \(\mathbb F_2\). Use incident spans
+for the large groups. The map of the colimit to the ambient
+vector space is injective on each local group. The chambers
+indexed by \(1,a,b\) meet at \(w\), and each pair intersects
+precisely in the star of its corresponding small neighbour.
+Indeed, a pair agrees over a base point just when the difference
+belongs to the local group there, and the spans exclude any
+other location. Translating all three by \(c\) leaves this a
+proper triple with no index in \(G_w\).
+
+In Erickson \cite[\S10.6, pp.~6--7]{f197er10} the medial map has
+\(m\) vertices, one per original edge, and \(2m\) edges when
+\(m>0\). Thus the medial argument gives \(n+f=m+2\).
+A triangle has \(n+f=5\), whereas the printed expression gives
+eight. The edgeless case is immediate and the induction on p.~6
+is unaffected. In \cite[\S\S9.4--9.5, pp.~3--5]{f197er9}
+read “if it has”, “a vertex” a single “is” for the reversal,
+and “the successor permutation of an embedding”.
+In the course \cite[The glued group and planar balance,
+\S3]{f197course}, contraction of an added arc between consecutive
+neighbours preserves the stated loopless convention provided
+the neighbours are nonadjacent. On a triangle their old edge
+becomes a loop. The bipartite application is valid. These
+checks were made by two AI readers.
+
+In Jaikin-Zapirain \cite[pp.~8, 11, 14--16, 19--20, 23, 30]{f197jz},
+several internal references using the same counter display
+“Proposition”. The targets are Theorems~1.1 and~3.6,
+Lemmas~2.7, 3.4, 3.5, 3.8, 3.9, 4.2 and~4.8, and
+Corollary~3.7. On p.~16 read “The idea” for “The k idea”.
+In the proof of Proposition~2.2, p.~4, compare with
+\(\operatorname{id}_{R^n}\) in both orders. The two maps act
+on \(P\oplus Q=R^n\) and \(m\) was not defined. Two AI readers
+checked all these references and formulas.
+
+In Floater and Gillette \cite[pp.~2--3]{f197fg} delete “are”
+before “can be written” on p.~2 and compare all \(n\)
+coordinates of the multi-indices in \(\mathbb N_0^n\) on
+p.~3. Read the upper limit \(d\) there as \(n\). Theorem~1
+is unaffected. In Erd\H{o}s and Lov\'asz
+\cite[Lemma, p.~616]{f197el} take \(d\) a positive upper
+bound for the maximum degree, since (3) divides by \(4d\).
+Nonneighbours exclude the vertex itself, as in the induction.
+Otherwise an event would have to be independent of itself,
+forcing probability zero or one. The distinct-vertex convention
+already resolves this. Two AI readers checked these points.
+
+In Haviv \cite[Propositions 13 and 20, pp.~13:6 and 13:10]{f197hav}
+read “For all integers” for “For every integers”. This also
+applies to Propositions~3.3 and~4.3 of the preprint. In
+Golovnev and Haviv \cite[proof of Theorem 3.2, p.~15]{f197goh},
+p.~14 of the preprint, read “occurring”. These wording changes
+were checked against both versions and leave the results unchanged.
+
+In Dvir, Kopparty, Saraf and Sudan \cite[Lemma 8, p.~10]{f197dkss},
+when proving (2) choose a Hasse derivative of the leading
+coefficient nonzero \emph{at the fixed point}. Merely being
+nonzero as a polynomial would allow \(P=X(1+Y)Z\) with
+\((X,Y)=(0,0)\). The leading coefficient in \(Z\) has order one,
+yet its derivative in \(Y\) is \(X\), so the specialized
+derivative of \(P\) is zero. Differentiating in \(X\) works
+instead. Such a choice exists by the definition of multiplicity.
+In Milne \cite[Exercise 1-3(c), p.~26]{f197ft} the polynomial
+must be nonzero for the degree bound. The zero polynomial
+vanishes on the whole field. A finite-degree convention suffices,
+and \S1.7, p.~10 already assumes nonconstancy. Two AI readers
+checked these qualifications. The applications are unaffected.
+
+In \cite[Sofic groups and surjunctivity, Exercise 7.5]{f197course}
+the location identity is necessary uniformly over rules and
+inputs on a nontrivial alphabet. A constant rule alone cannot
+detect it. The transpositions above show the obstruction to
+the uniform statement. Two readers checked the action directly.

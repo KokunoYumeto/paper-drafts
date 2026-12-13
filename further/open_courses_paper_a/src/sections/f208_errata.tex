@@ -1,0 +1,470 @@
+\subsection{The target of two Grothendieck groups}
+In \cite[Proposition~6.3.4, proof on p.~125]{f208EGNO}
+the classes of \(F(X_i)\) and \(F(P_i)\) belong to
+\(\operatorname{Gr}(\mathcal D)\) and \(K_0(\mathcal D)\)
+respectively, since both images are in \(\mathcal D\).
+We checked the two indices against the authors' own correction
+\cite[Chapter~6, p.~6]{f208EC}. The argument and the equivalence
+criterion are unchanged.
+
+\subsection{The preimage of a number field in a fusion ring}
+
+Gannon and Schopieray \cite[Proposition~1.6, p.~10]{f208GS}
+take all elements whose dimension belongs to a given field.
+Their definition on p.~5 requires a basis consisting of original
+basis elements. The rank-four example of
+Proposition~\ref{f208:positive} shows why this need not hold
+for virtual classes. Restrict to the integral span of the basis
+elements with dimension in the field. The positive elements are
+unchanged. This leaves their Lemma~1.1 and the application of
+Proposition~1.7 to actual tensor generators intact. In the last line
+of the proof of Lemma~1.1 on p.~9 the field denoted by \(L\)
+there is \(\mathbb K_{x_1+x_2}\), the fixed field used in that proof.
+
+For the total reality in Proposition~1.5, p.~10, being quadratic
+over a real field inside \(\mathbb R\) does not by itself suffice.
+For example \(2^{1/4}\) is quadratic over \(\mathbb Q(\sqrt2)\)
+and has nonreal conjugates. Instead let \(N_b\) denote multiplication
+on the left by a basis element \(b\). The coefficient of the unit
+in \(bxy^*\) is the coefficient of \(y\) in \(bx\). Taking the
+dual and moving the last factor to the front gives the coefficient
+of \(x\) in \(b^*y\), since the coefficient of the unit in a product
+is unchanged on interchanging the factors. Thus
+\(N_{b^*}=N_b^{\mathsf T}\).
+The dimension character is a left eigenvector of
+\(N_bN_b^{\mathsf T}\) with eigenvalue \(d(b)^2\).
+Every conjugate of this square is therefore a nonnegative real
+number. This proves total reality, including for all integral sums.
+
+For Proposition~1.7, p.~10, use a positive generator or require
+that the power witnessing each basis summand have nonnegative
+coefficients. In the proof apply Lemma~1.1 to each basis element
+before passing to integral combinations. Merely requiring that
+each basis element have positive coefficient in some possibly
+signed power would fail. In Proposition~\ref{f208:positive} put
+\(x=(g-1)b\). Then \(x^2=2(1-g)(1+b)\) and
+\(x^3=4(g-1)(1+2b)\). Every basis element has a positive
+coefficient in one of these powers, although \(d(x)=0\).
+
+For the dual invariance used here, the matrix comparison in
+\cite[proof of Proposition~3.3.9, p.~54]{f208EGNO} depends on the
+row and column conventions. With both actions on column vectors
+and \(S(y)=y^*\), one has \(R_{b^*}=S L_b S^{-1}\) directly.
+For a transitive unital \(\mathbb Z_+\)-ring of finite rank the extra transpose cannot
+simply be inserted with these conventions. With \(x^2=2+x\)
+and \(x^*=x\), left and right multiplication have the same
+nonsymmetric matrix in the basis \(1,x\). The conclusion follows
+also by uniqueness of the positive character
+\cite[Proposition~3.3.6, pp.~53--54]{f208EGNO}.
+
+\subsection{Which digits enter the tilting criterion?}
+
+These corrections concern the arXiv version of Doty and Henke
+\cite{f208DH}. Two readers checked each against the text and
+the examples.
+
+\paragraph{The highest index.}
+Theorem~2.1, p.~5, fixes \(m\) from the larger of the two input
+weights. The tuples range over an entire Cartesian product.
+Theorem~2.2, p.~6, uses that same \(m\) to require \(u_i\ge p-1\)
+for every \(i<m\) in a tilting summand.
+In characteristic three, \(L(3)=L(1)^{(1)}\), and the symmetric
+and alternating projectors give
+\[
+ L(3)\otimes L(3)=L(6)\oplus\mathbf1.
+\]
+Here \(W(0,0)=\{0\}\) and \(W(1,1)=\{2,0\}\)
+in Lemma~1.3, so the unit has tuple \((0,0)\).
+It is tilting despite the lower zero. Use the highest nonzero
+index of the individual summand instead, counting the all-zero
+tuple as tilting. Corollary~\ref{f208:trim} proves this version.
+The decomposition and the irreducibility test need no change.
+
+\paragraph{Choosing an expansion.}
+In Lemma~1.4, p.~4, the digit bounds alone allow both \((p-1)\)
+and \((p-1,0)\) for \(p-1\).
+To get uniqueness stop at any current integer \(u\le p-1\).
+Otherwise choose the unique \(a\in[p-1,2p-2]\) congruent to
+\(u\) modulo \(p\) and continue with \((u-a)/p\).
+This is a nonnegative integer strictly smaller than \(u\).
+The tensor formula is unaffected, by Donkin's identity.
+
+\paragraph{Place values.}
+In the proof of Theorem~2.1, p.~5, the exponent in
+\(\delta_i(r)p^r\) should be \(i\). At \(r=1\) the printed sum
+is \(p\). In the proof of Theorem~2.2, p.~6, the left side in
+the comparison of socle weights should read
+\(\sum_i\widetilde u_i p^i\). For example take
+\(p=3\) and \(u=(2,1)\). The socle has weight five by
+Steinberg's theorem, whereas the unweighted sum is three.
+For the source note [DH] in \cite[Lesson~2]{f208Course},
+Lemma~1.1(a) supplies the small factors, and the proof of
+Theorem~2.1 is the place to find the full digit formula in
+the linked preprint.
+
+\subsection{The geometric proof for finite subgroup schemes}
+Two readers checked the following points in Sherman
+\cite[\S3, pp.~10--13]{f208Sherman}.
+Use \(n=r+s\) in his notation.
+
+\paragraph{Parameters and restriction.}
+On p.~10 the condition on \(\mu_0\) for \(s>0\) is
+\(\mu_0\ne0\), as the preceding display of the additive polynomial
+shows. The image depends on the projective parameters up to
+conjugacy. For \(r=s=1\), replacing \((1,1)\) by \((c,c)\) with
+\(c\in k\setminus\mathbb F_p\) changes the reduced points
+from \(\mathbb F_p\) to \(c\mathbb F_p\). Conjugation by
+\(\operatorname{diag}(b,b^{-1})\), \(b^2=c\), realizes this change.
+Corollary~3.3 takes \(r=0\), \(s>0\), with \(R_{U_s}\) on
+both sides. On p.~11 the lift \(\alpha\) is a section of restriction,
+so \(R_{U_n}\circ\alpha=\mathrm{id}_{\operatorname{Rep}(U_n)}\).
+
+\paragraph{Induction and the splitting.}
+In Lemma~3.6 the conclusion of the proof is projectivity.
+The stronger global freeness stated there needs a further step.
+Local freeness suffices throughout, with rank given on the
+punctured orbit. The two sequences beginning with zero on
+pp.~11 and~13, called short exact, only need exactness through
+the penultimate term. Surjectivity onto the last term need
+not hold. For example, take \(V=F_1\ne0\) free, with the
+identity injection and the zero map to any nonzero free \(F_2\).
+On p.~13 the last free module has multiplicity \(a_2\)
+as on p.~11. The end of \S3.4 proves Theorem~3.5.
+
+\paragraph{The necessary digit.}
+The proof of Corollary~3.8, p.~12, needs some \(u_i\) for
+\(i\ge n\) to act nontrivially on \(L(a)\) when \(a\ge p^n\).
+The particular choice \(i=n+1\) fails already for
+\(L(p^n)=L(1)^{(n)}\), with entry \(t^{p^n}\). Use the highest
+nonzero digit of \(a\). The coefficient of its power of \(t\)
+acts nontrivially on a tensor with one moving factor in that
+position and fixed factors elsewhere. The weight bound and
+the splitting survive.
+
+\subsection{The tensor degree and the zero projective}
+In \cite[Theorem~5.2.1, proof on p.~23]{f208HF} read \(p^i\)
+for \(p^j\) in scalar multiplication. A tensor power of the unit
+tests the formula directly. In Proposition~5.2.4(3) on p.~24
+restrict to nonzero projectives as in Proposition~\ref{f208:detect}.
+The zero object would make the criterion false even in vector spaces.
+These checks concern arXiv version~2. Both corrections were checked
+by the section writer.
+
+In Lemma~3.2.9 on p.~12 the restriction functor has to be
+precomposition with \(\mathcal A\times\mathcal B\to
+\mathcal A\boxtimes\mathcal B\), rather than a map to
+\(\mathcal C\), since the functors being restricted have domain
+\(\mathcal A\boxtimes\mathcal B\). Compare the earlier universal
+property in the same section and
+\cite[Proposition~1.11.2(v), p.~15]{f208EGNO}. Both readings
+verified the types.
+
+\subsection{Periodicity and the number of support points}
+
+In \cite[\S2.3, p.~4]{f208Stein} the characterization by a single
+support point needs indecomposability. For \(E=C_p^2\) put
+\(A=kE=k[x,y]/(x^p,y^p)\), using the two generators minus one.
+The module \(A/(x)\oplus A/(y)\) is periodic. The two resolutions
+alternate multiplication by \(x,x^{p-1}\) and \(y,y^{p-1}\),
+respectively, exact by inspection on monomials. Both repeat after
+two steps. Yet \(t_\alpha=\alpha_1x+\alpha_2y\) acts freely on
+the first summand exactly when \(\alpha_2\ne0\), and on the second
+exactly when \(\alpha_1\ne0\). The support therefore consists of
+two distinct points.
+
+For a nonprojective module the correct criterion for periodicity
+up to projective summands is a finite nonempty projective support.
+Indeed this says precisely that the affine cone has dimension one,
+or equivalently complexity one
+\cite[Proposition~2.24.4(xi), p.~123, Theorems~2.25.7 and 2.26.9(i),
+pp.~129, 137]{f208Ben}. For an indecomposable, connectedness
+\cite[p.~319, part (e)]{f208Carl} then gives a single point.
+The Steinberg support calculation in \cite[Corollary~4.2.7,
+p.~16]{f208Stein} is unaffected. The distinction matters in
+Theorem~\ref{f208:support}, where only individual summands are
+known to have singleton support when nonprojective.
+
+Three details affect the supporting references. In the proof of
+Proposition~4.2.5 in \cite[p.~17]{f208Stein}, both sums over the
+coordinates of a rank \(r\) elementary abelian group must run
+to \(r\), where the display prints \(m\). On p.~318 of
+\cite{f208Carl} the shifted generator \(1+t_\alpha\) has order
+\(p\) for \(\alpha\ne0\). At the origin it is the identity.
+On p.~319 of the same article, part~(d) concerns homogeneous
+closed subsets of the affine variety. For \(G=C_p\), the closed
+point \(1\) in the affine line cannot be the whole support, as
+positive-degree homogeneous equations vanish at the origin.
+For homogeneous subsets Carlson's argument takes a tensor product
+over homogeneous equations \cite[Theorem~2.27.3, pp.~141--142]{f208Ben}.
+Neither convention affects the connectedness assertion in part~(e).
+
+\subsection{The equality locus of Frobenius and its first small examples}
+\paragraph{Choice of a simple.}
+In \cite[Lemma~10.2, proof, p.~29]{f208EO} let
+\(T\in I_k\setminus J\), where the source prints \(T\in J\).
+The maximization is over \(I_k\setminus J\), and the last
+inference needs \(T\) outside \(J\). Here \(J\) denotes the simple
+classes in the exact part, and \(I_k\) the simple constituents
+after \(k\) ordinary Frobenius iterations. At \(k=0\) in
+\(\operatorname{Ver}_4\) the only dimensions are \(1,\sqrt2\);
+only the unit lies in \(J\), as checked below. Thus the printed
+choice can be impossible. With the correction, simples in \(J\)
+cannot contribute \(T\) and those outside have strictly decreasing
+dimension, exactly as required in the proof. Proposition~10.1 follows.
+
+\paragraph{The middle of the tensor square in characteristic two.}
+In \cite[Lemma~4.30, p.~40, and Corollary~4.32, p.~41]{f208B},
+take \(p=n=2\). Write \(T_i\) for the image of the tilting module
+of weight \(i\). By Theorem~4.5(ii) and the calculation on pp.~34--35,
+there are two simple classes. The object \(T_1\) has dimension
+\(2\cos(\pi/4)=\sqrt2\), so is the nonunit simple. We have
+\(T_2=T_1^{\otimes2}\), of dimension two.
+The alternating form identifies \(T_1\) with its dual and gives
+a quotient from its square to the unit and an inclusion in the
+opposite direction. The composite on the unit is zero, since
+it multiplies by two. Thus the kernel of the quotient contains
+the inclusion and has its same dimension. The two unit factors
+exhaust \(T_2\). The proposed simple middle \(U\) is zero, also
+seen from \(2\cos(\pi/2)=0\) in the source formula for its dimension.
+
+On the defining module the identity minus the flip sends
+\(v\otimes w\) to \(\det(v,w)(e_1\otimes e_2-e_2\otimes e_1)\).
+This identity of tilting morphisms survives in the quotient and
+envelope. Thus the image and kernel of the difference agree, so
+\(F(T_1)=0\), consistent with Corollary~4.32 on setting \(U=0\).
+The rule (4.7) remains valid here. For \(b=0\) it is tautological,
+and for \(b>0\) both sides are zero since
+\(F(T_1)=F(T_2)=0\) and \(T_j=0\) for \(j\ge3\).
+For \(n\ge2\) and \(p^{n-1}>2\) the dimension of \(U\) lies in
+\([1,2)\), so this exception disappears. At \(n=1\) restrict
+Lemma~4.29 to \(i\le p-2\). Each surviving \(T_i\) is its own
+projective cover in the semisimplification. Lemma~4.30 requires
+\(n>1\), since \(T_p=0\) at level one.
+
+Just after Theorem~4.42 on p.~44 the assertion that
+\(L_{p^{n-1}(p-2)}\) generates the super vector space subcategory
+requires \(p>2\), as in the notation of \S2.1. At \(p=2\) it gives
+the unit, generating vector spaces. This is the distinction used
+in Lemma~\ref{f208:arrows}.
+
+\paragraph{Domains and targets.}
+In \cite[\S\S3.1--3.2, pp.~7--8]{f208EO} the functors \(B_i,E_i\)
+land in the ambient abelian category and \(F_i,G_i\) in the
+original symmetric tensor category. The targets printed as vector
+spaces would discard the internal structure. For example \(D=0\)
+gives \(B_1(X)=X\) for \(n>1\).
+All these checks concern the cited arXiv versions. Two readers
+checked the relevant formulas and boundary cases.
+
+In the proof of Proposition~5.1(i) on p.~15 of
+\cite{f208EO}, the reference for additivity is Lemma~3.4 on
+p.~8. The printed reference calls it a proposition.
+
+\paragraph{Counting the first levels.}
+In \cite[Corollary~4.61, p.~48]{f208B} use the implicit level
+zero convention for odd primes made explicit in
+\cite[\S1.3, p.~3]{f208CEO}. For \(p\ge5\) a list starting
+at one would omit vector spaces and super vector spaces.
+Lemma~\ref{f208:subcats} includes these endpoints. In the proof
+on p.~48 read \(\operatorname{Ver}_{p^m}^+\) for
+\(\operatorname{Ver}_m^+\) in choosing \(m\). The projective
+generators justify passage from simple classes to the whole
+subcategory.
+
+In \cite[Theorem~2.1(ix), p.~5]{f208BEd}, the displayed
+decomposition of \(\mathcal C_{2n}\) gives \(n+1\) blocks,
+counting \(\mathcal C_0\). The printed count \(n\) omits this
+last summand. Indeed there are \(n\) odd-index summands,
+each indecomposable by (viii), and one block of vector spaces.
+For example \(\mathcal C_2=\mathcal C_1\oplus\mathcal C_0\)
+as abelian categories. The chain itself is unchanged.
+In Corollary~2.6 the case of just the unit as a simple must
+precede taking the largest index in a nonempty label. At largest
+index one, \(X_0=0\) is no constituent, and \(X_1\) is already present.
+
+\paragraph{The even multiplication table in characteristic three.}
+In \cite[Example~4.52, p.~46]{f208B} use
+\(M_2^2=2+M_1+M_2\). The coefficient of the unit is printed
+as one. This follows by substitution in the preceding formula
+for \(L_2^2\), since \(M_2=L_2\) and \(M_1=VL_1\).
+Independently, associativity gives
+\[
+ M_2+M_2^2=(M_1^2)M_2=M_1(1+2M_1)=M_1+2+2M_2.
+\]
+The recursive formula in Corollary~4.51 already gives the
+correct coefficient.
+
+\subsection{Which projectives and dimensions test exactness?}
+These observations refer to \cite{f208HF}, arXiv version~2.
+Two readers checked the relevant passages and the repairs below.
+
+\paragraph{Exactness after a surjective functor.}
+For Corollary~2.2.3 on p.~6 use parts~(1) and~(3)
+of Lemma~2.2.2 on p.~5. The proof uses a nonzero projective
+whose image survives, as in Theorem~\ref{f208:onestep}.
+In the proof of Proposition~4.4.2 on p.~20, the reference for
+the resulting transfer of exactness is Remark~4.2.2(4), p.~17.
+Part~(3) there treats the case of ordinary Frobenius exactness.
+
+\paragraph{Two endpoints on p.~6.}
+In \S2.3.1 a sufficient condition for vanishing of the ideal of maps
+through tiltings of index at least \(p^n-1\) is \(i+j<2p^n-2\). At equality
+the identity of \(T_{p^n-1}\) belongs to this ideal.
+For the strict bound use the proof of
+\cite[Proposition~3.5 and Lemma~3.6, pp.~26--27]{f208B}.
+Under rigidity, a nonzero map in the ideal would give a nonzero
+composite
+\(\mathbf1\to T_a\to T_i^*\otimes T_j\) with \(a\ge p^n-1\).
+The lemma gives \(a=2p^l-2\), \(l\ge n\), and a simple socle,
+so the second map is injective. The highest weight then forces
+\(i+j\ge2p^n-2\).
+
+In the domain of the proposed equivalence (2.2) on p.~7 use
+\(p^{n-1}-1\le i<p^n-1\). The extra \(T_{p^n-1}\)
+in the definition on p.~6 has zero image, preventing faithfulness.
+The corrected equivalence follows from
+\cite[Theorem~4.5(ii), p.~34]{f208B}.
+In \S2.3.3 restrict the label \(L_1\) and the half-rank assertion
+to \(p^n>2\). At \(p^n=2\) only \(L_0\) occurs, \(T_1\) dies
+and the entire category has rank one, as in
+\cite[p.~3, footnote~1, and Theorem~4.5, p.~34]{f208B}.
+
+\paragraph{The generator test.}
+In the last clause of Lemma~2.3.6 on p.~8 use
+\(d(F(L_1))\), since \(d(L_1)\) alone excludes the entire list
+of smaller values, independently of \(F\).
+For a concrete test take ordinary Frobenius on
+\(\operatorname{Ver}_4\) in characteristic two.
+The generator has dimension \(\sqrt2\) and its image is zero,
+the value \(2\cos(\pi/2)\). The calculation of its image is
+given in the discussion of the tensor square in this appendix.
+The first criterion in the lemma stands as printed.
+
+\paragraph{The even generator for ordinary Frobenius type.}
+In the proof of Ostrik's \cite[Lemma~4.4, p.~13]{f208Ostrik}
+choose \(s\ne 1,p-1\). Such an index occurs by the type
+hypothesis, since the two excluded labels span the invertibles.
+The printed exclusion of \(0,p-1\) permits \(s=1\), the unit.
+Its square cannot contain \(\bar L_3\) for \(p>3\).
+For \(2\le s\le p-2\) the fusion rule gives exactly the
+required summand, and the conclusion stands.
+
+\subsection{Free blocks in the generic Jordan type}
+
+In the paragraph after Lemma~3.1 of Jiang, Lim and Wang
+\cite[p.~8]{f208JLW}, insert \emph{stable} before the generic
+Jordan type of the Young permutation module. The distinction in
+their \S2.1, pp.~2--3, is that the stable type omits all blocks
+of size \(p\). For \(p\) letters and row lengths \(p-1,1\),
+a \(p\)-cycle acts regularly on the \(p\) choices for the last
+row. The fixed-tabloid count is zero, but the generic shifted
+generator \(1+\alpha(g-1)\) on the regular module has one
+block of size \(p\) for every \(\alpha\ne0\). The stable type
+is empty, as the lemma asserts. The orbit counts in
+Proposition~\ref{f208:words} include the free orbits.
+
+\subsection{The small tilting objects}
+In the proof of \cite[Lemma~4.73(i), p.~52]{f208B} use \(m=i-1\).
+At \(i=1\) the ratio \([i+1]_q/[2]_q\) equals one. The dimension
+of the kernel gives the contradiction in Lemma~\ref{f208:small}.
+In part~(ii) the claimed positive difference is negative for
+\(p=3,n=2\), which also suffices by Lemma~\ref{f208:lower}.
+On p.~53 in Proposition~4.74 read \(p-1\le a\le2p-2\).
+In Example~4.47 on p.~44 the projective cover index for
+\(U\otimes T_{a-p}\) at \(n=2\) must be \(4p-2-a\).
+The printed index \(2p-2-a\) gives a nonprojective object.
+The recurrence and the quotient calculation in
+Lemma~\ref{f208:lower} recover the claimed filtration.
+These corrections concern arXiv version~4. The reader who found
+them checked the indicated repairs. 
+
+\subsection{Evaluation and coevaluation}
+For \(X\ne0\) the two properties in
+\cite[Corollary~4.3.9, p.~70]{f208EGNO} are interchanged in the
+author PDF. Evaluation is epic and coevaluation monic. The
+counterexample \(X=k^2\) and comparison with
+\cite[p.~4]{f208EC} are given after Lemma~\ref{f208:lower}.
+The reader who found this checked the page image and the example.
+
+
+\subsection{The multiplicities in ordinary Frobenius}
+In \cite[\S3.3, p.~9]{f208EO} the formula for \(h_i\) needs
+\(F_j\) in the summand. In fact Lemma~3.1(ii) on p.~7 counts
+\(\min(i,p-i,j,p-j)\) copies of the \(j\)-th subquotient.
+At \(p=3\) the unit has \(F_1(\mathbf1)=\mathbf1\),
+\(F_2(\mathbf1)=0\) and \(h_1(\mathbf1)=1\). The printed
+summand would give two.
+
+For odd \(p\) put \(a_j=\sin(\pi j/p)/\sin(\pi/p)\).
+The coefficient in \cite[Example~3.11, p.~10]{f208EO} is
+\[
+ 2a_j-a_{j-1}-a_{j+1}
+ =2(1-\cos(\pi/p))a_j
+ =2\tan(\pi/(2p))\sin(\pi j/p),
+ \qquad 1\le j\le(p-1)/2.
+\]
+At \(p=3\) this gives one, twice the printed answer.
+At \(p=2\) take \(x_1=a_1\) in Corollary~3.10, since the matrix
+is \((1)\). The example itself is correct at \(p=2\).
+Positivity, subadditivity and the dimension estimate follow as
+explained before Lemma~\ref{f208:congruence}.
+
+In \cite[Lemma~10.2, proof, p.~29]{f208EO} the comparison of
+simple constituents uses \(1\le i<p\). The functors \(G_i\)
+in \S3.2 end at \(p-1\). Remark~3.5 sets aside \(F_p\)
+because it fails additivity. Already for \(G_1\), the filtration
+of Lemma~3.1(ii) lists every \(F_i\) in the corrected range.
+Every other \(G_i\) has subquotients from the same list, as needed
+for the comparison of sets. Both readers checked these three
+corrections against arXiv version~2. 
+
+\subsection{Splitting over a truncated polynomial ring}\label{f208:EOsplitrepair}
+For \(0\to X\to Y\to Z\to0\) the Littlewood--Richardson
+coefficient in the proof of \cite[Proposition~3.3, p.~8]{f208EO}
+should have upper index \(\lambda_Y\) and lower indices
+\(\lambda_X,\lambda_Z\). The printed order fails even for
+\(X=Z=k,\ Y=k^2,\ D=0\) and the split sequence. Degrees in the
+product would have to satisfy \(1+2=1\).
+
+The proposition follows directly by lifting cyclic generators.
+For a finite module \(M\) over \(k[D]/(D^n)\) write
+\(b_i(M)=\dim_k\ker(D^i|_M)\). Then
+\[
+ \dim_k E_i(M)=b_i(M)+b_{n-i}(M)-\dim_k M .
+\]
+Each \(b_i\) is subadditive on short exact sequences by left
+exactness of kernels. Additivity of \(\dim_k E_i\) for
+\(1\le i\le\lfloor n/2\rfloor\) therefore gives additivity of
+every \(b_i\), including the repeated central index. Thus
+\(\ker(D^i|_Y)\to\ker(D^i|_Z)\) is surjective for all \(i\),
+trivially so for \(i=n\). Lift a generator of each Jordan block
+of size \(i\) in \(Z\) to this kernel in \(Y\). The lifts define
+a module section.
+
+For the application in \cite[Theorem~6.4, pp.~17--18,
+and Proposition~7.4, p.~19]{f208EO} take an exact sequence
+in \(\mathcal C_{\rm ex}\). The positive weights computed before
+Lemma~\ref{f208:congruence} and additivity of \(d(F(-))\) here
+force equality in every subadditivity inequality for \(d(G_i(-))\),
+\(1\le i\le\lfloor p/2\rfloor\). Exactness in the middle and
+positivity then give short exact sequences for these \(G_i\).
+Put \(T=Y^{\otimes p}/X^{\otimes p}\) and \(L=\ker(T\to Z^{\otimes p})\).
+The mixed tensor words in that proof give \(E_i(L)=0\) and
+\(E_i(T)\simeq G_i(Z)\) by acyclicity. Apply the faithful exact
+functor of Lemma~\ref{f208:category} to the two short exact sequences
+with middle terms \(Y^{\otimes p}\) and \(T\). It preserves the
+kernels, images and quotients defining \(E_i\) and \(B_j\).
+Both resulting sequences split as \(k[D]/(D^p)\)-modules by the
+preceding argument. Applying \(B_j\) thus gives exact sequences,
+and \(B_j(L)=0\) by the filtration of \(E_1(L)\).
+Consequently \(0\to F_j(X)\to F_j(Y)\to F_j(Z)\to0\) is exact
+after the faithful exact functor, hence in \(\mathcal C\) as well.
+Two readers checked the misprint and the cyclic lifting argument.
+
+
+In \cite[Proposition~3.6, proof, p.~9]{f208EO} take the same
+degree in the map \(\widetilde C_i^l\to C_i^k(Z)\), so \(k=l\).
+The terms identify with the displayed tensor powers regardless
+of the degree, but the differential alternates. The acyclicity
+argument before Lemma~\ref{f208:congruence} works directly in
+the category. Two readers checked this notation.

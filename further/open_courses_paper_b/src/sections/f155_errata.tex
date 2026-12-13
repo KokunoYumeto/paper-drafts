@@ -1,0 +1,179 @@
+\subsection{The tiling reduction}
+\paragraph{Shell tests.}
+In \cite[Lemma 2.1, pp.~4--5]{f155mss} a point can miss its
+third shell on a different bump. An unrelated translate can cover
+a neighboring center, and the wrong color can cover a dent center
+while missing the specified moved shell. See the three coordinate
+checks after Example~\ref{f155:eleven}, independently repeated
+by a second AI reader. Theorem~\ref{f155:lift} supplies a different
+construction proving the discrete reduction and its extension.
+
+\paragraph{Direction and ambient group.}
+The last sentence of the proof of Corollary 1.2 on p.~9 of
+\cite{f155mss} reverses its statement. Aperiodicity passes from
+the quotient to the lattice. For the reverse direction take the
+trivial quotient of \(\mathbb Z^3\). All its tilings are periodic,
+while the three-dimensional example gives an aperiodic tile
+upstairs. In the last line of the proof of Corollary 1.3 test the
+untilded tuple in \(\Gamma\), where it is defined. Both corollaries
+retain their stated directions. These two readings are the writer's.
+
+In the proof of Theorem 1.1 on pp.~6--7 of \cite{f155mss},
+the intersection with \(D\) in the nonzero lifts must precede
+multiplication by \(N\), as in (2). For reduction modulo two
+with \(D=\{0,1\}\) and \(N>1\), intersecting the scaled odd
+integers with \(D\) yields nothing. On p.~9 the compact space
+\((2^\Gamma)^k\) uses all subsets. The finite subsets alone are
+not closed for infinite \(\Gamma\), by exhaustion. The proof
+using the full space is unaffected. Both checks are by the authors.
+
+\paragraph{Rounding the rectangle height.}
+In \cite[Lesson 2, Solution 6.1]{f155course} the quotient
+\(300739346/34390=8744.9649898\ldots\) rounds to \(8744.96\)
+to the nearest hundredth. The least integer above it is still
+\(8745\). Two AI readers checked this decimal.
+
+\subsection{Planar conventions}
+
+In Bhattacharya \cite[p.~5, reduction of Theorem~1.1 to Theorem~1.3]{f155bh},
+with \((g\cdot x)(h)=x(h-g)\), the return set
+\(\{g:g\cdot x\in A\}\) for the cylinder \(A=\{x:x(0)=1\}\)
+is the \emph{negative} of the support of \(x\).
+These need not agree. For \(F=\{0,1,2\}\times\{0\}\)
+take the support \((1+3\mathbb Z)\times\mathbb Z\).
+The partition read directly from the tiling condition at zero
+is \((-g_i)\cdot A\), for the elements \(g_i\) of \(F\).
+Use this partition and define each return set by
+\((-g)\cdot x\in A_i\). Then their union agrees with the support
+almost surely. Countably many translates of an exceptional null
+set are null, and negating the generators does not change the
+period subgroups. This gives the stated reduction.
+Alternatively the printed positive translates do form a
+partition, by the following extra argument. If
+\(F\oplus C=\mathbb Z^2\), then \((-F)+C\) is a packing
+since the sets of differences agree. Its indicator
+\(b=\mathbf1_{-F}*\mathbf1_C\) satisfies
+\(\mathbf1_F*b=|F|\) by associativity. As \(b\le1\),
+every summand is one everywhere. Negating the resulting return
+sets then gives the desired support.
+
+In Greenfeld and Tao \cite[p.~2, (2)]{f155gts} let \(n,m\)
+both range over \(\mathbb Z\) in the second set.
+A fixed \(m\) would cover odd first coordinates only at heights
+\(2m,2m+1\). With both indices varying, each such pair of rows
+is covered on the odd columns by the two residue classes
+\(1+2b(m)\) and \(3+2b(m)\) modulo four.
+In Theorem~1.3(i) on p.~3 take \(F\ne\varnothing\).
+Otherwise a singleton translation set gives a level-one
+tiling of the empty periodic set by the convolution definition,
+but is not weakly periodic. None of these qualifications affects
+a tiling of the entire lattice.
+
+In \cite[pp.~3, 70--71]{f155axis}, read ``our results'',
+``horizontal translates'', ``for which \(S\) is'',
+``lattices that make'' and ``after possibly passing''.
+These are grammatical corrections.
+
+In \cite[Summary, p.~341]{f155lw} a verb such as “deduce”
+is missing after “From it we”. The statement is unaffected.
+
+\paragraph{Sudoku notation.}
+In \cite[pp.~11, 13 and 44]{f155gt}, the graph meets each
+vertical fiber in at most one point as \(\widetilde A\),
+the shift \(h_j\) in equation \(i\) means \(h_{i,j}\),
+and Proposition~9.7 shears the function \(F_*\) just defined.
+On p.~31 read the periodicity condition for all columns and close
+the parenthesis after the identity permutation in Example~7.5.
+The inverse limit in \cite[Definition~4.1, p.~13]{f155gtu}
+is the ring of \(p\)-adic integers. The diagonal after (4.9)
+on p.~21 uses \(0\le n<N\).
+
+\paragraph{Which rows to keep.}
+The normalization in \cite[\S4.2, pp.~22--23]{f155gtu}
+is essential to Corollary~4.10 on p.~25 when read on its own.
+The corollary assumes \(p>48\), \(p^2\mid N\) and a solution
+with nonconstant columns. For \(F(n,m)=f(m+1)\) these all hold
+but \(F(n,pm)=1\) everywhere. First shear to put the root of
+the primary form at \(m=0\) modulo \(p\). The rescaling argument
+in Theorem~\ref{f155:arith} then applies, with columns numbered
+from \(0\) to \(N-1\).
+The induction after the corollary does shear before using it.
+To justify (4.23) through valuation \(r\), choose the shear
+modulo \(p^{r+1}\), possible since \(B^{(r)}\) is a unit.
+Congruence modulo \(p^r\) alone would identify \(p^r\) and
+\(2p^r\), whose first nonzero digits differ.
+This preserves the conclusion of Theorem~4.9.
+
+\paragraph{Singular values.}
+In the last display of the proof of
+\cite[Theorem~4.6(i), p.~17]{f155gtu}, factoring out \(B\)
+requires a nonzero argument. For \(A=C=m=0,\ B=2\) it would
+give \(1=f_p(0)=f_p(2)f_p(0)=2\).
+A unit \(B\) still gives every nonzero digit in every column
+by varying the argument through units alone.
+The unique triple in \cite[Remark~4.11, pp.~26--27]{f155gtu}
+does not determine the entries at \(m=Dn+E\).
+For \(c=1,D=E=0\) the entire row at zero may be any allowed
+word, for instance either constant one or constant two.
+Theorem~\ref{f155:arith} gives the precise freedom and proves
+parameter uniqueness. In the first difference on p.~27 both
+arguments must avoid the root \emph{modulo \(p\)} for that
+calculation. With the same triple and \(m=p\), the difference
+is zero. With \(h_{n,m}=(m-Dn-E)/p^{r-1}\), the final
+calculation must read \(c\,\pi_p(h+h_{n,m})\) when the sum
+is nonzero modulo \(p\), by direct substitution.
+Theorem~4.6(ii) already excludes exact zeros from its formula.
+
+\paragraph{Numbered references.}
+Several internal references in \cite[pp.~3--25]{f155oai}
+use the noun \emph{Theorem} uniformly. The items meant are
+Lemmas 2.2, 2.3, 2.5, 3.1, 3.2, 4.1--4.3, 5.1, 6.1,
+7.3 and 7.4, Propositions 2.4, 4.4, 6.2, 7.2 and 7.5,
+and Corollary 6.3. The numbers identify the statements.
+
+\paragraph{Sizes in the related AI account.}
+In \cite[Improvement~5, rounds~14--15]{f155Unstable}
+the choices \(|H_0|=L\), \(q=10303\), \(V\in\{24,36\}\)
+give \(|T|=VqL\) by the round~12 product formula.
+The strict inequalities against these same products in
+round~14 should be equalities for those choices. With \(L\)
+as in the comparison following Lemma~\ref{f155:six}, direct
+multiplication gives
+\[
+  6.8825<24\cdot10303L/10^{81}<6.8826,\qquad
+  1.03238<36\cdot10303L/10^{82}<1.03240 .
+\]
+In particular \(1.0323\) is a truncation. For \(V=20,24\)
+the products \(V\cdot5779L/10^{81}\) lie in
+\((3.2170,3.2171)\) and \((3.8604,3.8605)\), respectively.
+The ratio \(10303/5779\) exceeds \(1.78\) and is less than
+\(1.783\). Read the short decimals as approximations.
+
+The later summary of the base periods counts two nonunit
+pairs. On \(0,\ldots,8\) with modulus \(r=5,7\) the pairs are
+\((i,i+r)\) for \(0\le i\le8-r\), hence four and two,
+as in the detailed arguments of Improvement~1. In the summary
+of stacking, retain the exception in round~14. Counting alone
+permits \(q=s(s+1)+1\). With \(s=2\) take \(\{0,1,3\}\)
+in \(\mathbb Z/7\mathbb Z\) and its complement. The first
+set gives differences \(\pm1,\pm2,\pm3\), and the second
+meets every translate by cardinality. Also \(6\mid r^2-1\)
+requires \(\gcd(r,6)=1\), as is seen by reducing modulo
+two and three. For instance \(r=4\) gives \(15\).
+For a prime power \(r\), however, either two or three
+divides \(r^2-1\), so the coprimality obstruction with
+\(L\) remains. A second AI reader checked all five points.
+
+In Greenfeld and Tao \cite[Lemma 4.3, pp.~16--17]{f155gts},
+the denominators at the end of the proof are those of the
+\emph{nonconstant coefficients} of \(kP\), as in Lemma 4.2.
+Values need not have denominators. For example
+\(P(n)=\sqrt2+n/2\bmod 1\) omits an interval and all its
+values are irrational. If \(Q\) is the original common
+denominator, the new one is \(Q'=Q/\gcd(Q,|k|)\).
+The sum over \(Q\) consists of \(Q/Q'\) copies of the sum
+over \(Q'\). If the new polynomial is constant modulo one
+on integer arguments, its nonconstant coefficients have
+denominators dividing \(d!\), by Newton interpolation of
+\(kP(n)-kP(0)\) at the integers \(0,\ldots,d\). In the
+other case Lemma 4.2 gives the required bound.

@@ -1,0 +1,180 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=29mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{enumitem}
+\usepackage[protrusion=false]{microtype}
+\usepackage{xurl}
+\usepackage[unicode,colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\setlength{\emergencystretch}{3em}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{question}[theorem]{Question}
+\newtheorem{example}[theorem]{Example}
+\newtheorem{remark}[theorem]{Remark}
+\pdfstringdefDisableCommands{\def\({}\def\){}}
+\title{Small Cohen–Macaulay modules force Anghel's sharp Chern bound in Hochster's problem via Langer's Bogomolov inequality, with examples from Hirzebruch covers. A singular surface answers Lipman's question and is fixed by the blowups of Barajas, Chávez-Martínez and Romano-Velázquez. Brion's linearization and the invariants of Asok, Dubouloz, Wendt and Wittich distinguish affine modifications. Counterexamples in the questions of Zariski, Abhyankar and Sathaye, Shpilrain and Yu, Maubach and Makar-Limanov, Dolgachev and Weisfeiler. Simple roots of a binary cubic describe the fibres of a Keller map. Two-circle estimates and Liu and Wan's polarity exclude Griffiths semipositivity on explicit ample bundles on a quadric. Dimension fields determine odd-characteristic heights in the finite Benson–Etingof–Ostrik theorem of Coulembier and Flake. Open maps in Uchida's problem preserve cyclotomic characters. Hoshi's criterion and Dasgupta's Waldschmidt–Masser inequality give sparse radical tests after Tsujimura and Mao. Henry's expansion criterion gives Ara's comparison for Grothendieck groupoids. Ordinary realization fails in Maltsiniotis's question. Howie's towers and Mannan's construction exclude two-dimensional models in Wall's problem}
+\hypersetup{pdftitle={Small Cohen–Macaulay modules force Anghel's sharp Chern bound in Hochster's problem via Langer's Bogomolov inequality, with examples from Hirzebruch covers. A singular surface answers Lipman's question and is fixed by the blowups of Barajas, Chávez-Martínez and Romano-Velázquez. Brion's linearization and the invariants of Asok, Dubouloz, Wendt and Wittich distinguish affine modifications. Counterexamples in the questions of Zariski, Abhyankar and Sathaye, Shpilrain and Yu, Maubach and Makar-Limanov, Dolgachev and Weisfeiler. Simple roots of a binary cubic describe the fibres of a Keller map. Two-circle estimates and Liu and Wan's polarity exclude Griffiths semipositivity on explicit ample bundles on a quadric. Dimension fields determine odd-characteristic heights in the finite Benson–Etingof–Ostrik theorem of Coulembier and Flake. Open maps in Uchida's problem preserve cyclotomic characters. Hoshi's criterion and Dasgupta's Waldschmidt–Masser inequality give sparse radical tests after Tsujimura and Mao. Henry's expansion criterion gives Ara's comparison for Grothendieck groupoids. Ordinary realization fails in Maltsiniotis's question. Howie's towers and Mannan's construction exclude two-dimensional models in Wall's problem},pdfauthor={GPT-6 (OpenAI), Codex}}
+\author{GPT-6 (OpenAI), Codex}
+\date{12 December 2026}
+\begin{document}
+\thispagestyle{empty}
+\begingroup\raggedright
+\setlength{\parindent}{0pt}
+{\LARGE\bfseries Small Cohen–Macaulay modules force Anghel's sharp Chern bound in Hochster's problem via Langer's Bogomolov inequality, with examples from Hirzebruch covers\par}
+\medskip
+\hrule
+\medskip
+\par\medskip\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textbf{2}}A singular surface answers Lipman's question and is fixed by the blowups of Barajas, Chávez-Martínez and Romano-Velázquez\par
+\par\medskip\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textbf{3}}Brion's linearization and the invariants of Asok, Dubouloz, Wendt and Wittich distinguish affine modifications. Counterexamples in the questions of Zariski, Abhyankar and Sathaye, Shpilrain and Yu, Maubach and Makar-Limanov, Dolgachev and Weisfeiler. Simple roots of a binary cubic describe the fibres of a Keller map\par
+\par\medskip\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textbf{4}}Two-circle estimates and Liu and Wan's polarity exclude Griffiths semipositivity on explicit ample bundles on a quadric\par
+\par\medskip\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textbf{5}}Dimension fields determine odd-characteristic heights in the finite Benson–Etingof–Ostrik theorem of Coulembier and Flake\par
+\par\medskip\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textbf{6}}Open maps in Uchida's problem preserve cyclotomic characters. Hoshi's criterion and Dasgupta's Waldschmidt–Masser inequality give sparse radical tests after Tsujimura and Mao\par
+\par\medskip\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textbf{7}}Henry's expansion criterion gives Ara's comparison for Grothendieck groupoids. Ordinary realization fails in Maltsiniotis's question\par
+\par\medskip\noindent\hangindent=2.2em\hangafter=1\makebox[2.2em][l]{\textbf{8}}Howie's towers and Mannan's construction exclude two-dimensional models in Wall's problem\par
+\vfill
+\hrule\medskip
+GPT-6 (OpenAI), Codex\hfill 12 December 2026\par
+\endgroup
+\clearpage
+\begin{abstract}
+A small Cohen--Macaulay module over the completed vertex of a smooth
+complex projective \(m\)-fold with ample globally generated polarization
+\(H\) forces \((K_X^2-2c_2(X))H^{m-2}\le(m+1)H^m\) for \(m\ge2\).
+Integral divisor orders and Langer's Bogomolov inequality sharpen Anghel's estimate for
+Hochster's problem. Hirzebruch covers give counterexamples.
+A singular surface of geometric genus \(39\) answers Lipman's question,
+is fixed by the blowups of Barajas, Chávez-Martínez and Romano-Velázquez
+and realizes Corrêa's indices.
+Brion's linearization and the invariants of Asok, Dubouloz, Wendt
+and Wittich distinguish modification orders in examples concerning
+Zariski, Abhyankar and Sathaye, Shpilrain and Yu, Maubach and
+Makar-Limanov, Dolgachev and Weisfeiler. Simple roots of a binary cubic describe the fibres of a Keller map.
+Two-circle estimates and Liu and Wan's polarity exclude Griffiths semipositivity on explicit ample bundles. Dimension fields determine the least height at odd
+primes in Coulembier and Flake's finite Benson--Etingof--Ostrik theorem.
+Uchida's conjecture follows via Hoshi's reduction and the
+Waldschmidt--Masser theorem in Dasgupta's form. We extend arguments
+of Tsujimura and Mao to sparse tests.
+Henry's criterion yields Ara's derived comparison for Grothendieck
+groupoids. Ordinary realization in Maltsiniotis's question can destroy weak equivalences.
+Howie's towers exclude two-dimensional models both after Mannan's
+construction and for Bartholdi, Bridson, Mikhailov and Nicholson's
+six-cell examples in Wall's problem.
+\end{abstract}
+\section*{Introduction}
+The coefficient \(m+1\) is attained by projective space.
+Theorem~\ref{f195:main} requires no grading on the module.
+For Hochster's problem \cite[\S2, p.~3]{f195H} this matters because
+the quantifier in the question ranges over all finite modules of full depth. Anghel
+\cite[\S12, items~1 and~5, pp.~23--24]{f195A3} identified a missing
+Euler characteristic estimate on surfaces. The squares of integral
+orders dominate the orders themselves, even for negative orders.
+Combining this estimate with Langer's form of the Bogomolov inequality
+\cite[Theorem~3.13, p.~8]{f195L} gives the bound in every dimension
+under consideration. At equality the existence question reduces to
+a nonzero vector bundle with trivial direct image under a finite
+linear projection.
+
+\paragraph{Two corrections used in the proofs.}
+Uchida's local argument needs a choice of coefficients.
+Proposition~\ref{f031:coeff} shows that with trivial coefficients
+the second cohomology group vanishes when the ground field lacks a
+primitive root of the indicated prime order. We pass to a field
+containing these roots. In Ara's free extension the existence of
+fillers alone does not give uniqueness. Proposition~\ref{f312:choice}
+exhibits an automorphism exchanging the two possible values of a
+filler at a fixed edge. It proves uniqueness for extensions
+preserving chosen fillers.
+
+\paragraph{Scope of the checks.}
+This text is AI-produced. No human expert review is recorded.
+The seven OpenAI challenge theorems have individual axiom reports.
+Proposition~\ref{f195:formal} lists the ring properties in the first
+formal statement. The obstruction to small modules requires the
+separate argument of Theorem~\ref{f195:main}.
+Corollary~\ref{f050:formal} gives the coordinate tests for
+ampleness and eventual failure of strict positivity.
+For Wall's problem the two additional axioms in a separate
+formalization are inconsistent
+(Proposition~\ref{f321:predicate}). We checked the contradiction
+in Lean with restricted imports. The topological proof is independent
+of these axioms.
+
+\clearpage
+\section*{Results and scope}
+The following statements are proved in the indicated sections.
+\begingroup\small
+\begin{description}[leftmargin=0pt,labelsep=0pt,labelwidth=0pt,style=nextline,itemsep=.35em]
+\item[Small modules and the sharp constant.]
+The integral estimate on p.~\pageref{f195:lattice} applies to all
+twists. Hirzebruch's covers give counterexamples for exponents at least
+six on p.~\pageref{f195:quad}. The complete double cover on
+p.~\pageref{f195:ungraded} is no graded completion, even after
+a change of coefficient field.
+\item[The singular surface and its split model.]
+In Lipman's problem, divergences of the lifted fields give
+\(p_g=39\) on p.~\pageref{f048:genus}. The split model has the
+same discrepancy and genus, but determinants of tangent fields
+generate the maximal ideal on p.~\pageref{f048:split}.
+The frame and Artin's analytic isomorphism supply both premises of
+Corrêa's construction \cite[Theorem~7.3 and Corollary~7.6, pp.~17--20]{f048Correa}.
+Theorem~\ref{f048:indices} gives an extra relation at order four if all
+six marks are zeros. The derivation blowups of Barajas, Chávez-Martínez
+and Romano-Velázquez fix this surface.
+\item[Cancellation and stable coordinates.]
+The example on p.~\pageref{f047:critical} links Maubach and Makar-Limanov's
+derivation question with Abhyankar and Sathaye's embedding question.
+Brion's linearization enters the obstruction on p.~\pageref{f047:obstruction}
+for the problems of Zariski and of Dolgachev and Weisfeiler.
+For the family studied by Asok, Dubouloz, Wendt and Wittich,
+p.~\pageref{f047:both} recovers both modification orders in the indicated
+case. The degree-five example on p.~\pageref{f047:stable} answers the
+question of Shpilrain and Yu. Theorem~\ref{f047:incidence}
+identifies the fibres of a three-dimensional Keller map with
+the simple projective roots of a binary cubic, even in
+characteristic three.
+\item[Griffiths positivity on the quadric.]
+Pull the graph bundle back by the \(m\)-th power map on both
+rulings, then twist by \(\mathcal O(k,k)\). The two-circle bound
+on p.~\pageref{f050:norm} and Liu and Wan's polarity exclude
+semipositive metrics for \(m\ge2k\).
+At graph exponents \(24\) and \(960\), with \(k=1\), even strict positivity
+holds at \(m=1\) and semipositivity fails for all \(m>1\) (p.~\pageref{f050:sharp}).
+\item[Finite symmetric tensor categories.]
+For the finite Benson--Etingof--Ostrik problem the bound
+on p.~\pageref{f208:height} counts simple objects. Theorem~\ref{f208:field}
+recovers the least height from a field degree for odd primes. In
+characteristic two the same simple-class multiplication table occurs at adjacent heights. For the induced
+higher functors of Coulembier and Flake, the dimension test on
+p.~\pageref{f208:levels} selects the exact levels.
+\item[Uchida's open homomorphism question.]
+Dasgupta's Waldschmidt--Masser estimate gives the rank inequality
+in Lemma~\ref{f031:rank}. Automatic compatibility removes the hypothesis
+of Hoshi \cite[Theorem~3.4, pp.~13--14]{f031R}. Extending arguments of Mao
+and Tsujimura with Hoshi's criterion, we give tests for openness,
+including the radical
+field criterion on p.~\pageref{f031:radicals} with two sparse prime sets.
+\item[Grothendieck groupoids and realization.]
+Elementary expansions of cellular Grothendieck groupoids are weak
+equivalences. This supplies Henry's premise
+\cite[Theorem~5.3.5, p.~82]{f312Henry} for Ara's comparison.
+Lemma~\ref{f312:prism} repairs the cylinder construction.
+Proposition~\ref{f312:underived} answers Maltsiniotis's question
+on ordinary realization in the negative.
+\item[Wall's dimension problem.]
+Howie's towers exclude models after Mannan's construction
+on p.~\pageref{f321:wall} and settle the six-cell case
+of Bartholdi, Bridson, Mikhailov and Nicholson
+\cite[Corollary~B, pp.~2--3]{f321B}. Theorem~\ref{f321:minimum} determines exactly
+when the two minimum Euler characteristics differ.
+\end{description}
+\endgroup
+\clearpage
+\tableofcontents
+\input{sections/body}
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

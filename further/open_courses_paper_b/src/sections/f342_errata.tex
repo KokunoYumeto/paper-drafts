@@ -1,0 +1,316 @@
+\subsection{Taming and compatible cones}
+
+In Li and Zhang \cite[Theorem~3.4, p.~671]{f342lz}
+\cite[Theorem~3.7, pp.~17--18]{f342lza}, positivity on cycles that
+are themselves positive need not imply positivity on the positive
+projections of arbitrary cycles. This is the disjointness claim for
+the kernel \(L\) on p.~671. The difference already appears in the
+example of OpenAI \cite[Example~8.6, p.~22]{f342oai}.
+Put \((U,V_0,W_0)=e+*e\) on the flat torus and take
+\[
+ f=\tfrac14\sin(2\pi x_1),\quad k=\tfrac14\sin(2\pi x_2),
+ \qquad F=(U+fV_0+kW_0)/\sqrt{1+f^2+k^2}.
+\]
+This determines the orthogonal structure as before.
+A compatible form is
+\(U+2f\,dx_1\wedge dx_3+2k\,dx_2\wedge dx_3\).
+It is closed with class \([U]\) by periodic integration and has
+eigenvalues \(\sqrt{1+f^2+k^2}\pm\sqrt{f^2+k^2}\).
+Moreover \(H^-_J=0\) since the coefficient vectors of \(F\) span
+\(\mathbb R^3\). Both \(U\pm V_0\) tame \(J\), their invariant
+parts being \((1\pm f)F/\sqrt{1+f^2+k^2}\).
+
+By \cite[Theorem~2.3, pp.~3--6]{f342dlz}, the class
+\(a=[U+V_0]\) has an invariant representative.
+The cycle \(D\) acting by integration against \(U-V_0\) has strictly
+positive invariant projection. But this projection evaluates to
+zero on the invariant representative, since
+\((U+V_0)\wedge(U-V_0)=0\). Thus it belongs to \(L\), even though
+\(a\) evaluates strictly positively on every nonzero closed positive
+current. The projection itself cannot be closed.
+
+Consequently the equality in \cite[Proposition~3.1 (3.4), p.~672,
+Theorem~1.1 and Corollary~1.1, pp.~654--655]{f342lz}
+\cite[Proposition~3.9 (19), p.~18, Theorem~1.3 and
+Corollary~1.4, p.~3]{f342lza} fails. Inclusion (3.5) holds
+because anti-invariant forms vanish on complex lines.
+The \(b^+=1\) assertion stands by the corrected cone test.
+In the journal edition the reference on p.~655 following
+Corollary~1.1 to Corollary~1.4 uses the preprint numbering.
+On p.~653 the question about preserving a class for \(b^+=1\)
+is an addition to Donaldson's actual Question~2
+\cite[p.~12]{f342don}.
+
+The same example refutes the first assertion of
+\cite[Corollary~1.2, p.~1]{f342sept}. In that version the only
+step after existence is an appeal to Li and Zhang's
+Corollary~1.1. Here \(H^-_J=0\) would make every taming
+class compatible under the asserted identity. Yet a compatible
+representative of \([U+V_0]\) would pair strictly positively
+with \(U-V_0\), contradicting the zero pairing above.
+Corollary~\ref{f342:open} even gives an open set of failures.
+The existence proof in \cite[\S7, pp.~16--17]{f342sept} is independent
+of the faulty corollary. Its \(b^+=1\) conclusion follows
+from Corollary~\ref{f342:cones}.
+
+\subsection{Radial formulas and exceptional spheres}
+
+Elkhadhra and Khemiri Mimouni
+\cite[Proposition~1 and Corollary~2(1), pp.~754--757]{f342ekm}
+use open balls and open annuli. The last limiting argument for
+exceptional radii on p.~757 cannot give that convention at both
+endpoints. In \(\mathbb C^2\), for \(t=|z|^2\), use the positive
+closed current
+\[
+ T=\tfrac i2\partial\bar\partial\max(\log t,0).
+\]
+Indeed smooth convex increasing approximations of the positive
+part, flat near minus infinity, give positive forms by the chain
+rule and converge as currents. At \(r_1=1<r_2\), the current is
+zero on the inner open ball and equals
+\(\alpha=\tfrac i2\partial\bar\partial\log t\) on the open annulus.
+This form has rank one, so \(T\wedge\alpha=0\) there, whereas
+\(T\wedge\tfrac i2\partial\bar\partial t\) has strictly positive
+mass in the larger ball. Thus even the closed-current identity
+fails with both ends excluded. For open balls use
+\(r_1\le |z|<r_2\), taking both radii from below in the
+closed-current identity, or work first at radii of zero boundary
+mass as in Lemma~\ref{f342:radial}.
+
+On p.~757 in the proof of the main theorem, the annular term in
+the Fubini identity and in \((A)\) has denominator \(|z|^{2p-1}\).
+The weight \(t^{-2p}\) in the radial variable there gives
+\(|z|^{-2p}\), since \(t\,dt=\tfrac12 d|z|^2\) accounts for
+the differential in the numerator. The corresponding bound on
+p.~758 then has loss \(r_1^{-(2p-2)}\) using the stated
+\(O(|z|^2)\) numerator, still dominated by the subsequent
+\(r_1^{-(2p-1)}\) bound. To retain the factors \(\tau_p\)
+and the comparison on p.~758 use
+\(\bar\nu_T(r)=\bar\sigma_T(r)/(\tau_p r^{2p})\) in the
+definition on p.~757. On p.~758 the two inequality signs in the
+comparison surrounding \(\bar\sigma_T(r)\) are reversed.
+The preceding estimate and its upper-bound version give
+\[
+ (1-c(r+r^2))\sigma_T(r)\le\bar\sigma_T(r)
+ \le(1+c(r+r^2))\sigma_T(r)
+\]
+for the real parts. The printed directions are incompatible for
+positive mass and positive \(c,r\). These observations concern
+the steps cited, without using the general plurisubharmonic
+current theorem.
+
+In Kinnunen \cite[Theorem~4.23, p.~103]{f342kin} read the equality
+criterion simultaneously over all measurable sets. For just the
+empty set equality always holds. In the following summary the
+hypothesis is \(\nu\ll\mu\) in place of \(\nu\ll\nu\).
+Point mass versus Lebesgue measure distinguishes these conditions.
+
+\subsection{Local compatibility and the five lessons}
+
+Lejmi \cite[proof of Theorem~1, p.~760]{f342lej} prints the
+principal symbol of \(d^-\delta^h\) as \(-|\xi|^2\) on
+anti-invariant two-forms. With the convention omitting \(i\) in
+first-order symbols it is \(-|\xi|^2/2\), as one sees with
+\(\xi=e^1,\ \Phi=e^{13}-e^{24}\). Ellipticity is unchanged.
+In Remark~1, p.~761, for
+\(\Omega=e^{xz}dx\wedge dy+dz\wedge dt\) the Lee form is
+\(x\,dz\), since \(d\Omega=x\,dz\wedge\Omega\).
+The printed \(e^{xz}dz\) gives the wrong coefficient.
+The corrected form still has nonzero derivative.
+
+In \cite[Lesson~2, Exercise~5.5 and solution]{f342course},
+the claim that the logarithmic test alone cannot give quadratic
+growth is false by Lemma~\ref{f342:log}. In Lesson~3 the references
+in Lemmas~4.1, 4.2, 5.1 and Proposition~6.1 to the 6 October
+manuscript should respectively be (4.7), Lemma~4.3, Lemma~4.4
+and Proposition~4.5 on pp.~9--10 of \cite{f342oai}.
+Lesson~5, solution to Exercise~6.4, says that without closedness
+\(P\) could not see the tamer. Positivity gives \(P(\omega)>0\)
+regardless of closedness. What would fail is \(T(\omega)=0\).
+For instance on the standard flat torus \(fF\) for smooth positive
+nonconstant \(f\) is nonclosed and positive on every line.
+In Exercise~6.5 the relevant condition for a nonzero limiting
+error bound is positive trace mass on the positive-density set,
+as the exact limit above shows. The assertion concerns the reach
+of that particular estimate.
+
+\subsection{Correction of a primitive and the role of the volume}
+
+Wang, Zhang, Zheng and Zhu
+\cite[Corollary~1.3 and preceding discussion, pp.~2--3]{f342wzzz}
+take a tamer \(\Omega=F+d_J^-(v+\bar v)\), \(F\) positive
+invariant, \(v\) of type \((0,1)\), and assert that
+\(\Omega-d(v+\bar v)\) is almost K\"ahler if
+\(\dim H^-_J=b^+-1\). On the standard complex unit four-torus
+take \(\Omega=F=e^{12}+e^{34}\) and \(v\) the \((0,1)\) part of
+\(\beta=\sin(2\pi x_1)\,dx_2/(2\pi)\), so \(v+\bar v=\beta\).
+Here \(b^+=3,\ \dim H^-_J=2,\ d_J^-\beta=0\).
+Yet
+\[
+ \Omega-d\beta=(1-\cos(2\pi x_1))e^{12}+e^{34}
+\]
+degenerates at \(x_1=0\). The example also applies to the
+strict lower bound for that representative in
+\cite[p.~2]{f342wwz}. Their Theorem~4.3 on p.~3 explicitly
+allows a correction modulo an operator image. The example
+does not test existence after such a change.
+
+A repair of the first assertion is to allow a choice of primitive.
+Indeed \([\Omega]\in V\) since the displayed correction is
+closed and invariant. Corollary~\ref{f342:cones} gives a
+compatible representative \(\omega\) of that class under the
+dimension condition. Write \(\Omega-\omega=d\beta'\) and take
+the \((0,1)\) part of \(\beta'\). This need to change the primitive
+precedes any application of the prescribed-volume theorem.
+
+The formulation of Conjecture~1.2 on p.~2 of \cite{f342wzzz}
+also omits the prescribed volume \(\sigma\) from the dependencies
+of the estimates. On the same torus
+\[
+ \omega_N=(1+\tfrac12\sin(2\pi N x_1))e^{12}+e^{34},
+ \qquad N=1,2,\ldots ,
+\]
+are compatible and cohomologous to \(\Omega\), with volumes
+\(\sigma_N=\omega_N^2\) of identical total mass. Their first
+derivatives grow without bound. Donaldson
+\cite[Conjecture~1, p.~12]{f342don} fixes the constraint,
+which includes the volume. This example leaves his question
+about estimates with the volume fixed untouched.
+
+Lin and Zhou \cite[p.~1 and Theorem~2.5, p.~3]{f342lin}
+refer to Lejmi's Theorem~2.1. The local statement is
+\cite[Theorem~1, p.~760]{f342lej}. Its proof introduces
+the operator. The global kernel and image assertion there
+follows by the calculation in Lemma~\ref{f342:lift} and
+\(\operatorname{im}L\subset\operatorname{im}Rd\subset
+(\ker L)^\perp=\operatorname{im}L\).
+
+In Sullivan \cite[proof of Theorem~I.7, p.~4]{f342sul},
+the third preliminary observation needs a compact \emph{convex}
+set. For the zero subspace, a circle centred at zero in a plane
+of currents meets every linear hyperplane. A convex compact base
+of the cone, as used in the proof, suffices. On p.~vii the third
+item on diffuse currents repeats the label (ii) and should be
+(iii), including the cross-reference there.
+
+\subsection{Restriction, Hodge operators and heat estimates}
+
+Elkhadhra \cite[Definition~2, Lemma~1 and Theorem~2, pp.~6--7]{f342elk}
+considers restriction to a \(J\)-analytic subset \(A\). In the
+proof of Lemma~1 the restriction to \(A_j\setminus A_{j-1}\)
+need only have no mass on \(A_{j-1}\). Its closed support can
+meet the lower stratum, as with planar area after removing a point.
+No mass suffices for the stated trivial-extension step. Theorem~2
+asserts \(\mathbf 1_A T=m_A[A]\) with \(m_A\) the infimum of
+Lelong numbers along \(A\). Take the union of two disjoint parallel
+complex lines in \(\mathbb C^2\), with \(T\) integration on just
+one. The other gives \(m_A=0\), while \(\mathbf 1_A T=T\ne0\).
+For a smooth \(A\) and a closed restriction of matching dimension,
+use a separate constant on each connected component. Indeed a
+closed measure current supported on \(A\) annihilates forms with
+a conormal factor, by testing closure with a defining function
+times a form. Locally it is therefore a top-dimensional current
+on \(A\), whose scalar distribution in oriented coordinates has
+all derivatives zero by closure, hence is constant by mollification.
+We make no claim of a common multiplicity on singular strata.
+Also in the later coordinate comparison, TeX lines 310 and 355,
+the factors in \(i d\bar\partial\psi_{\varepsilon,1}\) must respect
+the normalization \(\beta_1=\tfrac i2\partial\bar\partial|z|^2\).
+In standard complex coordinates the corresponding leading terms
+are twice those written, by direct differentiation.
+
+Here are corrections to Melrose
+\cite[Chapter~6, pp.~163--171]{f342mel}.
+In the proof of Proposition~6.4, use (6.46) rather than the
+circular reference to (6.51), with \(E=I-BA\) of order
+\(-\infty\), so \(Au=0\) implies \(u=Eu\).
+In (6.52) it is the unit sphere of the kernel which is compact.
+The kernel itself contains zero and, if nonzero, contains
+arbitrarily large multiples of a vector. Compactness of its unit
+sphere suffices by the orthonormal sequence test.
+In (6.69) and (6.71) the adjacent arrows \(d_{i+1},d_i\)
+are both defined for \(i+1<N\) unless one adjoins a terminal zero
+arrow. Use these formulas only at the corresponding places of
+the complex, adding injectivity or surjectivity at the ends if
+zero objects are adjoined. In (6.74) the second summand of
+\(\Delta_i\) is \(d_{i-1}\delta_i\), and in (6.79) the image of
+\(d_{i-1}\) is taken from sections of \(E_{i-1}\), by the domains
+of the arrows. After (6.89) the intersection is \(\{0\}\)
+rather than empty. After (6.90) the decomposition reads
+\(u=u_0+du_1+\delta v\), since \(u_0\) is harmonic.
+In (6.97) quantify \(s\) once, and in (6.98) use \(W\) for the
+target and \(V\) for the source as in (6.104). In (6.105) use
+an elliptic \(P_s\) of order \(s\), as (6.106) requires. Likewise
+the multiplier in the proof of Proposition~6.8 has exponent
+\(s/2\), by the Fourier norm. On the circle the point mass satisfies
+the negative-exponent test for \(s=1\) but is not in \(H^1\).
+In (6.107) use smooth \(v_n\to P_su\) in \(L^2\), so
+\(P Q_s v_n+PGu\to Pu\) by (6.106), not \(Gu\).
+In the spectral theorem \cite[Theorem~3.4, p.~89]{f342mels},
+the exclusion of zero in (3.147) applies only to the nonzero
+block, as explained immediately afterward.
+
+In Driver \cite[Remark~61.2 and Lemma~61.3, p.~1150]{f342dr}
+the determinant of the derivative of the inverse exponential map
+is \(1/j\), by inversion in oriented orthonormal frames.
+Symmetry of this reciprocal still proves symmetry of \(j\).
+The lemma's last formula should carry the preceding constant
+one and coefficient \(-1/6\) into
+\(j=1-\operatorname{Ric}(v,v)/6+O(|v|^3)\),
+\(v=\exp_y^{-1}x\). The printed right side vanishes at the
+diagonal. In Theorem~61.4 the initial subscript for the path
+should agree with the subsequent \(\gamma_{x,y}\) from \(y\)
+to \(x\). In (61.14) use a distinct dummy time \(\tau\)
+throughout \(r(s-\tau,x,z)r^{m-1}(\tau,z,y)\,d\tau\) to avoid
+collision with the residual kernel \(r\).
+
+For Ludewig's heat estimates, distinguish the local construction
+needed in Lemma~\ref{f342:kernel} from a global wave assertion.
+The leading transport factor also occurs in
+\cite[(3.4), p.~14]{f342lud2}. In the proof of
+\cite[Theorem~2.5, pp.~7--8]{f342lud} the sine propagator multiplier
+requires
+\[
+ g_s(\lambda)=\sum_{k\ge0}(-1)^k s^{2k+1}\lambda^k/(2k+1)! .
+\]
+The printed series gives a hyperbolic sine at positive \(\lambda\).
+The bound \(e^{s\omega}\) for spectrum in \([\omega,\infty)\)
+fails already for \(g_s(0)=s\) at \(\omega=0\).
+Both \(g_s\) and \(\partial_s g_s\) are bounded there by
+\((1+|s|)\exp(|s|\sqrt{\max(0,-\omega)})\), by the elementary
+trigonometric and hyperbolic formulas. In the strong-continuity
+argument \((v,G_s^2v)\) is the \emph{squared} norm. In the
+Gaussian integral use \(\partial_sg_s\), whose Gaussian average
+is \(e^{-t\lambda}\) by the power series and Gaussian moments.
+The average of \(g_s\) itself is zero by oddness.
+
+The all-time smooth remainder following the Hadamard expansion in
+\cite[p.~11]{f342lud} and \cite[p.~380]{f342ludj} fails on a
+circle of circumference \(2\pi\). At coincident points the sine
+kernel for \(s>0\) is
+\(\tfrac12\sum_{k\in\mathbb Z}\mathbf 1_{\{|2\pi k|<s\}}\):
+periodize the line solution
+\(\tfrac12\int_{x-s}^{x+s}v(u)\,du\), verified by differentiation
+and the initial conditions. It jumps at \(2\pi\), where each
+of the displayed local Riesz terms is smooth. Thus increasing
+the number of those terms cannot give the claimed regularity on
+the entire time axis.
+
+Also in the proof of Theorem~3.5
+\cite[p.~14]{f342lud}\cite[p.~383]{f342ludj}, the asserted global
+representation by a derivative of an integrable function fails.
+The cosine kernel at those points is the periodic Dirac comb by
+differentiation. Translating a compactly supported smooth test by
+multiples of \(2\pi\) preserves the pairing, which may be nonzero.
+Every fixed derivative of an \(L^1(\mathbb R)\) function pairs
+to zero in the limit by the tail integral. Even locally, finite
+order \(k\) alone does not give a \(k\)-th derivative of an
+integrable function, as \(D^k\delta_0\) shows (its primitives of
+order \(k\) differ from \(\delta_0\) by polynomials).
+These objections concern the proof. For the heat bound employed
+here one can dispense with both assertions by the local Gaussian
+construction and the \(C^k\) residual estimate already proved.
+
+Two minor slips leave the mathematics unchanged. On p.~757 of
+\cite{f342ekm} delete one of the repeated words \emph{maintenant}, and
+on p.~13 of Donaldson's preprint \cite{f342don} read \emph{structure} for \emph{stucture}.

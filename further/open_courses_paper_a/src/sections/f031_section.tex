@@ -1,0 +1,1707 @@
+\section{Uchida's open maps preserve cyclotomic characters}\label{f031:sec}
+
+Uchida's question \cite[p.~595]{f031U} concerns a possibly infinite Galois
+extension \(E/F\) of a number field \(F\) in which \(E\) has no
+proper abelian extension.
+We call such an \(E\) solvably closed. Does every continuous open
+homomorphism between two such Galois groups come from an equivariant
+embedding of the fields in the opposite direction? Hoshi \cite[Theorem 3.4, pp.~13--14]{f031R}
+showed that the only obstruction to recovering a field map is failure to
+preserve the action on roots of unity. Tsujimura
+\cite[§1, Theorem 1.11, pp.~4--11]{f031T} gives a proof of the
+affirmative answer, crediting OpenAI \cite[Theorem 1.1]{f031O} for
+removing that obstruction. His argument uses an auxiliary character
+module and the partition argument of his Lemma~1.9, p.~9, citing
+Grunewald and Segal, Theorem~A. We give the
+other route of \cite[§§2--6]{f031O}, using large regular modules and
+simultaneous separation by power residues. We repair a local
+cohomology calculation of Uchida, apply the logarithm theorem of
+Waldschmidt and Masser in Dasgupta's form to the detection problem of
+Emsalem, and weaken the openness test. Building on Tsujimura and
+Mao, Theorem~\ref{f031:radicals} below tests only one layer of
+rational radicals at a time. Both the coefficient primes and the
+radicands may be drawn from a single set of primes with convergent
+reciprocal sum. Frobenius is arithmetic throughout.
+
+\subsection{Uchida's local argument and the coefficient issue}
+
+Let \(\Omega=\overline{\mathbb Q}\), let \(S\) be the compositum in \(\Omega\)
+of the finite solvable Galois extensions of \(\mathbb Q\), and put
+\(G_M=\operatorname{Gal}(\Omega/M)\), \(G=G_{\mathbb Q}\),
+\(P_M=\operatorname{Gal}(S/M)\) for \(M\subseteq S\), \(P=P_{\mathbb Q}\).
+All group maps and cohomology are continuous. We call a map open if it
+has open image. A surjection of profinite groups is a quotient map, so
+such maps take open subgroups to open subgroups.
+We use the infinite Galois correspondence
+\cite[Appendix A, Theorem A.4, p.~53]{f031C}.
+
+\begin{lemma}\label{f031:closure}
+Every solvably closed algebraic subfield of \(\Omega\) contains \(S\). The field \(S\) is solvably closed, and for every number field \(M\subseteq S\) it is the maximal prosolvable extension of \(M\). Decomposition groups at finite places in \(P_M\) are the full absolute Galois groups of the completions.
+\end{lemma}
+\begin{proof}
+A nontrivial finite solvable group has a nontrivial abelian quotient.
+Base change of a finite solvable Galois extension therefore gives a
+trivial extension over a solvably closed field, since the base
+change has group a subgroup of the original group. This holds
+over every characteristic-zero base field. Adjoining roots of
+unity, then roots of a single element, gives abelian steps,
+so all such roots already belong to a solvably closed field.
+Over \(M\), take a finite
+solvable Galois closure of the base inside \(S\) and compose with all
+conjugates of the given solvable Galois extension. Over that closure
+the group embeds in a product of solvable groups. Thus this compositum
+lies in \(S\). In particular \(S\) contains all roots of unity and
+all radicals of its elements. Kummer theory
+\cite[Theorem 5.30, pp.~75--76]{f031F} rules out cyclic extensions of
+prime degree, hence also any proper abelian extension.
+Every continuous map from \(G_M\) into an abelian profinite group
+or the additive group of \(\mathbb Q_\ell\) therefore factors
+through \(P_M\), since the fixed field of its kernel is abelian
+over \(M\).
+
+The local assertion is Mochizuki
+\cite[Proposition 2.3(iii), pp.~61--62]{f031P}. His proof uses
+Grunwald--Wang. Here is a direct proof in our case.
+In a local algebraic closure, take the union of the completions of the
+finite subfields along the chosen place. This union too contains all
+radicals. Indeed, approximate a nonzero local element in one completion
+by a global element so closely that their ratio has the required root
+there by Hensel's lemma \cite[Theorem 7.32, p.~120]{f031A}. All finite
+Galois groups of a local field are solvable by the ramification
+filtration \cite[Corollary 7.59, p.~131]{f031A}. A nontrivial closed
+subgroup of a prosolvable group has a nontrivial finite solvable
+quotient. The union is therefore algebraically closed. Passing to the
+limit in \cite[Proposition 8.10, p.~139]{f031A} proves the assertion.
+\end{proof}
+
+We write \(D_v,I_v\) for decomposition and inertia, with a choice of
+prolongation understood. We recall the local calculation used below.
+Over the maximal unramified extension of a local field of residue
+characteristic \(p\), adjoining all prime-to-\(p\) roots of a uniformizer
+gives the maximal tame extension. Indeed in a finite totally tamely
+ramified extension of degree \(e\) an \(e\)th power of a uniformizer
+differs from a base uniformizer by a unit, which has an \(e\)th root
+after unramified extension by Hensel's lemma. The radical has degree
+\(e\) by its valuation. Thus modulo wild inertia, a pro-\(p\) group
+\cite[Theorem 7.58 and Corollary 7.59, pp.~130--131]{f031A}, inertia is
+\(\prod_{r\ne p}\mathbb Z_r(1)\), the inverse limit of these groups of
+roots of unity. Conjugation by a Frobenius lift acts by the residue
+cardinality \(Nv\) on this product.
+
+\begin{proposition}[The local coefficient in Uchida's argument]\label{f031:coeff}
+For a finite extension \(k/\mathbb Q_p\) and a prime \(\ell\), the group \(H^2(G_k,\mathbb F_\ell)\) with trivial coefficients has dimension one if \(\mu_\ell\subset k\), and zero otherwise. Here \(G_k\) denotes the local absolute Galois group.
+\end{proposition}
+\begin{proof}
+Write \(k'=k(\mu_\ell)\). Restriction to \(k'\) is injective by
+restriction and corestriction, since the degree divides \(\ell-1\)
+\cite[II, Proposition 1.30, p.~70]{f031C}. The Kummer sequence and
+Hilbert 90 \cite[II, Proposition 1.22, p.~67]{f031C} identify
+\(H^2(G_{k'},\mu_\ell)\) with \(\operatorname{Br}(k')[\ell]\).
+The local invariant identifies the latter canonically with
+\(\tfrac1\ell\mathbb Z/\mathbb Z\)
+\cite[III, Theorem 2.1, p.~103]{f031C}. Hence the action of
+\(\operatorname{Gal}(k'/k)\) on \(H^2(G_{k'},\mathbb F_\ell)\)
+is the inverse mod-\(\ell\) cyclotomic character. If \(k'\ne k\)
+there are no nonzero invariants, whereas if \(k'=k\) the computation
+already gives the result.
+\end{proof}
+
+In \cite[p.~596, case (ii)]{f031U}, \(V\) is the inverse image of
+an arbitrary open subgroup \(U\) of the decomposition group image.
+The displayed inflation isomorphism there is compatible with
+Proposition~\ref{f031:coeff}, but the next assertion that the second
+group always has order \(\ell\) fails. Take the identity on the absolute
+Galois group of \(\mathbb Q\), \(V=U=D_2\) and \(\ell=3\).
+The polynomial \(X^2+X+1\) has no root modulo \(2\), so the group is
+zero. We give the full repair in the case needed here. A simultaneous
+passage to smaller subgroups on both sides makes the coefficient
+trivialization legitimate. The Brauer invariants then select a unique
+place and uniqueness permits descent.
+
+For number fields \(M,N\) with \(N\subset S\), let
+\(\phi:G_M\to P_N\) be open. For an odd prime \(\ell\) call \(v\nmid\ell\)
+\emph{active} if \(\phi\) is nontrivial on a pro-\(\ell\) Sylow subgroup
+of \(I_v\). We use the Sylow properties in profinite groups by taking
+inverse limits of the finite Sylow theorems
+\cite[Theorems 5.2 and 5.6, pp.~78--79]{f031GT}.
+A Sylow subgroup in a finite quotient maps onto one in any
+coarser quotient, by the prime-to-\(\ell\) index. Given a closed
+pro-\(\ell\) subgroup, choose compatible Sylow subgroups containing
+its images by compactness, since a common finer quotient handles
+any finite list of conditions. Their inverse limit is pro-\(\ell\)
+and projects onto each of them. Two such limits are conjugate
+by the same argument on the finite sets of conjugators. In
+particular activity is independent of choices. The Sylow subgroup
+is unique in the abelian case. Passing to the quotient by a normal
+pro-\(p\) subgroup for \(p\ne\ell\) identifies each Sylow subgroup
+with its image, since the intersection is trivial in every finite
+quotient.
+
+\begin{proposition}[Uchida's correspondence at odd primes]\label{f031:local}
+For an active \(v\) there is a unique prime \(w\) of \(N\) with \(\phi(D_v)\subseteq D_w\) for suitable prolongations. Then \(w\nmid\ell\), and the chosen pro-\(\ell\) inertia maps injectively into \(I_w\). For each fixed \(\ell\) all but finitely many target primes occur. If \(b(g)\) and \(a(g)\) are the source and target residue exponents of \(g\in D_v\) and \(\phi(g)\), respectively, then \((Nv)^{b(g)}=(Nw)^{a(g)}\) in \(\mathbb Z_\ell^\times\).
+\end{proposition}
+\begin{proof}
+The argument starts as in \cite[§1, pp.~595--597]{f031U}.
+There is no element of order \(\ell\) in \(P\). Such an element would
+fix all \(\ell\)-power roots of unity since \(\mathbb Z_\ell^\times\)
+has no \(\ell\)-torsion. On the cyclic extension of its fixed field it
+would multiply some nonzero \(x\) by a primitive \(\ell\)th root,
+by Kummer theory. On an \(\ell\)th root of \(x\) in \(S\) it would
+then act by a primitive \(\ell^2\)th root, which is impossible.
+
+Write \(A_v=\phi(D_v)\), \(J=\ker(\phi|_{D_v})\), and let \(p\)
+be the residue characteristic. A pro-\(\ell\) Sylow subgroup of
+\(D_v\) is an extension of \(\mathbb Z_\ell\) by \(\mathbb Z_\ell(1)\)
+by the tame calculation. Its inertia line injects by activity and
+absence of torsion. Its residue direction acts faithfully on this
+line, since \(Nv\) has infinite order in \(\mathbb Z_\ell^\times\)
+and a nonzero continuous map from \(\mathbb Z_\ell\) into the
+principal units is injective. Any kernel element in this Sylow
+subgroup thus belongs to the inertia line and is trivial. Consequently
+\(J\) has only finite quotients of order prime to \(\ell\).
+Moreover \(J\) fixes \(\mu_\ell\) on the source side. Indeed
+\([J,I_v]\subset J\cap I_v\) projects trivially to the tame
+\(\ell\)-factor, so \(J\) acts trivially there.
+
+We may therefore choose an open normal \(A_0\subseteq A_v\) acting
+trivially on target \(\mu_\ell\) whose inverse image in \(D_v\)
+fixes source \(\mu_\ell\). For every open normal subgroup \(U\) of
+\(A_v\) contained in \(A_0\), its inverse image \(V\) satisfies
+\[
+  H^2(U,\mathbb F_\ell)\simeq H^2(V,\mathbb F_\ell)
+                    \simeq\mathbb F_\ell .
+\]
+The first assertion follows by inflation and restriction
+\cite[II, Propositions 1.34 and 4.2, pp.~71, 87]{f031C}, since the
+positive cohomology of \(J\) with these coefficients vanishes by
+averaging in finite quotients. The second follows from
+Proposition~\ref{f031:coeff}.
+
+Put \(E=S^U\). We show that exactly one finite place of \(E\) has
+bounded \(\ell\)-part of its local degrees in the finite subfields of
+\(E\) over \(\mathbb Q\). We have
+\[
+ H^2(U,\mu_\ell)=
+ \varinjlim_{\substack{N(\mu_\ell)\subseteq F\subseteq E\\
+                        [F:\mathbb Q]<\infty}}
+       \operatorname{Br}(F)[\ell].
+\]
+Indeed continuous finite-valued cochains on \(U\) factor through
+\(U/(U\cap W)\) for \(W\) open normal in \(P_N\), hence extend to
+\(UW\) by the same quotient. This applies also to coboundaries.
+For \(P_F\) the Kummer sequence on \(S^\times\) and Hilbert 90 give
+\(H^2(P_F,\mu_\ell)=\operatorname{Br}(S/F)[\ell]\).
+Every Brauer class of \(F\) splits in a cyclotomic extension
+\cite[VII, Proposition 7.2, p.~220]{f031C}, which lies in \(S\).
+This gives the formula.
+
+By the global invariant sequence
+\cite[VIII, Theorem 4.2, p.~241]{f031C}, these finite-level
+classes are finitely supported lists of local invariants summing to
+zero. Restriction multiplies each invariant by the local degree.
+A nonzero class surviving to the limit has a nonzero local component
+along a compatible branch of places, since at each finite stage there
+is at least one such component and a finite set of stages has a common
+refinement. The local degrees along this branch are prime to \(\ell\)
+from that stage on. Conversely, if two distinct places have bounded
+\(\ell\)-part, choose a finite stage separating them beyond the last
+increase at either place. Prescribe \(1/\ell\) at each in turn and
+\(-1/\ell\) at a third finite prime, zero elsewhere. The two classes
+remain independent by evaluation along the two branches. This
+contradicts the dimension just computed.
+
+The unique place is fixed by \(A_v\), since \(U\) is normal there.
+In a finite extension of \(E\) a bounded branch restricts to a
+bounded branch. The places for these \(U\) are therefore compatible
+and give an \(A_v\)-fixed place of \(S\), since their fields exhaust
+\(S\). Denote its restriction to \(N\) by \(w\).
+At a finite stage \(F\subset E\) after stabilization,
+\(U\cap D_{w_F}\) contains a pro-\(\ell\) Sylow subgroup of the
+decomposition group in \(P_F\). Indeed the indices of its intersections
+at subsequent finite stages are the local degrees and are prime to
+\(\ell\), so compactness gives the assertion. If a distinct place of
+\(S\) were also fixed by \(A_v\), it would give a distinct place of
+\(E\), since the prolongations of a place form a \(U\)-orbit.
+Enlarge \(F\) to separate them. Weak approximation
+\cite[Theorem 7.20, p.~114]{f031A} gives an element of valuation one
+at \(w_F\) and an \(\ell\)th power locally at the second place. The
+cyclic extension obtained by extracting its \(\ell\)th root would be
+fixed by \(U\) at the second place, whereas the Sylow subgroup just
+found acts nontrivially. This proves uniqueness.
+
+If \(w\mid\ell\), the local absolute group at \(w_F\) has at least
+three independent characters modulo \(\ell\), by Kummer theory and
+\cite[VII, Proposition 6.8, p.~217]{f031C}, since \(F\) contains
+\(\mu_\ell\). They remain independent on its Sylow subgroup. But any
+pro-\(\ell\) subgroup of \(A_v\) is generated by at most two elements,
+by the inertia and residue description above. Thus \(w\nmid\ell\).
+The source Sylow inertia line has finite image in the abelianization
+of the source Sylow group, by the nontrivial conjugation action.
+It therefore maps trivially to the torsion-free target residue
+quotient. Its image injects into the target tame quotient since target
+wild inertia is pro-\(p'\) for the residue prime \(p'\ne\ell\).
+For a generator \(\tau\) of the line,
+\(g\tau g^{-1}\tau^{-(Nv)^{b(g)}}\) lies in source wild inertia. Its
+target tame image belongs both to a pro-\(p\) group and to the pro-\(\ell\)
+inertia line. It is trivial, giving the norm identity by tame conjugation.
+
+Finally, if infinitely many primes were missed, infinitely many away
+from \(\ell\) would lie in one ideal class. Ratios of their ideals to a
+fixed one in this list have generators independent modulo \(\ell\)th
+powers after adjoining \(\mu_\ell\), by valuations. Their radicals give
+an infinite elementary abelian extension there. Pulling back to the
+inverse image of \(P_{N(\mu_\ell)}\) still gives an infinite image by
+openness. Away from \(\ell\), any nontrivial inertia in this
+elementary abelian quotient would be detected on a pro-\(\ell\) Sylow
+subgroup, hence at an active source prime, whose target is outside the
+list. The radicals of local units are unramified there, a contradiction.
+This would give an infinite elementary abelian extension of a number
+field unramified outside \(\ell\), impossible by class field theory.
+Indeed the class group is finite and the local units at \(\ell\) have
+finite quotient modulo \(\ell\)th powers
+\cite[Theorem 4.4, p.~70]{f031A}
+\cite[V, Theorem 5.3, pp.~178--179 and VII, Proposition 6.8, p.~217]{f031C}.
+\end{proof}
+
+For comparison Hoshi \cite[Lemma 2.3, pp.~6--7]{f031J}
+\cite[Lemma 2.3, p.~7]{f031Jr} obtains the local containment for a totally imaginary target.
+The comparison after (U2) in \cite[lesson 1, §3]{f031L} needs
+this qualification. The assertion on all but finitely many
+targets concerns a global source.
+In the argument
+above the prime is odd but the target can have real places. Only the
+last paragraph of the proof uses openness. This distinction will
+matter below. See also Mochizuki \cite[Proposition 2.3(iv), p.~62]{f031P}
+for the trivial intersection of decomposition groups at distinct
+base primes, and Tsujimura \cite[Lemma 1.4, pp.~4--5]{f031T} for the
+use of Uchida's correspondence.
+
+\subsection{How many Frobenius values determine an additive character?}
+
+For a number field \(M\), let
+\(X_\ell(M)=\operatorname{Hom}_{\mathrm{cts}}(G_M,\mathbb Q_\ell)\).
+When \(M\subseteq S\) these characters factor through \(P_M\).
+For \(M/\mathbb Q\) Galois, \(R=\operatorname{Gal}(M/\mathbb Q)\)
+acts by \((gx)(h)=x(\widetilde g^{-1}h\widetilde g)\) for any
+lift \(\widetilde g\). Write \(e_J\) for the average over \(J\le R\).
+
+The key to the detection argument in \cite[§3, pp.~6--10]{f031O} is
+that a rank deficiency would force an integral multiplicative
+relation with separated exponents. We can apply the full
+Waldschmidt--Masser theorem directly. A second proof below makes
+explicit the geometric and arithmetic estimates.
+
+\begin{lemma}[Waldschmidt--Masser, special case]\label{f031:rank}
+Let \(u_{ij}\), \(1\le i\le m\), \(1\le j\le n\), be algebraic numbers that are units in a fixed finite extension of \(\mathbb Q_\ell\). Suppose \(\prod_{i,j}u_{ij}^{a_i b_j}\) is never a root of unity for nonzero \(a\in\mathbb Z^m\) and nonzero \(b\in\mathbb Z^n\). Then \(\operatorname{rank}(\log_\ell u_{ij})\ge mn/(m+n)\). In particular the matrix has rank \(n\) if \(m>n(n-1)\).
+\end{lemma}
+\begin{proof}
+Raise all entries to a common positive power so that they are in the
+domain of the logarithm series. The kernel of the unit logarithm is
+torsion, by the local exponential
+\cite[III, proof of Lemma 2.4, p.~104]{f031C}. At smaller rank,
+Dasgupta \cite[Theorem 5.1, p.~28]{f031D} gives invertible rational
+row and column operations producing a zero block of size \(m'\)
+by \(n'\) with \(m'/m+n'/n>1\). Both dimensions are positive. Take
+one row and one column of the transforming matrices producing a zero
+entry and clear denominators. They give a forbidden pair \(a,b\).
+The full-rank assertion follows since \(mn/(m+n)>n-1\).
+\end{proof}
+
+\paragraph{The zero estimate and its arithmetic use.}
+There is also a direct proof of Lemma~\ref{f031:rank} by Michel
+Laurent's determinant method \cite[§6.1, pp.~219--220, and §6.4,
+pp.~226--227]{f031Q}. Laurent treats six exponentials at the
+archimedean place. The argument in \cite[pp.~6--8]{f031O} and
+\cite[lessons 2 and 3]{f031L} uses a torus for the zero estimate.
+Keeping the contribution from every other place gives the same
+rank inequality here even with denominators.
+
+\begin{lemma}[Component bound]\label{f031:components}
+Over an algebraically closed field, the common zero set of finitely many polynomials of degree at most \(\delta\ge1\) in \(n\) variables has at most \(\delta^n\) irreducible components, both in affine space and on the torus. This bound is attained in both cases.
+\end{lemma}
+\begin{proof}
+Homogenize the nonzero equations to degree \(\delta\) using \(X_0\).
+For a homogeneous ideal \(J\subseteq A=k[X_0,\ldots,X_n]\), write
+\(d(J)\) for the degree of the eventual Hilbert polynomial of
+\(A/J\) and \(e(J)\) for its leading coefficient times \(d(J)!\).
+For a zero polynomial set \(d=-1\), \(e=0\). For a nonzero polynomial
+\(e\) is a positive integer by finite differences. For \(J\) proper,
+\(d(J)=\dim A/J-1\) by \cite[Tags 00K1 and 00P6,
+pp.~137, 278]{f031S}.
+
+Here is the graded form of the prime filtration argument
+\cite[Tags 00L0 and 00L4, p.~146]{f031S}.
+In each nonzero graded quotient choose a homogeneous nonzero element
+whose annihilator is maximal among such annihilators. The ideal is
+homogeneous by separating degrees and prime by testing products of
+homogeneous factors. Indeed multiplying the chosen element by a
+homogeneous nonannihilator preserves its annihilator by maximality.
+The homogeneous test suffices by taking highest nonzero degrees
+modulo the ideal. Filtering by the cyclic submodules so obtained
+terminates by Noetherianity. All factors are shifts of
+\(A/\mathfrak q_i\) with \(\mathfrak q_i\supseteq J\) prime.
+Each minimal prime occurs by localizing at it. Equivalently, for
+homogeneity of a minimal prime use \cite[Tags 00JT and 00JU,
+p.~134]{f031S}, reading \(\mathfrak q\subseteq\mathfrak p\)
+in the proof of 00JT, since the generators defining
+\(\mathfrak q\) lie in \(\mathfrak p\).
+Summing the shifted Hilbert polynomials gives
+\(d(\mathfrak q_i)\le d(J)\) and
+\[
+ e(J)=\sum_{d(\mathfrak q_i)=d(J)}e(\mathfrak q_i).
+\]
+
+Give each projective component with homogeneous prime \(\mathfrak p\)
+weight \(e(\mathfrak p)\delta^{d(\mathfrak p)}\).
+A new equation \(F\) leaves a component intact or cuts it properly.
+In the latter case the affine cone is irreducible, so each component
+of its cut drops one dimension \cite[Theorem 3.42, p.~76]{f031G}.
+This irreducibility condition matters in using the projective version
+\cite[Theorem 6.43, p.~156]{f031G}. A union of two lines cut by one
+of the lines retains a full component. For a proper cut, multiplication
+by \(F\) in \(A/\mathfrak p\) is injective, so the new Hilbert
+polynomial is \(P(t)-P(t-\delta)\) for the old polynomial \(P\).
+If \(d(\mathfrak p)=0\) the projective cut is empty.
+Otherwise its top multiplicity is \(\delta e(\mathfrak p)\), an upper
+bound for the sum over its components by the filtration formula.
+Thus the total weight never increases. It starts at \(\delta^n\)
+since the polynomial of projective space is \(\binom{t+n}n\).
+Passing to the affine chart or the torus can only discard components.
+
+Choose \(\delta\) distinct nonzero constants in \(k\) and require each
+coordinate to be one of them by the product of the corresponding
+linear factors. This gives \(\delta^n\) points. The consecutive
+integer constants in \cite[lesson 2, Exercise 6.1 and solution]{f031L}
+can repeat even if the field is infinite. Over
+\(\overline{\mathbb F}_2\), for \(\delta=3\) the roots are only
+\(0,1\), giving \(2^n\) points in affine space.
+\end{proof}
+
+\begin{lemma}[Monomial evaluations]\label{f031:zero}
+With the \(u_{ij}\) of Lemma~\ref{f031:rank}, set \(u^a=\prod_i u_i^{a_i}\) coordinatewise. For positive integers \(D,h\) with \((h+1)^m>(nD)^n\), the matrix \(((u^a)^\alpha)_{\alpha,a}\) on \(0\le\alpha_j\le D\) and \(0\le a_i\le nh\) has full row rank.
+\end{lemma}
+\begin{proof}
+Otherwise a nonzero polynomial \(P\) of total degree at most \(nD\)
+vanishes on the indicated points. In the torus let \(Z_i\) be the
+common zero set of \(P(u^a X)\) for \(0\le a_j\le ih\).
+The \(n+1\) nested sets \(Z_0,\ldots,Z_n\) all contain the identity
+and have dimensions at most \(n-1\). Two consecutive dimensions
+agree. Translate a largest component \(C\) of \(Z_{i+1}\) by all
+\(u^b\) for \(0\le b_j\le h\). Each translate lies in \(Z_i\)
+and by dimension is a component of it. By Lemma~\ref{f031:components}
+two translates coincide, so some \(u^c\), \(c\ne0\), stabilizes \(C\).
+But the nonnegative powers of \(u^c\) are dense. A Laurent polynomial
+vanishing on them gives a Vandermonde system on its distinct monomial
+values at \(u^c\), which by hypothesis are pairwise distinct.
+All coefficients vanish. Translating this dense orbit by a point of
+\(C\) gives a contradiction.
+\end{proof}
+
+\begin{proof}[Second proof of Lemma~\ref{f031:rank}]
+Suppose the logarithm rows span a space of dimension \(r\).
+Rank zero contradicts the torsion condition. Replace all coordinates
+by a common positive power to lie in the domain of the local
+exponential inverse. This preserves rank and the hypothesis.
+Take a basis \(b_t\) of the lattice generated by the logarithm rows
+over the local ring of integers. It exists since the latter ring
+is a discrete valuation ring. After one further common power
+\(\ell^s\), scale the basis accordingly so that
+\(\eta=\ell^{1/(\ell-1)}\max_{t,j}|b_{t,j}|_\ell<1\).
+The coordinates \(z(a)\) of \(\log u^a\) in this basis are integral.
+The row indexed by \(\alpha\) evaluates the function
+\[
+ z\longmapsto\exp\Big(\sum_{t,j}z_t b_{t,j}\alpha_j\Big)
+\]
+at these points. Its coefficient of \(z^\nu\) is bounded in
+absolute value by \(\eta^{|\nu|}\), since counting the multiples
+of successive powers of \(\ell\) gives
+\(v_\ell(k!)=\sum_{i\ge1}\lfloor k/\ell^i\rfloor\le k/(\ell-1)\).
+
+Take \(h=\lceil(nD)^{n/m}\rceil\), \(A=(D+1)^n\) and a nonzero
+minor \(\Delta\) of order \(A\) from Lemma~\ref{f031:zero}.
+As in Laurent \cite[Lemma 2, pp.~222--223, Lemmas 3--4,
+pp.~224--225]{f031Q}, expand by rows. Truncating the series first,
+only distinct multi-indices can contribute. At most
+\(A/2\) of them have total degree below
+\(\lfloor(A/2)^{1/r}\rfloor\), by enclosing them in a box.
+The determinant of their integral monomial evaluations has absolute
+value at most one. Taking the limit and using the ultrametric inequality
+gives \(\log|\Delta|_\ell\le-cA^{1+1/r}\) for some fixed \(c>0\)
+and all large \(D\).
+
+At each other place of the number field generated by the coordinates,
+an entry is a monomial of total degree at most \(mn^2Dh\). Bound
+it by the maximum of one and the local absolute values of the
+coordinates, raised to that degree. Only finitely many maxima
+exceed one. The determinant costs at most an additional factor \(A!\)
+at each archimedean embedding. Thus the product formula
+\cite[Theorem 7.15, p.~112]{f031A}, with the fixed local weights,
+gives \(A^{1/r}=O(Dh+\log A)\). Letting \(D\) grow gives
+\(n/r\le1+n/m\), as claimed.
+\end{proof}
+
+The Galois case goes back to Emsalem
+\cite[§2.1, p.~185, Theorem 6 and Lemma 8, pp.~195--197]{f031E}.
+In the converse direction of his proof the principal generators for
+infinitely many distinct rational primes with the same decomposition
+group \(D\) have logarithms spanning the \(D\)-fixed space. For
+\(D=1\) this gives degree-one finiteness. Tsujimura
+\cite[Proposition 1.5 and proof, p.~5, Corollary 1.6, p.~6]{f031T}
+credits Emsalem, gives the threshold \(n(n-1)\) and treats
+corestriction. We use the cyclic average from
+\cite[Proposition 3.2]{f031O} and give a bound for several
+simultaneous characters below.
+
+\begin{proposition}[Frobenius detection]\label{f031:detect}
+For \(0\ne x\in X_\ell(M)\), at most \(n(n-1)\) distinct rational primes unramified in the normal closure of \(M\) and different from \(\ell\) support a residue-degree-one prime \(v\) with \(x(\operatorname{Fr}_v)=0\), where \(n=[M:\mathbb Q]\). If \(M/\mathbb Q\) is Galois and infinitely many zero primes away from \(\ell\) over unramified rational primes have the same Frobenius \(\delta\) in \(R\), then \(e_{\langle\delta\rangle}x=0\). For any \(M\), if \(\operatorname{cor}_{M/\mathbb Q}x\ne0\), there are only finitely many zero primes away from \(\ell\) of any residue degree.
+\end{proposition}
+\begin{proof}
+Use Artin reciprocity \cite[I, Theorem 1.1, p.~20, V, Theorems
+1.7, 5.3 and 5.5, pp.~150, 178--179]{f031C}. Away from \(\ell\)
+the local units have a pro-\(p\) subgroup of finite index for
+\(p\ne\ell\). Its image is zero since any nonzero compact subgroup
+of \(\mathbb Q_\ell\) admits a quotient of order \(\ell\).
+The remaining finite image is zero by torsion-freeness,
+so an additive character is unramified there. The
+ray class sequences at powers of \(\ell\) express the maximal
+abelian quotient unramified away from \(\ell\), up to a finite class
+group and finite signs, as the product of local units above \(\ell\)
+modulo the closure of global units. Indeed their finite-level
+sequences are exact in the inverse limit by compactness, and a
+character on an open subgroup of an abelian profinite group extends
+uniquely to the whole group with values in \(\mathbb Q_\ell\)
+by multiplying the argument by the index and dividing the value by it.
+Local logarithms therefore identify
+\[
+ X_\ell(M)=(V_M/U_M)^\vee,\quad
+ V_M=M\otimes_{\mathbb Q}\mathbb Q_\ell,\qquad
+ U_M=\operatorname{span}_{\mathbb Q_\ell}\log(\mathcal O_M^\times).
+\]
+Here the logarithm is the tuple at all places over \(\ell\), and the
+dual is over \(\mathbb Q_\ell\). For \((b)=v^h\), \(h>0\), principal
+reciprocity gives
+\(\lambda_x(\log b)=-h x(\operatorname{Fr}_v)\), where
+\(\lambda_x\) is the corresponding form.
+
+Choose one zero prime of degree one for each of \(m>n(n-1)\)
+such rational primes and elements \(b_i\) as above, possible by
+class group finiteness. In a normal closure \(E\) of \(M\), all the
+ideals of the conjugates \(\sigma b_i\), indexed by embeddings
+\(\sigma:M\hookrightarrow E\), have disjoint support. In fact if
+\(R'=\operatorname{Gal}(E/\mathbb Q)\), \(H=\operatorname{Gal}(E/M)\),
+the decomposition group \(D\) above the chosen \(v_i\) lies in \(H\)
+by the degree-one and unramified conditions. The supports for fixed
+\(i\) are the disjoint sets \(gH/D\) in \(R'/D\). Valuations now
+verify the hypothesis of Lemma~\ref{f031:rank} for \(u_{i,\sigma}=
+\sigma b_i\). Over a completion of \(E\) above \(\ell\) the embedding
+coordinates split \(V_M\), and these rows of logarithms span it.
+Thus \(\lambda_x=0\), a contradiction.
+
+For \(C=\langle\delta\rangle\), \(e_Cx\) has the same evaluations
+at the designated primes, which \(C\) fixes. It descends to \(M^C\)
+as \(|C|^{-1}\operatorname{cor}_{M/M^C}x\).
+Here and below transfer on a character is the sum over cosets of
+the character on the factors obtained by moving coset representatives
+past the argument. Explicitly for \(gt_i=t_{\sigma_g(i)}h_i(g)\)
+the sum is \(\sum_i y(h_i(g))\), continuous since the permutations
+are locally constant. Replacing \(t_i\) by \(t_i a_i\) contributes
+\(y(a_i)-y(a_{\sigma_g(i)})\), summing to zero. The product identity
+\(h_i(gg')=h_{\sigma_{g'}(i)}(g)h_i(g')\) proves additivity.
+For a normal subgroup restriction of this sum gives
+the sum of the conjugates. For a restricted character the changes of
+representative telescope and give the index times the character.
+Nested transversals give transitivity. The primes below the designated
+primes have degree one since their decomposition group upstairs is
+\(C\). Restriction multiplies Frobenius evaluations by the relative
+residue degree. The first assertion gives the second.
+
+Finally lift infinitely many zeros to \(E\), discard ramified rational
+primes, and choose an infinite subset with fixed Frobenius in \(R'\).
+The second assertion kills the cyclic average of the restriction,
+hence its \(R'\)-average. Its corestriction to \(\mathbb Q\) is
+therefore zero, since restriction is injective by torsion-freeness.
+By transitivity this corestriction is
+\([E:M]\operatorname{cor}_{M/\mathbb Q}x\), proving the claim.
+\end{proof}
+
+The next count is also implicit in the theorem of Waldschmidt as
+stated in \cite[p.~182]{f031E}. Indeed any proper rational subspace
+misses every nonzero integral combination of our rows, by their
+disjoint supports. Waldschmidt's bound for the quotient by that
+subspace then bounds the entire rank over \(\mathbb Z\).
+At pp.~182 and 184 of \cite{f031E}, the reference numbered 2
+in connection with Waldschmidt points to Greenberg in the bibliography
+on p.~198. The introduction on p.~181 points to item 4, by
+Waldschmidt. We use the matrix argument.
+
+\begin{corollary}\label{f031:rankcount}
+Let \(Y\subseteq X_\ell(M)\) have dimension \(d>0\), with \(n=[M:\mathbb Q]\). There are at most \(\lfloor n(n-d)/d\rfloor\) rational primes \(p\ne\ell\) admitting a place \(v\) of \(M\) with \(M_v=\mathbb Q_p\) at which every member of \(Y\) has zero Frobenius value.
+\end{corollary}
+\begin{proof}
+For these places the full decomposition group upstairs already
+lies in \(\operatorname{Gal}(E/M)\), even if some other place over
+\(p\) ramifies. Use the same disjoint supports as in
+Proposition~\ref{f031:detect} for any \(m\) such rational primes.
+The logarithm rows annihilate the \(d\) independent forms in \(Y\),
+so their rank is at most \(n-d\). Lemma~\ref{f031:rank} gives
+\(mn/(m+n)\le n-d\), as required.
+\end{proof}
+
+\begin{proposition}[Signed summand]\label{f031:sign}
+For totally imaginary Galois \(M/\mathbb Q\) with complex conjugation \(c\in R\), the \(R\)-module \(X_\ell(M)\) embeds in \(\mathbb Q_\ell[R]\) and contains \(\mathbb Q_\ell\oplus\operatorname{Ind}_{\langle c\rangle}^R\mathrm{sgn}\). In particular the action is faithful.
+\end{proposition}
+\begin{proof}
+The normal basis theorem \cite[Theorem 5.18, p.~68]{f031F} makes
+\(V_M\) regular. By Dirichlet's logarithmic unit lattice
+\cite[Theorem 5.9, p.~88]{f031A}, the algebraic unit representation
+together with a trivial line is the permutation module on
+\(R/\langle c\rangle\). This real isomorphism descends to rational
+coefficients since the intertwining equations are rational linear
+and their determinant is nonzero somewhere, hence at a rational point.
+Extend scalars to \(\mathbb Q_\ell\). The image \(U_M\) is only a
+quotient of the algebraic unit representation. Splitting submodules
+by averaging projections, and decomposing the regular module by the
+two characters of \(\langle c\rangle\), proves the inclusions on
+dualizing. These permutation and signed permutation modules are
+self-dual. In particular \(\dim X_\ell(M)^J\le |R|/|J|\)
+for every \(J\le R\) by counting the orbits of the regular basis.
+A kernel element fixes the line of the identity coset,
+so lies in \(\langle c\rangle\), and \(c\) acts by minus one there.
+\end{proof}
+
+\subsection{Uchida's regular modules and Frobenius generation}
+
+Suppose \(\phi:G_F\to P\) is open. Choose an open normal \(U\) of
+\(G\) inside \(G_F\), and set \(A=\phi(U)\), \(N_0=\ker(\phi|_U)\),
+\(T=N_G(N_0)=G_k\). In particular \(T\) contains \(U\) and \(G_F\).
+Uchida's isomorphism theorem \cite[p.~359]{f031I} says that an
+isomorphism between the groups of two solvably closed Galois
+extensions of number fields is implemented by a unique field
+isomorphism. The direction is reversed on taking the inverse
+of that field isomorphism. In particular every open subgroup
+of \(P\) has trivial centralizer in \(P\)
+\cite[Lemma 3, p.~362]{f031I}.
+
+\begin{lemma}\label{f031:normal}
+There is a unique open extension \(\beta:T\to P\) of \(\phi|_U\). Write \(N_i=t_iN_0t_i^{-1}\), \(1\le i\le r\), for the distinct conjugates other than \(N_0\) in \(G\). Each \(H_i=\beta(N_i)\) is a nontrivial normal subgroup of \(A\).
+\end{lemma}
+\begin{proof}
+Conjugation by each \(t\in T\) on \(U/N_0=A\) is implemented by
+a unique automorphism \(\beta(t)\) of \(S\) by Uchida, applied over
+\(S^A\). Uniqueness gives multiplication and the prescribed values
+on \(U\). Continuity there gives continuity on \(T\), and the image
+contains \(A\). Normality of \(U\) gives \(N_i\triangleleft U\).
+If \(N_i\subseteq N_0\), iterated conjugation would return to \(N_0\)
+since a power of \(t_i\) lies in \(U\), forcing equality.
+\end{proof}
+
+The finite quotient must distinguish every proper subgroup of a
+cyclic group, even after discarding all the \(H_i\)-invariants.
+We follow \cite[Lemma 4.2, pp.~11--13]{f031O}, using the regular
+modules of \cite[pp.~360--362]{f031I}. The point of increasing the
+multiplicity is that the element orders stay bounded.
+
+\begin{lemma}\label{f031:amp}
+Given a finite quotient \(R_0\) of \(P\), there is a dominating quotient \(R=\operatorname{Gal}(L/\mathbb Q)\) with \(L\subset S\) totally imaginary such that for every prime \(\ell\), every cyclic \(C\le R\) and every \(D<C\) proper, some \(x\in X_\ell(L)^D\) satisfies \(e_Cx=0\) and \(x\notin\sum_{i=1}^r X_\ell(L)^{H_i}\).
+\end{lemma}
+\begin{proof}
+Choose a finite quotient \(R_1\) dominating \(R_0\), detecting a
+nonidentity element in each \(H_i\), with kernel inside \(A\) and
+fixed field of that kernel \(L_1\) containing \(\mathbb Q(i)\).
+Write \(n=|R_1|\). At each of \(m\) distinct completely split rational
+primes, available by Chebotarev \cite[VIII, Theorem 7.4, p.~259]{f031C},
+choose one place of \(L_1\). For each chosen place take an element
+of valuation one there and zero at all other places over these
+primes by weak approximation. Their \(mn\) conjugates have independent
+square classes, as the valuation matrix is a permutation matrix.
+Adjoining all their square roots gives a Galois field \(L\subset S\)
+whose relative group \(V\) is the dual of the permutation module
+\(\mathbb F_2[R_1]^m\), hence that same module by Kummer theory
+\cite[Theorem 5.30, pp.~75--76]{f031F}. No splitting is required.
+
+Every element of \(R\) has order at most \(2n\). Each \(H_i\) has
+image containing \((g_i-1)V\) for some \(1\ne g_i\in R_1\), by
+commuting a lift in its image with \(V\), which lies in the image of
+\(A\). The rank of \(g_i-1\) is \(mn(1-1/\operatorname{ord}(g_i))\).
+Similarly the orbit of complex conjugation \(c\) under \(V\) has
+size \(2^{mn/2}\). Put \(\eta=2^{-mn/2}\). The images of the \(H_i\)
+and the class \(c^R\) have size at least \(\eta^{-1}\).
+
+By Proposition~\ref{f031:sign} the sum of invariant spaces has
+dimension at most \(r\eta |R|\), using the regular representation.
+On the signed summand \(W\) the trace at the identity is \(|R|/2\),
+at a conjugate of \(c\) it is \(-|R|/(2|c^R|)\) by counting the
+fixed cosets, and elsewhere it is zero. Averaging gives
+\[
+ \left|\dim W^J-\frac{|R|}{2|J|}\right|\le \eta |R|/2 .
+\]
+Since \(e_C\) maps \(W^D\) onto \(W^C\), its kernel there has
+dimension at least \(|R|(1/(4n)-\eta)\) as \(|D|\le |C|/2\).
+Choose \(m\) with \((r+1)\eta<1/(4n)\). This works simultaneously
+for all the indicated subgroups and coefficient primes.
+\end{proof}
+
+\begin{proposition}[Generation]\label{f031:gen}
+For every odd prime \(\ell\), finite quotient \(R_0\) and \(\gamma_0\in R_0\), take \(R,L\) as in Lemma~\ref{f031:amp} and any lift \(\gamma\in R\) of \(\gamma_0\). Infinitely many active primes \(v\) of \(k\) over distinct rational primes correspond under \(\beta\) to rational primes unramified in \(L\) with a prolongation of Frobenius \(\gamma\) in \(R\), such that a Frobenius lift at \(v\) maps to a generator of \(\langle\gamma\rangle\) in \(R\).
+\end{proposition}
+\begin{proof}
+We use the averaging argument of \cite[Proposition 4.3, pp.~13--15]{f031O}.
+Passing to a normal source field allows us to average at a single
+Frobenius element. The terms outside the normalizer will be exactly
+the terms absorbed by the invariant spaces just excluded.
+
+Choose \(U'=G_{F'}\) open normal in \(G\) contained in
+\(U\cap\beta^{-1}(P_L)\). Chebotarev gives infinitely many primes
+\(w'\) of \(L\) above distinct unramified rational primes with
+Frobenius \(\gamma\). Proposition~\ref{f031:local} for
+\(\beta|_{U'}:U'\to P_L\) supplies active partners \(v'\) for all but
+finitely many. By uniqueness infinitely many \(v'\) occur. We can
+select distinct underlying rational primes unramified in \(F'\),
+with a fixed Frobenius \(\delta\) in \(G/U'\).
+Activity persists at \(v=v'|_k\). Use one source prolongation
+at both levels. The target prolongation for \(v\) restricts to \(w'\)
+on \(L\), since \(\beta(D_{v'})\subseteq\beta(D_v)\cap P_L\)
+and the prime at the \(L\)-level is unique.
+
+Set \(H=T/U'\) and \(C=\langle\gamma\rangle\). The relative
+decomposition group \(\langle\delta\rangle\cap H\) equals
+\(\langle\delta^f\rangle\) where \(f\) is the least positive power
+index returning to \(H\), the absolute residue degree of \(v\).
+Thus the image of Frobenius at \(v\) is
+\(d=\beta(\delta^f)\in C\), using the induced map \(H\to R\).
+If \(D=\langle d\rangle<C\), take \(x\) from Lemma~\ref{f031:amp}.
+Its evaluation at \(w'\) equals that of \(e_Cx\), hence is zero.
+Being unramified there, \(x\) vanishes on the whole decomposition
+group. Pullback along \(\beta|_{U'}\) gives an injection
+\(j:X_\ell(L)\to X_\ell(F')\) by openness. Now \(y=j(x)\) vanishes
+at each selected \(v'\), so \(e_{\langle\delta\rangle}y=0\) by
+Proposition~\ref{f031:detect}.
+
+By equivariance \(y\) is fixed by \(N_0\). All powers of \(\delta\)
+lying in \(H\) fix \(y\) by \(D\)-invariance. Each remaining term
+in the vanishing sum is fixed by some \(N_i\), since its exponent
+gives a conjugation outside \(T\). Thus \(y\) belongs to the sum
+of the \(N_i\)-invariants. Average a projection onto the image of
+\(j\) over the finite group \(U/U'\). Since \(N_i\subset U\), this
+projection preserves each invariant space. Applying \(j^{-1}\)
+on its image gives \(x\in\sum_i X_\ell(L)^{H_i}\), a contradiction.
+\end{proof}
+
+\begin{theorem}\label{f031:logs}
+The map \(\beta:G_k\to P\) is onto. For every odd prime \(\ell\equiv1\bmod [k:\mathbb Q]!\) one has \(\log_\ell\chi_\ell\circ\beta=\log_\ell\chi_{k,\ell}\), where \(\chi_\ell\) and \(\chi_{k,\ell}\) denote the respective cyclotomic characters.
+\end{theorem}
+\begin{proof}
+Every element of every finite quotient lies in the image by
+Proposition~\ref{f031:gen}, so compactness proves surjectivity.
+Take the quotient acting on \(\mu_\ell\) and a generator of
+\(\mathbb F_\ell^\times\) \cite[Lemma 5.9 and Theorem 5.10, pp.~65--66]{f031F}. At the resulting primes with \(Nv=p^f\),
+Proposition~\ref{f031:local} shows that \(p^f\bmod\ell\) generates
+\(\mathbb F_\ell^\times\). Therefore \(\gcd(f,\ell-1)=1\). Since
+\(f\le[k:\mathbb Q]\), the congruence on \(\ell\) forces \(f=1\).
+The same norm identity gives equality of the two logarithms on
+these Frobenius lifts, and Proposition~\ref{f031:detect} gives it
+everywhere. This is the step of \cite[Theorem 4.4, pp.~15--16]{f031O}
+that uses the residue-degree restriction.
+\end{proof}
+
+\subsection{Uniform bounds and residue characteristics}
+
+Let \(\mathcal L\) be the set of coefficient primes in
+Theorem~\ref{f031:logs}. It is infinite by Chebotarev in a cyclotomic
+field. Put \(B=\mathbb Q(i)\), \(G_K=\beta^{-1}(P_B)\), and let
+\(\beta_B:G_K\to P_B\) denote the restriction. Thus \(K/k\)
+is quadratic and \(\beta_B\) is onto. For each prime \(w\) of \(B\)
+let \(V_w\) be its active partners in \(K\) as \(\ell\) runs through
+\(\mathcal L\). Write \(M_\ell\) for the set of primes of \(B\)
+with no partner at that \(\ell\).
+
+\begin{lemma}\label{f031:fibres}
+For every prime \(w\) of \(B\) above a split rational prime \(q\), the set \(V_w\) is finite.
+\end{lemma}
+\begin{proof}
+We refine \cite[Lemma 5.1, p.~16]{f031O} by choosing the coefficient
+prime after \(w\). Compare Tsujimura \cite[Proposition 1.10(i),
+pp.~9--10]{f031T} for a general totally imaginary target with
+exceptions, and Mao \cite[Lemma 5.1, p.~15]{f031M} at finite depth. Fix \(r\in\mathcal L\) different from \(q\).
+If \((b)=w^h\), the element \(b/\bar b\) has nonzero valuation at
+\(w\), so is not torsion. Its logarithm in \(B\otimes\mathbb Q_r\)
+is nonzero and anti-invariant. As \(B\) has only finitely many
+units, the character description in Proposition~\ref{f031:detect}
+gives an anti-invariant \(\psi\in X_r(B)\) with
+\(\psi(\operatorname{Fr}_w)\ne0\). Put
+\[
+ z=\psi(\operatorname{Fr}_w)/\log_r q,\qquad
+ y=\beta_B^*(\psi-z\log_r\chi_r).
+\]
+The denominator is nonzero since \(q\) is not torsion. The expression
+in parentheses kills \(D_w\), so \(y\) vanishes at every \(v\in V_w\)
+away from \(r\), regardless of the auxiliary prime defining activity.
+The sign term has zero transfer to \(k\), as restriction of its
+transfer is the sum of the two opposite conjugates. By
+Theorem~\ref{f031:logs},
+\(\operatorname{cor}_{K/\mathbb Q} y=
+-z[K:\mathbb Q]\log_r\chi_{\mathbb Q,r}\ne0\).
+Now apply Proposition~\ref{f031:detect} and include the finitely many
+primes over \(r\).
+\end{proof}
+
+\begin{lemma}[Kummer classes]\label{f031:kummer}
+For a number field \(F\) and a finite set \(\Sigma\) of places containing infinity and the places over \(\ell\), the classes of \(H^1(G_F,\mathbb Q_\ell(1))\) unramified outside \(\Sigma\) are naturally \(\mathcal O_{F,\Sigma}^\times\otimes_{\mathbb Z}\mathbb Q_\ell\), equivariantly for field automorphisms preserving \(\Sigma\).
+\end{lemma}
+\begin{proof}
+As in \cite[Lemma 5.2, p.~17]{f031O}, take inverse limits in the
+finite Kummer isomorphisms from Hilbert 90
+\cite[II, Proposition 1.22, p.~67]{f031C}. Explicitly
+\(F^\times/F^{\times\ell^n}\to H^1(G_F,\mu_{\ell^n})\)
+sends \(a\) to \(g\mapsto g(b)/b\) for \(b^{\ell^n}=a\).
+Taking the \(\ell\)th power of a root at the next level gives
+a root at this one, and transporting the roots proves naturality
+under field isomorphisms. This gives
+\(H^1(G_F,\mathbb Z_\ell(1))=\varprojlim F^\times/F^{\times\ell^n}\).
+Indeed compatible classes have compatible cocycle representatives
+by lifting the correcting coboundary at each step. For a compatible
+family of coboundaries, compatible primitives exist by compactness
+of the product of the finite sets of choices. Continuous cocycles
+have bounded image so rational coefficients amount to inverting
+\(\ell\), also for coboundaries.
+
+Away from \(\Sigma\) the tame inertia value is the valuation times
+the character on roots of a uniformizer, since roots of units are
+unramified. These integral homomorphisms are torsion-free. At level
+\(n\), the classes with all outside valuations divisible by \(\ell^n\)
+fit into
+\[
+ 0\longrightarrow U_\Sigma/U_\Sigma^{\ell^n}
+ \longrightarrow H_n
+ \longrightarrow \operatorname{Cl}_\Sigma(F)[\ell^n]
+ \longrightarrow 0,\qquad U_\Sigma=\mathcal O_{F,\Sigma}^\times .
+\]
+The right map takes the outside divisor divided by \(\ell^n\)
+modulo principal divisors. A torsion class lifts by choosing a
+generator after multiplying its divisor by \(\ell^n\). The transition
+on the finite class group is multiplication by \(\ell\), so its
+inverse limit vanishes. Hence the desired integral classes are
+the completion of the finitely generated \(U_\Sigma\)
+\cite[Theorem 5.11, p.~90]{f031A}. All maps commute with the stated
+automorphisms, with their action on the roots of unity included.
+\end{proof}
+
+\begin{proposition}[Missed primes]\label{f031:uniform}
+For every \(\ell\in\mathcal L\), at most \(2[K:\mathbb Q]\) elements of \(M_\ell\) lie away from \(\ell\), and \(|M_\ell|\le 2[K:\mathbb Q]+2\).
+\end{proposition}
+\begin{proof}
+In Uchida's Kummer argument \cite[Proposition 1, p.~597]{f031U}
+the field over which one counts units can grow with the coefficient
+prime. Compare Tsujimura \cite[Lemma 1.8, p.~8]{f031T} and Mao
+\cite[Proposition 5.3, pp.~15--16]{f031M}. The refinement of
+\cite[Proposition 5.3, pp.~18--19]{f031O}
+is to count one character of its units, whose multiplicity depends
+only on the number of orbits of places.
+
+For finitely many missed \(w\nmid\ell\), choose \(a_w\) generating a
+positive power of \(w\). Their Kummer classes on \(P_B\) are
+independent by the distinct inertia valuations, and factor through
+\(P_B\) by Lemma~\ref{f031:closure}. Put
+\(\rho=\chi_\ell\circ\beta_B\),
+\(\varepsilon=\rho/\chi_{K,\ell}\), and
+\(G_{K'}=\ker\varepsilon\).
+By Theorem~\ref{f031:logs} the group
+\(\Delta=\operatorname{Gal}(K'/K)\) embeds in \(\mu_{\ell-1}\).
+Pullback to \(G_K\) with coefficient \(\mathbb Q_\ell(\rho)\)
+is injective on cohomology by surjectivity of \(\beta_B\).
+Restriction to \(G_{K'}\) is still injective. A cocycle trivial
+there after subtracting a coboundary descends to a cocycle on
+\(\Delta\) with invariant coefficients, hence is a coboundary by
+averaging. These two injectivity arguments hold for arbitrary
+continuous linear coefficients over \(\mathbb Q_\ell\).
+For a cocycle \(c\) with character \(\rho\),
+\(\rho(t)c(t^{-1}gt)=c(g)+(\rho(g)-1)c(t)\).
+Thus on a normal subgroup where \(\rho=\chi\), using \(\chi(t)\)
+in place of \(\rho(t)\) multiplies the restricted cohomology class
+by \(\chi(t)/\rho(t)\).
+The resulting classes with coefficient
+\(\mathbb Q_\ell(1)\) transform by \(\varepsilon^{-1}\), since
+with the extra twist \(\varepsilon\) they are invariant.
+
+If one were ramified at \(u\nmid\ell\), its nonzero inertia
+homomorphism would be nonzero on a pro-\(\ell\) Sylow subgroup
+there. The prime below in \(K\) would be active, and that Sylow
+subgroup would map into inertia at a prime of \(B\) away from
+\(\ell\) different from the missed \(w\). This contradicts
+unramifiedness of the original class there. Thus
+Lemma~\ref{f031:kummer} places the independent classes in the
+\(\varepsilon^{-1}\)-space of the units with \(\Sigma\) consisting of
+infinity and the places above \(\ell\) in \(K'\).
+For any finite Galois extension and any stable finite
+\(\Sigma\) containing infinity, the module of these units over
+\(\mathbb Q_\ell\), plus a trivial line, is
+\(\mathbb Q_\ell[\Sigma]\) by the unit lattice argument
+of Proposition~\ref{f031:sign} and the valuations at finite places,
+whose cokernel is finite by class group finiteness. Each orbit
+contributes at most one copy of this character since an eigenvector
+is determined by one coordinate. There are
+\(r_1(K)+r_2(K)+\#\{v\mid\ell\}\le2[K:\mathbb Q]\) orbits.
+This bounds every chosen finite set. At most two other primes lie
+over \(\ell\).
+\end{proof}
+
+\begin{lemma}[Simultaneous separation]\label{f031:sep}
+Let \(m,d\ge1\) be integers, \(q_j\) distinct rational primes and \(P_j\) finite sets of rational primes with \(q_j\notin P_j\), for \(1\le j\le n\). Infinitely many primes \(\ell\equiv1\bmod m\) outside these lists satisfy \(p^f\bmod\ell\notin\langle q_j\bmod\ell\rangle\) for every \(j\), \(p\in P_j\), and \(1\le f\le d\).
+\end{lemma}
+\begin{proof}
+Use distinct prime exponents \(s_j\) larger than \(m,d\) and all
+listed primes, as in \cite[Lemma 5.4, p.~19]{f031O}. In
+\(C=\mathbb Q(\mu_{m\prod_j s_j})\), each listed prime has ramification
+index at most \(m\), since the extra conductors are unramified there.
+For fixed \(j\), valuations thus give independence of
+\(\{q_j\}\cup P_j\) modulo \(s_j\)th powers. By Kummer theory
+\cite[Theorem 5.30, pp.~75--76]{f031F}, choose an automorphism over
+\(C\) fixing the \(s_j\)th root of \(q_j\) and moving the roots of
+all \(p\in P_j\). These radical extensions have coprime degrees,
+so the choices combine even for overlapping lists. The compositum
+is Galois over \(\mathbb Q\). By Chebotarev
+\cite[VIII, Theorem 7.4, p.~259]{f031C} infinitely many unramified
+primes have a prolongation with this Frobenius. They split in \(C\).
+Modulo each, \(q_j\) is an \(s_j\)th power and the other listed
+elements for that \(j\) are not, since Frobenius fixes exactly the
+roots in the prime field. In the quotient of order \(s_j\), raising
+to \(f<s_j\) preserves nontriviality.
+\end{proof}
+
+\begin{proposition}\label{f031:match}
+With at most \(2[K:\mathbb Q]\) exceptions, every prime \(w\) of \(B\) above a split rational prime \(q\) has a partner \(v\in V_w\) above \(q\).
+\end{proposition}
+\begin{proof}
+If more exceptions existed, choose \(2[K:\mathbb Q]+1\) of them.
+Group those over the same \(q_j\), and take for \(P_j\) the union
+of the rational primes below their possible partners. The sets are
+finite by Lemma~\ref{f031:fibres} and omit \(q_j\). Apply
+Lemma~\ref{f031:sep} with \(m=[k:\mathbb Q]!\) and
+\(d=[K:\mathbb Q]\), taking \(\ell\) odd. The norm identity of
+Proposition~\ref{f031:local} would place \(Nv\bmod\ell\) in
+\(\langle q_j\bmod\ell\rangle\) for any such active partner at
+\(\ell\). Thus every chosen prime is missed away from \(\ell\),
+contradicting Proposition~\ref{f031:uniform}. Grouping the two
+possible targets over the same rational prime gives the explicit
+bound in this form of \cite[Proposition 5.5, pp.~19--20]{f031O}.
+\end{proof}
+
+\subsection{Identification of the open map}
+
+\begin{proposition}\label{f031:identify}
+For ordinary restriction \(\sigma:G_k\to P\), there is a single \(a\in P\) with \(\beta=\operatorname{Ad}(a)\circ\sigma\).
+\end{proposition}
+\begin{proof}
+Following \cite[Proposition 6.1, pp.~20--21]{f031O}, we test both
+maps on the character space of a finite normal field. One fixed
+coefficient prime suffices, even as the prime witnessing activity
+varies. The signed representation then recovers the finite quotient
+from its action on the characters.
+
+Fix \(L/\mathbb Q\) finite Galois in \(S\) containing \(B\), with
+group \(R\). Take a finite Galois \(F'/\mathbb Q\) containing \(K,L\)
+such that \(\beta(G_{F'})\subseteq P_L\), by taking the core of an
+open subgroup. Fix \(r\in\mathcal L\).
+For infinitely many rational primes \(q\ne r\) split completely in
+\(F'\), Proposition~\ref{f031:match} gives \(v\) of \(K\) and \(w\)
+of \(B\) above \(q\) with \(\beta(D_v)\subseteq D_w\).
+Pass to \(v'\) of \(F'\) and \(u\) of \(L\) along these prolongations,
+so \(\beta(D_{v'})\subseteq D_u\). All residue degrees are one.
+If \(h\) lifts Frobenius at \(v'\) and \(b_q\in\widehat{\mathbb Z}\)
+is the residue exponent of \(\beta(h)\) at \(u\), then
+Theorem~\ref{f031:logs} gives
+\[
+  (b_q)_r\log_r q=\log_r q,\qquad (b_q)_r=1.
+\]
+Every \(x\in X_r(L)\) is unramified at \(u\), so
+\(x(\beta(h))=x(\operatorname{Fr}_u)\). Under \(\sigma\) the same
+\(h\) gives Frobenius at another prime above \(q\). A conjugation
+by a lift \(a\) of an element of \(R\) carries that prime to \(u\).
+The resulting equality of evaluations is simultaneous for all \(x\).
+Pullbacks depend only on \(a\bmod P_L\), since conjugation inside
+\(P_L\) acts trivially on characters. Thus infinitely many of these
+primes use one choice of \(a\).
+
+Proposition~\ref{f031:detect} makes the two pullbacks from \(X_r(L)\)
+to \(X_r(F')\) equal. Denote the common injection by \(j\), using
+openness of both underlying maps. For \(t\in G_k\), equivariance gives
+\[
+ j(\beta(t)x)=t j(x)=j(a\sigma(t)a^{-1}x).
+\]
+Since \(R\) acts faithfully by Proposition~\ref{f031:sign}, the two
+maps agree modulo \(P_L\). The set of conjugators giving agreement
+there is nonempty and closed in \(P\). Composita give the finite
+intersection property. Compactness and cofinality of these \(L\)
+give a single conjugator in \(P\).
+\end{proof}
+
+\begin{theorem}[Rigidity over the maximal prosolvable extension]\label{f031:rigid}
+For every number field \(F\subset\Omega\), every continuous homomorphism \(G_F\to P\) with open image is conjugate in \(P\) to ordinary restriction.
+\end{theorem}
+\begin{proof}
+Apply Lemma~\ref{f031:normal} and Proposition~\ref{f031:identify}.
+The original map agrees with \(\beta\) on \(G_F\) by uniqueness of the
+implementing conjugations on \(A\), since \(G_F\) normalizes \(N_0\).
+This gives \cite[Theorem 6.2, p.~21]{f031O}.
+\end{proof}
+
+\subsection{Which sets of primes are thin in Hoshi's sense?}
+
+We use Hoshi's revised proof of the cyclotomic criterion.
+The distinction between two forms of its density argument is useful.
+For a number field \(F\) and a set \(A\) of its primes of absolute
+residue degree one, let \(L(A)\subseteq\Omega\) be the compositum of
+all finite Galois extensions of \(F\) in which all but finitely many
+members of \(A\) split completely. In Hoshi's terminology
+\cite[Definition 1.7, p.~4]{f031R}, \(A\) is \emph{thin} if there
+is a strictly increasing tower of finite Galois extensions of \(F\)
+with this property at every level. The finite exceptions may depend
+on the level.
+
+\begin{proposition}\label{f031:thin}
+The set \(A\) is thin exactly when \(L(A)/F\) is infinite. For two such sets \(A,B\), one has \(L(A\cup B)=L(A)\cap L(B)\). Every infinite Galois extension of \(F\) inside \(\Omega\) occurs as \(L(A)\) for some infinite thin \(A\). In particular two thin sets need not have thin union, although every finite union of thin sets has Dirichlet density zero.
+\end{proposition}
+\begin{proof}
+The splitting property passes to finite composita and subfields.
+Every finite Galois subfield of \(L(A)\) over \(F\) is contained in
+a finite compositum, so it has the property. This proves the
+criterion by taking successively larger finite normal subfields.
+It also proves the intersection formula, since the intersection
+is Galois over \(F\).
+
+For realization, let \(L/F\) be the prescribed extension. Exhaust
+it by finite Galois layers \(L_n\) and enumerate the finite Galois
+extensions \(E_j/F\) in \(\Omega\). This is possible by countability.
+At stage \(n\), choose a fresh degree-one prime split in \(L_n\).
+For each \(j\le n\) with \(E_j\not\subseteq L\), choose another fresh
+degree-one prime split in \(L_n\) but not completely split in \(E_j\).
+Indeed \(\operatorname{Gal}(L_nE_j/L_n)\) contains an element
+nontrivial on \(E_j\), and Chebotarev
+\cite[VIII, Theorem 7.4, p.~259]{f031C} gives positive density for
+that class. Higher residue degrees contribute zero density since
+their prime sum for \(s>1\) is bounded by
+\([F:\mathbb Q]\sum_p p^{-2s}\).
+The set of all chosen primes splits with finitely many exceptions
+at each finite layer, whereas every excluded \(E_j\) fails at
+infinitely many distinct primes. Thus \(L(A)=L\).
+
+Over \(\mathbb Q\) take the two towers
+\(\mathbb Q(\mu_{2^n})\) and
+\(\mathbb Q(\mu_{3^n})^+\), where \(+\) denotes the real subfield
+and \(n\ge1\). The degrees \(2^{n-1}\) and \(3^{n-1}\) are
+coprime by \cite[Lemma 5.9 and Theorem 5.10, pp.~65--66]{f031F}.
+The infinite unions intersect in \(\mathbb Q\). Realize both as
+above and apply the intersection formula. Finally each thin set
+has upper Dirichlet density at most \(1/[L_n:F]\) at every layer
+by Chebotarev, hence zero. Finite subadditivity proves the density
+claim, as in Hoshi's revised Lemma 1.8 \cite[p.~5]{f031R}.
+\end{proof}
+
+This disproves the finite-union assertion in the December 2021
+preprint \cite[Lemma 1.8(ii), p.~4]{f031H}. Hoshi already replaced
+it in September 2022. In the proof of his Theorem 1.9
+\cite[p.~6]{f031R}, finitely many equalizers cover a density-one
+set, so one of them must be nonthin. The corrected density assertion
+gives exactly that implication.
+
+Uchida proved the case of source base field \(\mathbb Q\)
+\cite[Theorem 1, p.~598]{f031U} and uniqueness in general.
+Hoshi's criterion reduces existence to cyclotomic compatibility by
+recovering embeddings from Frobenius on the abelian quotients modulo
+two \cite[Lemma 3.3 and Theorem 3.4, pp.~11--14]{f031R}. The result
+of OpenAI removes the compatibility assumption. In Tsujimura's
+account \cite[Lemmas 1.7--1.9, Proposition 1.10 and Theorem 1.11,
+pp.~6--11]{f031T}, a primitive character module first gives equality
+of logarithms on an open subgroup. Boundedly many missed primes for
+each auxiliary prime and finiteness of the individual fibres allow
+a partition argument. For a uniform bound \(m\), choose
+\(m+1\) candidate exceptions outside the fixed exceptional set.
+Partition the progression of auxiliary primes simultaneously by
+which of these candidates occur and their partners, making one
+choice of partner per occurrence. There are finitely many cells
+and at least one candidate occurs on each cell. Lemma 1.9 gives
+an ample cell in the sense used by Tsujimura.
+Thus one candidate has a partner on an ample set, a contradiction. This is
+the uniformity step in Proposition 1.10(ii). The ample set forces
+residue and Frobenius preservation. Chebotarev then covers the
+source by finitely many conjugates of the kernel of the ratio of
+cyclotomic characters. A closed subgroup of infinite index has
+measure zero, so compatibility holds on an open subgroup.
+The next proof obtains compatibility globally by direct identification.
+
+\begin{theorem}[Uchida's conjecture]\label{f031:main}
+Let \(F_1,F_2\) be number fields and \(E_i/F_i\) Galois extensions with \(E_i\) solvably closed. Every continuous homomorphism \(\alpha:\operatorname{Gal}(E_1/F_1)\to\operatorname{Gal}(E_2/F_2)\) with open image preserves the full cyclotomic character. There is a unique field embedding \(j:E_2\hookrightarrow E_1\) satisfying \(g j=j\alpha(g)\) for every \(g\in\operatorname{Gal}(E_1/F_1)\).
+\end{theorem}
+\begin{proof}
+Choose copies inside \(\Omega\). Compose restriction from \(G_{F_1}\)
+with \(\alpha\) and then restriction to \(S\), permissible by
+Lemma~\ref{f031:closure}. The last restriction is open since its
+composite with the surjection from \(G_{F_2}\) is restriction of
+\(G\to P\) to an open subgroup. Thus the composite to \(P\) is open.
+By Theorem~\ref{f031:rigid} it is conjugate to ordinary restriction.
+All roots of unity belong to \(S\) and their automorphism group is
+abelian. Hence the cyclotomic characters agree after pullback to
+\(G_{F_1}\), and therefore on its quotient
+\(\operatorname{Gal}(E_1/F_1)\). Hoshi's criterion gives existence
+and Uchida \cite[Proposition 2, p.~600]{f031U} gives uniqueness.
+
+More explicitly, after replacing the target by the open image,
+pass to totally imaginary finite Galois levels \(K_2\) of the
+target and their corresponding source fields \(K_1\) under inverse
+image. Hoshi \cite[Corollary 2.8, Lemma 3.3 and Theorem 3.4,
+pp.~10--14]{f031R} shows that the map on abelianizations modulo
+two preserves Frobenius lifts at degree-one primes outside finitely
+many characteristics, hence comes from a unique \(K_2\hookrightarrow
+K_1\). Conjugating these embeddings gives the same maps on the
+abelianizations by equivariance, hence the same embeddings by
+uniqueness. For a larger pair of levels the two composites from
+the smaller target field to the larger source field induce the
+same map by naturality of restriction. Thus the embeddings glue.
+\end{proof}
+
+\begin{corollary}\label{f031:allplaces}
+For \(\phi:G_M\to P_N\) as in Proposition~\ref{f031:local}, there is an embedding \(j:N\to M\) such that, for every odd \(\ell\), every \(v\nmid\ell\) is active and its corresponding prime is \(v|_{j(N)}\) transported by \(j\). In particular there are no missed target primes away from \(\ell\).
+\end{corollary}
+\begin{proof}
+Theorem~\ref{f031:main} gives \(j:S\hookrightarrow\Omega\) taking
+\(N\) into \(M\), with image \(S\) by normality. On each decomposition
+group the homomorphism is local restriction, up to this identification.
+By Lemma~\ref{f031:closure} the target decomposition group is the
+full local absolute group, so the restriction embeds the absolute
+group of the finite extension \(M_v/j(N)_{v|_{j(N)}}\) into it.
+Thus inertia survives. Every prime of \(j(N)\) has a prolongation to
+\(M\). This removes the intermediate exceptional set in
+Proposition~\ref{f031:match} after the identification is proved.
+\end{proof}
+
+\begin{corollary}[The field in Hoshi's two reformulations]\label{f031:kernel}
+Let \(F\) be a number field and \(F\subseteq K\subseteq\Omega\) with \(K/F\) Galois. Then \(\operatorname{Gal}(K/F)\) is topologically isomorphic to an open subgroup of \(P\) if and only if \(K=FS\). In particular all roots of all rational primes belong to \(K\), and if \(F/\mathbb Q\) is Galois then so is \(K/\mathbb Q\).
+\end{corollary}
+\begin{proof}
+Hoshi \cite[Theorem B, pp.~2--3]{f031J}
+\cite[Theorem B, p.~3]{f031Jr} formulated the radical and
+normality conclusions, the former away from finitely many primes.
+Compose the quotient map from \(G_F\) with the given isomorphism
+and inclusion into \(P\). By Theorem~\ref{f031:rigid} its kernel is
+exactly \(G_F\cap G_S=G_{FS}\), giving the equality of fields.
+Conversely \(G_F\) has open image in \(P\) and this kernel.
+Lemma~\ref{f031:closure} gives the radicals, and the compositum
+of two Galois extensions is Galois.
+\end{proof}
+
+\subsection{Testing openness by restriction}
+
+Write \(\mathbb Q^{(j)}\subset S\) for the fixed field of the \(j\)th
+closed derived subgroup of \(G\), starting with \(G\) at index zero,
+and \(P^j=\operatorname{Gal}(\mathbb Q^{(j)}/\mathbb Q)\). Thus \(P^2\)
+is the maximal metabelian quotient. Mao
+\cite[Theorems 2 and 3, p.~4, Theorems 3.2 and 5.7, pp.~8, 18]{f031M}
+obtains a cyclotomic criterion for finite derived length and proves
+automatic compatibility for maps to \(P^4\) whose image in \(P^2\)
+is open. The proof uses Tsujimura's auxiliary module and the
+passage from logarithmic to full compatibility of \cite[§§5--6]{f031O}.
+For the infinite extensions one can test openness itself.
+
+\begin{corollary}[Openness and the metabelian quotient]\label{f031:meta}
+For the fields of Theorem~\ref{f031:main} and a continuous homomorphism \(\alpha\) of the indicated groups, the following are equivalent. The image is open. Its restriction to \(\mathbb Q^{(2)}\) is open in \(P^2\). The two cyclotomic characters agree after pullback to some open subgroup of the source. There exists an equivariant field embedding \(j:E_2\hookrightarrow E_1\). When these conditions hold, the image has index \([F_1\cap j(E_2):j(F_2)]\).
+\end{corollary}
+\begin{proof}
+An open image stays open on restriction, as in the proof of
+Theorem~\ref{f031:main}. Apply Mao's Theorem 3 to the composite
+\(G_{F_1}\to\operatorname{Gal}(E_1/F_1)\to
+\operatorname{Gal}(E_2/F_2)\to P^4\) to obtain equality of
+cyclotomic characters on the entire source.
+
+Conversely suppose compatibility holds on an open subgroup \(U\).
+Replace \(U\) by its intersection with the stabilizer of \(i=\sqrt{-1}\).
+Write \(K=E_1^U\) and \(L=E_2^{\alpha(U)}\), so both contain \(i\).
+For every finite intermediate field \(F_2\subseteq M\subseteq L\)
+containing \(i\), apply Hoshi's Lemma 3.3(ii) and Corollary 2.8
+\cite[pp.~10--13]{f031R} to the map
+\(U\to\operatorname{Gal}(E_2/M)\). Neither assertion assumes
+openness. They give an embedding \(M\hookrightarrow K\).
+Thus the degrees of the finite layers of \(L\) are bounded by
+\([K:\mathbb Q]\), so one of maximal degree equals \(L\).
+The compact image \(\alpha(U)\) is closed, hence open by the
+Galois correspondence. Theorem~\ref{f031:main} now applies.
+
+Finally an equivariant embedding gives compatibility on the roots
+of unity. Its identification of \(E_2\) with \(j(E_2)\) carries
+the fixed field of the image onto \(F_1\cap j(E_2)\), proving
+the formula.
+\end{proof}
+
+\subsection{Testing one layer of rational radicals at a time}
+
+Fix a finite Galois field \(A/\mathbb Q\). Take two sets of
+rational primes \(\mathcal P,\mathcal Q\) with the following
+property. For every finite Galois \(L/\mathbb Q\) containing \(A\)
+and every \(g\in\operatorname{Gal}(L/A)\), each set contains
+infinitely many primes unramified in \(L\) with Frobenius
+conjugate to \(g\). The sets may coincide. One can take all
+primes, or just those split completely in \(A\). One can even
+take the same set with convergent reciprocal sum for both.
+List the countably many pairs \((L,g)\) with infinite repetition.
+By Chebotarev \cite[VIII, Theorem 7.4, p.~259]{f031C} choose at
+step \(i\) a new such prime exceeding \(2^i\).
+
+For each odd prime \(\ell\), define
+\[
+ D_{\mathcal Q}(\ell)=
+ \mathbb Q(\mu_\ell,q^{1/\ell}\mid q\in\mathcal Q)
+ \subset \mathbb Q^{(2)},\qquad
+ T_\ell=\operatorname{Gal}(D_{\mathcal Q}(\ell)/\mathbb Q(\mu_\ell)).
+\]
+Write \(D(\ell)\) when all rational primes are used.
+By Kummer theory \cite[Theorem 5.30, pp.~75--76]{f031F},
+\(T_\ell\) is a product of additive groups \(\mathbb F_\ell\),
+one translation coordinate for each \(q\). Indeed valuations
+give independence even at \(q=\ell\), whose ramification index
+is \(\ell-1\) \cite[Proposition 6.2, pp.~96--98]{f031A}.
+For a subgroup \(J\) of \(P\) write
+\[
+ Y_\ell(J)=T_\ell\cap J|_{D_{\mathcal Q}(\ell)},\qquad
+ r_\ell(J,\Sigma)=\dim_{\mathbb F_\ell}
+ \operatorname{pr}_\Sigma Y_\ell(J)
+ \quad(\Sigma\subseteq\mathcal Q).
+\]
+Here \(\operatorname{pr}_\Sigma\) retains the coordinates in
+\(\Sigma\). An infinite rank means arbitrarily large ranks on
+finite lists, since any finite independent family stays independent
+on some finite list, by testing all its nonzero linear combinations.
+Each finite test uses only \(\mathbb Q(\mu_\ell)\) and the displayed
+radicals on that list. Indeed membership in the translation group
+is tested on \(\mu_\ell\) alone. Put
+\[
+ \mathcal R_\ell=\{q\in\mathcal Q:
+ q\bmod\ell^2\text{ generates }(\mathbb Z/\ell^2)^\times\}.
+\]
+This choice makes the scalar Frobenius generate the unit group at
+every height. For such \(q\), the valuation of
+\(q^{(\ell-1)\ell^j}-1\) is \(j+1\) at \(\ell\) for \(j\ge0\),
+by induction using the binomial theorem and oddness of \(\ell\).
+A generator modulo \(\ell^2\) exists since, among the lifts of a
+generator modulo \(\ell\), just one is an \((\ell-1)\)st root of
+unity modulo \(\ell^2\) by Hensel's lemma.
+
+Hoshi \cite[Theorem 2.7, pp.~10--11]{f031Jr} assumes openness and
+tests containment of radicals in the fixed field of the kernel.
+Here we test the image on the target side and deduce openness.
+We prove that no joint image condition for different \(\ell\)'s is
+necessary. The argument adapts the primitive character module of
+Tsujimura \cite[Lemma 1.7, pp.~6--8]{f031T} as developed by Mao
+\cite[Theorem 4.3, pp.~10--14]{f031M}. Two points require care.
+The cyclotomic image at higher powers of \(\ell\) might be proper.
+Also pullback of additive characters need not be known to be injective.
+
+\begin{lemma}[Primitive characters without a scalar hypothesis]\label{f031:primitive}
+Let \(M/\mathbb Q\) be finite Galois of degree \(n\), and let \(\ell\) be an odd prime with \(\exp\operatorname{Gal}(M/\mathbb Q)\mid\ell-1\). Let \(\pi:G_M\to P\) be continuous. If \(r_\ell(\pi(G_M),\mathcal R_\ell)\) is infinite then \(\log_\ell\chi_\ell\circ\pi=\log_\ell\chi_{M,\ell}\).
+\end{lemma}
+\begin{proof}
+We obtain the translations needed for the primitive character
+module by killing the conjugate scalar characters. This costs
+only finitely many dimensions. A separate use of infinite rank
+provides enough target Frobenius elements to detect that module.
+
+Indeed the local part of Proposition~\ref{f031:local} applies
+without openness. Infinitely many primes of \(\mathcal R_\ell\)
+are targets of active primes of \(M\). Otherwise, after deletion
+of finitely many coordinates, the translation image on the
+remaining missed primes would still have infinite rank. Pulling
+back their radicals to the subgroup fixing \(\mu_\ell\) on the
+target would then give an infinite elementary abelian extension
+unramified outside \(\ell\), impossible by the last paragraph of
+that proof. Compare Mao \cite[Lemma 4.2, p.~10 and
+Proposition A.1, pp.~19--20]{f031M}, who uses infinite rank
+for a corestriction identity at derived length three.
+
+Put \(\lambda=\chi_\ell\circ\pi\), \(U=\ker(\lambda\bmod\ell)\)
+and \(\mathcal D=\bigcap_{g\in G}g(\ker\lambda)g^{-1}\).
+We need a normal subgroup of \(G\) giving a full cyclic translation
+group at every height. Commutators could lose a factor of \(\ell\)
+when all residual scalars are trivial. Instead, \(G_M/\mathcal D\)
+embeds as a closed subgroup of \((\mathbb Z_\ell^\times)^n\)
+by the \(n\) conjugate characters. Every elementary abelian
+\(\ell\)-quotient of \(U/\mathcal D\) has dimension at most \(n\).
+Indeed the intersection with the principal units has index
+prime to \(\ell\) and logarithms identify it with a closed submodule
+of \(\mathbb Z_\ell^n\). Hence the translation image of
+\(\mathcal D\) on \(\mathcal R_\ell\) has codimension at most \(n\)
+in that of \(U\), so still has infinite rank. Choose
+\(q\in\mathcal R_\ell\) on which this image is nonzero.
+
+Let \(\rho\) be the difference of the two logarithms. It takes
+values in \(\mathbb Z_\ell\). Its conjugates under \(G\) form a
+finite set since \(M/\mathbb Q\) is Galois. Choose \(b\ge1\)
+so that distinct members remain distinct modulo \(\ell^b\), by
+testing one group element per unequal pair. Put
+\[
+ R_b=\mathbb Q(q^{1/\ell^b}),\quad
+ E=R_b(\mu_{\ell^b}),\quad
+ \operatorname{Gal}(E/\mathbb Q)=V\rtimes C,\qquad
+ V=\mathbb Z/\ell^b,\quad C=(\mathbb Z/\ell^b)^\times .
+\]
+We use the positive real radical, with stabilizer \(C\).
+The polynomial \(X^\ell-q\) is irreducible by Eisenstein
+\cite[Proposition 3.53, p.~66]{f031A}. Its positive real root
+generates a nonnormal field because the other roots are nonreal.
+Thus the abelian cyclotomic field contains no \(\ell\)th root
+of \(q\), and Kummer theory gives the full translation group
+\(V\), on which \(C\) acts by multiplication. The image of
+\(\mathcal D\) lies in \(V\) and surjects onto \(V/\ell V\)
+by the choice of \(q\). It therefore equals \(V\). Consequently
+the image of \(G_M\) is \(V\rtimes C'\) for some \(C'\le C\),
+possibly trivial.
+
+Write \(R_0=\mathbb Q\). The dimension formula in the proof of
+Proposition~\ref{f031:detect} and Dirichlet's theorem give
+\[
+ \dim X_\ell(R_b)\ \ge\ (\ell^b+1)/2\ >\
+ \ell^{b-1}\ \ge\ \dim X_\ell(R_{b-1})
+\]
+since \(R_b\) has one real embedding. Choose a nonzero character
+in the kernel of corestriction to \(R_{b-1}\) and restrict it to
+\(E\), obtaining \(0\ne y\in X_\ell(E)^C\). Summing its conjugates
+under \(V[\ell]\) gives zero, by the coset formula for transfer
+since these translations represent the embeddings over
+\(R_{b-1}\). Thus
+\[
+ W_0=\mathbb Q_\ell[V]y\simeq\mathbb Q_\ell(\zeta_{\ell^b}).
+\]
+In fact the \(\ell\)-term sum is the cyclotomic polynomial
+\(\Phi_{\ell^b}\) of a generator of \(V\), irreducible by Eisenstein
+after translation by one. Under \(y\mapsto1\), the translations
+multiply by roots of unity and \(C\) acts by field automorphisms.
+In particular \(W_0\) is irreducible over \(\mathbb Q_\ell[V]\),
+faithful for \(V\rtimes C\), and has a one-dimensional \(C\)-fixed space.
+
+Take a finite Galois extension \(F/\mathbb Q\) containing \(M\)
+such that \(\pi(G_F)\subseteq P_E\), by taking the core of the
+kernel of the action on \(E\). Write
+\(\Gamma=\operatorname{Gal}(F/\mathbb Q)\),
+\(H=\operatorname{Gal}(F/M)\) and
+\(\theta:H\to V\rtimes C'\) for the surjection.
+Pullback \(j:X_\ell(E)\to X_\ell(F)\) is \(H\)-equivariant.
+Use the infinitely many active targets in \(\mathcal R_\ell\),
+omitting primes ramified in \(E\). Their Frobenius elements have
+the form \((t,u)\) with \(u\) a generator of \(C\).
+As \(u-1\) is a unit, conjugation by the translation
+\(t/(u-1)\) gives \((0,u)\). Since \(\theta(H)\) contains
+\(V\), we can arrange the resulting prolongation \(w\) by
+conjugation from \(G_M\). Thus the decomposition group at \(w\)
+is \(C\). Pass to an infinite subset with \(u\) fixed.
+As in Proposition~\ref{f031:gen}, retain infinitely many distinct
+source rational primes \(p\) unramified in \(F\) with the same
+Frobenius \(\delta\in\Gamma\) at the chosen places \(v'\) of \(F\).
+
+Put \(c=|C|\), \(\Delta=\langle\delta\rangle\), and let \(f\)
+be the order of \(\delta\bmod H\). Then \(f\mid\exp\operatorname{Gal}(M/\mathbb Q)\mid c\).
+Local containment and the norm identity show
+\(\theta(\delta^f)\in C\) with scalar \(p^f\bmod\ell^b\).
+It follows that \(\theta(\delta^c)=1\) and \(\delta^c\) fixes
+\(j(W_0)\). For each \(x\in X_\ell(E)\) one has
+\[
+ j(x)(\operatorname{Fr}_{v'})
+ =\frac{\log_\ell Nv'}{\log_\ell Nw}\,x(\operatorname{Fr}_{w}).
+\]
+Indeed the image of the source Frobenius lies over \(E\) in
+the indicated decomposition group and its \(\ell\)-component of
+residue exponent is the displayed ratio by tame conjugation.
+Both logarithms are nonzero.
+
+The right side vanishes for \(x\in\ker e_C\). For \(0\ne x\in W_0^C\)
+it is nonzero at all but finitely many chosen primes by descent to
+the degree-one primes of \(E^C\) and Proposition~\ref{f031:detect}.
+Thus \(j\) is nonzero on \(W_0\) and injective there by irreducibility
+under \(V\). Write \(W=j(W_0)\). The same evaluations, unchanged by
+averaging over \(\Delta\) on the left, show that \(e_\Delta\) on \(W\)
+has rank one. Indeed Proposition~\ref{f031:detect} kills the averages
+of the codimension-one subspace \(j(W_0\cap\ker e_C)\), while the fixed
+line on the right gives nonzero evaluations.
+
+Here is the descent of the module in Tsujimura's Claim 1.7.C.
+The image \(D\) of \(\mathcal D\) in \(\Gamma\) is normal in
+\(\Gamma\), lies in \(H\), and satisfies \(\theta(D)=V\).
+After scalar extension to \(\overline{\mathbb Q}_\ell\), choose a
+\(D\)-eigenvector \(u\) of \(W\) with \(e_\Delta u\ne0\).
+Rescale it to make \(z=e_\Delta u\) rational over \(\mathbb Q_\ell\),
+using rank one. Then \(Z=\mathbb Q_\ell[D]z\) is \(\delta\)-stable.
+Over the algebraic closure it lies in the span of the \(c\) vectors
+\(\delta^j u\), \(0\le j<c\), since \(\delta^c u=u\) and each is
+a \(D\)-eigenvector. All their characters have order \(\ell^b\)
+by normality and primitivity. Some element of \(D\) therefore has
+a primitive \(\ell^b\)th root as eigenvalue on \(Z\), forcing
+\(\dim Z\ge c\) by the same Eisenstein argument. Equality puts
+\(u\) in the scalar extension of \(Z\cap W\). Thus \(Z=W\) by
+irreducibility and dimension.
+
+Consequently \(\delta\) preserves the kernel of the \(H\)-action
+on \(W\), which is \(\ker\theta\). The resulting automorphism of
+\(V\rtimes C'\) preserves \(V\) by normality of \(D\). It fixes
+the scalar quotient pointwise since \(\operatorname{Aut}(V)\)
+is abelian and the conjugation action of \(C'\) on \(V\)
+is faithful. Hence the action of
+\(\delta\) preserves \(\chi_\ell\circ\pi\bmod\ell^b\), and thus
+\(\rho\bmod\ell^b\), since the unit logarithm respects this
+congruence. By choice of \(b\) it fixes \(\rho\). Yet the
+restriction of \(\rho\) to \(G_F\) vanishes on the selected
+Frobenius lifts by the norm identity. Its \(\Delta\)-average is
+zero by Proposition~\ref{f031:detect}. Invariance and injectivity
+of restriction for additive characters finish the proof.
+\end{proof}
+
+The logarithm argument needs infinitely many translations for
+each separate coefficient prime. To match residue characteristics,
+one finite list of radicands per finite normal field suffices.
+
+\begin{theorem}[A test by rational radicals]\label{f031:radicals}
+Let \(J\) be the image in \(P\) of the continuous homomorphism
+\(\alpha\) in Corollary~\ref{f031:meta}, and put
+\[
+ R=r_1(F_1)+r_2(F_1)+[F_1:\mathbb Q]+1 .
+\]
+The image of \(\alpha\) is open if and only if there is an integer
+\(a\ge1\) with the following properties, where admissible means
+\(\ell\in\mathcal P\) and \(\ell\equiv1\bmod a\).
+\begin{enumerate}
+\item For every sufficiently large admissible \(\ell\),
+\(r_\ell(J,\mathcal R_\ell)\) is infinite.
+\item For every finite Galois \(L/\mathbb Q\) there is a finite
+list \(\Sigma\) of primes in \(\mathcal Q\) split completely in
+\(L\) with \(r_\ell(J,\Sigma)\ge R\) for all sufficiently large
+admissible \(\ell\), with threshold allowed to depend on \(L\).
+\end{enumerate}
+In particular it suffices that \(Y_\ell(J)\) have uniformly bounded
+codimension in \(T_\ell\) for all sufficiently large admissible
+\(\ell\). In the open case \(J\) surjects on
+\(\operatorname{Gal}(D(\ell)/\mathbb Q)\) for every sufficiently
+large prime \(\ell\).
+\end{theorem}
+\begin{proof}
+We first check necessity by disjointness. For sufficiency, the
+first condition gives logarithmic compatibility, so the unit
+multiplicities in Proposition~\ref{f031:uniform} bound the
+translation rank on missed primes. The second condition then
+supplies a long enough finite list to force a match in any
+prescribed splitting field.
+
+When the image is open, \(J\) contains the stabilizer of
+a finite normal field \(N/\mathbb Q\) in \(S\). For all sufficiently
+large \(\ell\) the intersection \(D(\ell)\cap N\) is trivial over
+\(\mathbb Q\). Indeed its degree is prime to \(\ell\), so the
+normal \(\ell\)-group of translations fixes it. It lies in
+\(\mathbb Q(\mu_\ell)\), totally ramified at \(\ell\) by Eisenstein,
+whereas \(N\) is unramified there. Thus all translations are
+available. For large \(\ell\) the set \(\mathcal R_\ell\) is
+infinite, since \(A\) is disjoint from \(\mathbb Q(\mu_{\ell^2})\)
+by the same ramification argument and a generator can be prescribed
+on the latter field. There are also infinitely many primes of
+\(\mathcal Q\) split in \(AL\). Thus one may take \(a=1\).
+More generally a codimension bound \(d\) alone implies both rank
+conditions, using any \(R+d\) such split primes in the second.
+
+Conversely, take a finite normal field \(M/\mathbb Q\) containing
+\(F_1\) and put \(n=[M:\mathbb Q]\). Compose
+\(G_M\to\operatorname{Gal}(E_1/F_1)\) with \(\alpha\) and restriction
+to \(S\), obtaining \(\pi:G_M\to P\). Use sufficiently large primes
+\(\ell\in\mathcal P\), \(\ell\equiv1\bmod an\), of which there
+are infinitely many by taking the identity on \(A(\mu_{an})\).
+The index of \(\pi(G_M)\) in \(J\) is at most \([M:F_1]\).
+On restriction to \(D_{\mathcal Q}(\ell)\), its intersection with
+\(T_\ell\) therefore equals that of \(J\), since the index there
+is a power of \(\ell\) bounded by \([M:F_1]\).
+The first condition and Lemma~\ref{f031:primitive} give logarithmic
+compatibility at each such \(\ell\). It holds already on
+\(G_{F_1}\) since restriction to \(G_M\) is injective on additive
+characters. Denote the map to \(P\) on \(G_{F_1}\) by \(\pi_1\).
+
+We claim that any finite list \(\Sigma\) of primes of \(\mathcal Q\)
+away from \(\ell\) missed by active partners in \(M\) satisfies
+\(r_\ell(J,\Sigma)<R\). These primes are also missed in \(F_1\),
+since an infinite inertia image stays infinite on restriction to
+\(G_M\). Put \(\lambda=\chi_\ell\circ\pi_1\),
+\(U=\ker(\lambda\bmod\ell)\). Restrict the pulled-back integral
+Kummer cocycles for the list to \(\ker\lambda\). There they
+are homomorphisms and even rational coboundaries vanish.
+Their reductions on \(U\) give the specified translations.
+If \(\lambda\bmod\ell\) is nontrivial, commutation with a lift
+of a nonidentity scalar multiplies these translations by that
+scalar minus one, so the reductions still have rank
+\(r_\ell(J,\Sigma)\) on \(\ker\lambda\). In general restriction
+loses at most one dimension because \(U/\ker\lambda\) embeds in
+the procyclic principal units.
+
+Select a basis among the restricted reductions. A rational linear
+relation in cohomology among the corresponding classes, scaled to
+integral coefficients with at least one unit, would contradict that
+independence on \(\ker\lambda\). Apply the unramifiedness and
+unit multiplicity arguments of Proposition~\ref{f031:uniform} over
+\(F_1\), twisting away \(\varepsilon=\lambda/\chi_{F_1,\ell}\).
+The number of independent classes is bounded by the number of
+orbits of places at infinity and over \(\ell\), at most \(R-1\).
+When \(\lambda\bmod\ell\) is trivial, \(\varepsilon\) is the inverse
+Teichmüller lift of the residual cyclotomic character by logarithmic
+compatibility and uniqueness of that lift
+\cite[Remark 7.36, p.~122]{f031A}.
+It is nontrivial on inertia at every place above \(\ell\), since
+\(\ell\) is large and unramified in \(F_1\), so
+\(\Phi_\ell(1+X)\) stays Eisenstein at each such place. These orbits contribute
+nothing to the \(\varepsilon^{-1}\)-space, as the stabilizer acts
+trivially on the corresponding coordinate. This saves at least one
+dimension and offsets the possible loss, proving the claim.
+
+For all but finitely many rational primes \(q\) split in \(B=\mathbb
+Q(i)\) the set of possible active partners over all these \(\ell\)
+is finite. To see this without surjectivity onto \(B\), take
+\(G_K=\pi^{-1}(P_B)\) and fix one large \(r\in\mathcal P\)
+with \(r\equiv1\bmod an\) as above.
+Following Mao \cite[Lemma 5.1, p.~15]{f031M}, choose \(0\ne\psi\)
+in the kernel of
+\[
+ X_r(B)\xrightarrow{\pi^*}X_r(K)
+        \xrightarrow{\operatorname{cor}_{K/\mathbb Q}}X_r(\mathbb Q),
+\]
+possible by dimensions. At each prime \(w\) above a split \(q\ne r\),
+apart from finitely many exceptions, its Frobenius value is nonzero
+by Proposition~\ref{f031:detect}. Now use
+\(z=\psi(\operatorname{Fr}_w)/\log_r q\) as in
+Lemma~\ref{f031:fibres}. The pullback of
+\(\psi-z\log_r\chi_r\) has nonzero corestriction, so only finitely
+many primes of \(K\) can be partners of \(w\). Each partner in \(M\)
+lifts to such a partner at one of the two \(w\)'s, since restriction
+to a subgroup of finite index preserves the infinite inertia image.
+
+For each finite Galois \(L/\mathbb Q\) there are infinitely
+many primes of \(\mathcal Q\) split in \(L\) with a partner in
+\(M\) of the same residue characteristic. Otherwise enlarge
+\(L\) by \(B\) and by cyclotomic fields ramified at all the finitely
+many matches and exceptional primes just described, using
+\(\mathbb Q(\mu_{q^2})\) for each excluded \(q\).
+Apply the second condition to this enlarged field. Each prime
+of the resulting finite list has only finitely many possible
+partners, all with different characteristic.
+Apply Lemma~\ref{f031:sep} to the finite lists of possible
+source characteristics with modulus \(an\) and degree bound \(n\).
+We can choose the separating prime in \(\mathcal P\).
+In that proof take the exponents \(s_j>[A:\mathbb Q]\) as well.
+Over the cyclotomic field \(C\) of that lemma, the compositum of
+radical extensions has degree prime to \([AC:C]\). The chosen
+automorphism extends fixing \(A\), and the property of \(\mathcal P\)
+provides arbitrarily large separating primes.
+Choose one beyond the threshold in the second condition for
+this list. The norm identity then forces every prime on the
+list to be missed for that coefficient, contradicting the rank
+bound just proved.
+
+Apply the proof of Proposition~\ref{f031:identify} with
+\(\pi:G_M\to P\), using primes of \(\mathcal Q\) split completely in \(AF'\).
+The matched partners are now in \(M\). In the equality of the two
+pullbacks the one from ordinary restriction is injective by
+finiteness of \(F'/L\), so the other is injective as well.
+Hence \(\pi\) is conjugate to ordinary restriction. Its action on
+roots of unity is the usual one. The image of \(G_M\) in the source
+of \(\alpha\) is open. The fixed-field argument in
+Corollary~\ref{f031:meta} now proves openness of the full image.
+\end{proof}
+
+This also gives another proof of the metabelian implication in
+Corollary~\ref{f031:meta}. An open image in \(P^2\) contains the
+stabilizer of a finite normal subfield of \(\mathbb Q^{(2)}\).
+The intersection argument above gives surjectivity on \(D(\ell)\)
+for every sufficiently large \(\ell\). The converse direction of
+Theorem~\ref{f031:radicals} uses only the fixed-field implication
+of the corollary, which follows from Hoshi independently of Mao's
+finite-step theorem.
+
+\subsection{Consequences and limiting cases}
+
+The exercises of \cite{f031L} isolate some hypotheses of the
+argument. For instance, a character with zero transfer can vanish
+at all inert primes away from its coefficient prime. At that
+prime even the meaning of the evaluation changes.
+
+\begin{corollary}[Solvably closed fields, Exercises 7.1--7.5]\label{f031:ex1}
+The group \(P\) has no nontrivial finite normal subgroup and has full
+cyclotomic image. The maximal abelian extension of \(\mathbb Q\)
+admits a cyclic cubic extension by adjoining \(\sqrt[3]2\).
+For a number field \(M\subseteq S\) the ordinary restriction
+\(G_M\to P_M\) preserves the place and the residue exponent at every \(v\nmid\ell\), all of
+which are active for odd \(\ell\). The pro-\(\ell\) Sylow of
+\(\widehat{\mathbb Z}\) is \(\mathbb Z_\ell\). That of
+\(\mathbb Z_p^\times\), for odd \(p\), is \(1+p\mathbb Z_p\)
+if \(\ell=p\) and the \(\ell\)-primary part of \(\mu_{p-1}\) otherwise.
+\end{corollary}
+\begin{proof}
+A finite normal subgroup centralizes the open kernel of the
+conjugation action on it, so is trivial by Uchida
+\cite[Lemma 3, p.~362]{f031I}. Restriction onto each cyclotomic
+group is surjective by \cite[Theorem 5.10, pp.~65--66]{f031F}.
+Take the inverse limit. The cubic field generated by the real
+root is nonnormal by Eisenstein and the other roots are nonreal.
+It cannot lie in the maximal abelian extension, which already
+contains \(\mu_3\), so Kummer theory gives degree three.
+Lemma~\ref{f031:closure} identifies decomposition groups including
+inertia and the residue action. Finally use the prime factors of
+\(\widehat{\mathbb Z}\) and the Teichmüller splitting
+\cite[Remark 7.36, p.~122]{f031A}, whose principal units form a
+pro-\(p\) group.
+\end{proof}
+
+\begin{corollary}[Counting components, Exercises 6.1--6.5]\label{f031:ex2}
+In the notation of Lemma~\ref{f031:components}, for \(n,\delta\ge1\)
+a nonzero form of degree \(\delta\) has
+\((d,e)=(n-1,\delta)\) for its principal ideal.
+An ideal generated by \(r\le n\) independent linear forms gives
+\((n-r,1)\). Radicals of homogeneous ideals are homogeneous.
+The sharp affine and torus counts agree, although restriction to
+the torus can discard an entire component.
+\end{corollary}
+\begin{proof}
+The Hilbert polynomials are respectively
+\(\binom{t+n}n-\binom{t+n-\delta}n\) by injection under multiplication,
+and \(\binom{t+n-r}{n-r}\) after a linear change of coordinates.
+Take their leading terms, cf.\ \cite[Theorem 6.41 and Example 6.43, p.~155]{f031G}. If \(n=0\) the first difference is zero
+and the convention instead gives \((-1,0)\).
+The radical is the intersection of the homogeneous minimal primes
+in the filtration proof. Distinct nonzero roots give the sharp grids
+there. The common zero set of \(X_1\) and \(X_1X_2\) in the affine
+plane is a line disjoint from the torus.
+\end{proof}
+
+\begin{corollary}[Logarithmic rank, Exercises 7.1--7.5]\label{f031:ex3}
+Rows \((x_i,x_i)\) of nontorsion local units give logarithmic rank one.
+Under the independence hypothesis of Lemma~\ref{f031:rank} a nonempty
+one-column matrix has rank one and a \(3\times2\) matrix has rank two.
+The least sum of \(A\) distinct nonnegative integers is \(A(A-1)/2\).
+For odd \(\ell\), \(v_\ell(u-1)=k\ge1\) and \(s\ge0\), with
+\(u\in\mathbb Z_\ell^\times\) and \(k,s\) integers, one has
+\(v_\ell(\log u)=k\) and
+\(|\log(u^{\ell^s})|_\ell=\ell^{-s}|\log u|_\ell\).
+\end{corollary}
+\begin{proof}
+The local logarithm on units has torsion kernel by its inverse
+on a subgroup of finite index \cite[VII, proof of Proposition 6.8,
+p.~218]{f031C}. The diagonal gives a nonzero line, violating
+independence by the exponent pair \((1,-1)\). For one column the
+first entry suffices. For two use \(3>2(2-1)\).
+In increasing order the \(j\)th integer is at least \(j-1\), with
+simultaneous equality possible, giving the sum and hence the
+coarser \(A^2/8\) for \(A\ge2\).
+In the logarithm series the term of degree \(j\ge2\) has valuation
+\(jk-v_\ell(j)>k\) since \(v_\ell(j)\le\log_3 j<j-1\).
+The first term determines the valuation. The power formula follows
+by additivity of logarithms.
+\end{proof}
+
+\begin{corollary}[Additive characters, Exercises 6.1--6.5]\label{f031:ex4}
+The space \(X_\ell(\mathbb Q)\) is spanned by the cyclotomic logarithm
+with nonzero value \(\log_\ell p\) at \(p\ne\ell\).
+For \(B=\mathbb Q(i)\) the space \(X_\ell(B)\) is the sum of
+a trivial and a sign line. The sign line has zero transfer to
+\(\mathbb Q\) and zero Frobenius values at primes over
+\(p\equiv3\bmod4\) with \(p\ne\ell\).
+For \(H=n\widehat{\mathbb Z}\) of index \(n\), transfer of an
+additive character \(y\) of \(H\) is \(g\mapsto y(ng)\).
+\end{corollary}
+\begin{proof}
+Use Proposition~\ref{f031:detect}. In both fields units are finite,
+so the full local dual occurs. Frobenius acts by the \(p\)th power,
+and the positive integer \(p>1\) is nontorsion.
+The nontrivial automorphism of \(B\) negates a sign character and
+fixes the unique prime over an inert \(p\). This forces zero
+evaluation at residue degree two. Restricting the transfer gives
+the sum of opposite conjugates, hence the transfer is zero.
+Thus neither the degree-one nor the nonzero-transfer criterion
+applies. At an inert \(p=\ell\) the sign character is ramified,
+as explained in the appendix. Finally the representatives
+\(0,\ldots,n-1\) contribute just \(y(n)\) at \(1\).
+Continuity gives the formula, which gives multiplication by \(n\)
+for restriction followed by transfer as well as in reverse order.
+\end{proof}
+
+\begin{corollary}[Normalizer and generation, Exercises 5.1--5.5]\label{f031:ex5}
+For ordinary restriction, \(T=G\), \(\beta\) is restriction
+and logarithms agree for every \(\ell\).
+In Lemma~\ref{f031:amp} the group \(R\) is solvable and \(L\)
+totally imaginary. The rank of \(g-1\) on \(\mathbb F_2[R_1]\)
+is \(n-n/d\) for \(d=\operatorname{ord}(g)\), \(n=|R_1|\).
+At an unramified prime in the generation argument the residue
+degree over the rational prime is the index of the intersection
+of its cyclic decomposition group with the subgroup fixing the
+intermediate field.
+\end{corollary}
+\begin{proof}
+The kernel \(U\cap G_S\) is normal in \(G\).
+Apply Lemma~\ref{f031:normal} and use the same roots of unity on
+both sides. The quotient \(R_1\) is solvable and the kernel above
+it abelian. The field \(L\) contains \(i\).
+The regular basis has \(n/d\) cycles of length \(d\), contributing
+one invariant each. For the last assertion divide the orders
+of the full and relative decomposition groups, which are the
+corresponding residue degrees in the unramified case
+\cite[Proposition 8.10, p.~139]{f031A}.
+\end{proof}
+
+\begin{corollary}[Kummer classes, Exercises 5.1--5.5]\label{f031:ex6}
+The rational Kummer classes over \(\mathbb Q\) unramified away from
+\(\ell\) form a line generated by \(\ell\). The class of \(-1\)
+is zero, and that of \(p\ne\ell\) restricts on inertia at \(p\) to the tame
+\(\ell\)-character. For a finite group acting on a
+\(\mathbb Q_\ell\)-vector space every \(1\)-cocycle is a coboundary.
+For a quadratic extension \(K'/K\) the multiplicity of the sign
+character on units tensored with \(\mathbb Q_\ell\) equals
+\(r_1(K')+r_2(K')-r_1(K)-r_2(K)\).
+Conjugation together with the coefficient action is trivial on
+the group's own first cohomology.
+\end{corollary}
+\begin{proof}
+Use Lemma~\ref{f031:kummer} with units \(\{\pm\ell^j:j\in\mathbb Z\}\),
+torsion killed by rationalization, and \(p\) of valuation one.
+A cocycle \(c\) on a finite group is the coboundary of the negative
+average of its values. In the quadratic case the invariant units
+come from \(K\), by taking invariants before tensoring, and the
+difference of unit ranks gives the assertion by
+\cite[Theorem 5.9, p.~88]{f031A}. Finally for any cocycle
+\(c\) one has \(t c(t^{-1}gt)=c(g)+(g-1)c(t)\).
+\end{proof}
+
+\begin{corollary}[Matching, Exercises 6.1--6.5]\label{f031:ex7}
+An odd prime \(q\) has a prime of norm \(q\) in \(B=\mathbb Q(i)\)
+exactly for \(q\equiv1\bmod4\). The rational cyclotomic logarithm
+is a nonzero character for every coefficient prime. A character into
+\(\mathbb Z_\ell^\times\) with zero logarithm has order dividing
+\(\ell-1\) for odd \(\ell\). One has
+\(2\bmod11\notin\langle5\bmod11\rangle\).
+Both the number of archimedean places and the number of places
+over \(\ell\) in \(K\) are at most \([K:\mathbb Q]\).
+\end{corollary}
+\begin{proof}
+The residue field \(\mathbb F_q\) contains a root of \(X^2+1\)
+exactly when \(4\mid q-1\), by cyclicity
+\cite[Exercise 1-3(e), p.~26]{f031F}. The ring of integers is
+\(\mathbb Z[i]\) by \cite[Proposition 6.2, p.~96]{f031A}.
+Use Corollary~\ref{f031:ex4} and the Teichmüller splitting with
+injective logarithm on principal units by Corollary~\ref{f031:ex3}.
+Modulo \(11\), \(5^5=1\) whereas \(2^5=-1\).
+The two place counts follow by adding the positive local degrees,
+which sum to \([K:\mathbb Q]\) over each rational place.
+\end{proof}
+
+\begin{corollary}[Identification, Exercises 4.1--4.4]\label{f031:ex8}
+The finite-level conjugators of Proposition~\ref{f031:identify}
+are stable under right multiplication by \(P_L\).
+For a number field \(F\), every open map \(G_F\to P\) is injective on
+finite-place decomposition groups. For a number field \(M\subseteq S\),
+every open map \(P_M\to P\) is the restriction of an inner automorphism
+of \(P\). The ordinary maps from \(G_{F_1}\)
+to \(P\) and to \(\operatorname{Gal}(E_1/F_1)\) give the same
+cyclotomic character.
+\end{corollary}
+\begin{proof}
+The conjugator enters only modulo \(P_L\). For the second assertion
+combine Theorem~\ref{f031:rigid} with Lemma~\ref{f031:closure}
+over \(\mathbb Q\), since a decomposition group in \(G_F\)
+is contained in one in \(G\). For the third, apply that theorem
+after precomposing with the surjection \(G_M\to P_M\).
+For the last, both maps retain the action on \(\mu_\infty\subset S\).
+\end{proof}

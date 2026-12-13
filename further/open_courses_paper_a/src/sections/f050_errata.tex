@@ -1,0 +1,41 @@
+\subsection{Degeneracy and normalization for singular Hermitian metrics}
+\paragraph{The inverse in Proposition 1.4.}
+Raufi \cite[pp.~359--361, 370--372]{f050pub} permits measurable nonnegative forms in Definition 1.1 and asks in Definition 1.2 that every squared norm of a holomorphic section be plurisubharmonic. The introduction imposes no further nondegeneracy. Proposition 1.4 concludes both \(\partial h\in L^2_{\rm loc}\) and that \(h^{-1}\partial h\) is defined almost everywhere. The same issue occurs in \cite[Definitions 1--2, Proposition 1.2, pp.~1--2, 10--11]{f050raufi}. On the trivial rank-two bundle on a disc take
+\[
+ h(z)=\operatorname{diag}(1+|z|^2,0).
+\]
+Section norms squared are sums \(|s_1|^2+|zs_1|^2\), yet the inverse exists nowhere. For the second conclusion require that \(\det h\) be nonzero somewhere on each connected component. Proposition 1.3(ii) then gives local integrability of \(\log\det h\), hence invertibility almost everywhere. This premise is explicit in Remark 4.1, used at the start of the proof on p.~371, and needed again in its last line on p.~372. The stronger determinant bound in Theorem 1.6 already suffices.
+
+The derivative conclusion survives in full generality. For a constant section \(s\) in a frame, the function \(u=s^*hs\) is plurisubharmonic, nonnegative and locally bounded. Its usual radial regularizations \(u_\delta\) on a smaller chart satisfy \(0\le u_\delta\le M\) on the support of a fixed smooth compactly supported cutoff \(\chi\ge0\), equal to one near a compact set \(K\). Thus
+\[
+ 2\int_K|\nabla u_\delta|^2
+ \le\int\chi\Delta(u_\delta^2)
+ =\int u_\delta^2\Delta\chi
+ \le M^2\|\Delta\chi\|_1
+\]
+since \(\Delta u_\delta\ge0\). Passing to distributional derivatives gives an \(L^2\) bound by Hilbert space duality as on p.~372. Polarization in constant sections proves the assertion. This is the degenerate case allowed in Proposition~\ref{f050:quadratic}. A second worker checked the omitted premise and the cutoff argument.
+
+\paragraph{Three details in the curvature argument.}
+In \cite[Remark 4.1, p.~370]{f050pub} with \(\varphi_\nu=\log\det h_\nu\) the displayed-in-text equality with \(\operatorname{tr}\Theta^{h_\nu}\) needs a factor \(-i\) on the right. With the convention before (3) on p.~365,
+\[
+ \operatorname{tr}\Theta^{h_\nu}=\bar\partial\partial\log\det h_\nu,\qquad
+ i\partial\bar\partial\varphi_\nu=-i\operatorname{tr}\Theta^{h_\nu}.
+\]
+Test on the line with weight \(e^{|z|^2}\). The absolute estimate is unchanged. Before (6) on p.~371 the eigenvalues need only be nonpositive, since the identity metric has zero curvature and satisfies Definition 1.2. The index ranges over the rank \(r\), since the curvature acts on the fibre, even on a base of dimension \(n\ne r\). With those changes (6) follows from \(\max_j|\lambda_j|\le-\sum_j\lambda_j\). A second worker checked the sign, factor and index against the printed formulas.
+
+\paragraph{The approximate identity.}
+In the proof of Proposition 6.2 \cite[p.~377]{f050pub} and of Proposition 6.1 \cite[p.~15]{f050raufi}, the stated scaling \(\nu^n\chi(\nu p)\) in \(\mathbb C^n\) has mass \(\nu^{-n}\), so even convolution of the constant one tends to zero. Use \(\nu^{2n}\chi(\nu p)\) for a nonnegative radial smooth kernel of mass one compactly supported in the ambient space, working inside the domain. This restores the intended convergence, and the curvature inequalities under averaging are unchanged. For Proposition 1.3(ii), convolution of the matrix followed by adding a decreasing scalar \(\delta I\) ensures positive definiteness even for degenerate limits. Both workers checked the change of variables.
+
+\paragraph{Scope of the quadric comparison.}
+The paper \cite[Proposition 3.1, p.~7]{f050oai} specifies every even degree \(n\ge3m+1\). The comparator \cite[QuadricBundles, lines 138--140 and 167--175]{f050lean} asks for one positive degree. The scope note correctly discloses the omission of a separate universal result. The internal construction covers the even range, as explained after Corollary~\ref{f050:formal}. This is a distinction between the two statements. The reporting worker checked the source declarations.
+
+\paragraph{Two exercises on the quadric.}
+In \cite[lesson 4, Solution 6.2, HTML line 132]{f050course}, scaling the fibre of \(h(z)|w|^2\) to \(w=1\) works only for \(w\ne0\). For \(h=e^{|z|^2}\) at \(z=0\) the Levi matrix is \(\operatorname{diag}(|w|^2,1)\). Its rank changes at zero. In general the matrix there is \(\operatorname{diag}(0,h(z))\), already nonnegative. This completes the stated criterion. In \cite[lesson 5, Solution 5.3, HTML lines 77 and 94]{f050course} when \(R=1\) all the half-open annuli are empty. They still map to one another but fail to cover \(\mathbb C^*\). Rotation preserves circle length, as claimed. Both workers checked the two boundary cases.
+
+\paragraph{The four-chart computation.}
+In \cite[lesson 3, proof of Lemma 3.1, HTML line 100]{f050course}, the identification of the \v{C}ech complex for four product opens with the tensor product of the two individual complexes requires a change of complex. With the ordered convention, the product cover for \(\mathcal O_S\) has in degree three the Laurent ring of the common torus. The tensor product of the two ordered two-open complexes ends in degree two. Use the total complex of the double cover calculation, or the K\"unneth formula \cite[Lemma 33.29.1, Tag 0BED]{f195St}. The warning after (33.29.1.1) there explains the distinction. Both methods yield the claimed vanishing. Three workers checked both degrees.
+
+In \cite[lesson 2, Exercise 4.1 and solution, HTML lines 148 and 154]{f050course} the numerical check of the requested trace is absent from the solution. Writing \(s=1/2-i\beta\), the trace is \(a^{-1}s+a\bar s=1/2-\sqrt3\,\beta=-\sqrt2\), approximately \(-1.4142\). The earlier exact computation in that lesson is unaffected.
+
+\paragraph{The domain of a Borel measure.}
+In \cite[p.~9, Corollary 8]{f050ha} read \(E\in\mathfrak B(X)\) in place of \(E\subset\mathfrak B(X)\). A collection of Borel sets need not itself be a Borel subset of \(X\). Both measures agree on each Borel set by taking the infimum over its open supersets as in Theorem~7. In footnote~1 on the same page read \emph{every point} for \emph{ever point}. Neither slip affects the differentiation theorem.

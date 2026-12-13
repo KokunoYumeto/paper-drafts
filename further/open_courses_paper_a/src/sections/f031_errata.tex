@@ -1,0 +1,130 @@
+\subsection{Uchida's local cohomology group}
+In \cite[p.~596, §1(ii)]{f031U} the assertion following inflation
+needs the local field of \(V\) to contain \(\mu_\ell\) for the stated
+constant coefficients. For \(V=G_{\mathbb Q_2}\) and \(\ell=3\)
+the group vanishes. Proposition~\ref{f031:coeff} gives the exact
+calculation. Proposition~\ref{f031:local} supplies the passage to
+smaller open subgroups and descent of the unique place for the
+odd-prime correspondence used here. Three readers checked the
+printed assertion and the local calculation.
+
+\subsection{Thin sets in Hoshi's December 2021 preprint}
+Proposition~\ref{f031:thin} gives a counterexample to
+\cite[Lemma 1.8(ii), p.~4]{f031H} and an exact criterion for a
+union to be thin. Hoshi corrected the point in his September 2022
+revision \cite[Lemma 1.8, p.~5]{f031R}, whose density conclusion
+suffices for Theorem 1.9. Two readers compared both
+preprints and checked the construction.
+
+\subsection{The sources for logarithmic rank}
+The theorem attributed to Waldschmidt in \cite[p.~182]{f031E}
+is cited there and on p.~184 with the number 2. In the list on
+p.~198 that number belongs to Greenberg. For the attribution use
+the name attached to the theorem on p.~182 and the reference
+to Waldschmidt numbered 4 on p.~181. The direct calculation in
+Lemma~\ref{f031:rank} requires no identification of these numbers.
+
+In \cite[lesson 2, opening paragraph, Exercise 6.1 and solution]{f031L}
+the given sharpness example requires the integers
+\(0,\ldots,\delta-1\) to be distinct in the field.
+Lemma~\ref{f031:components} supplies both the counterexample
+and the construction over every algebraically closed field.
+In the proof of \cite[Tag 00JT, p.~134]{f031S} the inclusion is
+reversed. For \(\mathfrak p=(X-1)\) in \(k[X]\), the ideal generated
+by its homogeneous elements is zero. The correct inclusion
+\(\mathfrak q\subseteq\mathfrak p\) proves the step and is used
+in Tag 00JU. Two readers checked these three corrections.
+
+\subsection{Dimensions and degrees in Milne's Algebraic Geometry}
+In \cite[pp.~102, 115]{f031G} a variety need not be irreducible
+and its dimension is the largest component dimension. The following
+details explain the componentwise cut in Lemma~\ref{f031:components}.
+
+\begin{proposition}[Intersection by components]\label{f031:cuts}
+Let \(V,W\) be closed in affine or projective \(n\)-space over an algebraically closed field, and \(Z\) an irreducible component of their intersection. For any irreducible components \(V_i,W_j\) containing \(Z\), one has \(\dim Z\ge\dim V_i+\dim W_j-n\). In projective space, \(\dim V+\dim W\ge n\) still ensures nonempty intersection.
+\end{proposition}
+\begin{proof}
+Maximality makes \(Z\) a component of \(V_i\cap W_j\).
+In affine space impose the \(n\) diagonal equations in
+\(V_i\times W_j\) using \cite[Corollary 3.45, p.~77,
+Proposition 5.35, p.~115]{f031G}. The product is irreducible.
+Indeed if two closed sets cover it then each fibre of the first
+projection lies in one of them, and the set of base points whose
+whole fibre lies in either given closed set is closed by intersecting
+over all points of the second factor. Irreducibility of the base
+finishes the argument. In projective space apply the affine result
+to the cones, which add one dimension by the usual affine charts.
+Away from the vertex the cone over each intersection component is
+an intersection component there. For components of maximum dimension
+the cone intersection contains the vertex and has dimension at least
+one under the stated condition, so contains a nonvertex point.
+\end{proof}
+
+In Proposition 5.36 on p.~116 and Corollary 6.47 on p.~156,
+the bound with the full dimensions can fail. In three-space take
+a plane and an isolated point off it as \(V\), and a second plane
+through the point as \(W\). Choose the planes to meet in a line.
+The isolated component has dimension zero although \(2+2-3=1\).
+The same construction works projectively. Pure dimensions suffice
+by Proposition~\ref{f031:cuts}. The assertion about every maximal
+chain following Definition 3.39 on p.~75 likewise needs purity,
+since the isolated point is a maximal chain of length zero.
+Corollary 3.44 on p.~77 has the requisite irreducibility hypothesis.
+
+In Theorem 6.43 on p.~156 take \(V\) irreducible and use its
+vanishing ideal. For the failure without this qualification see
+Lemma~\ref{f031:components}. For sufficiency, the nonzero equation
+cuts the affine cone through its vertex, so Theorem 3.42 on p.~76
+gives pure codimension one there, hence also projectively for
+\(\dim V\ge1\). In the norm calculation in that proof the degree is
+\([k(V):k(\mathbb A^d)]\) with \(d=\dim V\). The displayed
+\(n\) should be \(d\) as in the normalization defining \(f_0\).
+
+\begin{example}[Two Hilbert functions]\label{f031:hilbert}
+For three distinct points of the projective plane the Hilbert function at degree one is two for collinear points and three otherwise. A plane curve defined by a squarefree form of positive degree \(\delta\) has Hilbert polynomial \(\delta T-\delta(\delta-3)/2\).
+\end{example}
+\begin{proof}
+The first value is the dimension of the span of the three
+homogeneous coordinate vectors. Thus both values in
+\cite[Example 6.40, p.~154]{f031G} are one too small.
+Evaluate at \(P_1,P_2,P_3\) in the following display to agree with
+the given names. The value in degrees at least two is correct,
+since a product of two linear forms separates any one point
+from the other two. In \cite[Example 6.43, p.~155]{f031G} the
+ideal is the ideal of \(V\), and the binomial difference is
+\[
+ \binom{m+2}2-\binom{m-\delta+2}2
+ =\delta m-\delta(\delta-3)/2 .
+\]
+The printed \(2\) in place of \(3\) would give a nonintegral value
+for a line. For a reduced zero set use a squarefree equation here
+and in the degree example at the bottom of p.~154. Squaring a linear
+form does not double the number of intersection points.
+\end{proof}
+Two readers checked the intersection example, projective cut
+and Hilbert computations. Both also checked the chain
+qualification and norm index.
+
+\subsection{Local hypotheses and evaluations in the course}
+
+In \cite[lesson 1, §3 after (U2)]{f031L} the local analogue
+requires the totally imaginary target of
+\cite[Lemma 2.3, p.~7]{f031Jr}. Its conclusion concerns containment
+in one decomposition group. Cofiniteness of the target coverage
+belongs to the global statement in Proposition~\ref{f031:local}.
+
+The first paragraph of \cite[lesson 4, §1]{f031L} uses a quotient
+of order \(\ell\) to rule out nonzero images in the additive
+\(\mathbb Q_\ell\). That works for pro-\(p\) groups with
+\(p\ne\ell\). A finite group can itself have such a quotient.
+Use torsion-freeness of the target for finite images.
+
+In \cite[lesson 4, Exercise 6.4 and solution]{f031L} take
+\(p\ne\ell\), as in Corollary~\ref{f031:ex4}.
+For example, \(p=\ell=3\) is inert in \(B=\mathbb Q(i)\).
+Here the nonzero sign character must ramify at the unique place
+above \(3\). Otherwise it would be unramified at every finite
+place, hence zero by the finite class group or the local-unit
+description in Proposition~\ref{f031:detect}. Two Frobenius lifts
+can therefore give different values. The zero transfer is unchanged.
+Two readers independently checked all three passages.

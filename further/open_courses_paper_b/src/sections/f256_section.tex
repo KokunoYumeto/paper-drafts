@@ -1,0 +1,1634 @@
+\section{Howie's systems, Kervaire's question and prescribed lifts}
+
+Let \(G\) be any group, \(X\) any set, and \(w_i\in G*F(X)\) a family
+of words. Its exponent rows are the images of the words under the
+map killing \(G\) and abelianizing the free group. Call the system
+\(w_i=1\) nonsingular if these finitely supported rows are independent
+over \(\mathbb Q\). This means independence on every finite subsystem.
+
+\begin{theorem}[Howie's conjecture]\label{f256:howie}
+For every nonsingular system the coefficient map \(G\to (G*F(X))/\langle\!\langle w_i\rangle\!\rangle\) is injective. Equivalently, all the equations have a simultaneous solution in some group containing \(G\).
+\end{theorem}
+
+Howie \cite[Conjecture and Theorem~4.1, p.~166]{f256Howie}
+includes infinite systems and obtains the locally indicable case
+in Corollary~4.2. The equivalence follows because a solution extends
+the inclusion to a homomorphism from the quotient, while an
+injection makes the images of the variables a solution there.
+We give a proof of OpenAI \cite[Theorem~1 and Remark~5.1,
+pp.~1 and 15]{f256How} with a spectral prescription in place of
+the fixed-plane intersection. The proof yields a second boundary
+test for pairs of words. We then construct lifts of particular
+solutions in ordered groups.
+
+\begin{corollary}[Kervaire and Kervaire--Laudenbach]\label{f256:kervaire}
+For a single word in \(G*\langle t\rangle\) of nonzero exponent sum the coefficient map is injective. For \(G\ne1\) the quotient is nontrivial for every word.
+\end{corollary}
+\begin{proof}
+A nonzero sum gives an independent row. For any sum \(p\) the
+quotient also maps onto \(\mathbb Z/p\mathbb Z\), nontrivial
+unless \(p=\pm1\), including the infinite cyclic case \(p=0\).
+\end{proof}
+Kervaire \cite[Theorem~1.1, p.~228]{f256Kervaire} uses
+normal generation by one element in his knot-group criterion.
+Short \cite[Chapter~1, pp.~1--2]{f256Short} records both the name and the distinction between nontriviality and injectivity. For the two group questions see Chen
+\cite[Conjectures~1.3--1.4, p.~2]{f256Chen}. His Theorem~6.9
+reproves Klyachko's torsion-free unimodular result. OpenAI
+\cite[Theorem~1.1 and Corollary~1.2, p.~2]{f256Ker} treats arbitrary
+groups at exponent sum \(\pm1\) and deduces nontriviality. The first
+assertion here covers every nonzero sum by Theorem~\ref{f256:howie}.
+
+\subsection{Prescribing spectra with cohomology}
+
+The degree argument of Gerstenhaber and Rothaus
+\cite[Theorem~1, p.~1532]{f256GR} applies to a square system of word maps
+on one compact connected Lie group. We need unitary variables of
+different sizes, with only some eigenvalues specified. OpenAI
+\cite[Theorem~2, pp.~3--7]{f256How} treats fixed spaces by incidence
+cycles. Singhof \cite[Lemmas~1--2, pp.~112--113]{f256Sing} uses
+cup length and open sets missing an eigenvalue to compute the
+category of \(SU(n)\). We apply these ideas to several different
+maps at once. This allows arbitrary target eigenvalues and matrices
+of deficient rank.
+
+\begin{lemma}[Unitary generators]\label{f256:generators}
+Over \(\mathbb Q\), \(H^*(U(d))\) is exterior on classes \(e_{a,d}\) in degrees \(2a-1\), \(1\le a\le d\). They restrict to the corresponding classes on coordinate blocks, with \(e_{a,k}=0\) for \(k<a\). Under multiplication each generator pulls back to its sum from the two factors, and under inversion to its negative.
+\end{lemma}
+\begin{proof}
+Here is a two-chart calculation. For \(d=1\) take the circle
+generator, and for \(d>1\) project a unitary to its last column in
+\(S^{2d-1}\). For last basis vector \(e\) and unit vector \(u\ne e\),
+the matrix
+\[
+ I-\frac{(e-u)(e-u)^*}{1-u^*e}
+\]
+is unitary and carries \(e\) to \(u\), by multiplication. Negating
+the formula for \(-u\) gives a section off \(-e\). Thus over two
+contractible sets we have products with fibre \(U(d-1)\). Their
+overlap in the base retracts to \(S^{2d-2}\). In each earlier
+generator degree, at most \(2d-3\), restriction from the product
+over the overlap to one fibre is an isomorphism by the cross
+product. The classes in the two charts agree there since transition
+on that fibre is translation in a path-connected unitary group.
+Path connectedness follows by varying eigenangles.
+
+Mayer--Vietoris gives a global lift of each earlier generator. Their
+products furnish a basis on every fibre, so Leray--Hirsch adds just
+the products with the pullback of a sphere generator, our \(e_{d,d}\).
+See Hatcher \cite[pp.~203--204, Theorems~3.11, 3.15 and 4D.1,
+pp.~210, 216 and 432]{f256Hat}. Odd squares vanish, proving the
+exterior description. Restriction now gives an isomorphism below
+degree \(2d-1\). Other coordinate blocks differ by conjugation,
+homotopic to the identity.
+
+For multiplication the pure terms are obtained on the axes.
+Every mixed bidegree has both entries below \(2d-1\), so restriction
+to two copies of \(U(d-1)\) detects it. Induction kills all such
+terms, including for \(e_{d,d}\), which restricts to zero. Multiplying
+a unitary by its inverse proves the last assertion.
+\end{proof}
+
+Let \(D=\prod_i U(k_i)\) with finitely many positive \(k_i\), and
+take finitely many continuous maps \(F_j:D\to U(d_j)\), allowing
+\(U(0)\) to be a point. Write \(e_{a,i}'\) for the corresponding
+generator on domain factor \(i\). Define rational matrices
+\(C_a=(c_{aij})_{i:k_i\ge a,\,j:d_j\ge a}\) by
+\[
+ F_j^*e_{a,d_j}=\sum_{k_i\ge a} c_{aij}e_{a,i}'
+        \pmod{\text{products of positive-degree classes}} .
+\]
+\begin{theorem}[Simultaneous spectral prescription]\label{f256:spectra}
+For each \(a\ge1\) select any independent set \(J_a\) of columns of \(C_a\). For each \(j\) prescribe an arbitrary multiset of \(\#\{a:j\in J_a\}\) points of the unit circle. There is a common input at which each \(F_j\) has all its prescribed eigenvalues, counted with multiplicity.
+\end{theorem}
+\begin{proof}
+The cup product of all selected pullbacks is nonzero. Its part of
+smallest possible exterior length is the wedge of independent
+linear forms, independence holding degree by degree. Every term
+involving a decomposable summand has greater length.
+
+Assign one target to each selected class, first choosing targets
+distinct within each output. On the open set where its target
+is absent, \(F_j\) is nullhomotopic. Indeed a logarithm with cut
+at this target gives a continuous skew-Hermitian logarithm there,
+locally by functional calculus on a common arc avoiding the cut.
+Shrink the logarithm to zero. Hence the selected pullback vanishes
+on this open set and lifts by exactness to relative cohomology.
+If no simultaneous realization existed, the open sets would cover
+\(D\). The product would then lift to \(H^*(D,D)=0\) by the relative
+cup product \cite[pp.~209--210]{f256Hat}. This is impossible.
+Approximate repeated targets by distinct ones and take a converging
+subsequence of inputs in compact \(D\). At the limit the target
+polynomial still divides the characteristic polynomial, by continuity
+of division by a monic polynomial. Normality gives the claimed
+eigenspace dimensions.
+\end{proof}
+
+\begin{corollary}[Signed blocks]\label{f256:blocks}
+Suppose each \(F_j\) is a product of constant unitaries and coordinate blocks of \(X_i^{\pm1}\), padded with identities to size \(d_j\). Let \(B=(b_{ij})\) count these occurrences with signs. One can prescribe a total of \(\sum_{a\ge1}\operatorname{rank} B[\{i:k_i\ge a\},:]\) eigenvalues, allocated by independent column bases at each level. If the rows are independent, this total is \(\sum_i k_i\). In particular all these eigenvalues may be one.
+\end{corollary}
+\begin{proof}
+Lemma~\ref{f256:generators} makes \(C_a\) the indicated row restriction
+with columns \(d_j<a\) deleted. Those columns were zero on these rows.
+Theorem~\ref{f256:spectra} gives the assertion. This includes a single
+block diagonal followed by any fixed unitary, since disjoint blocks
+multiply. For the allocation of \cite[Theorem~2]{f256How} sort
+\(k_1\ge\cdots\ge k_r\). Under row independence choose successive
+columns \(j_1,\ldots,j_r\) giving invertible initial minors. Earlier
+columns stay independent when another row is added, so extend them
+to a basis on those rows. At level \(a\) take the first
+\(\#\{i:k_i\ge a\}\) chosen columns. Output \(j_i\) receives \(k_i\)
+targets. Empty domains of indices make no demands. The one-variable
+case with signed sum \(\pm1\) gives OpenAI
+\cite[Lemma~3.1, pp.~5--7]{f256Ker} and any nonzero signed sum works.
+\end{proof}
+
+\subsection{The trace of spectral phase}
+
+Let \(\mathcal M\) be a von Neumann algebra with a faithful normal
+tracial state \(\tau\). On matrices take the sum of the diagonal
+traces, still denoted by \(\tau\). For a unitary put
+\[
+ h(e^{2\pi it})=t-\lfloor t\rfloor,\qquad
+ \ell(U)=\tau(h(U)).
+\]
+We use the spectral theorem in the form recalled by Jones
+\cite[\S2.2, pp.~8--9 and \S3.4, EP1, p.~19]{f256Jones}.
+Spectral projections of a unitary lie in the algebra since every
+commuting unitary in the commutant preserves its spectral resolution
+by uniqueness. The trace of these projections defines a finite
+positive measure by normality, and the trace of a bounded Borel
+function of \(U\) is its integral against this measure, first for
+simple functions and then by uniform approximation. In particular
+bounded pointwise limits can be taken inside such traces. We have
+\(\ell(U)\ge0\), with equality just for \(U=1\) by faithfulness and
+exponentiation. The phase trace is invariant by conjugation and
+additive on direct sums.
+
+\begin{lemma}[Regular trace]\label{f256:trace}
+For every group \(G\) the left translations \(L(g)\) on \(\ell^2(G)\) give a faithful representation in such an algebra.
+\end{lemma}
+\begin{proof}
+Use the commutant of all right translations
+\(\delta_y\mapsto\delta_{yg^{-1}}\), with the vector state at
+\(\delta_1\), as in Jones \cite[\S3.3, pp.~13--16]{f256Jones}.
+Matrix entries of \(A\) in this commutant are
+\(A_{x,y}=a_{xy^{-1}}\), where \(a=A\delta_1\).
+Hence \(\tau(AB)=\sum_x a_{x^{-1}}b_x=\tau(BA)\), with absolute
+convergence by Cauchy--Schwarz even for uncountable \(G\), since
+each vector has countable support. This vector state is normal,
+and \(\tau(A^*A)=0\) implies \(A\delta_1=0\), hence \(A\delta_y=0\)
+for all \(y\) by commutation. Left translations commute with the
+right ones and are distinguished at \(\delta_1\).
+\end{proof}
+
+\begin{lemma}[Phase inequalities and cycles]\label{f256:phase}
+For unitaries \(U,V\) in the same matrix algebra, \(\ell(UV)\le\ell(U)+\ell(V)\). For the cyclic shift \(T\) on \(a\) coordinates with unitary weights \(Q_1,\ldots,Q_a\in\mathcal M\) applied in that order, \(\ell(T)=(a-1)/2+\ell(Q_a\cdots Q_1)\).
+\end{lemma}
+\begin{proof}
+We modify the phase proof in OpenAI
+\cite[Lemma~2.1, pp.~4--5]{f256Ker}
+\cite[Lemmas~3.1--3.2, pp.~8--10]{f256How} to use only derivatives
+of Laurent polynomials. Put \(A=h(V)\), \(W(t)=Ue^{2\pi itA}\).
+For a Laurent polynomial \(f\), writing \(f'\) for differentiation
+in angle measured in turns, we have
+\[
+ \frac{d}{dt}\tau(f(W(t)))=\tau(f'(W(t))A).
+\]
+Indeed, cyclically moving the differentiated factor to the end
+gives \(2\pi i m\tau(W(t)^m A)\) for power \(m\), also for negative
+powers by differentiating the inverse. If \(f\) is real on the
+circle and \(f'\le1\), this derivative is at most \(\tau(A)\)
+by positivity of \(A^{1/2}(1-f'(W(t)))A^{1/2}\).
+
+For \(N\to\infty\) average \(h(e^{2\pi i(t+s)})\) against the
+following probability density in the circle variable \(s\),
+\[
+ K_N(s)=\frac1N\left|\sum_{k=0}^{N-1}
+            e^{2\pi ik(s-N^{-1/2})}\right|^2 .
+\]
+The average is a Laurent polynomial in \(e^{2\pi it}\) by translation
+of the integration variable. Its derivative is at most one since
+every forward increment of the fractional part is at most the
+increment in the argument. By the geometric sum, at circle distance
+\(r>0\) from \(N^{-1/2}\) the density is at most \(1/(4Nr^2)\).
+Thus outside distance \(N^{-1/2}/2\) its mass tends to zero.
+Inside, the shift is small and strictly positive. The averages
+therefore converge boundedly to \(h\) even at the cut. Integrate
+the derivative bound from zero to one and pass to the limit to get
+subadditivity. Also \(\ell(e^{2\pi it}U)\to\ell(U)\) as \(t\downarrow0\)
+by the same right continuity.
+
+For \(\zeta=e^{2\pi i/a}\), diagonal conjugation by the successive
+powers of \(\zeta\) multiplies \(T\) by \(\zeta\). Summing fractional
+parts of equally spaced angles gives
+\(\sum_{j=0}^{a-1}h(\zeta^j z)=(a-1)/2+h(z^a)\).
+Apply this identity to \(T\) and take traces. All \(a\) entries of
+the diagonal \(T^a\) are conjugates of the circuit product, giving
+the asserted formula.
+\end{proof}
+
+For the finite-matrix comparison in \cite[Remark~2.2, p.~5]{f256Ker},
+Thompson's formula, with the second input letter corrected in Antezana, Larotonda and Varela
+\cite[\S2, p.~3]{f256ALV}, gives \(UV=e^{2\pi iC}\) with \(C\) the sum
+of unitary conjugates of \(h(U),h(V)\). Then \(C\ge0\) and
+\(h(e^{2\pi iC})\le C\), proving the same inequality. Their
+Theorem~4.4 on p.~11 concerns an operator norm limit in embeddable
+\(\mathrm{II}_1\) factors. Lemma~\ref{f256:phase} requires no
+embedding of this kind.
+
+\subsection{Boundary words and their spectral measures}
+
+For finitely many relators, choose cyclic representatives
+\[
+ w_i=x_{\nu(i,1)}^{s_{i,1}}g_{i,1}\cdots
+     x_{\nu(i,N_i)}^{s_{i,N_i}}g_{i,N_i},
+ \qquad s_{i,t}\in\{1,-1\},\qquad g_{i,t}\in G.
+\]
+Here \(N_i>0\) by row independence. Cyclic conjugation preserves
+both normal closure and exponent sums. A signed disk of type \(i\)
+reads \(w_i\) or \(w_i^{-1}\) in its boundary orientation.
+Each occurrence has a slot and each intervening coefficient a
+corner, even for the identity. On a positive disk the successor of
+position \(t\) is \(t+1\) and the intervening corner reads \(g_{i,t}\).
+On a negative disk these are \(t-1\) and \(g_{i,t-1}^{-1}\), with
+indices cyclic. The traversal signs are respectively \(s_{i,t}\)
+and \(-s_{i,t}\). Join slots in pairs by oriented rectangular bands,
+matching equal variables of opposite traversal signs. Read the
+remaining boundaries by their corner labels, ignoring band sides.
+Basepoint changes conjugate the resulting words.
+
+\begin{proposition}[Boundary test]\label{f256:planar}
+Take a nonempty finite connected planar assembly of these disks and bands with every slot paired and exponent rows independent. If all boundary words but one are trivial in \(G\), so is that one. If all but two are trivial, the two remaining words have mutually inverse spectral distributions in every unitary representation of \(G\) in a von Neumann algebra with a faithful normal tracial state.
+\end{proposition}
+\begin{proof}
+We retain free scalar phases in the argument of OpenAI
+\cite[Theorem~4.1, pp.~7--10]{f256Ker}
+\cite[Proposition~4.1, pp.~10--13]{f256How}. Pairing makes the sum
+of signed exponent rows zero. Thus in each occurring type \(i\)
+the numbers of disks of the two signs agree, say \(k_i\) of each.
+Put \(K=\sum k_i\), \(b=\sum k_i N_i\), so there are \(2K\) disks
+and \(b\) bands. Write \(\sigma\) for successor on slots and
+\(\theta\) for pairing. A step from slot \(d\) crosses the band and
+reads the corner \(c_{\theta d}\) after its partner, reaching
+\(\sigma\theta d\). Thus the cycles \(z\) of \(\sigma\theta\) give
+the boundaries. Write \(r_z\) for the corresponding product in
+travel order and \(q\) for the number of cycles. Euler characteristic
+gives
+\[
+                2K-b=2-q .
+\]
+Indeed bands are one-handles, and a connected planar surface has
+one complementary cap per boundary in the sphere.
+
+For any real \(\eta_z\) summing to zero choose real \(\gamma_d\)
+with \(\gamma_{\theta d}=-\gamma_d\) and
+\(\sum_{d\in z}\gamma_d=\eta_z\). On the graph of cycles joined
+by the pairs, connected since \(\sigma\theta,\theta\) generate a
+transitive action, take a spanning tree and set off-tree values to
+zero. At each leaf assign its required sum to the tree end, the
+negative to the other end, update the neighbor's requirement and
+delete the leaf. The last requirement is zero.
+
+Fix a representation \(R:G\to U(\mathcal M)\) as in the statement.
+On the slots define unitaries by
+\[
+  S(e_d\otimes v)=e_{\sigma d}\otimes R(c_d^{-1})v,
+  \qquad
+  \Theta(e_d\otimes v)=e^{2\pi i\gamma_d}e_{\theta d}\otimes v .
+\]
+Here \(\Theta\) is an involution. At each position of type \(i\)
+use the same matrix \(X_i\in U(k_i)\) to carry the array on
+positive disks to that on negative disks, and its inverse going
+back. This defines a scalar involution \(J\). Then \(JSJ=S^{-1}\),
+since reversing disk sign reverses the successor and inverts the
+corner on the reversed step, and identical weights on an array
+commute with its mixing matrix. Consequently \(SJ\) is an involution.
+It exchanges disk signs and has trace zero, so its negative
+projection has trace \(b\), and \(\ell(SJ)=b/2\).
+
+For each variable \(x_j\) group slots by traversal sign. Both
+\(J\) and \(\Theta\) exchange the two signs. On the positive space
+for this variable, the scalar matrix of \(J\Theta\) is
+\[
+  \operatorname{diag}_{(i,t):\nu(i,t)=j}(X_i^{-s_{i,t}})P_j ,
+\]
+where \(P_j\) is the map of \(\Theta\) from the positive to the
+negative space in the array coordinates. The signed multiplicities
+are the negative exponent rows. Corollary~\ref{f256:blocks} thus
+gives \(K\) or more fixed directions on the combined positive
+spaces. Conjugation by \(J\) takes \(J\Theta\) to its inverse and
+exchanges traversal signs, so the scalar fixed dimension \(f\)
+is at least \(2K\). The other eigenvalues pair with their inverses
+with multiplicities. Since \(h(z)+h(\bar z)=1\) off one, we have
+\(2\ell(J\Theta)=2b-f\). By Lemma~\ref{f256:phase},
+\[
+       \ell(S\Theta)\le\ell(SJ)+\ell(J\Theta)\le 3b/2-K.
+\]
+
+On cycle \(z\) the circuit product is
+\(e^{2\pi i\eta_z}R(r_z^{-1})\), since operators compose in reverse
+travel order. The cycle formula contributes a constant
+\((|z|-1)/2\) besides its phase. Subtracting these constants,
+which sum to \(b-q/2\), gives
+\[
+        \sum_z \ell(e^{2\pi i\eta_z}R(r_z^{-1}))\le q-1 .
+\]
+If just one word is under test, take phases \(-\delta\) on all
+other boundaries and \((q-1)\delta\) on that one. For
+\(\delta\downarrow0\) each other phase tends to one, and right
+continuity forces zero phase on the remaining inverse word. Take
+the faithful representation of Lemma~\ref{f256:trace}.
+
+For two words \(u,v\) under test, take \(-\delta\) elsewhere and
+\(t+(q-2)\delta,-t\) on them. Taking the same limit gives
+\[
+ \ell(e^{2\pi it}R(u)^{-1})+\ell(e^{-2\pi it}R(v)^{-1})\le1 .
+\]
+Each term averages to \(1/2\) over a period, so equality holds
+almost everywhere. Reflection of the second fractional part
+replaces it by \(1-\ell(e^{2\pi it}R(v))\) almost everywhere,
+since the spectral measure has at most countably many atoms.
+Thus \(R(u)^{-1}\) and \(R(v)\) have the same averaged fractional
+part at almost every shift. For a measure on angles \([0,1)\) this
+average at \(0<t<1\) is its mean plus \(t\) minus its mass on
+\([1-t,1)\). Right continuity gives equality everywhere, including
+at zero, hence equality of the two measures.
+\end{proof}
+
+\subsection{The coefficient map}
+
+\begin{proof}[Proof of Theorem~\ref{f256:howie}]
+Suppose \(g\in G\) dies. Thus
+\[
+ g=\prod_{\alpha=1}^s b_\alpha w_{i_\alpha}^{\epsilon_\alpha}
+               b_\alpha^{-1},\qquad \epsilon_\alpha=\pm1.
+\]
+For \(s=0\) we are done. Otherwise restrict to the finitely many
+relators and variables used, including the conjugators. Retraction
+killing other variables preserves the equality and the selected
+rows remain independent. This reduction deals with arbitrary
+cardinalities.
+
+Following Chen \cite[Example~2.5, pp.~6--7]{f256Chen} and OpenAI
+\cite[\S5, pp.~14--15]{f256How}, take a polygonal disk with
+\(s\) polygonal holes. Map it to a presentation complex \(Y\) of
+\(G\) wedged with circles for the variables. This space has the
+required free-product fundamental group by Hatcher
+\cite[Example~1.21 and Corollary~1.28, pp.~43 and 52]{f256Hat}.
+Take the outer boundary to \(g\) in \(Y\). Each hole, oriented as
+a missing disk, reads its signed relator with one monotone passage
+per variable and a coefficient interval even for identity labels.
+For existence, cut along disjoint arcs from a constant part of the
+outer loop to the holes. Map the arcs to the conjugators, choosing
+the holes in reverse order. The cut boundary then reads \(g\)
+followed by the inverse product, hence extends over the cut disk.
+The copies of each cut agree, so the map descends.
+
+Keep its projection to \(Y\). Approximate each circle projection
+separately, fixing the piecewise linear boundary data, to within
+\(1/12\) turn. A sufficiently fine common triangulation respecting
+the boundary subdivisions carries each triangle under each original
+projection into an arc shorter than \(1/24\). Interpolate lifted
+vertex values in that arc. On an edge the choices differ only
+by an integer. In each approximating circle take a level in
+\((1/3,2/3)\) missing all vertex images. Segments join without
+branching into disjoint circles and proper arcs. At such a level
+the original circle coordinate is over a quarter turn from the
+basepoint. Nearby the map therefore lands in this circle alone,
+with constant coefficient projection. This also separates the
+levels of distinct variables.
+
+Ignore closed levels and thicken the proper arcs to disjoint bands
+in these neighborhoods. There is one endpoint per variable
+occurrence and none elsewhere. Coorientation of a level makes
+the two boundary crossings opposite, still opposite on reversing
+both to the missing-disk orientations. Use the small attachment
+intervals as slots, since the unused parts of variable traversals
+project constantly to \(Y\). Reinsertion of the disks gives planar
+assemblies with boundary words read exactly by the projection.
+
+For clarity, each polygonal boundary circle separates the sphere
+into two acyclic sides by Hatcher
+\cite[Proposition~2B.1(b), p.~169]{f256Hat}. Their closures have
+the same homotopy type by collars and are contractible. Indeed each
+triangulated side collapses to a graph by deleting triangles along
+free edges, starting at the boundary and proceeding along a
+spanning tree of triangle adjacencies. The remaining connected
+acyclic graph is a tree. Thus each cap has Euler characteristic
+one, also justifying the planar count above. For a connected
+assembly its interior lies on one side of each circle, so the
+opposite caps are disjoint and fill the complement. Exactly one
+contains infinity.
+
+Choose an assembly with minimal closed region inside its outer
+circle. Different outer circles have disjoint or nested interiors,
+so its inner caps contain no other assembly. They carry the
+coefficient map, making their boundary words trivial.
+Proposition~\ref{f256:planar} makes its outer word trivial too.
+Extend its exact loop across the enclosed region by using the
+nullhomotopy in a collar and a constant beyond it. This replaces
+the coefficient map there while preserving all remaining assemblies.
+After finitely many steps the outer loop for \(g\) extends over
+the full disk, giving \(g=1\) as required.
+\end{proof}
+
+\subsection{The covering criterion without a coefficient restriction}
+
+Write \(\epsilon(w)\) for the content of \(w\), its image in the free
+group after killing \(G\). This is the terminology of Klyachko
+and Thom \cite[\S1.1, pp.~2--3]{f256KT}. Rows are the abelianizations
+of contents.
+
+\begin{corollary}[Nitsche--Thom reduction]\label{f256:cover}
+For arbitrary \(G\) a system is solvable over \(G\) if the presentation complex on \(X\) with relators \(\epsilon(w_i)\) has a nonempty cover with vanishing second integral homology, retaining one two-cell per equation.
+\end{corollary}
+\begin{proof}
+Nitsche and Thom \cite[Theorem~1.3 and subsequent paragraph,
+p.~2, Lemma~2.3, pp.~4--5]{f256NT} give this reduction, also
+stated over groups solving all nonsingular systems by Klyachko
+and Mikheenko \cite[Nitsche--Thom theorem, p.~4]{f256KM}.
+Here is the argument with Theorem~\ref{f256:howie} in hand.
+The fibre \(S\) of vertices carries the right action of paths
+in the bouquet. For each variable \(x\) and vertex \(s\) introduce
+one variable \(x_s\) on the edge from \(s\) to \(sx\). Starting
+at every vertex, read each word in the lifted graph, keeping
+coefficients unchanged and reading a reversed edge by the inverse
+of its assigned variable. These exponent rows are exactly the
+cellular boundaries of the lifted two-cells by Hatcher
+\cite[Theorem~2.35 and Cellular Boundary Formula, pp.~139--141]{f256Hat}.
+There are no three-cells. Thus integral independence, equivalently
+rational independence by clearing finite denominators, follows.
+Theorem~\ref{f256:howie} gives solutions \(h_{x,s}\) in some
+\(H\supseteq G\).
+
+Use pairs of functions \(S\to H\) and right permutations with
+multiplication \((f,a)(h,b)=(s\mapsto f(s)h(sa),ab)\).
+Send each coefficient to the corresponding constant function
+with trivial permutation, each variable to \(s\mapsto h_{x,s}\)
+with its edge permutation. Each word has trivial permutation
+since its content lifts to loops, and its values are the solved
+equations. Nonemptiness of \(S\) ensures coefficient injectivity.
+\end{proof}
+The two group classes of Klyachko and Mikheenko
+\cite[definitions and Question~1, pp.~2--3]{f256KM} also coincide
+with all groups. Their first class consists of groups over which
+all nonsingular systems are solvable. The second requires this
+property of the free product with \(\mathbb Z\). Thus both classes
+are closed under direct and free products.
+
+\subsection{Lifting a solution in an ordered group}
+Nitsche and Thom \cite[Theorem~1.3, p.~2, Lemma~2.3, pp.~4--5]{f256NT}
+solve systems by lifting to a covering and descending by a wreath
+product. Their Question~3.6 on p.~8 asks when the overgroup can
+itself be hyperlinear. For a single equation we give a cover with
+amenable group of translations. Its construction keeps only the
+degrees strictly below the first nonzero term of a Magnus expansion.
+The missing degree detects independence of all the lifted equations.
+
+Let \(F=F(x_1,\ldots,x_n)\). For a homomorphism
+\(\rho:G\to B\) write \(w_B\) for the image of \(w\in G*F\) in
+\(B*F\) under \(\rho*1\). A left order is a total order invariant
+under left translations.
+Following Pestov \cite[Definitions~3.1--3.2, p.~6]{f256Pestov}
+call a group sofic or hyperlinear when it embeds in a metric
+ultraproduct of finite symmetric or finite-dimensional unitary
+groups, respectively. The distances are the fraction of points
+of disagreement and the Hilbert--Schmidt distance divided by
+the square root of the dimension. The metric ultraproduct
+identifies sequences at distance tending to zero along the
+ultrafilter. For amenability use the right F{\o}lner condition.
+Every finite list of right translations moves an arbitrarily
+small fraction of some nonempty finite set outside that set.
+
+\begin{theorem}[Lifting with prescribed images]\label{f256:lift}
+Suppose \(B\) is left ordered and \(w_B\ne1\) but \(w_B(b_1,\ldots,b_n)=1\) in \(B\). There is an overgroup of \(G\) with a solution of \(w=1\) and a homomorphism to \(B\) extending \(\rho\) and sending the solution to \((b_1,\ldots,b_n)\). If \(B\) is amenable, one may take the overgroup hyperlinear when \(G\) is hyperlinear, and sofic when \(G\) is locally embeddable in finite groups.
+\end{theorem}
+
+For \(B=1\) this treats every equation of nonidentity content,
+including proper powers. It gives the existence assertion of
+Klyachko and Thom \cite[Conjecture~1.1, p.~3]{f256KT}, leaving
+their finite-overgroup assertion separate. For general \(B\), compare
+Klyachko and Mikheenko \cite[Main theorem, p.~3, and \S3, p.~4]{f256KM}.
+They require a locally indicable quotient by a group over which
+all nonsingular systems are solvable. They do not require a prescribed
+solution in the quotient. Our additional conclusions concern its
+lift and the metric approximation properties of the overgroup.
+
+\begin{proof}
+Substitute \(x_j=y_jb_j\) in \(w_B\). The result is a nonidentity
+word \(r\) in the free group on \(z_{b,j}=by_jb^{-1}\), \(b\in B\).
+Indeed the substitution has an inverse over \(B\). Moving all
+\(B\)-letters to the right leaves their product equal to one, and
+any reduced word in the displayed conjugates remains nontrivial
+by free-product normal form. Left multiplication on the first index
+gives the conjugation action of \(B\).
+
+Use the Magnus expansion \(M(z)=1+Z_z\) in noncommuting variables,
+as in Suciu and Wang \cite[\S2.2, (4), p.~5]{f256SW}. Each
+calculation uses only finitely many variables. Let \(d\) be the
+first positive degree in \(M(r)-1\). It exists. Indeed write
+\(r=z_1^{e_1}\cdots z_s^{e_s}\) in maximal nonzero powers with
+adjacent letters distinct. The coefficient of
+\(Z_{z_1}\cdots Z_{z_s}\) is \(\prod_i e_i\), since omitting a
+syllable could not produce all \(s\) runs.
+
+Let \(K\) be the image of this free group under truncation of \(M\)
+to degrees below \(d\), and put \(D=K\rtimes B\). Denote the
+truncated image of \(z\) by \(q_z\). The action permutes the
+variables. Thus \(y_j\mapsto q_{z_{1,j}}\) and the inclusion of
+\(B\) send the substituted word to the identity of \(D\).
+The filtration by first possible positive degree in \(K\) is
+central, by multiplying series, with torsion-free abelian
+successive quotients. In particular \(K\) is nilpotent of class at
+most \(d-1\). Ordering by the first different coefficient in any
+fixed degree-first well ordering gives a left order on \(K\).
+Multiplication by a series with constant term one preserves the
+first difference. Compare elements of \(D\) by their images in
+\(B\), breaking ties between \(u,v\) by the sign of \(u^{-1}v\)
+in \(K\). This is a left order. Hence \(\mathbb ZD\) has no zero
+divisors. For two finite nonempty supports the smallest product
+must use the smallest second factor, so has a unique expression.
+
+We check the lifted exponent rows. For each occurrence of \(z\)
+in \(r\), put its truncated prefix in a sum \(P_z\in\mathbb ZK\),
+with the following sign convention. A positive occurrence contributes
+the prefix before it, a negative one minus the prefix through it.
+At least one \(P_z\) is nonzero. In fact before truncation the
+corresponding sums \(\widehat P_z\) of prefix series satisfy
+\[
+       M(r)-1=\sum_z\widehat P_z Z_z
+\]
+by telescoping, the Fox derivative identity.
+The derivative is additive, with the signed prefix rule just given.
+The description as a ring morphism in \cite[p.~5]{f256SW}
+would contradict its values on one and on the generator. If every \(P_z\)
+vanished, evaluating the sums in the truncated series ring would
+kill all terms below degree \(d\) in each \(\widehat P_z\), a
+contradiction.
+
+Write \(H^D\rtimes D\) with product
+\((f,a)(h,c)=(t\mapsto f(t)h(ta),ac)\).
+Send \(g\in G\) to \((t\mapsto g,\rho(g))\) and take the
+unknowns to be
+\[
+        (f_j,q_{z_{1,j}})(1,b_j).
+\]
+We seek \(H\supset G\) and functions \(f_j:D\to H\). The equation
+at the identity coordinate, in the independent variables
+\(f_j(t)\), has exponent row with \(j\)-th block
+\[
+                 C_j=\sum_{b\in B}P_{z_{b,j}}b\in\mathbb ZD .
+\]
+Indeed, travel along the word updates the coordinate by right
+multiplication. At a positive occurrence read its variable before
+the step, at a negative occurrence read its inverse after the step.
+The prefix is the current truncated product times the accumulated
+\(B\)-letter. Free cancellations in the projected word delete
+opposite contributions at the same coordinate, even if a coefficient
+intervenes in the original equation. The distinct cosets \(Kb\)
+now show that some \(C_j\ne0\). At \(t\) the row is \((tC_j)_j\).
+A finite rational dependence, cleared of denominators, would
+annihilate this nonzero block in \(\mathbb ZD\). The lifted
+equations are therefore nonsingular. Theorem~\ref{f256:howie}
+supplies \(H\). The diagonal first coordinate embeds \(G\), and
+projection through \(D\) gives the promised homomorphism.
+
+If \(B\) is amenable then so is \(D\), by its finite series with
+abelian factors below \(B\). Here is a direct verification.
+For a finite list in an abelian group average uniformly over
+products of their powers with exponents from zero through \(m-1\).
+Each listed translation changes the resulting probability mass
+function in \(\ell^1\) by at most \(2/m\). Integrate the symmetric
+differences of the positive superlevel sets with their translates.
+Their summed sizes have integral at most twice the list length
+divided by \(m\), while the sizes alone integrate to one.
+Some nonempty level set thus works. In an extension take a
+F{\o}lner set in the quotient and choose representatives \(s\)
+of its points. For each translation \(a\) staying within this set
+write \(sa=k s'\) with \(k\) in the kernel. A common F{\o}lner
+set \(L\) in the kernel for these finitely many \(k\) gives
+the disjoint union of \(Ls\) in the extension. The two error
+fractions add. For hyperlinear \(G\), take a metric
+ultraproduct of finite-dimensional unitary groups containing it.
+Lift each coefficient to a sequence. In each factor every finite
+subsystem is solvable by keeping a basis of columns, setting the other variables to one and applying Gerstenhaber and Rothaus \cite[Theorem~1, p.~1532]{f256GR}. For all equations
+at once use compactness of the product of the variable spaces,
+since the solution sets are closed and have the finite intersection
+property. Passing to the ultraproduct gives a hyperlinear \(H\),
+as in Pestov \cite[Corollary~10.4, p.~23]{f256Pestov} and Nitsche and Thom \cite[Lemma~2.1, pp.~3--4]{f256NT}.
+
+For the other assertion, every finite subset of \(G\) embeds
+injectively in a finite group respecting the multiplication table
+where defined. Apply this to the coefficients of finitely many
+lifted equations and any additional finite part of the table.
+Gerstenhaber and Rothaus \cite[Theorem~2, pp.~1532--1533]{f256GR} give a finite solution overgroup for the
+resulting finite system. In their condition (iii) exclude
+primes at which a \emph{nonidentity} element of the finite
+coefficient group becomes the identity. Taking the algebraic ultraproduct along
+an ultrafilter containing every tail of the directed set of those
+finite requests gives an injective homomorphism on \(G\) and
+simultaneous solutions. Values outside any request can be filled
+arbitrarily. This ultraproduct embeds by regular permutations into
+the metric ultraproduct for normalized Hamming distance, since
+distinct translations disagree everywhere. Thus \(H\) is sofic.
+In either case the unrestricted wreath product has the required
+property as asserted by Arzhantseva, Berlai, Finn-Sell and Glebsky
+\cite[Theorems A and B, pp.~1--2]{f256ABFG}, using
+the block argument of Brude and Sasyk
+\cite[Theorem~1.1(2),(4), pp.~1, 6, 9]{f256BS}.
+We detail it to distinguish two issues with the approximation
+proofs. The formula in \cite[\S4.1, p.~7]{f256ABFG} need not be
+linear on its stated direct sum. The distance condition in
+\cite[Remark~4.5, p.~8]{f256BS} sees only the real part of a trace.
+
+For either approximation property, a finite multiplication table
+in \(H\) admits models with arbitrarily small errors, and with
+arbitrarily small fixed fractions or absolute normalized traces
+at listed nonidentity elements. Indeed choose representatives
+in the ultraproduct, using the identity for the identity.
+On a common large set of indices all listed nonidentity
+elements stay a fixed positive distance from the identity.
+Cartesian powers of permutations multiply fixed fractions.
+For matrices replace \(U\) by \(I\oplus U\), then take tensor
+powers. If \(\operatorname{tr}\) is normalized, the new trace
+before powering has squared modulus at most
+\((1+\Re\operatorname{tr}U)/2\), bounded strictly below one.
+In either case fix the power first, then take the initial errors
+small, since telescoping increases them by at most this power.
+The same finite models exist for \(H^D\). Use one witness coordinate
+per listed nonidentity element and combine the coordinate models
+by Cartesian or tensor products, with errors at most the sum.
+
+Write \((\alpha_b f)(t)=f(tb)\). For finitely many products
+\((f,a)(h,c)\) choose a common right F{\o}lner set \(T\subset D\)
+for the listed translations, including the products. Extend
+\(b\mapsto ba\) where defined within \(T\) to a permutation
+\(\pi_a\) of \(T\). For all needed base entries and products
+choose a single finite model \(V\) of \(H^D\) as above.
+Use the block permutation matrix acting by
+\[
+             (U(f,a)\xi)_b=V(\alpha_b f)\xi_{\pi_a b}.
+\]
+In the permutation case each block is itself a permutation matrix.
+Except on a vanishing fraction of rows one has \(ba,bac\in T\),
+so the product reads
+\(V(\alpha_b f)V(\alpha_{ba}h)\), approximating
+\(V(\alpha_b(f\alpha_a h))\) in the correct column.
+A bad row costs at most one in Hamming fraction or four in
+squared normalized Hilbert--Schmidt distance before row averaging.
+If \(a\ne1\) only exceptional rows can contribute to the trace
+or fixed fraction. Otherwise every row uses a nonidentity
+translate when \(f\ne1\). These estimates give embeddings by
+taking the ultraproduct over finite requests and errors tending
+to zero, as above.
+\end{proof}
+
+\subsection{Which normal subgroups survive}
+
+Klyachko \cite[Propositions~1--2, pp.~1--2]{f256Simple}
+relates Kervaire's question to presentations of simple groups.
+His argument with a proper normal subgroup gives the following
+general consequence.
+
+\begin{corollary}[Contraction to the coefficients]\label{f256:normal}
+Let \(Q\) be the universal solution group of a nonsingular system, or of one equation of nonidentity content. For every normal subgroup \(N\) of \(G\), \(G\cap\langle\!\langle N\rangle\!\rangle_Q=N\). If \(G\ne1\) and \(Q\) is nonabelian simple, then \(G\) is nonabelian simple and the exponent rows form an integral basis of \(\mathbb Z^{(X)}\). In particular a nonsimple group cannot become nonabelian simple by adjoining one generator with one relation, with simplicity here understood in the nonabelian sense.
+\end{corollary}
+\begin{proof}
+Write \(Q=(G*F(X))/\langle\!\langle w_i\rangle\!\rangle\).
+First \(G\) embeds by Theorem~\ref{f256:howie} or
+Theorem~\ref{f256:lift} with \(B=1\). In the latter application
+discard variables outside the word and then take the free product
+with the free group on those variables. Quotienting \(Q\) by the
+normal closure of \(N\) gives the same presentation with coefficients
+reduced to \(G/N\). Both hypotheses are unchanged by this reduction
+whenever they hold. Applying the same embedding to \(G/N\) proves
+the contraction formula. Thus each nontrivial proper normal
+subgroup of \(G\) gives one of \(Q\).
+
+Suppose \(Q\) is nonabelian simple. It has trivial abelianization.
+There is an abelian quotient of \(Q\) obtained from
+\(\mathbb Z^{(X)}\) by dividing out the span of the exponent rows,
+so the rows span integrally. They are independent in the system
+case. For one equation with nonidentity content the variable
+set is nonempty, and spanning with one row forces a single
+variable with sum \(\pm1\). In particular the rows are independent
+in both cases. In \(G_{\rm ab}\oplus\mathbb Z^{(X)}\) the subgroup
+generated by the images of the relators now intersects
+\(G_{\rm ab}\) trivially, by projecting onto the second summand.
+Hence \(G_{\rm ab}\) injects into \(Q_{\rm ab}=0\).
+For \(G\ne1\) this excludes the abelian case. For the last
+assertion any one-generator one-relator extension which is
+nonabelian simple must first have exponent sum \(\pm1\) by the
+same cyclic quotient. Starting with \(G=1\) gives a cyclic
+quotient in all cases.
+\end{proof}
+
+The comparison with earlier results depends on which properties
+of the solution group are retained. For powers \(w^k\) of a
+unimodular word, \(k\ge2\), Klyachko and Lurye
+\cite[Theorem, p.~2]{f256Power} give coefficient injectivity and
+also a free product of two conjugate copies. The latter is extra
+information. Klyachko, Mikheenko and Roman'kov
+\cite[Main theorem and Proposition~1, p.~2]{f256KMR}
+obtain solutions within classes closed under specified extensions
+by torsion-free abelian groups, but even a finite metabelian
+coefficient group can require leaving the metabelian class.
+Mikheenko \cite[Theorem~3, p.~5]{f256Mik} obtains solutions of
+nonsingular systems, including infinite ones, inside every
+divisible nilpotent group. For finitely generated solvable
+or linear groups the property of solving every unimodular
+one-variable equation internally characterizes nilpotence
+by Klyachko, Mikheenko and Olshanskii
+\cite[Corollary, pp.~4--5]{f256KMO}.
+
+The weight obstruction for \(G*\mathbb Z\) cannot be explained
+by the proposed general inequality between normal rank and the
+first \(\ell^2\)-Betti number for torsion-free groups. Fisher
+and Lodha \cite[Conjecture~1.1 and Theorem~1.2, pp.~1--2]{f256FL}
+give countable locally free groups with normal rank one and
+arbitrarily large first \(\ell^2\)-Betti number.
+
+\subsection{Internal solutions and a sharp restriction on degrees}
+
+Ramirez-C\^ot\'e and Wise
+\cite[Theorems~5, 9--11, pp.~3, 5--7]{f256Wise}
+solve finite systems within groups of power series. For infinitely
+many variables there are two separate requirements. One concerns
+the rows and the other the degree filtration.
+
+\begin{theorem}[Uniform lifting through central layers]\label{f256:filtered}
+Let \(R\) be a commutative ring with identity. For a family of integral exponent rows define \(A:R^{(I)}\to R^{(X)}\) by sending basis elements to the rows. The map \(A\) has a left inverse if and only if every system with these rows is solvable internally in every group \(H=H_1\supseteq H_2\supseteq\cdots\) complete and separated for this filtration, with \([H,H_n]\subseteq H_{n+1}\) and each \(H_n/H_{n+1}\) an \(R\)-module. If \(A\) is invertible the solution is unique.
+\end{theorem}
+\begin{proof}
+Completeness and separation here mean that \(H\to\varprojlim H/H_n\)
+is an isomorphism. The commutator condition implies normality of
+each \(H_n\). Suppose \(L A=1\). Given values \(x_j\in H\)
+solving all equations modulo \(H_n\), write \(e_i\) for the residual
+word values in \(V=H_n/H_{n+1}\), additively. These specify an
+\(R\)-linear map \(e:R^{(I)}\to V\).
+Multiply each \(x_j\) on the right by a lift from \(H_n\) of
+the corresponding value of \(u=-eL:R^{(X)}\to V\).
+Modulo \(H_{n+1}\) all corrections are central. Each positive
+letter contributes its correction and each inverse the negative.
+Thus the new residual map is \(e+uA=0\). Each composite on a basis element
+requires only finite sums, since the maps act on direct sums. Starting with all identities modulo \(H_1\)
+gives compatible solutions and hence a solution in \(H\).
+Indeed each word is finite and evaluates to one modulo every layer.
+The same reasoning starts at any given solution modulo \(H_n\).
+Two lifts differ in the next layer by a map \(u\) satisfying
+\(uA=0\). If \(A\) is onto, such a difference vanishes, proving
+uniqueness by induction and separation.
+
+Conversely take the additive group of \(R^{(I)}\) with second
+and subsequent layers zero. Prescribe the equation indexed by \(i\)
+to have its given linear combination of unknowns equal to the
+basis vector at \(i\). A solution defines \(L\) on the variable
+basis with \(LA=1\).
+\end{proof}
+
+Here is the power series consequence with the conventions of
+\cite[\S2 and Definition~1, pp.~2--3]{f256Wise}. In a monoid with
+an additive nonnegative real degree, positive away from the identity,
+take series over \(R\) supported on finitely many monomials below
+each bound. Write \(K_{\ge a}\) for the series supported in degrees
+at least \(a\), and \(K\) for the ideal of series with zero constant.
+Products are defined degree by degree since each bounded truncation
+involves only finitely many terms. Every individual \(k\in K\)
+has a positive lower bound on its degrees, so the geometric inverse
+of \(1+k\) exists. For fixed \(\sigma>0\) the groups
+\(H_n=1+K_{\ge n\sigma}\) satisfy the theorem. Compatible
+truncations give an allowed series, and
+\[
+  (1+a)(1+b)-(1+b)(1+a)=ab-ba
+\]
+gives the commutator bound. Each layer is additively the corresponding
+quotient of ideals, with multiplication becoming addition there.
+
+Consequently any split family has solutions in \(1+K\) if
+its coefficients all belong to \(1+K_{\ge\sigma}\) for some
+common \(\sigma>0\). For finite systems this last condition
+is automatic. A square matrix of determinant \(r\ne0\) is
+invertible over \(\mathbb Z[1/r]\) and over every field of
+characteristic prime to \(r\). Thus the corresponding finite
+solutions are unique in \(1+K\), by taking a common lower bound
+also for the two proposed solution tuples. With \(r=\pm1\) no
+localization is needed. This proves the conclusions for
+invertible matrices without extracting fractional powers.
+
+\begin{example}[Failure at small degrees]\label{f256:small}
+Even with the identity exponent matrix, countably many equations need not have an internal solution among the locally finite series \(1+K\) above when the coefficient degrees have no common positive lower bound.
+\end{example}
+\begin{proof}
+Use integral coefficients and the free monoid on \(u_i,v_i\),
+\(i\ge1\), both of degree \(2^{-i}\). Require
+\[
+ X_i=(1+u_i)[1+v_i,X_{i+1}],
+ \qquad [a,b]=aba^{-1}b^{-1}.
+\]
+Moving the right side to the left gives exactly the identity
+exponent matrix. Suppose \(X_i=1+Y_i\) solve these equations.
+Write \(C_i=[1+v_i,X_{i+1}]\). Then
+\[
+ C_i-1=(v_iY_{i+1}-Y_{i+1}v_i)
+                   (1+v_i)^{-1}(1+Y_{i+1})^{-1}.
+\]
+Every monomial of \(Y_i\) therefore contains \(u_i\) or \(v_i\),
+and the coefficient of \(u_i\) is one. Fix \(n>i\).
+For \(v_i\cdots v_{n-1}u_n\) the only possible first term
+is \(v_iY_{i+1}\), since \(v_i\) occurs just once, at the start.
+The inverse in \(v_i\) must contribute one. The remaining suffix
+contains exactly one letter from \(\{u_{i+1},v_{i+1}\}\), so
+the inverse in \(Y_{i+1}\) must also contribute one.
+The coefficient is the coefficient of the suffix in \(Y_{i+1}\).
+Iteration gives one. In \(Y_1\) all these distinct monomials
+have degree \(\sum_{i=1}^n2^{-i}<1\), contrary to local finiteness.
+Theorem~\ref{f256:howie} still gives a solution in an overgroup.
+\end{proof}
+
+\subsection{The complete incidence class}
+
+For comparison with the two degree proofs in the releases,
+let \(R(d,l)\) consist of pairs \((W,E)\) where \(W\in U(d)\)
+fixes a complex \(l\)-plane \(E\) pointwise, and let \(p(W,E)=W\).
+Nicolaescu \cite[\S5, p.~20, Theorem~7.5, p.~40]{f256Nic}
+computes products of the basic Arnold--Schubert classes.
+The image here is his variety for \(I=\{1,\ldots,l\}\).
+Indeed the corresponding cell consists of matrices whose
+fixed space has dimension \(l\) and is in general position for
+the flag. Extra fixed directions can be perturbed away by small
+rotations on the complement, and a small unitary conjugation
+brings the retained plane into general position, since a transverse
+projection is the nonvanishing of a minor. The image is closed
+by compactness. We give the formula directly for the primitive
+generators of Lemma~\ref{f256:generators}.
+
+\begin{lemma}[Incidence class and degree]\label{f256:incidence}
+For \(0\le l\le d\), \(R(d,l)\) is a compact connected orientable manifold of dimension \(d^2-l^2\). The rational Poincaré dual \(\alpha(d,l)\) of \(p_*[R(d,l)]\) is a nonzero multiple of \(e_{1,d}\cdots e_{l,d}\), with no shorter products. For \(l>0\) and \(\varepsilon=\pm1\), the map \((X,W,E)\mapsto(X^\varepsilon\oplus(-I_{d-l}))W^{-1}\) on \(U(l)\times R(d,l)\) has degree of magnitude one.
+\end{lemma}
+\begin{proof}
+We detail the charts used in OpenAI \cite[Lemma~3.1,
+pp.~5--7]{f256Ker} and \cite[\S2, pp.~5--6]{f256How}.
+In operator norm \(\|S\|<\log2\) gives
+\(\|e^S-I\|\le e^{\|S\|}-1<1\). Absolute convergence justifies
+\(\log(e^S)=S\) there and \(e^{\log(I+T)}=I+T\) for \(\|T\|<1\).
+Diagonalizing a unitary in this logarithm chart shows its logarithm
+is skew-Hermitian. Translation of these inverse charts gives the
+compact group \(U(d)\) a smooth oriented structure of dimension
+\(d^2\), using a translated basis of skew-Hermitian matrices.
+
+The Grassmannian of \(l\)-planes is compact by transitivity.
+When projections \(p_E,p_0\) onto \(E,E_0\) differ in norm by
+less than one, \(p_0p_E|_{E_0}\) is invertible by the geometric
+series. Hence \(E\) is the graph of
+\((1-p_0)p_E(p_0p_E|_{E_0})^{-1}\). The graph coordinates have
+holomorphic changes by block elimination. In a neighborhood of
+\(E_0\) another chart is \(Z\mapsto e^{K_Z}E_0\), where
+\[
+ K_Z=\begin{pmatrix}0&-Z^*\\Z&0\end{pmatrix},
+ \qquad L=Z\frac{\tan\sqrt{Z^*Z}}{\sqrt{Z^*Z}}
+\]
+gives the graph matrix for \(\|Z\|<\pi/2\), with continuous value
+of the scalar quotient at zero. This follows by separating the
+even and odd powers in the first block column of the exponential.
+The derivative at zero is the identity. Conjugating \(I_l\oplus Y\)
+by \(e^{K_Z}\) now trivializes the incidence space locally, with
+\(Y\in U(d-l)\). The base has its complex orientation and the
+fibre is oriented by translation. Changes on each fibre are
+conjugations, orientation preserving by connectedness. Base and
+fibre are compact and connected, and their dimensions add to
+\(2l(d-l)+(d-l)^2=d^2-l^2\).
+
+For the displayed degree map, the identity has only the preimage
+\(X=I_l\), \(E=E_0=\mathbb C^l\oplus0\),
+\(W=I_l\oplus(-I_{d-l})\). In the charts \(X=e^A\),
+\(Y=-e^B\), differentiation at this point gives
+\[
+ (A,Z,B)\longmapsto
+ \begin{pmatrix}\varepsilon A&2Z^*\\-2Z&-B\end{pmatrix},
+\]
+an isomorphism by inspection. Its local degree is thus \(\pm1\),
+and this is the global degree by the local orientation
+isomorphisms \cite[Theorem~3.26, p.~236]{f256Hat} and excision.
+
+Use duality \cite[Theorem~3.30, p.~241]{f256Hat}. A monomial in
+\(\alpha(d,l)\) has degree \(l^2\), hence length at most \(l\),
+with equality only for the first \(l\) generators. Its coefficient
+is tested by integrating the complementary monomial on \(R(d,l)\)
+after pullback under \(p\). For any shorter monomial the complement
+has more than \(d-l\) factors. Assign that many distinct targets
+other than one. The corresponding missed-eigenvalue open sets
+cover \(R(d,l)\) since \(W\) fixes \(E\), so the pulled-back
+product vanishes by the relative cup argument in
+Theorem~\ref{f256:spectra}. For the first \(l\) generators the
+complement has nonzero integral. Indeed pull the top product back
+by the degree map. By primitivity, inversion and block restriction,
+the only term of top degree on \(U(l)\) uses precisely its first
+\(l\) generators there and the pulled-back complement on \(R(d,l)\),
+up to sign. Its integral is nonzero by the degree calculation.
+For \(l=0\) the projection is the identity.
+\end{proof}
+
+This proves in particular the leading coefficient statement
+in \cite[(2.7), p.~6]{f256How}. With the nested allocation of
+Corollary~\ref{f256:blocks}, write
+\(\alpha(d_j,l_j)=c_j e_{1,d_j}\cdots e_{l_j,d_j}\).
+In \(\prod_j F_j^*\alpha(d_j,l_j)\) group the factors by \(a\).
+There are \(t_a=\#\{i:k_i\ge a\}\) linear forms at that level,
+so the coefficient of the top monomial is, up to sign,
+\[
+ \prod_j c_j\ \prod_{a=1}^{\max_i k_i}
+    \det B[1,\ldots,t_a\mid j_1,\ldots,j_{t_a}].
+\]
+This is the nonzero intersection computation of
+\cite[(2.9), p.~7]{f256How}. With no variables the products are
+empty. In the single-variable case of \cite[Lemma~3.1]{f256Ker}
+one can also use the degree map modulo two. Remove the constant
+right factor by a path. Cancel each pair of opposite signs by
+conjugating the second factor in
+\((X\oplus I)(I\oplus X^{-1})\) by a real block rotation from
+angle zero to \(\pi/2\). The product ends at the identity.
+Place the remaining block first by conjugation along a path and
+rotate all other blocks to \(-I\). The resulting model has the
+degree just computed, so the original incidence map has odd degree
+and hits the identity.
+
+For completeness the intersection rule INT in H2
+\cite{f256Hcourse} can be justified without assuming that either
+map is an embedding. Let \(f:M\to N\), \(p:R\to N\) be smooth
+maps between closed oriented manifolds, with dimensions of the
+sources adding to that of \(N\). In \(M\times R\times N\)
+use the submanifolds \(z=f(x)\), \(z=p(y)\).
+Their tangents span precisely when the images of \(df,dp\)
+span the target tangent space, by subtracting the last
+coordinates. Under transversality the integral of the product
+of their dual classes is the signed count by Hutchings
+\cite[Theorem~1.1, pp.~1--2]{f256Hutch}. It equals
+\(\pm\int_M f^*\operatorname{PD}(p_*[R])\).
+Work over \(\mathbb Q\). Dual classes of products are external products up to
+the orientation sign. Test against decomposable complementary
+classes, whose pairings separate by K\"unneth and duality.
+Thus the first dual is pulled back from the graph of \(f\)
+in \(M\times N\). Restricting to the second submanifold and
+integrating pairs that graph dual with \([M]\times p_*[R]\).
+Moving duality to this latter product gives the claimed integral
+on the graph. The same product rule proves part two of INT.
+
+\subsection{The knot exterior and the relative collapse}
+
+Kawauchi \cite[Theorem~1 and Corollary~2, p.~2]{f256Kaw}
+\cite[pp.~1--2]{f256KawJ} proposes a proof of nontriviality via
+the knot exterior formulation. We can recover the topological
+conclusion directly from Corollary~\ref{f256:kervaire}.
+
+\begin{corollary}[Knot exterior formulation]\label{f256:knot}
+Cut a knot exterior \(E\) along a compact connected orientable properly embedded nonseparating surface \(F\), and cone off the two resulting copies of \(F\) with one common vertex. The resulting space has infinite cyclic fundamental group.
+\end{corollary}
+\begin{proof}
+Use first two distinct cone vertices. The capped space is connected,
+by nonseparation. Identifying the two vertices adds a free cyclic
+factor to its fundamental group \(A\). Indeed one can attach an
+interval between them and then contract that interval. Alternatively
+the common-vertex space is obtained from \(E\) by collapsing \(F\)
+to one point, as is seen on a product collar. Its fundamental group
+is a quotient of \(\pi_1 E\) because \(F\) is connected. These
+computations follow by van Kampen
+\cite[Theorem~1.20 and Example~1.21, p.~43]{f256Hat} and agree
+with Kawauchi's Lemma~3 and preceding argument on p.~3.
+A meridian normally generates \(\pi_1 E\), since gluing back the
+solid torus kills just its normal closure and gives the three-sphere.
+Thus \(A*\mathbb Z\) is normally generated by one element.
+Corollary~\ref{f256:kervaire} forces \(A=1\).
+\end{proof}
+
+\begin{example}[A relative collapse that cannot start]\label{f256:collapse}
+For a permitted spine in the proof of Kawauchi's Lemma~4 \cite[p.~4]{f256Kaw}\cite[p.~2]{f256KawJ}, no elementary collapse of the cone preserving the specified subcomplex is possible.
+\end{example}
+\begin{proof}
+Use the trefoil fibration described in Rolfsen
+\cite[\S10.I, p.~333]{f256Rol}. We spell out the invariant spine
+to keep track of the two ends of the cut. In
+\(S^3\subset\mathbb C^2\) take the knot \(x^2+y^3=0\). The
+moduli are fixed by \(|x|^2=|y|^3\), \(|x|^2+|y|^2=1\), and
+the arguments wind three and two times. The function
+\(x^2+y^3\) is a submersion along the knot on the sphere, since
+relative angle and relative modulus provide independent transverse
+directions. Thus \(|x^2+y^3|\ge\epsilon\) is an exterior for small
+\(\epsilon>0\). Argument gives its fibration, trivialized over an
+angle interval by rotating \(x,y\) through one half and one third
+of the angle.
+
+The positive real page, after rescaling \(x,y\) by
+\(t^{-1/2},t^{-1/3}\) for \(t=x^2+y^3>0\), becomes
+\[
+  x^2+y^3=1,\qquad
+  \epsilon |x|^2+\epsilon^{2/3}|y|^2\le1 .
+\]
+Indeed \(t|x|^2+t^{2/3}|y|^2=1\) uniquely recovers \(t\) from
+the new coordinates. Projection to \(y\) is a double covering
+branched at the three cube roots of unity over a disk. The planar
+inequality is strict for \(|y|\le1\) at small \(\epsilon\), and
+both terms increase radially for \(|y|>1\).
+The three radial segments from zero to the branch points lift to
+a theta graph \(\gamma\), preserved by the return map
+\((x,y)\mapsto(-x,e^{2\pi i/3}y)\). This graph is a spine.
+Thicken the three segments to a disk inside the base disk. Its
+preimage consists of two central disks and three connecting strips,
+one through each branch point, and the remaining annulus lifts to
+a boundary collar. Collapsing the collar and then these disks and
+strips onto their central graph gives a triangulated collapse.
+The description by disks and strips gives the same piecewise
+linear model at both ends.
+
+In the notation of Lemma~4 the further cut exterior \(E(F)^-\)
+is a page times an interval. Choose \(P^-\) to be the indicated
+graph times that interval, a product collapse. Each elementary
+collapse of a triangle across a free edge extends across an interval
+by removing the prism across the free rectangle, then the end
+triangles across their free edges, with a compatible subdivision.
+The two added collars of the graph make
+\(P^-\cup(\gamma\times J^c)\) just \(\gamma\) times a longer
+interval. The proposed \(Q\) is the cone on this product. The
+protected \(P\) contains the whole base and the cones over both
+end graphs. Every interior edge of the product is incident to at
+least two triangles since the graph has no leaves. Hence every
+triangle of \(Q\) outside \(P\) is incident to at least two
+tetrahedra. This remains true under subdivision, since new interior
+faces within tetrahedra also have two incident tetrahedra.
+No free face can begin the proposed relative collapse.
+\end{proof}
+The obstruction concerns the proof step. The preceding corollary
+recovers its intended group conclusion without the collapse.
+
+\subsection{Planar foundations for the courses}
+
+We spell out the two topological inputs called SURF and REL in
+the lessons \cite{f256Kcourse,f256Hcourse}. For REL the arbitrary
+placement of the holes merits attention.
+
+\begin{lemma}[Bands, caps and prescribed loops]\label{f256:surface}
+In a sphere, thicken finitely many disjoint arcs joining distinct boundary points of finitely many disjoint closed disks, interiors outside the disks. Disjoint rectangular bands exist in arbitrarily small neighborhoods of these arcs. The closures of complementary regions are compact surfaces with one side of each boundary circle assigned to exactly one region. With \(N\) disks and \(E\) bands the assembly has Euler characteristic \(N-E\), the region characteristics sum to \(2-N+E\), and each region with \(b\) boundary circles contributes \(2-b\). On any polygonal disk with finitely many polygonal holes and any path-connected target, prescribed based boundary loops extend over the punctured disk if the outer class is a product of conjugates of the hole classes in any specified order, reading holes as boundaries of the removed disks.
+\end{lemma}
+\begin{proof}
+Use Jordan--Schoenflies in the plane
+\cite[p.~860]{f256Cairns}, passing to the sphere by
+one-point compactification. Both closed sides of a circle are
+disks. A proper arc across a disk cuts it into two disks. Indeed
+join it separately to the two boundary intervals. The two bounded
+sides of the resulting Jordan curves lie in the original disk,
+are disjoint and exhaust its interior off the arc. To see the
+last assertions orient the curves using their original boundary
+intervals. Each has index one just inside its interval, hence
+throughout its bounded side by straightening. Their sum has the
+index of the original boundary since the arc cancels.
+A boundary homeomorphism of disks extends by radial interpolation
+in round coordinates. Straighten the two half-disks with agreement
+on the arc.
+
+This gives locally flat charts along the arcs. At an interior
+point take a small disk and the subarc between the first exits
+in the two directions. At an end first flatten the disk boundary,
+then take a half-disk and the first exit through its semicircle.
+Shrink the chart to miss the compact remainder of the arc.
+Subdivide the parameter interval into pieces lying in such charts,
+and choose short transverse seams at subdivision points, each
+inside both adjacent charts. In each piece chart the core is
+horizontal. Choose disjoint small neighborhoods of
+the seams, with the original seams continued across their boundaries.
+On the upper side use a horizontal segment at small height,
+stopping at the first intersection with each continued seam
+when approaching from the middle.
+The segment then misses the full seam in its interior and the
+seam portion to the core meets no other joining segment on that
+side. As the height shrinks these portions shrink to the core
+by compactness. Do the same below. In each seam neighborhood the two pieces lie on opposite sides since their cores do. Keep the shorter portion of the seam on each side as the common gluing interval, leaving any excess in the outer boundary. Away from the seams different pieces can be
+kept disjoint by compactness as well. At a disk end use its
+boundary as the seam. The rectangles are disks by
+Jordan--Schoenflies and glue to the required band.
+
+Each boundary has an exterior collar, hence belongs to a unique
+region. Each connected surface here occupies one side of each
+of its circles. The opposite closed disks have disjoint interiors
+and fill its complement up to the circles. Indeed each such
+interior misses the connected surface, and a path to the surface
+from a complementary point first meets one of these circles.
+Thus filling all the circles gives a sphere, yielding \(2-b\).
+The common boundary orientations are opposite since the interior
+sides are opposite. Adding each rectangle subtracts one from
+Euler characteristic, and gluing across circles adds the Euler
+characteristics without a correction. These counts can be made
+with finite cells by cutting between boundary circles until a
+single disk remains.
+
+For the last assertion choose distinct cut starts along the
+outer circle in the desired reverse product order. Take the cuts
+one by one to the prescribed holes. At each step the remaining
+surface is connected, since a cut between distinct boundary
+circles can be bypassed along the rest of the destination circle.
+Use simple polygonal paths in the interior except at their ends.
+The cut surface is finally a disk, as one also sees by removing
+narrow open strips along the cuts. If the outer loop is not
+constant at a cut start, with preceding outer path \(p\), use
+the path \(p^{-1}\) followed by the chosen conjugator on that
+cut. The contracted class around the cut disk is the inverse
+product followed by the outer class. It is trivial, so extend
+the boundary by the nullhomotopy and identify the equal cut paths.
+\end{proof}
+
+\subsection{Tests at the hypotheses}
+
+We give the exercise arguments from the two Open Mathematics
+Courses by Claude Opus 5.5 (Anthropic) at effort max \cite{f256Kcourse,f256Hcourse},
+writing K and H respectively for the Kervaire and Howie lessons.
+Numbers in each heading refer to lessons. In the first example
+we also settle the internal-solvability issue for one choice of
+coefficients in K1, Example~3.2.
+
+\begin{example}[Quotients and minors, K1 and H1]\label{f256:ex1}
+Both singular behaviors occur for cyclic coefficients. Even a unimodular equation over \(S_3\) can require enlargement.
+\end{example}
+\begin{proof}
+For K1, Exercises 6.1--6.5, the relation \(at=1\) eliminates
+\(t=a^{-1}\), giving inverse maps between the quotient and \(G\).
+With \(c\) generating a group of order two, \(tct^{-1}c=1\)
+adds exactly commutation, giving \(G\times\mathbb Z\).
+Both maps on coefficients are injective. For a residually finite
+\(G\), separate any \(g\ne1\) in a finite quotient. Gerstenhaber
+and Rothaus \cite[Theorem~2, p.~1532]{f256GR} solve the induced
+unimodular equation in a finite overgroup. Thus the original
+coefficient quotient maps there with nontrivial image of \(g\).
+The impossibility of one normal generator is exactly nontriviality
+of every one-relator quotient. Inverting or conjugating the relator
+preserves the entire normal subgroup, hence the coefficient map.
+
+In \(S_3\), take \(a=(23)\), \(b=(12)\). The equation
+\(tat^{-1}bt=1\) requires \(t\) even by the sign homomorphism
+and \(b=ta^{-1}t^{-2}=tat\) since \(t^3=1\). Yet \(ata=t^{-1}\)
+for each even \(t\), forcing \(b=a\). Corollary~\ref{f256:kervaire}
+nevertheless gives a solution in an overgroup.
+
+For H1, Exercises 5.1--5.4, the rows \((1,1),(1,-1)\)
+have determinant \(-2\). The right side \((1,0)\) forces
+\((1/2,1/2)\) in \(\mathbb Q^2\), impossible in \(\mathbb Z^2\).
+With \(c\) of order six, \(xc^2x^{-1}=c^3\) has zero row and
+equates elements whose orders divide three and two respectively.
+Both images are trivial, so \(c\) dies and the quotient is infinite
+cyclic. For independent rows the columns span the row-indexed
+space over \(\mathbb Q\). Keep a basis and set all other variables
+to one, which preserves exactly the selected columns and extends
+every solution of the reduced system. For one variable and sum of
+magnitude at least two the cyclic projection in
+Corollary~\ref{f256:kervaire} alone proves nontriviality.
+\end{proof}
+
+\begin{example}[Trace and cut, K2]\label{f256:ex2}
+The regular phase of \(g\) is \((m-1)/(2m)\) at finite order \(m\), and \(1/2\) at infinite order.
+\end{example}
+\begin{proof}
+For K2, Exercises 5.1--5.3, the constant diagonal gives the ordinary
+trace divided by the group order in the finite case.
+Nonidentity translations have zero diagonal, so a matrix with
+such diagonal blocks has zero trace. The moments at all integral
+powers of a translation are one precisely when the power gives
+the identity, and zero otherwise. These are the moments of uniform
+measure on the \(m\)-th roots or on the circle, respectively.
+They determine the measure by density of Laurent polynomials.
+Integrating the fractional angle proves the assertion.
+
+For Exercises 5.4--5.6, the spectral projection
+\(P=1_{\{1\}}(U)\) gives
+\(\ell(U^*)=\tau(I-P)-\ell(U)\) since \(h(\bar z)=1-h(z)\)
+off the cut. Equal scalar factors of phase \(1/4\) attain equality
+in subadditivity, and phase \(3/4\) gives strict inequality.
+Use \(V=(VU)U^*\) to obtain
+\(\ell(U)+\ell(V)\le b+\ell(VU)\) at matrix size \(b\).
+
+For the accompanying trace assertions, the sum of \(b\) vector
+functionals respects adjoints and has norm at most \(b\).
+Faithfulness follows by applying the square root to each testing
+vector and then translating. Uniqueness of spectral resolutions
+transports Borel functions under unitary changes of basis and
+pushes them forward under complex conjugation on the circle.
+Exponentiating a bounded real function commutes with the calculus
+by the convergent power series. Also an idempotent \(E\) and its
+range projection \(P\) satisfy \(PE=E\), \(EP=P\), so their
+traces agree. Hence \(XY=I\) forces \(YX=I\), since the latter
+has full trace and therefore full range. For a scalar group-algebra
+idempotent, integrality of its trace, the separate input mentioned
+in K2, would likewise force zero or one. A characteristic-zero
+coefficient field reduces here to the finitely generated subfield
+of the coefficients, which embeds in \(\mathbb C\) by choosing
+algebraically independent images of a transcendence basis and
+extending over the finite algebraic part.
+\end{proof}
+
+\begin{example}[Degree and sharp rank losses, K3 and H2--H3]\label{f256:ex3}
+Rank one can force exactly one fixed direction for two scalar variables. A nonempty signed list of rank zero need not force any.
+\end{example}
+\begin{proof}
+For K3, Exercises 6.1--6.5, one block of sign \(s\) permits
+\(X=P^{-s}\), and for a block diagonal \(P\) the same choice
+on any selected block suffices. For opposite signs the product
+\(\operatorname{diag}(x,x^{-1})P\), with \(P\) either real
+quarter-turn, squares to \(-I\). It has no nonzero fixed vector.
+The space \(R(2,1)\) is \(\mathbb CP^1\times U(1)\), since the
+action on the orthogonal line is a scalar, hence has dimension
+three. For scalar \(z\), \(K_z^2=-|z|^2 I\), so
+\(e^{K_z}=\cos(|z|)I+(\sin(|z|)/|z|)K_z\), using value one
+in the second coefficient at zero. The graph parameter is thus
+\(z\tan(|z|)/|z|\) near zero, with derivative the identity.
+
+For H2, Exercises 5.1--5.4, the exterior basis for \(U(2)\)
+has degrees \(0,1,3,4\), with top degree the real dimension.
+Lemma~\ref{f256:generators} gives cancellation on every generator
+for \(\operatorname{diag}(X,X^{-1})\), hence on all positive
+degrees. For \(\operatorname{diag}(X_1,X_1,X_2^{-1})\) with
+scalar inputs, the three images in increasing degree are
+\(2u-v,0,0\), for the two circle generators \(u,v\).
+The count of graph and fibre parameters is
+\(2l(d-l)+(d-l)^2=d^2-l^2\) as in Lemma~\ref{f256:incidence}.
+
+For H3, Exercises 5.1--5.4, take columns in order in the H1
+determinant example, obtaining one target each, with top coefficient
+of magnitude two times the absolute incidence factors.
+The opposite-sign example just given treats the rank-zero list.
+For the column \((1,1)^t\), take
+\(P=\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)\).
+The off-diagonal form precludes the identity, while the inputs
+\((-1,1)\) give the exchange matrix, with one fixed direction.
+Finally for rows \((2,0),(1,3)\), sizes \(2,1\), keep columns
+in order. The levels have \(t_1=2,t_2=1\) and the product of
+minors is \(6\cdot2=12\).
+\end{proof}
+
+\begin{example}[Band counts and signs, K4--K5 and H4]\label{f256:ex4}
+One band can expose a rank failure. With full rank the phase estimate loses one unit per handle if planarity is dropped.
+\end{example}
+\begin{proof}
+For K4, Exercises 6.1--6.4 and H4, Exercises 6.1--6.2,
+split powers into signs, insert identity coefficients between
+adjacent variables and cyclically move an initial coefficient
+to the end. Thus \(ax_1x_2bx_1^{-1}\) gives
+\(x_1\cdot1\cdot x_2 b x_1^{-1}a\) with row \((0,1)\).
+For \(ta\), every connected assembly is a pair of opposite
+disks joined by one band. Successor is the identity, pairing
+the exchange, and the sole boundary reads \(a^{-1}a\).
+For \(ta_1ta_2t^{-1}a_3\), successor runs forward on the positive
+and backward on the negative disk. Both the parallel pairing
+and the pairing interchanging the first two partners match
+opposite signs. The parallel cycles \((1^+,3^-),(2^+,1^-),(3^+,2^-)\)
+read \(a_j^{-1}a_j\) for \(j=3,1,2\), respectively.
+The switched cycle \((1^+,1^-,3^+,2^-,2^+,3^-)\)
+reads \(a_1^{-1}a_2a_2^{-1}a_1a_3^{-1}a_3\).
+One cycle contradicts the required planar count of three.
+The cycles always partition the \(2nk\) slots for words of
+length \(n\) and \(k\) disks of each sign.
+
+For H4, Exercises 6.3--6.5, the two words \(x_1,x_1c^{-1}\)
+give a positive disk of the first type and negative disk of the
+second with sole boundary \(c\). The equal exponent rows permit
+unequal counts by type. In contrast \(x_1ax_2b,x_1\cdot1\cdot
+x_1cx_2^{-1}d\) have rows \((1,1),(2,-1)\) of determinant
+\(-3\), so Theorem~\ref{f256:howie} applies. One disk of each
+type and sign gives \(K=2,b=5,q=3\) in the plane, with positive
+array sizes \(3,2\). The signed type lists are
+\(((1,-1),(2,-1),(2,-1))\) and \(((1,-1),(2,1))\),
+giving the negative row matrix. If mixing were allowed to depend
+on the position, \(JSJ\) from positive position \(t\) would
+send \(u\otimes v\) to
+\(X_{i,t-1}^{-1}X_{i,t}u\otimes R(g_{i,t-1})v\)
+at positive position \(t-1\). Equality with \(S^{-1}\)
+requires the array factor to be the identity at every step.
+
+For K5, Exercises 5.1--5.4, put
+\(D(y)=\left(\begin{smallmatrix}0&\bar y\\y&0\end{smallmatrix}\right)\).
+The one-band operators are \(S=\operatorname{diag}(L(a^{-1}),L(a))\),
+\(\Theta=D(e^{2\pi i\gamma})\), \(J=D(x)\).
+Both products with \(S\) are traceless involutions of phase
+\(1/2\). The two-root identity
+\(h(z)+h(-z)=1/2+h(z^2)\) follows by splitting at half a turn.
+For genus \(g\), substitute \(q=b-2K+2-2g\) in the lower
+estimate of Proposition~\ref{f256:planar}. Its scalar term
+\(b+q/2-1\) becomes \(3b/2-K-g\), leaving an upper bound
+\(g\) for the exceptional phase. In genus zero, dropping the
+fixed-space argument changes only \(\ell(J\Theta)\le b-K\)
+to \(\ell(J\Theta)\le b\), leaving the vacuous bound \(K\).
+\end{proof}
+
+\begin{example}[Separation and the last cap, K6 and H5]\label{f256:ex5}
+The large level sets stay disjoint even though small perturbations need not have disjoint supports.
+\end{example}
+\begin{proof}
+For K6 and H5, Exercises 6.1--6.4 in each, add the same continuous
+bump of height \(1/20\) to two circle coordinates at an interior
+point mapped to the wedge vertex. Both approximations can be
+nonzero there. A level near zero could thus meet another support,
+while a level in the central third of a turn
+in the sense \(1/3<\zeta<2/3\), with error below \(1/12\),
+forces the original coordinate over a quarter turn from zero.
+At most one coordinate can do this. Avoiding vertices removes
+branching and whole edges at the level. Inside the resulting
+constant coefficient neighborhoods a band contributes no extra
+factor to the projected boundary loop. Without constancy the
+identification with the corner word could fail.
+
+Two disjoint disk boundaries are nested or exterior by connectedness.
+If one circle is inside the other disk, the unbounded complement
+of that disk is wholly exterior to the inner circle, giving
+containment. If each circle is exterior, the first disk is
+connected, misses the second circle and has exterior points,
+hence lies outside the second disk. This permits the innermost
+choice in Theorem~\ref{f256:howie}, where planarity is also
+used for the Euler count. For \(ta\) each assembly has the trivial
+boundary computed above, so the caps can be filled without the
+phase argument. For \(w_1=x_1,w_2=x_1c^{-1}\), use \(c=w_2^{-1}w_1\).
+The two slots are the only endpoints, giving one band and boundary
+\(c\). There is no inner boundary, and the rank failure prevents
+the inference of triviality.
+\end{proof}
+
+\subsection{The formal theorem}
+
+The comparison for OpenAI's Kervaire development
+\cite[lines 86--94]{f256Lean} concerns the following special case.
+
+\begin{proposition}[Exact comparison target]\label{f256:formal}
+For every group \(A\) and every \(w\in A*\mathbb Z\) whose image under the projection to \(\mathbb Z\) is \(1\) or \(-1\), the map \(a\mapsto aN\) from \(A\) to \((A*\mathbb Z)/N\) is injective, where \(N\) is the subgroup generated by all conjugates of \(w\).
+\end{proposition}
+\begin{proof}
+The subgroup \(N\) is normal because conjugation permutes its
+generators. It is the least normal subgroup containing \(w\).
+If \(aN=bN\), then \(b^{-1}a\) lies in \(N\).
+The proof of Theorem~\ref{f256:howie} for the single exponent row
+\((1)\) or \((-1)\) gives \(b^{-1}a=1\).
+\end{proof}
+
+In the target \cite[lines 11--33]{f256Challenge} and
+\path{Model.lean}, lines 9--27, the monoid coproduct of the two
+groups is their free product. Indeed it is generated by units,
+so consists of units, and its universal property specializes
+to the group one. The second projection kills \(A\), keeping
+the cyclic factor written multiplicatively. The coefficient map
+composes the first inclusion with the quotient homomorphism.
+For the implementations see Kudryashov \cite{f256ML1}, Ying
+\cite{f256ML2,f256ML4} and Buzzard and Massot \cite{f256ML3}.
+The solution also proves nontriviality for arbitrary \(w\) when
+\(A\ne1\). The extra case uses precisely the residue of one in
+the cyclic quotient of Corollary~\ref{f256:kervaire}
+\cite[lines 513 and 710]{f256ML5}. Only the injectivity
+proposition is the comparator target. It makes no claim for
+several variables or larger exponent sums.
+
+The solution has a different construction of the witness diagram.
+\path{WordNormalization.lean}, lines 48--66, inserts \(tt^{-1}\)
+before the initial coefficient, preserving literal equality.
+\path{Main.lean}, lines 13--34 and 42--82, uses the normal subgroup
+of words realized on finite ribbons, then reduces to a coefficient
+by the cap rule in \path{OuterRibbon.lean}, lines 118 and 261.
+In \path{BoundaryFlow.lean}, lines 266--280, the Euler equality
+appears as a count of permutation cycles. The analytic input in
+\path{PhaseSubadditivity.lean}, lines 188--198, is for a tracial
+sum of finitely many vector functionals. In this application the
+continuous calculus and scalar representing measure of Loreaux
+and of Tanimoto and Butterley
+\cite{f256ML6,f256ML7} correspond to the integral against
+\(\langle E(\cdot)\xi,\xi\rangle\) for the spectral resolution
+\(E\) of the normal operator \cite[\S2.2, pp.~8--9]{f256Jones}.
+The signed fixed-space statement in \path{FixedSpaces.lean},
+lines 112--126, uses homotopy invariance of an incidence integral
+rather than the relative cup argument.
+For \path{CurrentExistence.lean}, line 111, the Haar input
+\cite{f256ML8} has an elementary model here. Right translation
+of a nonzero top alternating volume element at the identity
+of the compact product of unitary groups gives a smooth
+right-invariant density, finite by compactness and positive on
+nonempty open sets. Inversion exchanges left and right invariance.
+
+The pinned source comparison uses Lean 4.34.1 and Mathlib
+\path{d13f23b723b8a846827a245b89c10fc7d3f11612}.
+MathVet reports default-kernel acceptance on 8 October 2026
+\cite[lines 15--21]{f256Cmp}. The challenge placeholder at
+line 33 is in the template. The solution's printed axiom list
+\cite[line 3]{f256Log} for
+\path{OAI.Kervaire.coefficient_injective} is
+\texttt{[propext, Classical.choice, Quot.sound]}.
+The 47 solution modules were compared at source level, with
+\path{Model.lean} importing Mathlib and all other direct imports
+internal. The mathematical comparisons above concern the identified
+uses. The external source inventory records module dependencies,
+not a kernel trace of each declaration used. There was no local
+rebuild.
+
+\subsection{Sharp field bounds over the alternating group on five letters}
+\begin{theorem}\label{f256:fourA}
+Let \(1\le k\le4\), \(e_i\in\{-2,-1,1,2\}\) with
+\(\sum_i e_i=\pm1\), and \(g_i\in A_5\setminus\{1\}\).
+There exist a prime power \(q\le61\), an injective homomorphism
+\(\rho:A_5\to\operatorname{PSL}_2(q)\) and an element \(T\in\operatorname{PSL}_2(q)\) satisfying
+\[
+  T^{e_1}\rho(g_1)\cdots T^{e_k}\rho(g_k)=1 .
+\]
+For \(k\le3\) one may take \(q\le49\). Both bounds are best
+possible for this family of target groups. The field and embedding
+may depend on the word.
+\end{theorem}
+
+Gerstenhaber and Rothaus \cite[Theorem~2, pp.~1532--1533]{f256GR}
+give some finite solution group in far greater generality.
+The UnstableMaths AI account \cite[Computations, correction of 16 October]{f256Unstable}
+gives finite witnesses through three blocks, including two at
+\(q=49\), and suggests four blocks as the next case.
+We recover the three-block count, add \(707679\) four-block
+classes, and justify the search over embeddings even in the
+defining characteristics. The proof uses the elementary orbit
+formula recorded by Conrad \cite[Theorem~3.29, pp.~17--18]{f256Conrad}.
+No classification of finite simple groups or of their subgroups
+is required.
+
+\paragraph{Two coefficient maps suffice.}
+
+Write \(\operatorname{PSL}_2(q)\) for determinant-one matrices over
+\(\mathbb F_q\) modulo \(\{\pm I\}\). They act faithfully on
+the projective line by fractional linear transformations.
+Indeed, a matrix fixing \(0,1,\infty\) is scalar.
+Use right-to-left composition on \(0,1,2,3,4\), with
+\(x=(01)(23)\), \(y=(024)\), so \(xy\) has order five.
+These two permutations generate \(A_5\), as checked by the
+explicit closure below. The following trace argument specializes
+the classification by trace triples of W.~Chen
+\cite[Theorem~5.2.10, pp.~69--70]{f256WChen}, whose first proof
+credits Macbeath. We include the calculation to track the signs
+and the effect of relabelling on the projective images.
+
+\begin{lemma}\label{f256:mapsA}
+Given one embedding \(\rho\), every embedding is conjugate by an
+invertible matrix to \(\rho\) or to \(\rho\) precomposed with
+conjugation by \((01)\).
+\end{lemma}
+\begin{proof}
+Choose determinant-one lifts \(X,Y\) of the images of \(x,y\).
+They have traces \(0,1\), after choosing the sign of \(Y\).
+In fact \(X^2\) is scalar. For \(Y\) the coefficient of \(Y\) in
+\(Y^3\) is \((\operatorname{tr} Y)^2-1\). These assertions follow by expanding
+\(Z^2=(\operatorname{tr} Z)Z-I\) for determinant-one \(Z\), and using that
+\(X,Y\) are nonscalar. For \(t=\operatorname{tr}(XY)\), the coefficient of
+\(XY\) in \((XY)^5\) likewise vanishes, giving
+\[
+ t^4-3t^2+1=0.
+\]
+Write \(u=t^2\). The two possible roots for \(u\) are interchanged
+by squaring the five-cycle, since \((u-2)^2=3-u\). They coincide
+in characteristic five. Conjugation of a five-cycle to its square
+amounts, after cyclic numbering, to multiplication by two on the
+indices, an odd permutation. Thus precomposition by \((01)\)
+has the same effect on squared trace, up to even conjugation.
+Choose the sign of \(X\) to match \(t\) once \(u\) agrees.
+
+The trace pairing on \(I,X,Y,XY\) has matrix
+\[
+ \begin{pmatrix}2&0&1&t\\0&-2&t&-1\\1&t&-1&t\\t&-1&t&t^2-2\end{pmatrix}
+ \quad\text{of determinant }-(t^2-3)^2\ne0 .
+\]
+Thus these four matrices span the full matrix algebra. Its table
+is fixed by \(X^2=-I\), \(Y^2=Y-I\), \(YX=X+tI-XY\),
+the last from expanding \((XY)^{-1}=Y^{-1}X^{-1}\).
+Matching the two bases gives an algebra isomorphism. If \(F_{ij}\)
+are the images of the matrix units, take \(v\ne0\) in the image
+of \(F_{11}\). The vectors \(v,F_{21}v\) are independent by applying
+\(F_{11}\) and \(F_{12}\). In this basis the \(F_{ij}\) are the
+usual matrix units. The isomorphism therefore comes from conjugation,
+which preserves determinant and solutions.
+\end{proof}
+
+\paragraph{The finite computation.}
+
+Replace \(T\) by its inverse if the sum is negative. Rotation of the
+blocks preserves the equation. No nonidentity rotation fixes an
+exponent pattern, since any repeated pattern would have sum divisible
+by its repeat count. For each \(k\), take the least rotation of
+every exponent pattern of sum one. For each such choice, simultaneous
+\(S_5\)-conjugation of the coefficients can be absorbed into the
+embedding. By the orbit formula, the number of tuple classes is
+\[
+  \frac{59^k+10\cdot5^k+24\cdot4^k+15\cdot3^k+
+                    40\cdot2^k+30}{120}.
+\]
+The six terms come from the numbers of nonidentity even permutations
+fixed by each conjugation. To verify the counts, list the \(120\)
+permutations lexicographically, retain those of even inversion
+number as \(A_5\), and count for each permutation the nonidentity
+members of that list commuting with it.
+
+\begin{center}
+\begin{tabular}{rrrr}
+\hline
+Blocks&Patterns&Tuples per pattern&Total\\
+\hline
+1&1&3&3\\
+2&1&37&37\\
+3&3&1741&5223\\
+4&7&101097&707679\\
+\hline
+\end{tabular}
+\end{center}
+
+Here are complete instructions for repeating the computation.
+For each field in the next table represent its elements by integers
+in increasing order. In degree \(d>1\) use the base-characteristic
+digits from lowest to highest as polynomial coefficients at \(z\).
+For \(q=4,16\) use \(z^d=z+1\), for \(q=9,49\) use \(z^2=-1\)
+and for \(q=25\) use \(z^2=-2\). As a field check, each nonzero
+residue has an inverse by trying the list. Set
+\(X=\left(\begin{smallmatrix}0&1\\-1&0\end{smallmatrix}\right)\).
+The four entries of \(Y\) are in row order.
+Starting with \(1\mapsto I\), adjoin left multiples by \(x,y\)
+and correspondingly by \(X,Y\) until the list stops growing.
+At each field there are \(60\) permutations, \(60\) distinct
+matrices up to sign, and all \(3600\) product comparisons agree
+up to sign. This verifies the embeddings directly.
+
+\begin{center}
+\begin{tabular}{rr|rrrr}
+\hline
+Field size&\(Y\)&\(k=1\)&\(k=2\)&\(k=3\)&\(k=4\)\\
+\hline
+4&\(2,0,2,3\)&3&24&3277&442535\\
+5&\(0,1,4,1\)&0&0&0&0\\
+9&\(2,0,5,2\)&0&5&843&136761\\
+11&\(0,3,7,1\)&0&7&965&107014\\
+16&\(0,8,15,1\)&0&0&46&7365\\
+19&\(2,1,16,18\)&0&1&84&11566\\
+25&\(0,1,4,1\)&0&0&2&762\\
+29&\(2,5,11,28\)&0&0&4&1407\\
+31&\(0,2,15,1\)&0&0&0&214\\
+41&\(0,10,4,1\)&0&0&0&38\\
+49&\(2,15,33,6\)&0&0&2&15\\
+59&\(2,2,28,58\)&0&0&0&0\\
+61&\(0,9,27,1\)&0&0&0&2\\
+\hline
+\end{tabular}
+\end{center}
+
+The last four columns count newly certified classes. To obtain them
+without looping over the last letter, use the following enumeration.
+For each exponent pattern, list the first \(k-1\) nonidentity
+coefficients recursively. At each step choose one representative
+per orbit of the subgroup of \(S_5\) fixing the prefix, then replace
+that subgroup by the stabilizer of the longer prefix. Initially all
+last-letter orbits under the resulting stabilizer are unmarked.
+Process the fields in table order.
+For each unfinished prefix, try both maps of the lemma and every
+matrix \(T=\left(\begin{smallmatrix}a&b\\c&d\end{smallmatrix}\right)\)
+of determinant one up to sign. Take \((a,b)\ne(0,0)\), and if
+\(a\ne0\) loop over \(c\) with \(d=(1+bc)/a\). Otherwise loop
+over \(d\) with \(c=-1/b\). Compute
+\[
+ R=\left(T^{e_1}\rho(g_1)\cdots
+           T^{e_{k-1}}\rho(g_{k-1})T^{e_k}\right)^{-1}
+\]
+with only \(T^{e_1}\) inside the inverse for \(k=1\).
+If \(R=\pm\rho(g)\) at a nonidentity letter, mark the orbit of
+\(g\). Count each first mark once. The columns sum to all
+\(712942\) required classes. Each mark certifies the equation
+by construction. The \(q=25\) row corrects the three-block
+distribution in \cite[Computations]{f256Unstable}. Two classes
+first occur in characteristic five at that field size.
+
+\paragraph{Sharpness.}
+
+Number the even permutations in the indicated lexicographic
+order from zero. The following words require the maximal field
+sizes. A one in the twist column means precomposition by
+conjugation by \((01)\).
+\begin{center}
+\begin{tabular}{ccrrc}
+\hline
+Exponents&Letter numbers&\(q\)&Twist&\(T\)\\
+\hline
+\((-2,1,2)\)&\(3,18,41\)&49&0&\(0,7,7,16\)\\
+\((-2,2,1)\)&\(3,18,41\)&49&0&\(0,7,7,16\)\\
+\((-2,-1,2,2)\)&\(1,32,19,55\)&61&1&\(7,42,20,33\)\\
+\((-2,2,2,-1)\)&\(3,19,23,29\)&61&0&\(18,59,16,22\)\\
+\hline
+\end{tabular}
+\end{center}
+Indeed the matrix enumeration gives group order
+\(q(q^2-1)/\gcd(2,q-1)\). A copy of \(A_5\) forces divisibility
+by five, leaving exactly the table's fields through \(61\).
+For each of the four words, use both maps and every \(T\) at
+each of these fields, including fields where no earlier hit occurred. Apply the
+factors from right to left to each point of
+\(\mathbb F_q\cup\{\infty\}\), using
+\(z\mapsto(az+b)/(cz+d)\), a zero denominator giving infinity
+and infinity mapping to \(a/c\). Count a hit when every point
+is fixed. For the first two words there are ten hits each at
+\(49\), for the last two there are two hits each at \(61\),
+and all other counts vanish. The lemma makes this lower check
+exhaustive and completes the proof.
+
+\paragraph{Independent checks.}
+The accompanying verifier recomputes every positive equation on all
+projective points, tests distinctness up to conjugation and compares
+the totals with the orbit formula. A separate computation also
+enumerated whole coefficient orbits and used projective permutations
+throughout. These finite checks make no assertion about the smallest
+unrestricted finite overgroup.

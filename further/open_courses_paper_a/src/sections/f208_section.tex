@@ -1,0 +1,2430 @@
+\section{The simple objects bound the height of a Verlinde fibre functor}\label{f208:sec}
+
+We use the higher Frobenius functors of Coulembier and Flake and the
+classification of tensor subcategories by Benson, Etingof and Ostrik.
+Their conjecture \cite[Conjecture~1.4, p.~4]{f208B} asks for a fibre
+functor from every symmetric tensor category of moderate growth to the
+union of the higher Verlinde categories. Moderate growth means that the
+lengths of the tensor powers of each fixed object grow at most
+exponentially. For a finite source we can say how far up the tower we
+need to go.
+
+Let \(k\) be algebraically closed of characteristic \(p>0\). Our categories
+are essentially small, \(k\)-linear, abelian, symmetric and rigid, with
+finite length, finite-dimensional morphism spaces and
+\(\operatorname{End}(\mathbf1)=k\). Finiteness means that there are enough
+projectives and only finitely many simple objects up to isomorphism.
+Write \(V_n=\operatorname{Ver}_{p^n}(k)\) for the monoidal abelian envelope
+of the tilting category of \(\mathrm{SL}_2\) modulo maps factoring through
+sums of indecomposable tiltings of highest weight at least \(p^n-1\).
+Write \(V_\infty=\bigcup_{n\ge1}V_n\), with the standard full exact
+tensor inclusions. These conventions are those of
+\cite[\S\S2.2.1--2.2.2, pp.~6--7]{f208CF}. A fibre functor is an exact,
+faithful, \(k\)-linear strong symmetric monoidal functor.
+Unless we explicitly allow an arbitrary source, \(\mathcal C\)
+will denote a finite symmetric tensor category.
+
+\begin{theorem}[Coulembier and Flake]\label{f208:finite}
+Every finite symmetric tensor category \(\mathcal C\) over \(k\) has a fibre functor to some \(V_n\), with \(1\le n<\infty\). For each fixed \(n\) there is at most one such functor up to monoidal natural isomorphism.
+\end{theorem}
+
+This is \cite[Theorem~4.7, pp.~21--23]{f208CF}. Their statement includes
+all primes. The authors describe the roles of numerical experiments,
+Claude 4.6--5 Opus and GPT-6 Astra in their proof on p.~3.
+The AI-produced manuscript of OpenAI dated 24 September 2026 \cite[Theorems~1.1 and 3.1,
+pp.~2 and 5, Corollary~8.2, p.~23]{f208O} gives a different proof of the
+restricted tilting step and asserts uniqueness in characteristic two. The repository
+catalogue and its \href{https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/lean/formalization.yaml}{index of formalized results}
+at revision \texttt{0a7d702ba75d} list no accompanying Lean theorem
+for this manuscript.
+
+Here is the point of the proof in \cite{f208CF}. Choose a projective
+generator \(P\) and the injective hull \(Q\) of the unit. The group
+\(S_m\) acts on \(\operatorname{Hom}(P,Q^{\otimes m})\) by permuting
+the copies of \(Q\). Take the least positive \(m\) for which this
+representation is not projective. Lemma~4.8
+(pp.~21--22) proves existence and projectivity on proper Young subgroups.
+A detecting elementary abelian subgroup must therefore be transitive.
+An abelian group acting faithfully and transitively acts regularly,
+since an element fixing one point fixes its whole orbit. Hence
+\(m=p^r\). Projectivity on every proper subgroup of this regular group excludes the rational
+hyperplanes from the rank support. This permits the choice of a
+unipotent embedding for which the higher Frobenius functor is exact
+(Corollary~4.9, p.~22). The restricted Steinberg splitting in
+Theorem~3.21 (p.~18) makes this detection possible. Theorem~4.1
+(pp.~18--20) then supplies a functor with one additional factor,
+\(V_1\) in odd characteristic or the even part of \(V_2\) in characteristic
+two. Both factors embed in \(V_{\max(2,r)}\), where one takes their
+tensor product.
+
+For uniqueness, the reduction in Coulembier, Etingof and Ostrik
+\cite[Remark~6.1.9, p.~21]{f208CEO} concerns finite sources and finite
+incompressible targets. Its exactness input now follows from
+Coulembier, Stroiński and Zorman \cite[Theorem~7.1, p.~18]{f208CSZ}:
+a simple algebra is already a product with one simple factor.
+The incompressibility of the targets follows from
+\cite[Theorem~4.71 and Remark~4.72, p.~51]{f208B}.
+
+\begin{corollary}\label{f208:union}
+For any source and each \(1\le r\le\infty\), any two fibre functors into \(V_r\) are isomorphic as symmetric monoidal functors. For a finite source, every fibre functor into \(V_\infty\) factors through a finite stage.
+\end{corollary}
+\begin{proof}
+The first assertion is due to Coulembier, Flake, Newton and Ostrik
+\cite[Proposition~4.2, p.~12]{f208CFNO}. For the union, maximal
+nilpotence \cite[Proposition~4.1, pp.~11--12]{f208CFNO} and geometric
+reductivity \cite[Theorem~A, p.~1]{f208CouGR} give uniqueness by
+\cite[Theorem~7.3.1, pp.~29--30]{f208CEO}. For a finite target stage
+compose both functors with the inclusion into the union. Fullness
+lifts each component of the isomorphism and its inverse. Faithfulness
+reflects the inverse equations, naturality and the monoidal identities.
+
+Now suppose the source is finite. A projective generator is the sum of projectives mapping onto the
+finitely many simples, one per class. It generates because the map to
+a simple quotient lifts and one can cover the kernel by induction on
+length. Its image lies in a single stage. Closure of that stage under
+finite sums and subquotients puts the entire image there, and fullness
+puts the constraints there as well. Here each inclusion is as a
+tensor subcategory by \cite[Theorem~4.34, p.~42]{f208B}.
+For two such functors a common stage suffices, so in this case
+Theorem~\ref{f208:finite} alone also proves uniqueness.
+\end{proof}
+
+In characteristic two the general uniqueness result already appears
+in \cite[Theorem~9.4.1, pp.~39--40]{f208CEO}. Coulembier, Flake, Newton
+and Ostrik \cite[p.~2]{f208CFNO} report that GPT-6 Astra supplied first
+proofs, which the authors checked and simplified. 
+
+The AI-generated text contributed by Coulembier, Etingof, Flake,
+Newton and Ostrik \cite[Theorem~1.1, p.~1]{f208Hex2} states existence
+for all categories of moderate growth and finite height for finitely
+generated ones. In version~2 Remarks~7.2--7.3 on p.~13 also state uniqueness
+and specify that this argument yields no effective height bound
+from a generator. For existence we use only the finite theorem of Coulembier and
+Flake. The next estimate needs the finite list of simples.
+
+\subsection{Counting constituents without projective multiplicities}
+
+For a finite tensor category \(\mathcal D\), let \(d(X)\) be the
+Frobenius--Perron dimension, the spectral radius of multiplication
+by \([X]\) on the Grothendieck group. We use additivity, multiplicativity,
+preservation by tensor functors, and \(d(X)\ge\operatorname{length}(X)\)
+as in \cite[\S2.2.1, p.~6]{f208CF}. In particular the
+class of an object is the sum of the classes of its composition
+factors with multiplicity, so passing to this sum preserves \(d\). Put
+\[
+ B(\mathcal D)=\sum_{S\in\operatorname{Irr}(\mathcal D)} d(S),
+ \qquad
+ N(\mathcal D)=\sum_{S\in\operatorname{Irr}(\mathcal D)}
+       \lfloor d(S)\rfloor ,
+\]
+where each sum uses one representative per simple class.
+Coulembier and Flake \cite[Proposition~4.12, p.~23]{f208CF} bound the
+height by counting factors in the image of a projective generator.
+We can discard the repetitions before applying the functor.
+
+For comparison, the usual dimension of a finite tensor category
+is \(\sum_S d(S)d(P_S)\) for projective covers \(P_S\).
+A fully faithful tensor functor can only increase this number,
+and a dominant one can only decrease it, with equality in either
+case precisely for an equivalence \cite[Propositions~6.3.3--4,
+p.~125]{f208EGNO}. Here dominant means that every object is a
+subquotient of an image. The target Grothendieck groups in that
+proof are those of the target as corrected in
+\cite[Chapter~6, entry for p.~125]{f208EC}.
+For an exact functor of finite abelian categories the full
+subcategory of subquotients of images is finite abelian by
+\cite[Definition~1.8.18 and Proposition~1.8.19,
+pp.~11--12]{f208EGNO}. Our bound needs only the list of simples.
+
+\begin{proposition}\label{f208:height}
+Let \(s\) be the least possible height of a fibre functor from \(\mathcal C\). If \(s\ge2\), write \(V_s^+\) for the even part. Then \(B(V_s^+)\le B(\mathcal C)\) and \((p-1)p^{s-1}/2\le N(\mathcal C)\). In particular, if \(r\ge1\) and \(2N(\mathcal C)<(p-1)p^r\), then \(s\le r\).
+\end{proposition}
+\begin{proof}
+Let \(F\) have height \(s\). The full subcategory \(\mathcal I\) of
+subquotients of objects \(F(X)\) is closed under finite sums, tensor
+products and duals by additivity, biexactness and rigidity. It is the
+tensor subcategory generated by the image. By
+\cite[Corollary~4.61, p.~48]{f208B} with the level-zero convention spelled out in
+Lemma~\ref{f208:subcats}, and by minimality of \(s\),
+it is either \(V_s\) or \(V_s^+\). The bottom categories of vector
+spaces and super vector spaces in odd characteristic lie already at
+height one \cite[\S1.3, p.~3]{f208CEO}.
+
+Each simple of \(\mathcal I\) is a constituent of some \(F(X)\).
+Applying \(F\) to a composition series of \(X\) shows that the simple
+already occurs in \(F(S)\) for some simple \(S\). Thus the sum of the
+\(F(S)\), with one summand per source class, covers every target class
+in \(\mathcal I\) at least once among its constituents. Adding their
+dimensions gives \(B(\mathcal I)\le B(\mathcal C)\). Counting them
+instead gives \(\#\operatorname{Irr}(\mathcal I)\le N(\mathcal C)\).
+The rank of \(V_s^+\) is \((p-1)p^{s-1}/2\) by
+\cite[Theorem~4.5 and proof of (iv), pp.~34--35]{f208B}.
+These bounds imply the claim, since \(s>r\) forces \(s-1\ge r\).
+\end{proof}
+
+\subsection{The field of dimensions determines the height at odd primes}
+
+In odd characteristic just the degree of the real algebraic number
+\(B(\mathcal C)\) suffices. In characteristic two one can lose
+exactly one level. The point is a positivity argument of Gannon
+and Schopieray \cite[Lemma~1.1, Note~1.2 and Proposition~1.7, pp.~1, 9--10]{f208GS}
+for fusion rings. We apply their argument to composition factors
+in categories which need not be semisimple.
+
+\begin{theorem}\label{f208:field}
+Let \(\mathcal C\) be finite, \(s\) its least fibre height and
+\(D=[\mathbb Q(B(\mathcal C)):\mathbb Q]\).
+For any object \(X\) such that every simple occurs in a tensor
+power of \(X\), one has
+\(\mathbb Q(d(X))=\mathbb Q(B(\mathcal C))\).
+In particular one can use any projective generator.
+For odd \(p\),
+\[
+ s=1+v_p(D).
+\]
+For \(p=2\), \(D\) is a power of two and
+\[
+ s\in\{1+v_2(D),\,2+v_2(D)\}.
+\]
+Both values occur for each such \(D\), even with isomorphic Grothendieck rings with matching bases of simple classes.
+\end{theorem}
+\begin{proof}
+Suppose \(b=\sum_i b_i\), where \(b_i\) are the dimensions of
+the simple constituents of one object, counted with multiplicity.
+In a common normal closure take an automorphism \(\tau\)
+fixing \(b\). By the conjugate bound
+\cite[Proposition~3.3.4(1), p.~53]{f208EGNO},
+\[
+ b=\sum_i\operatorname{Re}\tau(b_i)
+    \le\sum_i|\tau(b_i)|\le\sum_i b_i=b.
+\]
+Thus \(\tau(b_i)=b_i\) for every \(i\), giving
+\(b_i\in\mathbb Q(b)\). In particular \(\mathbb Q(B(\mathcal C))\)
+is the field generated by all simple dimensions. Applying the same
+argument to \(d(X^{\otimes j})=d(X)^j\) proves the first assertion.
+
+If \(L:\mathcal C\to\mathcal I\) is a dominant tensor functor
+of finite categories, the fields for \(\mathcal C\) and \(\mathcal I\)
+coincide. Indeed each simple of \(\mathcal I\) occurs in some \(L(S)\)
+for \(S\) simple, as in Proposition~\ref{f208:height}. Its dimension
+therefore belongs to \(\mathbb Q(d(S))\) by preservation of dimension
+\cite[Proposition~4.5.7, p.~73]{f208EGNO}. Conversely \(d(S)\)
+is a sum of the target dimensions.
+
+Take for \(\mathcal I\) the image closed under subquotients of a
+fibre functor of height \(s\). For \(s\ge2\) it is \(V_s\) or
+\(V_s^+\). By Benson, Etingof and Ostrik
+\cite[Theorem~4.5(iv) and proof, pp.~34--35]{f208B},
+the dimension field of \(V_s^+\) is
+\(\mathbb Q(2\cos(2\pi/p^s))\), of degree
+\((p-1)p^{s-1}/2\). For odd \(p\), adjoining the odd line
+gives \(V_s\) and leaves the field unchanged
+\cite[Corollary~4.11, p.~36]{f208B}. At height one the image
+lies in \(V_1\), so the degree divides \((p-1)/2\).
+This gives the odd formula.
+
+For \(p=2,\ s\ge2\), the object \(X_s\) coming from \(T_1\)
+generates \(V_s\) by tensor powers and subquotients. Indeed each
+surviving \(T_j\) is a summand of the \(j\)-th tensor power by its
+highest weight, and these summands include the projectives
+\cite[\S4.1 and Theorem~4.5(ii), pp.~32, 34]{f208B}.
+The proof of \cite[Theorem~4.5(iv), p.~35]{f208B} gives
+\(d(X_s)=2\cos(\pi/2^s)\), hence degree \(2^{s-1}\).
+The even part instead has degree \(2^{s-2}\), and at height one
+all dimensions are integral. For \(D=2^{m-1}\), \(m\ge1\),
+the two examples are \(V_m\) and \(V_{m+1}^+\). By
+\cite[Theorem~4.5(iii), p.~34]{f208B} these are the consecutive
+categories \(\mathcal C_{2m-2}\subset\mathcal C_{2m-1}\)
+of Benson and Etingof. Their Theorem~2.1(ii)--(iii)
+\cite[pp.~4, 7--8]{f208BEd} gives the same simples and rules out
+a symmetric tensor functor from the second category to the first.
+Since the inclusion is exact monoidal and bijective on simple
+classes, it induces an isomorphism of Grothendieck rings preserving these bases. The heights are consequently
+\(m\) and \(m+1\). Indeed the degree already excludes a height
+below \(m\), and the second category cannot have height \(m\).
+\end{proof}
+
+Coulembier and Flake's integral case
+\cite[Proposition~4.11, p.~23]{f208CF}
+corresponds to \(D=1\). Indeed rational dimensions are integral
+since they are algebraic integers. At odd primes, height one with
+rational dimensions forces the image into super vector spaces.
+For \(p>3\), both \(V_1\) and its even part have dimension field
+of degree \((p-1)/2>1\), and for \(p=3\) the whole category is
+super vector spaces. At \(p=2\) a full image at height two
+is excluded by degree two, leaving the even part or vector spaces.
+Their size estimate in Proposition~4.12 on the same page uses
+\(d(P)\) for a projective generator \(P\). The field test uses the
+degree of the same number, so repetitions in \(P\) do not affect it.
+
+\begin{proposition}[The positive part of a dimension field]\label{f208:positive}
+Let \(R\) be a fusion ring with distinguished basis \(\mathcal B\)
+and Frobenius--Perron character \(d\), and let \(K\) be a number
+field in \(\mathbb C\). The integral span of those \(b\in\mathcal B\)
+with \(d(b)\in K\) is the largest fusion subring whose dimensions
+belong to \(K\). Its nonnegative elements are exactly the nonnegative
+elements of \(d^{-1}K\). Equality of the two rings can fail.
+\end{proposition}
+\begin{proof}
+This is the positive part of the argument of Gannon and Schopieray
+\cite[Proposition~1.6, p.~10]{f208GS}. The unit belongs to the
+span and \(d(b^*)=d(b)\) \cite[Proposition~3.3.9, p.~54]{f208EGNO}.
+For a product of two basis elements in the span, every constituent
+has dimension in \(K\) by their Lemma~1.1, since the total
+dimension belongs to \(K\). The same argument for any nonnegative
+sum gives the second assertion. The restricted basis inherits
+the fusion rules and duality. Every fusion subring uses a subset
+of the given basis \cite[p.~5]{f208GS}, proving maximality.
+For strict inclusion take the commutative ring on generators \(b,g\)
+with \(b^2=1+b\) and \(g^2=1\). The basis \(1,g,b,gb\)
+is self-dual. Indeed all products have nonnegative coefficients
+and the unit occurs just once in each square and in no mixed pair.
+Thus this is a fusion ring. The positive dimensions are
+\(1,1,\varphi,\varphi\), with \(\varphi=(1+\sqrt5)/2\).
+For \(K=\mathbb Q\) the indicated span has basis \(1,g\), whereas
+\((g-1)b\) has dimension zero.
+\end{proof}
+
+\subsection{Incompressibility and reconstruction}
+
+Call a finite symmetric tensor category incompressible if every exact
+\(k\)-linear symmetric tensor functor from it to a symmetric tensor category is fully faithful
+\cite[Definition~3.2.1, p.~9, Remarks~3.1.2 and 3.2.3(2),
+pp.~8, 10]{f208CEO}. Finiteness lets us use full faithfulness
+in the definition since the image is then also closed under
+subquotients.
+
+\begin{corollary}\label{f208:incompressible}
+Up to symmetric tensor equivalence the finite incompressible categories are vector spaces, super vector spaces for odd \(p\), the categories \(V_m\) for \(m\ge1\), and their even parts for \(p^m>2\), with repetitions allowed.
+\end{corollary}
+\begin{proof}
+A functor furnished by Theorem~\ref{f208:finite} is fully faithful
+for an incompressible source. For a finite source the image of
+such an embedding is closed under subquotients
+\cite[Lemma~3.1.1, Remark~3.1.2 and Corollary~3.1.6, pp.~8--9]{f208CEO}.
+The list now follows from \cite[Corollary~4.61, p.~48]{f208B}
+and \cite[\S1.3, p.~3]{f208CEO}. Conversely, use
+\cite[Theorem~4.71 and Remark~4.72, p.~51]{f208B} for the Verlinde
+categories and their even parts. For vector spaces the unit has
+endomorphism ring \(k\). In the super case the odd line must map
+to an invertible simple distinct from the unit, since its
+self-braiding is minus the identity. Thus the maps on morphisms
+between simples, and hence between all their finite sums, are
+isomorphisms. This recovers \cite[Corollary~8.1, pp.~22--23]{f208O}.
+\end{proof}
+
+There is also an intrinsic description of this list
+\cite[Proposition~4.3, p.~12]{f208CFNO}. For finite sources
+incompressibility is equivalent to maximal nilpotence. This means
+that a sufficiently high symmetric power kills each nontrivial
+simple object and each nonsplit monomorphism from the unit, with
+the power allowed to depend on the object or morphism.
+
+\begin{corollary}[Reconstruction]\label{f208:reconstruct}
+For a fibre functor \(F:\mathcal C\to\mathcal V\) with any finite symmetric tensor target \(\mathcal V\), in particular \(V_s\), put \(G=\operatorname{Aut}^{\otimes}(F)\) and let \(\varphi:\pi(\mathcal V)\to G\) be the canonical map from the tensor automorphisms of the identity. Then \(\mathcal C\) is equivalent over \(\mathcal V\) to the category of internal representations of the affine group scheme \(G\) whose restriction along \(\varphi\) is the canonical action.
+\end{corollary}
+Indeed this is the inverse equivalence of
+\cite[Theorem~4.2.1, p.~12]{f208CEO} applied to \(F\), as in
+\cite[Corollary~8.3, p.~24]{f208O}. The Hopf algebra belongs to the
+ind-completion. The action on it by conjugation through
+\(\varphi\) is the canonical one, the defining compatibility
+of a \(\mathcal V\)-group in \cite[\S4.1.2, p.~11]{f208CEO}.
+This statement imposes no finite-type condition on it.
+
+\subsection{The bottom level and two tests of reconstruction}
+
+We spell out the calculations behind
+\cite[Lesson~1, Exercises~8.1--8.4 and Lesson~9, Exercises~5.1--5.4]{f208Course}.
+For cyclic representations write \(J_i\) for the Jordan block of
+length \(i\) with eigenvalue one. A map \(u\) is negligible if every
+composable return map \(v\) has \(\operatorname{tr}(vu)=0\).
+Every endomorphism of \(J_p\) is multiplication by a scalar plus
+a nilpotent in \(k[t]/(t^p)\) and thus has trace zero. The identity
+of \(J_i\) for \(i<p\) has nonzero trace. In the quotient by
+negligible maps, write \(\ell_i\) for the corresponding simple.
+Etingof and Ostrik \cite[\S2.3 and Lemma~2.3, pp.~6--7]{f208EO}
+give the fusion and dimension formulas
+\[
+ \ell_a\otimes\ell_b=
+ \bigoplus_{j=1}^{\min(a,b,p-a,p-b)}\ell_{|a-b|+2j-1},
+ \qquad d(\ell_a)=\frac{\sin(a\pi/p)}{\sin(\pi/p)}.
+\]
+
+\begin{example}\label{f208:bottom}
+For \(p\ge5\), vector spaces, super vector spaces, \(V_1^+\) and \(V_1\) are pairwise inequivalent. Neither \(V_1\) nor \(V_1^+\) admits a fibre functor to vector spaces or super vector spaces.
+\end{example}
+\begin{proof}
+The simple counts are \(1,2,(p-1)/2,p-1\), since the even
+subcategory has the odd indices. Both larger categories contain
+\(\ell_{p-2}\), of dimension \(2\cos(\pi/p)\) strictly between
+one and two. The smaller two have integral dimensions. This
+excludes the stated functors by preservation of \(d\) and
+distinguishes the two rank-two categories at \(p=5\).
+For this prime the rules give \(\ell_2^2=\mathbf1\oplus\ell_3\),
+\(\ell_4\ell_2=\ell_3\) and \(\ell_4^2=\mathbf1\).
+Thus \(d(\ell_3)=d(\ell_2)\) is the positive root of
+\(x^2=x+1\), namely \((1+\sqrt5)/2\).
+\end{proof}
+
+For a finite group \(G\) the forgetful functor
+\(\operatorname{Rep}_k(G)\to\operatorname{Vec}_k\)
+reconstructs the constant group scheme \(G\). Indeed over a
+commutative \(k\)-algebra \(R\) a natural endomorphism of the
+base-changed forgetful functor is action by a unique
+\(u=\sum_{g\in G}a_g g\in R[G]\). Evaluate at \(1\) in the
+regular representation and use the maps \(g\mapsto gv\) for
+each vector \(v\). Tensor and unit compatibility say
+\(\Delta u=u\otimes u\) and \(\sum a_g=1\), as one sees on
+the pair of regular representations and on the unit. The
+coefficients are consequently mutually orthogonal idempotents
+summing to one. They give a locally constant \(G\)-valued
+point on \(\operatorname{Spec}R\), and every such point acts
+invertibly. This also makes \(\pi(\operatorname{Vec}_k)\)
+trivial by taking \(G=1\). For \(G=\mathbb Z/p\) this functor
+is not full since the fixed space in \(J_2\) has dimension one
+whereas the space of all maps from \(k\) has dimension two.
+Thus the source is compressible.
+For two finite groups the isomorphism
+\(k[G]\otimes k[H]=k[G\times H]\) preserves coproducts and
+the usual flips, identifying the Deligne product of their
+representation categories with representations of the product
+by \cite[Proposition~1.11.2, pp.~15--16]{f208EGNO}.
+
+\subsection{The abelian and tensor products used in the proof}
+
+\begin{lemma}\label{f208:category}
+The unit of \(\mathcal C\) is simple. A projective generator \(P\) exists and \(\operatorname{Hom}(P,-)\) is an exact faithful equivalence onto the finite-dimensional left modules over \(\operatorname{End}(P)^{\mathrm{op}}\).
+\end{lemma}
+\begin{proof}
+For simplicity use Deligne and Milne
+\cite[Propositions~1.16--1.17, p.~14]{f208DM} as in
+\cite[Lemma~2.1, p.~4]{f208O}. If \(U\subseteq\mathbf1\)
+has quotient \(V\), then \(V\otimes U=0\) since the composite
+\(U\twoheadrightarrow V\otimes U\hookrightarrow V\) vanishes.
+Put \(W=\ker(\mathbf1\to U^*)\). By adjunction \(W\otimes X\)
+is the largest subobject of \(X\) annihilated by tensoring with \(U\).
+Indeed the adjoint of the restriction of \(X\to U^*\otimes X\)
+to \(T\subseteq X\) is the inclusion \(U\otimes T\to X\).
+Thus \(W\otimes V=V\) and \(W\otimes U=0\). Tensoring the original
+sequence by \(W\) shows that \(W\to V\) is an isomorphism.
+A splitting of the unit gives an idempotent in \(k\), hence is trivial.
+
+Choose projectives surjecting to the simple representatives and
+form their sum \(P\). The induction on length above shows it is
+a generator. Projectivity gives exactness and every nonzero image
+receives a nonzero map from \(P\) lifting to the source, giving
+faithfulness. Presenting objects by finite sums of \(P\) proves
+fullness by the kernel description of maps out of a cokernel.
+Every finite module has a finite presentation by free modules,
+so lifting its presentation matrix and taking the cokernel gives
+essential surjectivity \cite[Definitions~1.8.5--6 and discussion,
+pp.~9--10]{f208EGNO}.
+\end{proof}
+
+Write \(\boxtimes\) for the Deligne product. It represents bilinear
+functors right exact separately. For modules over finite-dimensional
+algebras \(A,B\) it gives modules over \(A\otimes_kB\), with simple
+objects the exterior products of simples, as \(k\) is algebraically
+closed \cite[Proposition~1.11.2, pp.~15--16]{f208EGNO},
+\cite[\S2.2.1, p.~6]{f208CF}. Tensor products are componentwise
+\cite[Proposition~4.6.1, pp.~73--74]{f208EGNO}.
+
+\begin{lemma}\label{f208:product}
+Exact \(k\)-linear symmetric tensor functors \(F_i:\mathcal A_i\to\mathcal Z\) between finite symmetric tensor categories induce an exact symmetric tensor functor from the Deligne product of the \(\mathcal A_i\) to \(\mathcal Z\), sending \(\boxtimes_i X_i\) to \(\bigotimes_i F_i(X_i)\). The exterior product of exact symmetric tensor functors is exact as well.
+\end{lemma}
+\begin{proof}
+Apply \cite[Lemma~3.2.9, p.~12]{f208HF} successively to the
+separately exact tensor products. Here the functor used for
+restriction lands in the Deligne product, correcting the codomain
+printed in the lemma. The symmetry shuffles the factors
+to give the monoidal structure on exterior products. The same
+universal property on natural transformations extends this constraint,
+its inverse and the coherence identities. For the last assertion
+compose each functor first with the inclusion into the corresponding
+factor of the target product. This yields \cite[Lemma~2.2, p.~5]{f208O}.
+\end{proof}
+
+\subsection{Restriction of tilting modules by way of the plane}
+
+Let \(G=\mathrm{SL}_2(k)\), \(V=k^2\), and let \(U\) consist of
+the matrices \(u(t)\) with diagonal \(1,1\), lower left entry zero
+and upper right entry \(t\). We write \(L(a)\) for the simple
+rational \(G\)-module of highest weight \(a\ge0\),
+\(\mathrm{St}_m=L(p^m-1)\) for the Steinberg module, with
+\(\mathrm{St}_0=k\), and \(T_a\) for the indecomposable tilting
+module of highest weight \(a\). The costandard and standard
+modules are \(\nabla(a)=\operatorname{Sym}^a(V^*)\) and
+\(\Delta(a)=\nabla(a)^*\), respectively
+\cite[Chapter~1, Remark~1.9 and Definition~1.10, pp.~18--19]{f208Riche}.
+For the classifications by highest weight see
+\cite[Chapter~1, Theorem~1.16, p.~22 and Chapter~4,
+Theorem~1.5, p.~173]{f208Riche}.
+A good filtration has costandard factors, a Weyl filtration
+has standard factors, and a tilting module has both.
+Extensions of filtered modules of either kind retain the
+filtration by taking preimages. The degree of a rational \(U\)-module is the largest degree of a
+matrix entry in \(t\), independently of basis. Put \(\deg 0=-\infty\).
+For nonzero modules, tensor products add degrees, since the top
+coefficient is the tensor of the two top coefficients, and
+Frobenius twist multiplies degrees by \(p\). The image of the
+top coefficient consists of \(U\)-fixed vectors, by comparing
+the leading power of \(s\) in \(\rho(t+s)=\rho(t)\rho(s)\).
+
+\begin{theorem}[Restricted Steinberg splitting]\label{f208:restricted}
+Let \(r\ge1\), \(q=p^r\) and \(S=\mathrm{St}_{r-1}\). For every embedding \(\iota:E_r=(\mathbb Z/p)^r\hookrightarrow U(k)\), write \(R_\iota\) for restriction from \(G\). For any finite-dimensional \(kE_r\)-module \(D\) there is a tilting module \(T\) with \(R_\iota(S)\otimes D\simeq R_\iota(T)\). More generally any finite-dimensional rational \(U\)-module \(Y\) of degree less than \(q\) has \((S|_U)\otimes Y\simeq T|_U\) for some such \(T\). This gives the same restriction assertion for every closed subgroup scheme of \(U\) of order \(q\).
+\end{theorem}
+
+Coulembier and Flake pose the finite group question in
+\cite[Conjecture~5.4.2(1), p.~29]{f208HF} and
+\cite[Conjecture~1, p.~1]{f208Stein}. They established
+the case \(p=r=2\) in \cite[Remark~5.4.4(1), p.~30]{f208HF},
+as well as special cases including modules of Loewy length at
+most two and cyclic summands for \(r=2\)
+\cite[Theorems~2--3, p.~2]{f208Stein}. We recall their explicit splitting
+\cite[Theorems~3.18 and 3.21, pp.~17--18]{f208CF} below. They first separate
+the Jordan blocks of the operator belonging to the highest
+base-\(p\) digit, after tensoring by the Steinberg module.
+The difficult step lifts maps on the filtered block spaces to
+intertwiners. Their Proposition~3.15 (pp.~16--17) detects an
+isomorphism after reduction by the earlier operators, using
+the kernel of the last nilpotent operator and Nakayama's lemma.
+Iteration gives their formula.
+
+We give the different geometric proof of OpenAI
+\cite[Theorem~3.1, pp.~5--9]{f208O}, keeping the rational action.
+It also identifies the multiplicities in the explicit splitting.
+Sherman \cite[Theorems~3.2, 3.5 and Corollary~3.11,
+pp.~10--13]{f208Sherman} also gives a geometric proof covering
+the finite subgroup schemes here. Indeed the reduced points of
+\(H\) form a vector space of some dimension \(d\) over
+\(\mathbb F_p\). Translation gives the same local length
+\(p^{r-d}\) at each. A subscheme of the line of that length
+supported at zero has ideal \((t^{p^{r-d}})\), so addition
+identifies \(H\) with the product of its reduced subgroup
+and the Frobenius kernel of height \(r-d\).
+The two endpoint cases allow a trivial factor.
+Sherman \cite[\S1.7, p.~4]{f208Sherman} reports finding a
+saturation proof with ChatGPT Astra~6 and receiving help from
+that model on his Theorem~1.4. He also reports AI assistance
+with literature and final checks, and states that he wrote
+the paper himself.
+
+The lower triangular matrices in \cite{f208CF} give the same
+parameter \(t\) after conjugation by a scalar multiple of the
+matrix exchanging the two basis vectors, chosen with determinant one.
+
+\begin{proposition}[The bounded origin fibre]\label{f208:plane}
+For any closed subgroup scheme \(H\subset U\) of order \(q=p^r\), every finite-dimensional representation \(D\) of \(H\) lifts uniquely, on its underlying space, to a rational \(U\)-module \(Y\) of degree less than \(q\). There is a \(G\)-equivariant vector bundle \(\mathcal M\) on \(V\) with fibre \(Y\) at \(e_1=(1,0)\) as a \(U\)-module. Every composition factor of \(\mathcal M_0\) has highest weight less than \(q\).
+\end{proposition}
+\begin{proof}
+For the reduced case compare
+\cite[Lemma~3.19, p.~18]{f208CF} and
+\cite[Proposition~3.2, pp.~6--7]{f208O}.
+For the general case compare Sherman's equivalence via
+distribution algebras \cite[Lemma~3.4, p.~11]{f208Sherman}.
+Order means \(\dim_k\mathcal O(H)\). The subspace \(k[t]_{<q}\)
+of polynomials of degree less than \(q\) is a subcoalgebra for
+\(f(t)\mapsto f(t+s)\) with counit \(f\mapsto f(0)\).
+The defining ideal of \(H\) in \(k[t]\) is generated by a monic
+polynomial of degree \(q\), so reduction identifies this
+subcoalgebra with \(\mathcal O(H)\). Transport the coaction
+\(D\to D\otimes\mathcal O(H)\) by the inverse, and then include
+in \(D\otimes k[t]\). This gives precisely the unique bounded
+lift. The coalgebra need not be a subalgebra, so the construction
+does not claim compatibility with tensor products.
+
+The orbit map \(G\to V\setminus\{0\}\) sends a matrix to its
+first column. Right multiplication by \(U\) is simply transitive
+on each fibre. Local sections with first column \((x,y)\) have
+second columns \((0,1/x)\) or \((-1/y,0)\).
+Form \(G\times^U Y\) by identifying
+\((g,d)\) with \((gu,u^{-1}d)\). These sections give local
+trivializations. Left multiplication gives the \(G\)-action
+and \(d\mapsto[1,d]\) identifies the fibre at \(e_1\) with \(Y\).
+Multiplying the inverse of the first section by the second gives
+\(u(-1/(xy))\), whose action carries the second chart coordinates
+to the first \cite[Lesson~3, Exercise~5.3]{f208Course}.
+
+Extend the coherent sheaf to the plane and take its double dual.
+The resulting reflexive sheaf is locally free on the regular surface
+\cite[Tags 0G41, 0AY4 and 0B3N]{f195St}. Alternatively the
+extension is uniquely specified by reflexivity
+\cite[Tag 0EBJ]{f195St}. On \(G\times V\) the isomorphism
+between the projection and action pullbacks and its inverse
+extend uniquely by the same lemma, since \(G\times\{0\}\) has
+codimension two in a regular scheme. The identity and cocycle
+conditions hold by uniqueness, also on \(G\times G\times V\).
+This gives \(\mathcal M\).
+
+The line \(k e_1\) is fixed pointwise by \(U\).
+For \(a\ne0\), transport by \(h_a=\operatorname{diag}(a,a^{-1})\)
+changes the action at \(ae_1\) to \(u(a^{-2}t)\) on \(Y\).
+Thus its degree is less than \(q\). The higher coefficients
+are endomorphism sections on the line. They vanish on a dense
+open set, so they vanish also at zero. This bound passes to
+subquotients by using adapted bases. Compare
+\cite[Lemmas~3.6--3.7 and Corollaries~3.8--3.9,
+pp.~11--12]{f208Sherman}, with the digit correction in the appendix.
+
+In the notation \(h=\sum_i h_i p^i\), \(0\le h_i<p\),
+Steinberg's tensor product theorem gives
+\[
+ L(h)=\bigotimes_i \big(\operatorname{Sym}^{h_i} V\big)^{(i)} ,
+\]
+where the superscript means pullback by the \(i\)-fold Frobenius
+\cite[Proposition~3.1(i)--(ii), p.~25]{f208B},
+\cite[Chapter~1, Theorem~2.12, p.~32]{f208Riche}.
+See Steinberg \cite[Theorems~1.1 and~6.1, pp.~33, 44]{f208Steinberg}
+for the original theorem and Doty and Henke
+\cite[Lemma~1.1(a), p.~3 and proof of Theorem~2.1, p.~5]{f208DH}
+for the restricted factors and the digit formula, respectively.
+The latter uses \(p^i\) in the expansion, as corrected in the appendix.
+Indeed \(V\simeq V^*\) by its determinant pairing.
+In degree \(j<p\) the monomial weight spaces are lines and the
+two unipotent groups connect all of them. One takes the highest
+term of the upper action on any monomial, then the coefficients
+of the lower action on \(e_1^j\), using
+\(\binom ji\ne0\) in \(k\). Hence the symmetric power is simple.
+Its fixed vectors form the highest line by the same upper
+action. The coefficient of \(t^h\) in \(L(h)\) has rank one, from the
+tensor of lowest monomials to the tensor of highest ones, and
+no larger exponent occurs. This proves the claimed weight bound.
+\end{proof}
+
+\begin{lemma}[Benson, Etingof and Ostrik]\label{f208:bounded}
+Let \(m\ge0\). If the composition factors of a finite-dimensional rational \(G\)-module \(M\) have highest weights below \(p^{m+1}\), then \(\mathrm{St}_m\otimes M\) is tilting. It splits as the sum of the tensors of \(\mathrm{St}_m\) with the composition factors, counted with multiplicity.
+\end{lemma}
+\begin{proof}
+We recall \cite[Proposition~3.1 and Lemma~3.3, pp.~25--26]{f208B}
+and the extension argument of \cite[Lemmas~3.1.5--6, p.~6]{f208Stein}.
+First, tensor products preserve good filtrations. For
+\(a,b\ge1\) use the sequence
+\[
+ 0\longrightarrow\nabla(a-1)\otimes\nabla(b-1)
+ \xrightarrow{\ x_1y_2-y_1x_2\ }\nabla(a)\otimes\nabla(b)
+ \longrightarrow\nabla(a+b)\longrightarrow0 .
+\]
+Restriction to equal pairs of variables is onto by monomials.
+The injective determinant multiplication gives its kernel by
+dimension. Induction on \(\min(a,b)\) and refinement of
+filtrations prove the assertion. Duality gives the Weyl version.
+In particular tensor products of tiltings are tilting.
+The vanishing of Cline, Parshall, Scott and van der Kallen
+\cite[Chapter~1, Proposition~2.6, pp.~28--29 and Chapter~4,
+Proposition~1.1, p.~171]{f208Riche} gives
+\(\operatorname{Ext}^i_G(\Delta(a),\nabla(b))=0\) for \(i>0\).
+Moreover, vanishing in degree one against all standards on
+the left characterizes good filtrations, and against all
+costandards on the right characterizes Weyl filtrations.
+Thus both classes are closed under summands.
+The exact sequences for the two filtrations then give
+\(\operatorname{Ext}^1_G(A,B)=0\) for \(A\) Weyl-filtered
+and \(B\) good-filtered.
+
+For \(M=L(h)\), the case \(m=0\) is \(L(h)=T_h\) for \(h<p\).
+For \(m>0\) write \(h=d+ph'\) with \(0\le d<p\).
+By Steinberg the product is
+\[
+ T_d\otimes\mathrm{St}_1\otimes
+ \big(\mathrm{St}_{m-1}\otimes L(h')\big)^{(1)} .
+\]
+The inner tensor product is tilting by induction, since
+\(h'<p^m\). On each indecomposable summand use Donkin's formula
+\(\mathrm{St}_1\otimes T_b^{(1)}\simeq T_{p-1+pb}\)
+\cite[Proposition~3.1(iii), p.~25]{f208B},
+\cite[Chapter~4, Proposition~1.15, p.~177]{f208Riche}.
+Finally tensor a composition series of \(M\) with \(\mathrm{St}_m\).
+The factors are tilting, so each extension splits by the vanishing
+just proved.
+\end{proof}
+
+\begin{corollary}[The last nonzero digit]\label{f208:trim}
+For \(0\le u_i\le 2p-2\), let \(J=\bigotimes_{i=0}^d T_{u_i}^{(i)}\). Omit zero entries at the high end. Then \(J\) is tilting precisely when every remaining entry below the last is at least \(p-1\). In particular, if \(h>0\) has highest nonzero digit at position \(b\), then \(\mathrm{St}_m\otimes L(h)\) is tilting precisely when \(h_i=p-1\) for \(m\le i<b\).
+\end{corollary}
+\begin{proof}
+This corrects the indexing of the tilting test in Doty and Henke
+\cite[Theorems~2.1--2.2, pp.~5--6]{f208DH}. Their upper index
+comes from the original pair of highest weights. A summand can
+have a shorter tuple, as the unit in \(L(3)^{\otimes2}\)
+in characteristic three shows.
+
+The all-zero tuple gives the unit. When the test holds, iterate
+Donkin's formula \(T_a\otimes T_c^{(1)}=T_{a+pc}\) for
+\(p-1\le a\le2p-2\), \(c\ge0\)
+\cite[Proposition~3.1(iii), p.~25]{f208B}.
+Conversely, put \(N=\sum_i u_i p^i\). An object of highest weight
+\(N\) with a good filtration must contain every weight
+\(N-2v\), \(0\le v\le N\), since \(\nabla(N)\) must occur.
+Every weight of \(T_a\) lies between \(-a\) and \(a\) by the
+Weyl symmetry, and is congruent to \(a\) modulo two since the
+even and odd weight spaces separately form submodules
+(the root groups shift weights by multiples of two).
+Thus the possible \(v\) for \(J\) are sums \(\sum_i v_i p^i\)
+with \(0\le v_i\le u_i\). If \(u_j<p-1\) below a nonzero entry,
+then \(N\ge p^{j+1}\), yet the partial sum through \(j\) is at most
+\[
+ 2(p^j-1)+(p-2)p^j=p^{j+1}-2.
+\]
+A positive contribution above \(j\) already exceeds this by at
+least two. Thus \(v=p^{j+1}-1\) is impossible.
+
+For the Steinberg tensor, pair corresponding digits by Steinberg's
+formula. Below \(m\), every summand of
+\(L(p-1)\otimes L(h_i)\) has tilting weight at least \(p-1\).
+Indeed the list in \cite[Lemma~1.3, p.~4]{f208DH} runs from
+\(p-1-h_i\) to \(p-1+h_i\) in steps of two, and each entry below
+\(p-1\) is removed by its reflection above \(p-1\).
+At positions \(i\ge m\) the sole entry is \(h_i\).
+The criterion and closure under summands now apply.
+For \(h=0\) the product is always tilting. For \(h=p^{m+1}\)
+it never is, proving sharpness in Lemma~\ref{f208:bounded}.
+\end{proof}
+
+\paragraph{Small representations.}
+For the exercises of \cite[Lesson~2, \S6]{f208Course},
+the determinant sequence at \(a=b=1\) has factors
+\(\nabla(0),\nabla(2)\) and weights \(2,0,0,-2\).
+When \(p=2\) the squares in \(\operatorname{Sym}^2 V\)
+span \(V^{(1)}=L(2)\), with trivial quotient by the determinant
+identity. Indeed \(u(t)\) adds \(te_1^2\) to \(e_1e_2\)
+and \(t^2e_1^2\) to \(e_2^2\), fixing \(e_1^2\).
+The weights \(2,-2\) of the submodule omit zero, excluding a
+good filtration. For \(p=3\),
+\(\mathrm{St}_1\otimes L(4)=L(1)\otimes T_5\)
+by Steinberg and Donkin. Its dimension is \(3\cdot4=12\).
+
+\begin{lemma}[Comparison along the fixed line]\label{f208:compare}
+If a \(G\)-equivariant vector bundle \(\mathcal N\) on \(V\) has tilting origin fibre \(T\), then \(\mathcal N_{e_1}\simeq T|_U\) as rational \(U\)-modules. In fact \(\mathcal N\) is equivariantly isomorphic to \(V\times T\).
+\end{lemma}
+\begin{proof}
+For the fibre statement follow \cite[Lemma~3.4, pp.~8--9]{f208O}.
+Put \(A=k[x,y]\), \(\mathfrak m=(x,y)\), and let \(N\) be
+the module of sections. By flatness, multiplication identifies
+\[
+ \mathfrak m^j N/\mathfrak m^{j+1} N
+ \simeq(\mathfrak m^j/\mathfrak m^{j+1})\otimes_k T
+ \simeq\nabla(j)\otimes T .
+\]
+Starting with the identity of \(T\), lift \(G\)-maps
+\(T\to N/\mathfrak m^j N\) successively to order \(j+1\).
+Indeed the obstruction belongs to
+\(\operatorname{Ext}^1_G(T,\nabla(j)\otimes T)=0\)
+by the two filtration arguments above.
+The scalar extensions of these compatible lifts are isomorphisms
+between free \(A/\mathfrak m^j\)-modules of equal rank, since
+they reduce to the identity modulo \(\mathfrak m\).
+
+Restrict to \(y=0\). In a polynomial frame on the line, available
+because \(k[x]\) is a principal ideal domain, write \(C(x,t)\)
+for its \(U\)-action and \(B(t)\) for that on \(T\).
+The compatible matrices give an invertible matrix \(H(x)\)
+over \(k[[x]]\). At every order
+\(C(x,t)H(x)=H(x)B(t)\) modulo \(x^j\). The degrees in \(t\)
+are bounded independently of \(j\), so equality holds in
+\(k[[x]][t]\). Thus over \(K=k((x))\) we have a rational
+\(U_K\)-isomorphism \(\phi:T_K\to\mathcal N_{xe_1}\).
+
+Let \(b_x:\mathcal N_{e_1,K}\to\mathcal N_{xe_1}\) denote
+transport by \(h_x=\operatorname{diag}(x,x^{-1})\).
+Since \(h_x u(t)h_x^{-1}=u(x^2t)\), the map
+\(b_x^{-1}\phi\,\rho_T(h_x)\) intertwines the original
+parameter \(t\). Over \(k\) the space of intertwiners is cut
+out by the finitely many linear equations obtained by comparing
+coefficients of \(t\). Its scalar extension to \(K\) therefore
+contains this invertible map. The determinant polynomial on the
+space is nonzero and \(k\) is infinite, so an invertible
+intertwiner exists over \(k\).
+Both finiteness of the matrix size and infinitude of the field
+matter in this polynomial argument. Over \(\mathbb F_2\) the
+family \(\operatorname{diag}(a,b,a+b)\) is always singular, yet
+\((a,b)=(1,x)\) works over \(\mathbb F_2((x))\)
+\cite[Lesson~4, Exercise~5.3]{f208Course}.
+Even over infinite \(k\), on a direct sum of lines indexed by
+\(k\cup\{\infty\}\) take the two-dimensional family with diagonal
+entries \(a+bc\) at \(c\in k\) and \(b\) at infinity.
+Every member over \(k\) has a zero entry, while \((x,1)\) gives
+an invertible map over \(k(x)\). Here we use the finite-dimensional
+convention of Lesson~2.
+
+For the last assertion, use the local sections of the orbit map
+in Proposition~\ref{f208:plane}. A \(U\)-isomorphism of the two
+fibres induces a \(G\)-isomorphism on the punctured plane by
+transport. For the fibre \(T|_U\) this identifies \([g,v]\)
+with \((ge_1,gv)\). Extend this isomorphism and its inverse by
+\cite[Tag 0EBJ]{f195St}. This argument does not require
+algebraizing the chosen formal matrix.
+
+For the stabilized induced bundle Sherman
+\cite[\S\S3.3--3.4, pp.~12--13]{f208Sherman} proves that the
+lift itself is polynomial. His embedding into a free module
+with finite coefficient space \(P\) gives homogeneous components
+\(T\to P\otimes\nabla(a)\). A nonzero component forces
+\(L(a)\) to occur in \(P^*\otimes T\), by adjunction and the
+simple socle of \(\nabla(a)\)
+\cite[Chapter~1, Theorem~1.16, p.~22]{f208Riche}.
+Only finitely many degrees remain. The polynomial image belongs
+to the kernel defining his bundle since the next free module
+injects into its completion.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{f208:restricted}]
+For a given \(Y\), take the bundle attached to \(Y\) in
+Proposition~\ref{f208:plane}. Apply Lemma~\ref{f208:compare}
+to \(S\otimes\mathcal M\), whose origin fibre
+\(T=S\otimes\mathcal M_0\) is tilting by
+Lemma~\ref{f208:bounded}. The fibre at \(e_1\) is
+\((S|_U)\otimes Y\). This proves the rational assertion.
+For \(H\) of order \(q\), choose the unique bounded lift and
+restrict back to \(H\). This includes \(H=\iota(E_r)\).
+
+For \(H=\mathbb F_p\) a block \(1+N\) of size \(i\le p\) lifts to
+\(\sum_{j=0}^{i-1}\binom{t}{j}N^j\) by the binomial theorem and
+uniqueness. At \(p=i=2\) this is \(u(t)\).
+Conversely \(u(1)-1\) on \(\operatorname{Sym}^{i-1}V\) lowers
+the power of \(e_2\) by at least one, and its \((i-1)\)-st power
+takes \(e_2^{i-1}\) to \((i-1)!e_1^{i-1}\ne0\).
+Thus it realizes that block, proving the cyclic case directly
+\cite[Lesson~3, Exercises~5.1--2 and Lesson~4, Exercise~5.1]{f208Course}.
+\end{proof}
+
+\paragraph{Reading the multiplicities at the origin.}
+For a rational \(U\)-module \(Y\) of degree below \(q\), let
+\(z_i\) be the coefficient of \(t^{p^i}\) in its action matrix,
+\(0\le i<r\). These are commuting \(p\)-nilpotents
+\cite[Lemma~3.2, p.~9]{f208CF}. Indeed comparing coefficients
+of \(t^a s^b\) gives the product of the two coefficient operators
+as \(\binom{a+b}{a}\) times the coefficient of degree \(a+b\).
+Repeated multiplication at \(p^i\) gives a zero scalar by the
+\(p\)-th step. For \(1\le j\le p\) put
+\[
+ B_j(d,Y)=
+ \frac{\ker d\cap \operatorname{im}d^{j-1}}
+      {\ker d\cap \operatorname{im}d^j}.
+\]
+Write \(H_Y(a)\) for the space obtained for
+\(a=\sum_{i=0}^{r-1}a_i p^i\) by applying \(B_{a_i+1}(z_i,-)\)
+in order from \(i=r-1\) down to \(0\).
+Commutativity lets the remaining operators act on each quotient.
+
+\begin{corollary}\label{f208:digits}
+For the bundle \(\mathcal M\) attached to \(Y\) in Proposition~\ref{f208:plane}, the composition multiplicity \([\mathcal M_0:L(a)]\) equals \(\dim_k H_Y(a)\) for \(0\le a<q\).
+\end{corollary}
+\begin{proof}
+Coulembier and Flake's polynomial splitting
+\cite[Definition~3.8, p.~13, Theorem~3.18, p.~17]{f208CF} reads
+\[
+ (S|_U)\otimes Y \simeq
+ \bigoplus_{a=0}^{q-1}\big((S\otimes L(a))|_U\big)^{\oplus\dim H_Y(a)}.
+\]
+Their digit block of size \(j\) is the action on
+\(\operatorname{Sym}^{j-1}V\), since the coefficient of \(t\)
+has one Jordan block there for \(j\le p\), and all higher
+coefficients are its divided powers. Thus the product of the
+twisted blocks is \(L(a)|_U\) by Steinberg.
+By Lemmas~\ref{f208:bounded} and \ref{f208:compare} the same
+decomposition holds with multiplicities \([\mathcal M_0:L(a)]\).
+On \(S\otimes L(a)\) the action has degree \(p^{r-1}-1+a\),
+with top coefficient of rank one. The rank of any fixed
+coefficient is additive on direct sums and invariant under a
+constant change of basis. Comparing ranks at these degrees
+in descending order therefore identifies every multiplicity.
+This uses the rational action, before restriction to a finite group.
+\end{proof}
+
+\subsection{Detecting exactness at projectives}
+
+Write \(E=E_r=(\mathbb Z/p)^r\), \(r\ge1\), \(q=p^r\) and
+fix an embedding into the upper unipotent subgroup of
+\(\mathrm{SL}_2(k)\). Let \(R\) denote restriction,
+\(S=R(\mathrm{St}_{r-1})\), where \(\mathrm{St}_j\) is the
+Steinberg module of highest weight \(p^j-1\).
+The action of \(E\) on the \(q\) tensor positions is regular.
+The following construction is due to Coulembier and Flake.
+
+\begin{proposition}\label{f208:theta}
+There is a \(k\)-linear strong symmetric monoidal functor \(\Theta:\operatorname{Rep}_k(E)\to V_r\) taking restricted tiltings to their canonical images in \(V_r\). It is nonzero on each nonprojective restricted tilting and zero on every module induced from a proper subgroup. For every \(E\)-module \(M\),
+\[
+ \Theta(M)\ne0\quad\Longleftrightarrow\quad S\otimes M
+ \text{ is not projective}.
+\]
+\end{proposition}
+\begin{proof}
+Existence and the precise extension on the restricted tilting
+subcategory are \cite[Proposition~4.5, p.~21]{f208CF}.
+In detail, stable restriction, which quotients by maps through
+projectives, embeds the tilting quotient faithfully, and the
+restricted category modulo its indicated tensor ideal is
+equivalent to that quotient \cite[Theorem~5.3.5, pp.~25--26]{f208HF}.
+The splitting of \(S\otimes M\) as a restricted tilting supplies
+the hypothesis of \cite[Conjecture~5.4.2(1) and Theorem~5.4.3,
+pp.~29--32]{f208HF}. In particular the extension is additive.
+On a restricted tilting, vanishing is equivalent to projectivity
+by stable faithfulness and the fully faithful embedding of the
+tilting quotient. Since \(S\) has dimension \(p^{r-1}<q\) it is
+nonprojective, as projectives over the local algebra
+\(kE\simeq k[x_1,\ldots,x_r]/(x_1^p,\ldots,x_r^p)\) are free.
+Now \(\Theta(S\otimes M)=\Theta(S)\otimes\Theta(M)\).
+Tensoring by a nonzero object in a rigid tensor category with
+simple unit is exact and faithful. The coevaluation from the unit
+is monic, so tensoring detects nonzero objects and hence nonzero
+images. This proves the equivalence as in
+\cite[Lemma~4.6, pp.~21--22]{f208CF}.
+
+For a proper subgroup \(H\) the restriction of \(S\) to \(H\)
+is projective. For positive rank \(s<r\) use the stable functor at
+level \(s\) and \(p^{r-1}-1\ge p^s-1\), and for rank zero this
+is immediate. Thus \(S\otimes\operatorname{Ind}_H^E D\) is
+projective, being the induction of \((S|_H)\otimes D\).
+Here the tensor identity sends
+\(g\otimes(v\otimes d)\) to \(gv\otimes(g\otimes d)\).
+The inverse sends \(w\otimes(g\otimes d)\) to
+\(g\otimes(g^{-1}w\otimes d)\). Replacing \(g\) by \(gh\)
+moves \(h\) onto \(d\), cancelling \(h^{-1}\) on \(g^{-1}w\),
+so this respects the balanced relation and is equivariant.
+Tensor products with projectives are projective by exactness of
+the dual adjoint, and induction preserves projectives since
+restriction is exact. This gives the vanishing used in
+\cite[Lemma~4.1, p.~10]{f208O}.
+\end{proof}
+
+For an \(E\)-object \(Z\) in \(\mathcal C\), write
+\(\Theta_{\mathcal C}(Z)\) for its image in
+\(\mathcal C\boxtimes V_r\). In the module presentation of
+Lemma~\ref{f208:category}, apply \(\Theta\) to the underlying
+representation and to the commuting algebra action. This uses
+linearity, without assuming that \(\Theta\) is right exact
+\cite[Example~3.2.4 and Proposition~3.2.6, pp.~11--12]{f208HF}.
+For projective \(Q\), evaluation \(\mathrm{ev}_Q\) on the first
+factor is \(\operatorname{Hom}(Q,-)\boxtimes\operatorname{Id}\).
+There is a natural isomorphism
+\[
+ \mathrm{ev}_Q\Theta_{\mathcal C}(Z)
+ \simeq\Theta\bigl(\operatorname{Hom}_{\mathcal C}(Q,Z)\bigr).
+\]
+Indeed \(Q\) is the image of a split idempotent on a finite sum of
+copies of a projective generator, and additive functors preserve
+these images \cite[Lemma~4.2, p.~11]{f208O}.
+
+\begin{proposition}\label{f208:detect}
+The functor \(\Phi(X)=\Theta_{\mathcal C}(X^{\otimes q})\) is additive, strong symmetric monoidal and \(q\)-semilinear. It is exact if and only if there are projectives \(P,Q\) with
+\[
+ \Theta\bigl(\operatorname{Hom}_{\mathcal C}(Q,P^{\otimes q})\bigr)\ne0.
+\]
+Equivalently this nonvanishing holds for every nonzero projective \(P\) and any fixed projective generator \(Q\).
+\end{proposition}
+\begin{proof}
+Use \cite[\S3.3.2, p.~13, and Theorem~5.2.1, p.~23]{f208HF}
+for the monoidal structure. The tensor constraints reorder the
+tensor positions equivariantly before applying the internal extension.
+In a tensor power of a direct sum, the nonconstant colourings have
+proper stabilizers and their orbits are induced. They therefore
+vanish by Proposition~\ref{f208:theta}, as is seen by evaluating
+at a generator. For \(r=1\) each mixed orbit has length \(p\), so there are
+\(\binom pj/p\) orbits with exactly \(j\) entries of the second
+colour for \(0<j<p\). The unit has trivial position action and
+goes to the unit by the tensor constraint on \(\Theta\).
+The two constant colourings give the biproduct,
+hence additivity. A scalar occurs once at each position, giving
+\(\Phi(af)=a^{p^r}\Phi(f)\). In the last scalar calculation of
+the cited proof the exponent is printed as \(p^j\) instead of
+\(p^i\) for \(p^i\) positions. The sum index \(j\) has no role there.
+
+By the evaluation formula the displayed test implies
+\(\Phi(P)\ne0\). Tensoring any short exact sequence by \(P\)
+makes it split, since the identity of the projective quotient lifts to a section. Its additive
+image is split and is the original image sequence tensored by
+\(\Phi(P)\). This latter tensor product reflects exactness by
+faithfulness and exactness, giving the implication of
+\cite[Proposition~7.6 and Remark~7.7(i), pp.~19--20]{f208EO}.
+Conversely an exact strong monoidal functor cannot kill a nonzero
+object, by its coevaluation monomorphism. Evaluation at a generator
+detects every nonzero object, being the forgetful functor on the
+commuting algebra action. This proves both converses.
+
+This is \cite[Proposition~5.2.4, p.~24]{f208HF} with the nonzero
+qualification in its third condition. The zero projective gives
+zero for every \(Q\), even over vector spaces where \(\Phi\) is
+exact because every sequence splits. The existential test used in
+\cite[Proposition~4.3, pp.~11--12]{f208O} is unaffected.
+\end{proof}
+
+\subsection{Which embeddings give exactness?}
+
+Fix a projective generator \(P\) of \(\mathcal C\), and put
+\(\omega=\operatorname{Hom}_{\mathcal C}(P,-)\). Thus \(\omega\) is
+faithful and exact. For \(a\ge1\), let \(E_a=(\mathbb Z/p)^a\)
+permute its own elements by translation, and set
+\[
+ M_a(X)=\omega(X^{\otimes p^a})
+\]
+with this action on positions. We will see that the first rank at
+which projectivity fails for a nonzero projective \(X\) is intrinsic
+to \(\mathcal C\). At that rank there are finitely many exact
+choices of embedding up to a common scalar. We will count them
+between two explicit bounds. We count embedding parameters, without
+claiming the resulting functors are pairwise nonisomorphic.
+
+For a finite group \(G\) acting on an object \(Y\), write \(Y_G,Y^G\)
+for coinvariants and invariants, the simultaneous cokernel and kernel
+of the differences \(g-1\). The sum of the actions induces the norm
+\(\nu_G:Y_G\to Y^G\), as in the Tate sequence
+\cite[Chapter~II, \S3, pp.~77--79, Proposition~3.1]{f031C}.
+Exact linear functors preserve all three constructions.
+
+\begin{lemma}\label{f208:norm}
+Projective \(kG\)-modules have invertible norm. For finite-dimensional modules over a finite \(p\)-group the converse holds. If finite groups \(G_i\) act independently on \(Y_i\) and each \(\omega(Y_i)\) is projective over \(kG_i\), then \(\omega(\bigotimes_i Y_i)\) is projective for the product and for every subgroup of the product.
+\end{lemma}
+\begin{proof}
+For the \(p\)-group argument follow OpenAI
+\cite[Lemmas~5.1--5.2, pp.~12--13]{f208O}.
+On the regular module the norm takes the class of \(1\) to
+\(\sum_{g\in G}g\), a basis of the invariants. This passes to free
+modules and their summands. In contrast, the trivial module has
+zero norm whenever \(p\) divides \(|G|\).
+
+For \(H\) a finite \(p\)-group, the augmentation ideal \(J\) of
+\(A=kH\) is nilpotent. For \(H\ne1\) choose a central \(z\) of order
+\(p\) by the class equation. Induction modulo \(z-1\) gives
+\(J^m\subset(z-1)\) for some \(m\), whence \(J^{mp}=0\).
+Thus every nonzero left ideal meets the invariant line, by taking
+its last nonzero product with a power of \(J\). The coefficient of
+\(1\) in \(ab\) identifies the regular left module with the dual of the
+regular right module, which is injective since maps into it correspond
+to linear functionals \cite[Proposition~1.4.4 and remark, p.~10]{f208Ben}. If \((\sum_h h)v\ne0\), the map \(a\mapsto av\)
+therefore embeds a split copy of \(A\). After removing such copies
+the remainder has zero norm, and has nonzero coinvariants if nonzero
+by nilpotence. This proves the converse.
+
+For \(p\)-groups the internal norms are isomorphisms since \(\omega\)
+reflects isomorphisms. Exactness of tensoring lets us take kernels and
+cokernels one factor at a time. Thus the product norm is the tensor
+product of the norms, even though \(\omega\) need not be monoidal.
+Apply \(\omega\) and the converse. Restriction preserves projectivity
+since the group algebra is free over every subgroup algebra. For
+general finite groups restrict first to a Sylow \(p\)-subgroup of
+each. Their product has index prime to \(p\), so any module
+epimorphism onto the evaluated product splits. Indeed, average a
+subgroup-linear section over left coset representatives acting by
+conjugation and divide by the index. This is Higman's relative trace
+\cite[Proposition~2.3.2 and Corollary~2.3.3, pp.~31--32]{f208Ben}.
+\end{proof}
+
+\begin{proposition}\label{f208:first}
+There is a least \(r\ge1\) with \(M_r(P)\) nonprojective. This module is projective on every proper subgroup of \(E_r\).
+\end{proposition}
+\begin{proof}
+Coulembier and Flake \cite[Lemma~4.8, pp.~21--22]{f208CF}
+take powers of the injective hull of the unit and minimize the
+symmetric group degree. Here we minimize the rank as in
+\cite[Proposition~5.3, pp.~13--14]{f208O}.
+
+Suppose all \(M_a(P)\) projective. Any elementary abelian
+\(p\)-subgroup \(H\le S_d\) acts on each orbit regularly through
+a quotient \(H/K_i\) since \(H\) is abelian. Each orbit power thus
+has projective evaluation for its quotient, including singleton
+orbits. Apply Lemma~\ref{f208:norm} and restrict along the injection
+\(H\to\prod_i H/K_i\), injective by faithfulness on the positions.
+Chouinard's theorem \cite[Corollary~2.24.5, p.~125]{f208Ben}
+makes \(\omega(P^{\otimes d})\) projective over \(kS_d\).
+Taking tensor powers of an epimorphism \(P\to\mathbf1\), evaluating
+and taking coinvariants gives a surjection onto
+\(\omega(\mathbf1)\ne0\). By the norm lemma the total symmetrizer
+therefore acts nontrivially in every positive degree.
+
+But the kernels of \(kS_d\to\operatorname{End}(P^{\otimes d})\)
+are two-sided ideals closed under block tensoring on either side.
+Some kernel is nonzero. Indeed, for length \(\ell\), induction on
+two composition series gives
+\(\dim\operatorname{Hom}(X,Y)\le\ell(X)\ell(Y)\), by Schur's lemma.
+With \(b=\max_{L\ \mathrm{simple}}\ell(L\otimes P)\), exactness
+gives \(\ell(P^{\otimes d})\le\ell(P)b^{d-1}\), so \(d!\)
+eventually exceeds the endomorphism dimension.
+By Coulembier, Etingof and Ostrik
+\cite[Lemma~4.10, p.~13]{f208CEOK} these kernels contain a total
+symmetrizer. Indeed Kleshchev's Proposition~A.1 in the same paper
+(p.~34) makes a nonzero kernel element act nontrivially on the
+projective cover of the trivial module in some larger degree.
+Inside the regular module that cover has simple socle spanned
+by the symmetrizer \cite[\S2.1, p.~23]{f208Ben}, so the two-sided
+ideal contains it. This is
+the contradiction.
+
+At the first such \(r\), a proper subgroup acts on \(E_r\) in
+regular orbits of smaller size. Apply the independent product
+argument to these orbits and restrict along the diagonal.
+For example in \(\operatorname{Rep}_k(G)\) with \(G\) finite
+and \(P=kG\), evaluation at \(1\) forgets the \(G\)-action.
+A constant basis word then spans a trivial permutation summand
+for \(E_1\), so \(r=1\).
+\end{proof}
+
+For \(D\) a finite-dimensional \(kE_r\)-module define its projective
+rank support \(\mathcal R(D)\subset\mathbb P^{r-1}(k)\) by nonfreeness
+over \(k[t]/(t^p)\) for
+\[
+ t\longmapsto t_\alpha=\sum_i\alpha_i(g_i-1),
+ \qquad [\alpha]\in\mathbb P^{r-1}(k),
+\]
+where \(g_i\) are the standard generators. We use Dade's test and
+Carlson's rank varieties, with the Avrunin--Scott identification
+\cite[Theorem~2.25.7 and Corollary~2.25.8, pp.~129--131,
+Theorem~2.26.9, pp.~137--138]{f208Ben}. Support detects projectivity
+by emptiness, takes sums to unions and tensor products to intersections,
+and is unchanged by duality. In particular
+\(\mathcal R(D\otimes D^*)=\mathcal R(D)\).
+See also \cite[pp.~318--319]{f208Carl} and
+\cite[\S2.3, p.~4]{f208Stein}. For these set-theoretic assertions the
+Frobenius twist in odd characteristic is harmless. It takes lines to
+lines and preserves dimension and projective connectedness. The support of the
+middle term of a short exact sequence lies in the union for the two ends, since an
+extension of free modules splits after restriction to a line.
+
+\begin{lemma}\label{f208:uniform}
+For every \(a\ge1\) the set \(\mathcal R(M_a(X))\) is independent of the projective generator used for \(\omega\). Its value on nonzero projective \(X\) is constant and is contained in its value on every nonzero \(X\).
+\end{lemma}
+\begin{proof}
+Every projective is a summand of a finite sum of copies of any
+projective generator, which proves independence in both directions.
+For two \(E_a\)-objects \(U,W\), with diagonal action, we claim
+\[
+ \mathcal R(\omega(U\otimes W))\subseteq \mathcal R(\omega(U)).
+\]
+Filter \(W\) by the images \(J^iW\) of powers of the augmentation
+ideal, meaning the sums of images of the corresponding endomorphisms.
+Nilpotence makes this a finite filtration with trivial-action quotients
+\(W_i\). For each quotient,
+\[
+ \omega(U\otimes W_i)\cong
+ \operatorname{Hom}_{\mathcal C}(P\otimes W_i^*,U)
+\]
+equivariantly. Here \(P\otimes W_i^*\) is projective by rigidity
+and exactness \cite[Proposition~4.2.12, p.~68]{f208EGNO}.
+The summand observation and exactness of tensoring and of \(\omega\)
+prove the claim.
+
+If \(X\ne0\) and \(Y\) is projective, evaluation onto the simple unit
+gives a split epimorphism \(X\otimes X^*\otimes Y\to Y\).
+Taking its tensor power preserves the splitting equivariantly.
+By symmetry the source power is the diagonal product of the
+powers of \(X\) and of \(X^*\otimes Y\). The claim gives the asserted
+inclusion, and exchanging two nonzero projectives gives equality.
+\end{proof}
+
+Write \(U_r\subset\mathbb P^{r-1}(k)\) for the classes of tuples
+linearly independent over \(\mathbb F_p\). For
+\([\lambda]\in U_r\), send \(g_i\) to the upper unipotent matrix
+with entry \(\lambda_i\). This is an embedding, unchanged up to
+conjugation by a diagonal matrix under common scaling, since
+\(k\) is algebraically closed. Write \(R\) for restriction and
+\(S=R(\operatorname{St}_{r-1})\).
+
+\begin{proposition}\label{f208:points}
+The support of \(S\) is the single point \(\mu([\lambda])=[\alpha]\) given by \(\sum_i\alpha_i\lambda_i^{p^j}=0\) for \(0\le j\le r-2\). The map \(\mu:U_r\to U_r\) is bijective. If \(D\) is nonprojective but projective over all proper subgroups, then \(\mathcal R(D)\) is a finite nonempty subset of \(U_r\), and \(S\otimes D\) is nonprojective exactly for \([\lambda]\in\mu^{-1}(\mathcal R(D))\).
+\end{proposition}
+\begin{proof}
+For the support formula see Coulembier and Flake
+\cite[Proposition~4.2.5 and Corollary~4.2.7, pp.~16--17]{f208Stein}.
+Here is the calculation of OpenAI
+\cite[Lemmas~6.1--6.3 and Proposition~6.4, pp.~14--16]{f208O}.
+On a truncated polynomial ring \(k[z]/(z^p)\), substitution
+\(t\mapsto h(z)\in(z)\) gives a free module exactly when \(h\)
+has nonzero linear term. In that case the powers of \(h\) are a
+triangular basis, and otherwise \(h^{p-1}=0\).
+On \(\operatorname{Sym}^{p-1}(k^2)\), translation by \(b\)
+acts by \(\sum_{i=0}^{p-1}b^i N^i/i!\), where \(N\) differentiates
+polynomials of degree less than \(p\) and has one Jordan block.
+Thus the linear coefficient for \(t_\alpha\) is
+\(\sum_i\alpha_i\lambda_i\). On the \(j\)-th twist it is
+\(\sum_i\alpha_i\lambda_i^{p^j}\). Taking the tensor product of
+these twists for \(0\le j\le r-2\) gives the Steinberg module.
+Indeed multiplication of the polynomials with the indicated
+Frobenius powers sends the monomial basis to the monomial basis in
+degree \(p^{r-1}-1\) by base \(p\) digits. For \(r=1\) this is the
+unit and its support is \(\mathbb P^0(k)\).
+
+For \(r\ge2\) the \(r\) vectors \(\lambda^{p^j}\), \(0\le j<r\),
+are independent. A nonzero linear combination would otherwise
+give a nonzero additive polynomial of degree at most \(p^{r-1}\)
+vanishing on all \(p^r\) elements of the span of the coordinates.
+The first \(r-1\) vectors thus have a unique projective annihilator.
+Their span contains no nonzero vector fixed by Frobenius, since
+comparing a combination and its \(p\)-th power in the full basis
+forces each successive coefficient to vanish. Hence \([\alpha]\in U_r\).
+Reversing the equations and taking successive powers gives
+\(\mu^2([\lambda])=[\lambda^{p^{r-2}}]\), a bijection. This is the
+Moore matrix argument of \cite[Lemmas~2.1--2.2, p.~4]{f208CF}.
+For \(r=2\) the map is \([x:y]\mapsto[y:-x]\), also in characteristic two.
+
+To locate \(\mathcal R(D)\), take a nonzero linear form
+\(c:E_r\to\mathbb F_p\), with \(c_i=c(g_i)\), and let \(H=\ker c\).
+The permutation module \(k[E_r/H]\) is \(k[z]/(z^p)\), with \(g_i\)
+acting by \((1+z)^{c_i}\) for integer representatives. Its support
+is exactly \(\sum_i c_i\alpha_i=0\) by the linear coefficient test.
+The diagonal product with \(D\) is induced from \(D|_H\) via
+\(g\otimes v\mapsto gv\otimes[gH]\), hence projective. Thus
+\(\mathcal R(D)\) misses every such hyperplane
+\cite[Lemma~2.4, pp.~5--6]{f208CF}. It is nonempty by Dade's test.
+Its affine cone has dimension at most one, since restriction to
+an index \(p\) subgroup decreases complexity by at most one and
+the restriction has complexity zero
+\cite[Proposition~2.24.4(x),(xii), pp.~123--125,
+Theorem~2.26.9(i), p.~137]{f208Ben}. Here complexity measures the
+polynomial growth of the terms in a minimal projective resolution,
+normalized to equal the dimension of the cone.
+Projectivizing leaves a zero-dimensional closed set, hence finitely
+many points. The assertion about \(S\otimes D\) now follows by
+intersection of supports.
+\end{proof}
+
+\begin{theorem}\label{f208:support}
+For each \(r\), put \(D_r=M_r(Y)\) with \(Y\) any nonzero projective. The exact choices of \(\Phi\) in Proposition~\ref{f208:detect}, parametrized by embeddings up to common scaling, form the set \(A_r=\mu^{-1}(\mathcal R(D_r)\cap U_r)\). The first rank \(r_0\) in Proposition~\ref{f208:first} is the least \(r\) for which \(A_r\ne\varnothing\). For all \(r\ge r_0\) the module \(D_r\) is nonprojective and \(\dim\mathcal R(D_r)\le r-r_0\). At \(r=r_0\),
+\[
+ \frac{|\mathrm{GL}_r(\mathbb F_p)|}{p^r-1}
+ \ \le\ |A_r|\ \le\ \frac{\dim_k D_r}{p^{r-1}} .
+\]
+The lower bound divides the count. It is attained exactly for a single orbit under change of basis whose coordinates span a scalar multiple of \(\mathbb F_{p^r}\). In particular at this rank there exists an exact additive strong symmetric monoidal functor \(\Phi:\mathcal C\to\mathcal C\boxtimes V_r\) with \(\Phi(af)=a^{p^r}\Phi(f)\) and
+\[
+  \mathrm{ev}_Q\Phi(X)\simeq
+  \Theta\bigl(\operatorname{Hom}_{\mathcal C}(Q,X^{\otimes p^r})\bigr)
+  \quad(Q\ \text{projective}).
+\]
+\end{theorem}
+\begin{proof}
+By Proposition~\ref{f208:detect} we need
+\(\Theta(D_r)\ne0\). Coulembier and Flake
+\cite[Lemma~4.6, p.~21 and Corollary~4.9, p.~22]{f208CF}
+identify this with nonprojectivity of \(S\otimes D_r\).
+This is Proposition~\ref{f208:theta}. By
+Proposition~\ref{f208:points} and intersection of supports we
+get the formula. Lemma~\ref{f208:uniform} allows \(Y=P\),
+so Propositions~\ref{f208:first} and~\ref{f208:points} give the least
+rank and the existence asserted in \cite[Theorem~6.5, p.~16]{f208O}.
+The evaluation formula is the one preceding Proposition~\ref{f208:detect}.
+
+For any subgroup of rank \(0<a<r\), the regular positions form
+\(p^{r-a}\) orbits. Regrouping by translation within each orbit gives
+\[
+ D_r|_{E_a}\cong M_a(Y^{\otimes p^{r-a}}).
+\]
+The inner power is nonzero projective by rigidity. Thus at rank
+\(r_0\) all proper restrictions are projective by
+Lemma~\ref{f208:uniform}, with the trivial subgroup automatic.
+For \(r>r_0\), restriction to rank \(r_0\) is nonprojective,
+so \(D_r\) remains nonprojective. The same restriction has complexity
+one. The index \(p^{r-r_0}\) form of the complexity bound just used
+gives complexity at most \(1+r-r_0\), hence the claimed dimension.
+This does not assert that support still meets \(U_r\).
+
+Return to \(r=r_0\). Decompose \(D_r\) into indecomposables. Each nonprojective
+summand has connected projectivized support by Carlson
+\cite[second theorem, part (e), p.~319]{f208Carl}, hence contributes
+just one point to the finite set. Every summand is free on an
+index \(p\) subgroup by Lemma~\ref{f208:norm}, so has dimension at
+least \(p^{r-1}\). This proves the upper bound.
+
+Changing the basis of \(E_r\) twists \(S\) by an automorphism.
+The same twist of \(D_r\) is isomorphic to \(D_r\), since that
+automorphism permutes the regular positions. Twisting preserves
+projectivity, so \(A_r\) is stable under \(\mathrm{GL}_r(\mathbb F_p)\).
+Let \(L\) be the \(\mathbb F_p\)-span of the coordinates of a
+representative of a point in \(A_r\). They form a basis, so a
+stabilizing matrix is determined by its scalar on the tuple.
+Conversely each nonzero \(c\) with \(cL\subseteq L\) gives such
+a matrix by expressing the scaled coordinates in that basis.
+The ring of these scalars including zero is finite, by evaluation
+at one nonzero coordinate, hence a field \(\mathbb F_{p^s}\).
+Then \(s\mid r\) since \(L\) is a vector space over it.
+The orbit size is \(|\mathrm{GL}_r(\mathbb F_p)|/(p^s-1)\), a
+multiple of the lower bound. Equality for the entire count
+requires and suffices that there be one orbit and \(s=r\),
+equivalently one orbit with \(L=c\mathbb F_{p^r}\) for some
+\(c\ne0\).
+\end{proof}
+
+\begin{corollary}\label{f208:heightSupport}
+If the least fibre height of \(\mathcal C\) is \(s\), then at every rank the common support on nonzero projectives is exactly that of \(V_s\). In particular \(\mathcal C\) and \(V_s\) have the same first rank and the same exact embedding parameters at every rank.
+\end{corollary}
+\begin{proof}
+For an exact \(k\)-linear symmetric tensor functor
+\(F:\mathcal C\to\mathcal D\) between finite categories, the composite
+\(\omega_{\mathcal D}F\) is faithful and exact. Thus a projective
+generator of \(\mathcal C\) represents it
+\cite[discussion after Definition~1.8.6, p.~10]{f208EGNO}.
+The isomorphism respects the regular permutation action by naturality
+and symmetry of \(F\). By Lemma~\ref{f208:uniform} the support
+computed on \(X\) is therefore the one computed on \(F(X)\).
+In particular the common projective support in \(\mathcal D\)
+is contained in that in \(\mathcal C\), recovering the direction
+of \cite[Lemma~4.1.3, p.~16]{f208HF} for exactness.
+Equality holds if any nonzero projective is sent to a projective.
+
+Corestrict a minimal-height fibre functor to its image closed under
+subquotients. This surjective functor preserves projectives by
+\cite[Theorem~6.1.16, pp.~121--122]{f208EGNO}. For \(s\ge2\)
+the image is \(V_s\) or \(V_s^+\) as in the proof of
+Proposition~\ref{f208:height}. For the inclusion of the even part
+use the image of the tilting of highest weight \(2p^{s-1}-2\).
+This index is even and belongs to \([p^{s-1}-1,p^s-2]\), so the
+object is nonzero projective in \(V_s\)
+\cite[\S4.1, p.~32 and Theorem~4.5(ii), p.~34]{f208B}.
+It belongs to \(V_s^+\) and is projective there by full exact
+inclusion. This works also for \(p=2\). For \(s=1\) use the unit,
+projective in the semisimple \(V_1\) and hence in every full
+tensor subcategory. The claims now follow from
+Theorem~\ref{f208:support}.
+\end{proof}
+
+\subsection{How many iterations of a higher Frobenius functor suffice?}
+An exact higher Frobenius functor adds a Verlinde factor but leaves
+a copy of the source. We bound the number of iterations needed to
+replace that copy by a category already admitting a fibre functor
+at the bottom of the tower. We follow Coulembier and Flake
+\cite[Theorem~4.1 and Lemmas~4.2--4.3, pp.~18--20]{f208CF}
+and the graph in \cite[\S7, pp.~17--22]{f208O} and \cite[Lemmas~4.1 and 5.1]{f208lesson8}. The point of
+counting distinct dimensions is that all vertices of a given
+dimension outside the exact subcategory can be discarded together.
+
+For an object \(Y\) put \(Z=Y^{\otimes p}\) and \(D=1-c\), where \(c\)
+cycles the factors. Set \(K_j=\ker D\cap\operatorname{im}D^j\).
+Then \(K_p=0\) since \(D^p=0\). The ordinary Frobenius functor is
+\[
+ F(Y)=\bigoplus_{i=1}^{p-1}F_i(Y)\boxtimes\ell_i,\qquad
+ F_i(Y)=K_{i-1}/K_i ,
+\]
+where \(\ell_i\) is the class of the length \(i\) Jordan block in the
+semisimplification \(V_1\) of representations of the cyclic group of
+order \(p\). We use the semilinear convention. Etingof and Ostrik
+\cite[\S\S3.1--3.2, pp.~7--8, Proposition~5.1, p.~15,
+Proposition~6.3, pp.~16--17, and Propositions~7.4--7.5, p.~19]{f208EO}
+prove that \(F\) is additive and symmetric monoidal,
+\(d(FY)\le d(Y)\), and that
+\[
+ \mathcal C_{\rm ex}=\{Y:d(FY)=d(Y)\}
+\]
+is a full tensor subcategory closed under subquotients, on which
+\(F\) is exact. For the splitting argument in
+\cite[Proposition~3.3, p.~8 and Theorem~6.4, pp.~17--18]{f208EO}
+used for this exactness assertion, see the proof in
+\S\ref{f208:EOsplitrepair}. The equality condition is preserved and reflected
+by exact symmetric tensor functors. Indeed they preserve both
+dimension and the kernels, images and quotients in the formula
+for \(F_i\). This argument also applies to a functor semilinear
+for a field automorphism, since all the operations defining
+\(D\) are over the prime field and the map of Grothendieck rings
+is positive and unital \cite[Propositions~3.3.6, 3.3.13 and 4.5.7,
+pp.~53, 55, 73]{f208EGNO}.
+
+We detail the dimension estimate because two indices and a
+coefficient in the source matter here. For \(1\le i<p\), put
+\(G_i(Y)=\ker D^i/\operatorname{im}D^{p-i}\). For every short exact
+sequence \(0\to X\to Y\to Z'\to0\), the sequence
+\(G_i(X)\to G_i(Y)\to G_i(Z')\) is exact in the middle
+\cite[Proposition~3.6, p.~9]{f208EO}. Indeed form the two-periodic
+complex on each tensor power alternating \(D^i\) and \(D^{p-i}\).
+The quotient of the second complex by the first surjects onto the
+third, with acyclic kernel. To see this, filter by the number of
+factors in \(X\) using the given two-step filtration of \(Y\).
+Biexactness identifies the graded pieces of that kernel with
+the sums of words in \(X,Z'\) using both letters. Each orbit of words
+under cyclic permutation has size \(p\). By identifying a word with
+its successive translates, the orbit sum is the tensor of the
+representative word with the regular cyclic representation. The
+alternating complex on \(k[D]/D^p\) is exact, since the annihilator
+of \(D^i\) is \((D^{p-i})\) and conversely. This proves acyclicity
+by the finite filtration. The long exact cohomology sequence now
+gives exactness in the middle. Thus \(d(G_i(-))\) is subadditive
+on short exact sequences.
+
+As in \cite[Lemma~3.1(ii) and Corollaries~3.9--3.10,
+pp.~7, 9--10]{f208EO}, one has
+\[
+ d(G_i(Y))=\sum_{j=1}^{p-1}\min(i,p-i,j,p-j)\,d(F_j(Y)).
+\]
+Indeed \(D^a\) identifies \(\ker D^{a+1}/\ker D^a\) with \(K_a\),
+and \(\operatorname{im}D^a/\operatorname{im}D^{a+1}\) has class
+\([K_a]\). Thus the class of \(G_i\) is the sum of the first \(i\)
+kernel classes minus the last \(i\). For \(K_{j-1}/K_j\) this gives
+\(\min(i,j)-\max(0,i+j-p)\), also zero at \(j=p\).
+In particular the summand in the last display on p.~9 of the
+source uses \(F_j\).
+
+Write \(a_j=d(\ell_j)=\sin(\pi j/p)/\sin(\pi/p)\), with
+\(a_0=a_p=0\). For odd \(p\) put \(x_i=2a_i-a_{i-1}-a_{i+1}\)
+for \(1\le i\le (p-1)/2\). Then
+\[
+ x_i=2\tan(\pi/(2p))\sin(\pi i/p),\qquad
+ a_j=\sum_i x_i\min(i,p-i,j,p-j).
+\]
+The first identity is the sine addition formula. For the second,
+on the first half of the interval the successive differences
+of the sum are \(\sum_{i\ge j}x_i=a_j-a_{j-1}\), using equality
+of the two central values. Reflect to get the rest. The factor
+two is necessary in Example~3.11 on p.~10. For \(p=2\) take
+\(x_1=a_1=1\) directly. These positive coefficients show that
+\(d(FY)=\sum_i x_i d(G_i(Y))\) is subadditive.
+For \(M=\max_S d(FS)\) over the simple classes, apply this to
+a composition series of \(Y^{\otimes n}\). Monoidality gives
+\(d(FY)^n\le M d(Y)^n\), since length is bounded by dimension.
+Taking roots proves the estimate. Subadditivity also forces
+equality on every subquotient of an object satisfying equality.
+Only \(1\le i<p\) enters this argument and the comparison of
+simple supports in \cite[Lemma~10.2, p.~29]{f208EO}.
+
+The following smaller subcategory detects the case of equality.
+By the finite quotient argument in the proof of
+Proposition~\ref{f208:descent} below, \(\mathcal C_{\rm ex}\) is
+finite. By \cite[Theorem~8.1, p.~20]{f208EO} it has a fibre
+functor \(H:\mathcal C_{\rm ex}\to V_1\).
+Let \(V_1^{\rm inv}\) consist of sums of invertible simples.
+These are \(\ell_1,\ell_{p-1}\), giving super vector spaces for
+odd \(p\) and vector spaces for \(p=2\)
+\cite[\S2.3, pp.~6--7]{f208EO}. Put
+\[
+ \mathcal E=H^{-1}(V_1^{\rm inv})\subseteq\mathcal C_{\rm ex}.
+\]
+It is a tensor subcategory closed under subquotients, and \(d\)
+is integral there. On \(\mathcal C_{\rm ex}\) we have
+\[
+ F_i(Y)=0\ \text{for every even }i,\qquad
+ Y\in\mathcal E\iff F_i(Y)=0\ \text{for }1<i<p .
+\]
+Indeed \(H\) respects the components \(F_i\) and detects zero.
+For odd \(p\) the ordinary image of \(\ell_m\) is
+\(\ell_1\boxtimes\ell_m\) for odd \(m\), and
+\(\ell_{p-1}\boxtimes\ell_{p-m}\) for even \(m\)
+\cite[Example~3.8, p.~11]{f208Ostrik},
+\cite[Example~5.6, p.~15]{f208EO}. For \(p=2\) there is only
+the unit. This also proves independence of \(H\).
+
+In the notation of Coulembier, Etingof and Ostrik this is exactly
+\[
+ \mathcal E=(\mathcal C_{\rm ex})^*
+            =(\mathcal C_{\rm ex})_{\rm int}.
+\]
+Indeed their condition on the second slot of \(F\) reduces to
+the displayed vanishing by exclusion of even labels. The assertion
+that these are precisely the integral objects of the exact part
+is \cite[Definition~7.1 and Proposition~7.2, p.~19,
+Theorem~8.1(2), p.~24 and Proposition~8.8, p.~26]{f208CEOK}.
+The proof of their Theorem~7.13 on p.~23 puts the ordinary
+Frobenius image of the exact part in \(\mathcal E\boxtimes V_1\).
+
+\begin{lemma}\label{f208:congruence}
+For every \(Y\) and \(r\ge1\), in the Grothendieck ring modulo \(p\) one has
+\[
+ [Y]^{p^r}=\sum_{1\le i_1,\ldots,i_r<p}
+ (i_1\cdots i_r)[F_{i_r}\cdots F_{i_1}(Y)] .
+\]
+If a simple \(A\) has nonzero coefficient on the left, then \(d(A)\le d(Y)\). In case of equality, \(Y\in\mathcal E\), \(d(Y)\) is integral, each intermediate ordinary Frobenius image on the contributing path is simple, and the left side equals \([A]\).
+\end{lemma}
+\begin{proof}
+For the identity compare the semisimple case of Ostrik
+\cite[Lemma~3.7, p.~11]{f208Ostrik},
+\cite[Lemma~4.2, p.~19]{f208CF} and
+\cite[Lemma~7.1, pp.~17--18]{f208O}. The maps
+\(D:\operatorname{im}D^j\twoheadrightarrow\operatorname{im}D^{j+1}\)
+have kernels \(K_j\). Hence integrally
+\[
+ [Z]=\sum_{j=0}^{p-1}[K_j]
+     =\sum_{i=1}^{p-1}i[F_i(Y)]+p[K_{p-1}] .
+\]
+The commutative ring modulo \(p\) has the \(p\)-th power endomorphism.
+Apply it to this equality and repeat on the resulting objects. This
+uses no exactness of \(F\).
+
+Take a contributing term containing \(A\). With \(Y_0=Y\),
+\(Y_j=F_{i_j}(Y_{j-1})\) we have
+\[
+ d(Y_{j-1})\ge d(FY_{j-1})\ge d(Y_j)d(\ell_{i_j})\ge d(Y_j).
+\]
+Since \(d(Y_r)\ge d(A)\), equality of the endpoints makes all
+these inequalities equalities and gives \(Y_r\simeq A\).
+Each \(FY_{j-1}=Y_j\boxtimes\ell_{i_j}\) has just this one summand,
+and \(d(\ell_{i_j})=1\). Hence \(i_j=1\) or \(p-1\), by
+\(d(\ell_i)=\sin(i\pi/p)/\sin(\pi/p)\)
+\cite[Lemma~2.3, p.~7]{f208EO}.
+Since \(Y_{j-1}\in\mathcal C_{\rm ex}\), the even index is
+excluded for odd \(p\). Thus every \(i_j=1\), also for \(p=2\).
+Consequently \(Y_{j-1}\in\mathcal E\). A proper nonzero
+subobject would give a proper nonzero subobject of its Frobenius
+image by exactness there and positivity of dimension. Inducting
+backwards gives simplicity at every step. The only surviving
+term has coefficient \(1\) modulo \(p\).
+\end{proof}
+
+Put \(q=p^r\) and \(\sigma(a)=a^q\). Suppose
+\(\Phi:\mathcal C\to\mathcal C\boxtimes\mathcal W\)
+is an exact, strong symmetric \(\sigma\)-semilinear functor,
+with \(\mathcal W\) finite. We need only the following part of its
+construction. For the projective cover \(Q_A\) of any simple \(A\)
+assume that
+\begin{equation}\label{f208:projective}
+ (\operatorname{Hom}(Q_A,-)\boxtimes\operatorname{Id})\Phi(S)
+ \simeq\Theta\bigl(\operatorname{Hom}(Q_A,S^{\otimes q})\bigr)
+\end{equation}
+on simple \(S\). Here \(\Theta\) is a \(k\)-linear strong symmetric
+monoidal functor to \(\mathcal W\) on the representations of a
+permutation group on the \(q\) positions. This holds for the higher
+Frobenius functor with the regular elementary abelian group of order
+\(q\) and \(\mathcal W=V_r\)
+\cite[(2.2), p.~7, and Proposition~4.5, p.~21]{f208CF},
+\cite[Lemma~4.2 and (7.1), pp.~11 and 17]{f208O}.
+Draw \(S\to A\) when some simple \(A\boxtimes B\) occurs in \(\Phi(S)\).
+
+\begin{lemma}\label{f208:arrows}
+Along \(S\to A\) one has \(d(A)\le d(S)\). Equality forces \(\Phi(S)\simeq A\boxtimes B\) with \(B\) invertible of categorical dimension \(1\), \(S,A\in\mathcal E\) and \([S]^q=[A]\) modulo \(p\). For \(\mathcal W=V_r\) this forces \(B=\mathbf1\). Every arrow starting in \(\mathcal C_{\rm ex}\), respectively \(\mathcal E\), stays there, even when dimension decreases. If the permutation group is a \(p\)-group, all constituents of \(\Phi(S)\) for \(S\in\mathcal E\) have second component \(\mathbf1\).
+\end{lemma}
+\begin{proof}
+The simple objects in a Deligne product are the exterior products
+of simples. Indeed, for finite-dimensional algebra presentations the
+product is represented by the tensor product of the algebras
+\cite[Proposition~1.11.2, pp.~15--16]{f208EGNO}. The ideals generated
+by either radical are nilpotent. Modulo both, the algebras are
+products of matrix algebras over \(k\), giving the assertion.
+Dimensions multiply on exterior products since both inclusions
+by the unit preserve dimension.
+
+As in \cite[Lemma~4.3, pp.~19--20]{f208CF} and
+\cite[Lemma~7.2, pp.~18--19]{f208O},
+\(d(S)=d(\Phi S)\ge d(A)d(B)\ge d(A)\).
+Equality leaves only one constituent, with \(d(B)=1\).
+The coevaluation embeds the unit into \(B\otimes B^*\), also of
+dimension one, so \(B\) is invertible. Now
+\(\dim_k\operatorname{Hom}(Q_A,X)=[X:A]\) by exactness and the simple
+head of \(Q_A\). Thus the left side of \eqref{f208:projective} is \(B\).
+Taking the categorical trace of the identity, preserved by
+\(\Theta\) since it uses just symmetry, evaluation and coevaluation,
+gives
+\[
+ [S^{\otimes q}:A]\,1_k=\dim_{\rm cat}(B)\ne0.
+\]
+Indeed the dimension of \(B^*\) is its multiplicative inverse \cite[Proposition~4.7.12, pp.~74--75]{f208EGNO}.
+Lemma~\ref{f208:congruence} now gives the assertions about \(S\)
+and \([S]^q\), hence \(\dim_{\rm cat}(B)=1\).
+For \(B\in V_r\) use \cite[Theorem~4.42 and Corollary~4.44,
+pp.~43--44]{f208B}. If \(b_j\) are the digits of its simple label
+from the left, its dimension \(d(B)\) is the product of
+\(\sin((b_j+1)\pi/p^j)/\sin(\pi/p^j)\) over \(1\le j\le r\).
+All factors are at least one, and for \(j>1\) equality requires
+\(b_j=0\) since \(b_j+1\le p<p^j-1\). Thus \(b_1=0\) or
+\(p-2\). The categorical dimension is \(b_1+1\) in \(k\), leaving
+only the unit.
+
+Next if \(S\in\mathcal C_{\rm ex}\), then \(\Phi(S)\) and all
+its constituents belong to the exact subcategory of the product.
+By monoidality of \(F\), the dimension of \(F(A\boxtimes B)\) is
+\(d(FA)d(FB)\), writing the object as a tensor product from the two
+unit inclusions. Equality with \(d(A)d(B)\) forces equality in both
+factors. This is the second case of
+\cite[Lemma~4.3, p.~20]{f208CF}.
+
+For \(S\in\mathcal E\), all \(F_i(\Phi S)\) with \(i>1\)
+vanish since \(\Phi\) is exact and symmetric. This holds also on
+its constituents by exactness of \(F\) on the exact subcategory
+of the product. Thus every pair of labels occurring in the second
+slots of \(F(A),F(B)\) must tensor to a sum of units.
+The unit then occurs with multiplicity one by rigidity and
+simplicity, so both labels are invertible. Even labels are
+excluded as above. Hence \(A\in\mathcal E\).
+
+Finally suppose the acting group is a \(p\)-group. On \(\mathcal E\)
+the underlying vector-space functor of \(H\) is naturally
+\[
+ \bigoplus_{A\ {\rm simple\ in}\ \mathcal E}
+    \operatorname{Hom}(Q_A,-)^{\oplus d(A)} .
+\]
+Indeed both functors are exact and have the same dimensions on
+simples. Here is a direct proof that this suffices. For each
+simple \(A\), lift a basis of its image under the first functor to
+the image of its projective cover in \(\mathcal E\).
+This cover can be taken to be the largest quotient of \(Q_A\)
+in \(\mathcal E\), by the finite algebra quotient argument below.
+Its Hom functor there is the restriction of \(\operatorname{Hom}(Q_A,-)\).
+The lifts give a natural map from the displayed sum, an isomorphism
+on simples and hence on all objects by induction on length.
+
+Apply this isomorphism to \(S^{\otimes q}\) with its group action,
+then apply \(\Theta\). By \eqref{f208:projective} the result has
+class \(\sum_{A,B}d(A)[\Phi S:A\boxtimes B][B]\), of dimension
+\(d(S)\). On the other hand a homogeneous basis of \(H(S)\)
+gives \(d(S)\) constant pure tensors. They span a trivial direct
+summand, since a \(p\)-group has trivial sign in \(k\), and all
+other basis tensors span a stable complement. The image of this
+summand alone has dimension \(d(S)\), being that many copies of
+the unit. Positivity proves the claim.
+\end{proof}
+
+Write \(\mathcal D\) for the Serre closure of \(\mathcal C_{\rm ex}\),
+so an object is in \(\mathcal D\) exactly when all its simple factors
+are in \(\mathcal C_{\rm ex}\). Define
+\[
+ t=\#\{d(S): S\text{ simple in }\mathcal C,\ S\notin\mathcal C_{\rm ex}\}.
+\]
+Write \(t'\) for the same count outside \(\mathcal E\), and
+\(\mathcal D'\) for its Serre closure. Suppose \(\mathcal W\) admits a \(\sigma\)-semilinear symmetric
+tensor autoequivalence \(J\). This holds for every \(V_s\) by
+\cite[Remark~2.3.8, p.~8]{f208HF}, since the tower is defined over
+the prime field \cite[\S4.9, p.~41]{f208B}. Use the iteration
+\[
+ \Psi_0=\operatorname{Id}_{\mathcal C},\qquad
+ \Psi_{j+1}=(\Phi\boxtimes J^{\boxtimes j})\Psi_j
+ :\mathcal C\longrightarrow\mathcal C\boxtimes\mathcal W^{\boxtimes(j+1)}.
+\]
+
+\begin{proposition}\label{f208:descent}
+For all \(j\ge t\), \(\Psi_j\) is an exact strong symmetric \(\sigma^j\)-semilinear functor with values in \(\mathcal D\boxtimes\mathcal W^{\boxtimes j}\). For \(j\ge t'\) one can replace \(\mathcal D\) by \(\mathcal D'\). There is a fibre functor to \(V_1^{\rm inv}\boxtimes\mathcal W\) for \(p>2\), and to \(V_2^+\boxtimes\mathcal W\) for \(p=2\). In particular \(\mathcal W=V_r\) gives a fibre functor to \(V_r\) for \(p>2\) and to \(V_{\max(2,r)}\) for \(p=2\).
+\end{proposition}
+\begin{proof}
+Along a path before its first entry into \(\mathcal C_{\rm ex}\),
+dimension drops strictly by Lemma~\ref{f208:arrows}. A path of
+\(t\) edges lying entirely outside would have \(t+1\) different
+dimensions there. No path can leave once it enters. In particular
+every cycle lies in the exact part, and equality forces a unique
+outgoing neighbour at each cycle vertex, as in
+\cite[\S7.2, p.~19]{f208O}. The argument refines the finite
+descent of \cite[Proposition~10.1 and Lemma~10.2, p.~29]{f208EO}.
+It also works for \(t=0\). The identical argument with
+\(\mathcal E,t'\) gives the second path bound.
+
+For the products in the iteration, replace scalar multiplication in
+each source by \(a\cdot f=\sigma^{-1}(a)f\). Then all the functors
+in the parenthesis are linear. The product of these twisted sources
+is the same twist of the product by the universal property, since
+one can transport scalars on both inputs and the target of every
+bilinear functor simultaneously. Lemma~\ref{f208:product} gives
+exactness and the symmetric structure. Untwisting the source
+restores semilinearity \(\sigma\), whose powers compose as claimed.
+Applying each step to a composition series, an exterior simple
+with first component \(S\) gives exactly the outgoing choices from
+\(S\) for the new first component. Its old remaining components
+stay simple under \(J\). Hence first components follow paths from
+simple factors of the input.
+
+Here are the finiteness details of \cite[\S\S7.4--7.5, p.~21]{f208O}.
+A full additive subcategory of finite modules over a finite-dimensional
+algebra \(R\), closed under subquotients, consists of all modules
+over some \(R/I\). Indeed, intersect the annihilators of its objects.
+Finite dimension reduces this to finitely many objects, whose sum
+\(M\) has annihilator \(I\). Left multiplication on the output of
+endomorphisms embeds \(R/I\) in
+\(\operatorname{End}_k(M)\simeq M^{\oplus\dim_k M}\).
+Taking sums and quotients proves the assertion. This applies to
+\(\mathcal C_{\rm ex}\) by Lemma~\ref{f208:category}.
+For \(\mathcal D\), duality and tensor products preserve the
+condition on composition factors by exactness in each variable.
+In a basic algebra presentation take \(e\) to be the sum of the
+idempotents for the excluded simples. The exact functor \(M\mapsto eM\)
+vanishes precisely on \(\mathcal D\), giving the quotient \(R/ReR\).
+In a product with modules over a finite algebra \(L\) the corresponding
+idempotent is \(e\otimes1\), giving \((R/ReR)\otimes L\).
+Thus the path bound proves the asserted factorization through a full
+Serre subcategory, equally for \(\mathcal D'\).
+
+By \cite[Theorem~8.1 and Corollaries~9.5, 9.8, pp.~20, 28]{f208EO},
+\(\mathcal C_{\rm ex}\) fibres over \(V_1\), and in odd characteristic
+equals \(\mathcal D\). In odd characteristic the preimage
+\(\mathcal E\) is therefore Serre by exactness of \(H\) and
+semisimplicity of \(V_1\). Thus \(\mathcal D'=\mathcal E\)
+fibres over \(V_1^{\rm inv}\). In characteristic two
+\(\mathcal D'=\mathcal D\) and \(V_1\) is vector spaces.
+Since \(\mathcal C_{\rm ex}\) contains all simples of \(\mathcal D\),
+the extension theorem of Etingof and Gelaki
+\cite[Theorem~2.21(2), p.~10]{f208EGd} gives a fibre functor on
+\(\mathcal D\) to representations of \(k[x]/x^2\) with \(x\)
+primitive and symmetry given by the flip after \(1+x\otimes x\).
+This is \(\mathcal C_1\) of Benson and Etingof
+\cite[Introduction, p.~2]{f208BEd}, hence \(V_2^+\)
+by \cite[Theorem~4.5(iii), p.~34]{f208B}.
+
+Apply this fibre functor to the first factor of \(\Psi_{t'}\), multiply
+the remaining factors in \(\mathcal W\) using Lemma~\ref{f208:product}
+and take the unit for the empty product. To cancel \(\sigma^{t'}\),
+postcompose on both factors with inverse scalar transport for this
+power. On \(V_1^{\rm inv}\) use parity-preserving scalar transport,
+and on \(V_2^+\) transport matrices
+in the preceding presentation over \(\mathbb F_2\). The resulting
+linear functor is faithful because it preserves dimensions and images.
+Finally the tower inclusions \cite[Theorem~4.34, p.~42]{f208B}
+and the same product lemma give the stated single target.
+\end{proof}
+
+\subsection{Which subcategory can the image generate?}
+
+Here are details of the subcategory classification used in the height
+argument. For odd primes we make explicit the convention of
+Coulembier, Etingof and Ostrik \cite[\S1.3, p.~3]{f208CEO}
+when reading \cite[Corollary~4.61, p.~48]{f208B}.
+
+\begin{lemma}\label{f208:subcats}
+For \(p>2\), write \(V_0\) for super vector spaces and \(V_0^+\) for vector spaces. The tensor subcategories of \(V_n\) are the \(V_m,V_m^+\) with \(0\le m\le n\). At \(p=2\) take the \(V_m\) with \(1\le m\le n\) and \(V_m^+\) with \(2\le m\le n\).
+\end{lemma}
+\begin{proof}
+Suppose \(p>2\). The odd invertible line \(\varepsilon\) is
+already in \(V_1\). Together with the unit it exhausts the invertible
+classes by the digit argument in Lemma~\ref{f208:arrows}.
+If a subcategory contains only invertible
+simples, it lies in \(V_1\), since that category is Serre in each
+higher level \cite[Proposition~4.59(ii), p.~48]{f208B}.
+Semisimplicity then gives \(V_0^+\) or \(V_0\).
+At \(p=3\) these coincide with \(V_1^+,V_1\), respectively.
+Otherwise choose a noninvertible simple of maximal level \(m\),
+meaning its least level in the tower. The same Serre property
+puts the whole subcategory inside \(V_m\).
+
+It contains the image \(T_2\) of the tilting module of weight two
+at that level. For \(m=1\) our simple is \(\ell_{b+1}\) with
+\(1\le b\le p-3\), and its square includes \(\ell_3=T_2\)
+by the fusion rule \cite[\S2.3, p.~6]{f208EO}. This is the
+first-level argument of Ostrik \cite[Proposition~3.3, p.~10]{f208Ostrik}.
+For \(m>1\), write the chosen simple \(Y\otimes T_b\), with
+\(Y\) simple at level \(m-1\) and last digit \(1\le b<p\)
+\cite[Theorem~4.42, p.~43]{f208B}. Its product with its dual
+contains \(T_b^{\otimes2}\) as a subquotient by coevaluation
+and self-duality. In \cite[Corollary~4.50, p.~45]{f208B}
+the even index \(2\) appears in the interval \([0,2b]\)
+for \(2b<p\). If \(2b\ge p\) it appears in
+\([0,2p-4-2b]\) for \(b\le p-3\), or in
+\([2p-2-2b,p-1]\) for \(b=p-2,p-1\).
+This includes \(p=3,b=2\).
+
+Since \(T_1^{\otimes2}=\mathbf1\oplus T_2\) in odd
+characteristic at these levels, the subcategory contains every
+even tensor power of \(T_1\). Each surviving \(T_j\) is a summand
+of \(T_1^{\otimes j}\) by the highest weight term. The even ones
+include all projective covers in \(V_m^+\)
+\cite[Theorems~4.5(ii) and 4.42, pp.~34, 43]{f208B},
+so taking quotients gives the full even part. If any odd simple
+\(X\) occurs, then \(\varepsilon\otimes X^*\) is even.
+Tensoring by \(X\) gives \(\varepsilon\) as a constituent.
+The subcategory is then \(V_m\) by
+\cite[Corollary~4.11, p.~36]{f208B}.
+
+For \(p=2\) we give the endpoint details of
+\cite[Theorem~2.1, pp.~4--5, Proposition~2.5 and
+Corollary~2.6, pp.~6--7]{f208BEd}. Write \(\mathcal C_j\)
+for the Benson--Etingof chain. Here
+\(V_m=\mathcal C_{2m-2}\), \(V_m^+=\mathcal C_{2m-3}\) for
+\(m\ge2\), and \(V_1=\mathcal C_0\)
+\cite[Theorem~4.5(iii), p.~34]{f208B}.
+If the unit is the only simple, the subcategory lies in the Serre
+subcategory \(\mathcal C_1\) of the chain. Modules over \(k[x]/x^2\)
+are sums of blocks of sizes one and two, so we get \(\mathcal C_0\)
+or \(\mathcal C_1\), subject to containment in \(V_n\).
+
+Otherwise let \(s\) be the largest index occurring in a simple
+\(X_S=\bigotimes_{i\in S}X_i\) of the subcategory.
+It lies in \(\mathcal C_{2s+1}\) by the same Serre property,
+as does the whole subcategory. For \(s>1\), the square
+of \(X_S\) has constituent \(X_{s-1}\), since
+\([X_i]^2=2[\mathbf1]+[X_{i-1}]\) with \(X_0=0\).
+Repeating gives every \(X_i\) below \(s\).
+Tensoring \(X_S\) by \(X_{S\setminus\{s\}}\) recovers \(X_s\)
+as a constituent, also when \(s=1\). This is the image of
+\(T_1\) at level \(s+1\) by
+\cite[Remark~4.43, p.~44]{f208B}, so the same projective
+generation argument gives \(\mathcal C_{2s}\).
+
+If there is a further object, it has nontrivial action of the
+internal Hopf algebra \(A_s=\mathbf1\oplus X_s\oplus\mathbf1\)
+of \(\mathcal C_{2s}\). Write \(a\) for the top generator.
+Every nonzero ideal contains the top line, by the perfect
+multiplication \(X_s\otimes X_s\to\mathbf1\) in degree two
+and nilpotence of the augmentation ideal. If \(a\) acts by
+zero on this object, its action on the tensor square is nonzero.
+Indeed the reduced coproduct of \(a\) is coevaluation
+\cite[(1), p.~7]{f208BEd}, and the action of the simple \(X_s\)
+embeds it into the internal endomorphisms. The tensor square of
+this embedding is monic. Thus we obtain a faithful module \(M\).
+The action embeds \(A_s\) in \(M\otimes M^*\), with the dual of
+the underlying object given trivial action. This dual is available
+in \(\mathcal C_{2s}\). Hence all free modules, and by quotients
+all of \(\mathcal C_{2s+1}\), belong to the subcategory.
+\end{proof}
+
+\subsection{The first nonprojective rank bounds the height}
+
+The last step of \cite[\S7.6, p.~22]{f208O} and
+\cite[Theorem~8.1]{f208lesson8} uses level \(\max(2,r_0)\).
+We can take level \(r_0\) itself, including in characteristic two.
+The implication from higher exactness to a fibre functor at the same
+level is stated in \cite[Remark~4.10, p.~23]{f208CF}. We give the
+rank one argument explicitly.
+
+\begin{corollary}\label{f208:bridge}
+Let \(s\) be the least fibre height and \(r_0\) the first rank of Theorem~\ref{f208:support}. Then \(s\le r_0\). The conditions \(s=1\), \(r_0=1\) and exactness of the ordinary Frobenius functor \(F\) are equivalent. In this case \(A_r=U_r\) for every \(r\ge1\).
+\end{corollary}
+\begin{proof}
+Choose a projective generator \(P\) and evaluate with
+\(\omega=\operatorname{Hom}(P,-)\). Put \(D=1-c\) for the action
+of a generator of \(E_1\) on \(M_1(P)=\omega(P^{\otimes p})\).
+Since evaluation preserves kernels, images and intersections, the
+number of Jordan blocks of \(D\) of length \(i<p\) is
+\[
+  \dim_k\omega(F_i(P))=
+  \dim_k\frac{\ker D\cap\operatorname{im}D^{i-1}}
+                 {\ker D\cap\operatorname{im}D^i}
+  \qquad(1\le i<p).
+\]
+Indeed a block of length \(b\) contributes its kernel line to the
+numerator for \(b\ge i\) and to the denominator for \(b>i\)
+\cite[\S\S3.1--3.2, pp.~7--8]{f208EO}.
+Only blocks of length \(p\) are free over \(kE_1\). Hence \(r_0=1\)
+exactly when \(F(P)\ne0\).
+
+By \cite[Propositions~5.1 and 7.6, pp.~15, 19]{f208EO}, this
+nonvanishing makes \(F\) exact. Indeed tensoring a short exact
+sequence by \(P\) splits it, and tensoring its image by \(F(P)\)
+reflects exactness. Conversely an exact \(F\) preserves the
+coevaluation monomorphism for \(P\), so \(F(P)\ne0\).
+Theorem~8.1 of \cite[p.~20]{f208EO} identifies exactness with
+\(s=1\). In characteristic two the only component is
+\(F_1(P)=\ker(1-c)/\operatorname{im}(1-c)\) on \(P^{\otimes2}\)
+\cite[Example~5.5, p.~15]{f208EO}. A block of length one thus gives
+ordinary Frobenius exactness on all of \(\mathcal C\) and a fibre
+functor to \(V_1=\operatorname{Vec}_k\).
+
+At height one, Corollary~\ref{f208:heightSupport} allows computation
+in \(V_1\) on its projective unit. Its tensor powers evaluate to
+nonzero trivial \(E_r\)-modules, giving full projective support
+and \(A_r=U_r\). Finally if \(r_0\ge2\), take an exact parameter
+at \(r_0\) by Theorem~\ref{f208:support}. Proposition~\ref{f208:descent}
+with \(\mathcal W=V_{r_0}\) gives a fibre functor to \(V_{r_0}\)
+in either characteristic case, as in
+\cite[Theorem~4.1 and proof of Theorem~4.7, pp.~18--20, 22]{f208CF}.
+\end{proof}
+
+\subsection{One application of the higher functor suffices}
+
+We now use the finite existence theorem. Until this point the descent
+argument had to work without a fibre functor. Once one is available,
+naturality lets us test the higher functor on a single tilting object.
+Its dimension is less than two. The equality case of
+Lemma~\ref{f208:arrows} will force the first component of its image to
+be invertible.
+
+For ordinary Frobenius the first component already belongs to
+the subcategory identified here with \(\mathcal E\), as shown
+in the proof of \cite[Theorem~7.13, p.~23]{f208CEOK}.
+Coulembier, Etingof and Ostrik call it
+\((\mathcal C_{\rm ex})^*\) when their construction is applied
+to \(\mathcal C_{\rm ex}\). It consists precisely of the objects
+of integral dimension there \cite[Definition~7.1 and
+Proposition~7.2, p.~19, Theorem~8.1(2), p.~24,
+and Proposition~8.8, p.~26]{f208CEOK}.
+
+We use the general construction of Coulembier and Flake
+\cite[Definitions~4.1.1 and 5.1.1, pp.~15, 21, Theorem~5.2.1, p.~23]{f208HF}.
+Let \(\Gamma\subseteq S_{p^r}\), \(r\ge1\), and let
+\(\Theta:\operatorname{Rep}_k(\Gamma)\to\mathcal W\)
+be \(k\)-linear strong symmetric monoidal, with \(\mathcal W\)
+finite. Require \(\Theta(k[\Gamma/K])=0\) for every \(K\)
+intransitive on the \(p^r\) positions. The associated higher
+Frobenius functor
+\[
+ \Phi_{\mathcal A}(X)=\Theta_{\mathcal A}(X^{\otimes p^r})
+ \ \in\mathcal A\boxtimes\mathcal W
+\]
+is additive, strong symmetric and \(\sigma\)-semilinear for
+\(\sigma(a)=a^{p^r}\). For every exact linear symmetric tensor
+functor \(L:\mathcal A\to\mathcal B\) we have
+\[
+ (L\boxtimes\operatorname{Id})\Phi_{\mathcal A}
+ \simeq \Phi_{\mathcal B} L .
+\]
+Evaluation at a projective satisfies \eqref{f208:projective}
+by the split idempotent argument before Proposition~\ref{f208:detect}.
+These properties apply in particular to every parameter in
+Theorem~\ref{f208:support}. Write \(X_s\) for the image of \(T_1\)
+in \(V_s\) when \(p^s>2\).
+
+\begin{theorem}\label{f208:onestep}
+Let \(\mathcal C\) have least fibre height \(s\). Then \(\Phi_{\mathcal C}\) is exact if and only if \(\Phi_{V_s}\) is exact. For \(p^s>2\) either condition is equivalent to \(d(\Phi_{V_s}(X_s))=2\cos(\pi/p^s)\). In the exact case
+\[
+ \Phi_{\mathcal C}(\mathcal C)\subseteq\mathcal E\boxtimes\mathcal W ,
+\]
+where \(\mathcal E\) is the subcategory before Lemma~\ref{f208:congruence}. In particular \(s\) is at most the least fibre height of \(\mathcal W\).
+\end{theorem}
+\begin{proof}
+Choose a fibre functor \(L:\mathcal C\to V_s\). Denote by
+\(\mathcal I\) its image closed under subquotients. If
+\(\Phi_{V_s}\) is exact, naturality and exact faithfulness of
+\(L\boxtimes\operatorname{Id}\) give exactness on \(\mathcal C\)
+\cite[Lemma~4.1.3, p.~16]{f208HF}. Conversely the corestriction
+to \(\mathcal I\) takes a nonzero projective to a nonzero projective
+\cite[Theorem~6.1.16, pp.~121--122]{f208EGNO}.
+That image survives under \(\Phi_{\mathcal I}\) by naturality.
+Therefore \(\Phi_{\mathcal I}\) is exact by the split sequence
+test of \cite[Lemma~2.2.2(3), p.~5, Corollary~2.2.3, p.~6]{f208HF}.
+Here the projective condition is part~(3) of the lemma.
+For \(s\ge2\) either \(\mathcal I=V_s\) or
+\(\mathcal I=V_s^+\). In the latter case the common nonzero
+projective in Corollary~\ref{f208:heightSupport} survives under
+\(\Phi_{V_s}\) by naturality for the inclusion, so the same test
+applies. At \(s=1\) every additive functor on \(V_1\) is exact.
+
+The dimension criterion is the first assertion of
+\cite[Lemma~2.3.6, p.~8]{f208HF}. The final comparison there must
+use the dimension of the image. Suppose now \(p^s>3\).
+By \cite[Theorem~4.42 and Corollary~4.44, pp.~43--44]{f208B},
+\(X_s\) is simple of dimension strictly between one and two.
+Thus its exact image is simple, say \(A\boxtimes B\).
+Every noninvertible simple \(D\) in a finite tensor category has
+\(d(D)\ge\sqrt2\), since \(D\otimes D^*\) contains the unit and
+has length at least two. So one factor is invertible. If \(B\)
+were invertible, then \(d(A)=d(X_s)\), forcing \(d(X_s)\) to be
+integral by Lemma~\ref{f208:arrows}. It follows that \(A\) is
+invertible.
+
+All invertibles of \(V_s\) lie in \(V_1^{\rm inv}\) by the digit
+calculation in that lemma. The whole category is generated under
+finite sums, tensor powers and subquotients by \(X_s\).
+Indeed each surviving \(T_j\) is a summand of \(T_1^{\otimes j}\)
+by the highest weight term, and these summands include all
+indecomposable projectives
+\cite[\S4.1, p.~32, Theorem~4.5(ii), p.~34, and proof of
+Proposition~4.33, p.~41]{f208B}. Use the upper index \(p^s-2\)
+for projectives, as explained in the appendix. Thus
+\(\Phi_{V_s}(V_s)\subseteq V_1^{\rm inv}\boxtimes\mathcal W\).
+This inclusion also holds for \(p^s=2,3\) because then
+\(V_s=V_1^{\rm inv}\).
+
+We need the inclusion on objects, including extensions in
+characteristic two. Evaluate \(\Phi_{\mathcal C}(Y)\) on the
+second factor by \(\operatorname{Hom}(P,-)\) for a projective
+generator \(P\) of \(\mathcal W\), obtaining \(Z\in\mathcal C\).
+This evaluation commutes with \(L\) by the Deligne universal
+property, as is seen on exterior products. Thus \(LZ\in V_1^{\rm inv}\).
+Now \(d(F(LZ))=d(LZ)\) for ordinary Frobenius, and
+\(F_i(LZ)=0\) for \(1<i<p\). Exact faithfulness and symmetry
+of \(L\) reflect both assertions
+\cite[Propositions~5.1 and 7.5, Example~5.6, pp.~15, 19]{f208EO}.
+Hence \(Z\in\mathcal E\). In the algebra presentation of
+Proposition~\ref{f208:descent}, if an ideal \(I\) cuts out
+\(\mathcal E\), this means that \(I\otimes1\) kills the original
+object, since evaluation just forgets the second algebra action.
+This proves the claimed factorization, even when \(\mathcal E\)
+is not Serre.
+
+Take a fibre functor \(\mathcal W\to V_h\) at its least height.
+Compose the factorization with \(H|_{\mathcal E}\) into
+\(V_1^{\rm inv}\subseteq V_h\) on the first factor and this
+functor on the second. Multiply in \(V_h\) by Lemma~\ref{f208:product}
+and cancel \(\sigma\) there by inverse scalar transport
+\cite[Remark~2.3.8, p.~8]{f208HF}. This gives \(s\le h\).
+\end{proof}
+
+Coulembier and Flake call the smallest tensor subcategory
+\(\mathcal P\subseteq\mathcal W\) with
+\(\Phi_{\mathcal C}(\mathcal C)\subseteq\mathcal C\boxtimes\mathcal P\)
+the \(\Phi\)-type of \(\mathcal C\)
+\cite[Definition~4.1.1(3), p.~15]{f208HF}. The ordinary case goes
+back to Ostrik \cite[Example~3.8 and following definition, p.~11,
+Remark~3.9, p.~12]{f208Ostrik}. For \(V_1\) at odd primes his
+type is \(V_1^+\). Coulembier and Flake's Corollary~2.3.7
+on p.~8 lists the alternatives for exact functors into two
+copies of the same level. For the functors constructed above we
+can select the alternative, allow different levels and determine
+the type on an arbitrary finite source.
+
+\begin{corollary}\label{f208:phitype}
+Suppose \(\mathcal W=V_h\) and \(\Phi_{\mathcal C}\) is exact. With \(s,\mathcal I\) as above, view \(V_s\subseteq V_h\). The \(\Phi\)-type is
+\[
+ \begin{cases}
+  \mathcal I,&p=2,\\
+  \mathcal I\cap V_s^+,&p>2 .
+ \end{cases}
+\]
+For \(p^s>2\), writing \(\varepsilon\) for the odd line at odd primes,
+\[
+ \Phi_{V_s}(X_s)\simeq
+ \begin{cases}
+  \mathbf1\boxtimes X_s,&p=2,\\
+  \varepsilon\boxtimes(\varepsilon\otimes X_s),&p>2.
+ \end{cases}
+\]
+\end{corollary}
+\begin{proof}
+Precompose \(\Phi_{V_s}\) with inverse scalar transport on \(V_s\)
+and call the resulting linear functor \(D\).
+For \(p^s>2\), transport fixes the class of \(X_s\), defined
+over the prime field \cite[Remark~2.3.8, p.~8]{f208HF}.
+At odd primes it preserves each parity, since every projective
+of a given parity is a summand of a sum of powers of \(X_s\)
+of that parity, as above.
+Multiplication \(V_1^{\rm inv}\boxtimes V_h\to V_h\) after \(D\)
+is a fibre functor, hence isomorphic to the inclusion by
+Theorem~\ref{f208:finite}. At \(p=2\) this gives
+\(D(Y)\simeq\mathbf1\boxtimes Y\) for all \(Y\).
+
+At odd primes,
+\(\Phi_{V_s}(\varepsilon)=\varepsilon\boxtimes\Theta(\operatorname{sgn}|_\Gamma)\)
+since \(p^r\) is odd. The sign object is invertible of categorical
+dimension one before and after applying \(\Theta\), hence its image
+is the unit by the digit calculation in Lemma~\ref{f208:arrows}.
+The same formula holds for \(D\) since \(\varepsilon\) is the only
+nontrivial invertible. If \(D(X_s)\) had first factor \(\mathbf1\),
+generation would put \(D(\varepsilon)\) in
+\(\operatorname{Vec}_k\boxtimes V_h\), impossible.
+Thus the first factor is \(\varepsilon\), and multiplication gives
+the stated second factor. For each object \(Y\) of parity
+\(a\in\{0,1\}\) it now follows that
+\[
+ D(Y)\simeq\varepsilon^{\otimes a}\boxtimes
+          (\varepsilon^{\otimes a}\otimes Y).
+\]
+Indeed \(Y\) is a quotient of a sum of projectives of that parity,
+so the first factor is fixed and multiplication determines the second.
+The odd line has odd parity by
+\cite[Corollary~4.11, p.~36, Theorem~4.42 and discussion
+following it, pp.~43--44]{f208B}.
+Consequently for \(\mathcal I=V_s\) or \(V_s^+\) the second
+components generate precisely \(V_s^+\). For the two smaller
+possibilities at height one, vector spaces and super vector spaces,
+they generate vector spaces. These are exactly the stated intersections.
+
+Finally \(\mathcal C\) and \(\mathcal I\) have the same type.
+One inclusion is \cite[Lemma~4.1.3(2), p.~16]{f208HF}.
+For the reverse, naturality puts \(\Phi_{\mathcal I}(L(Y))\)
+in \(\mathcal I\boxtimes\mathcal P\) for every \(Y\in\mathcal C\),
+where \(\mathcal P\) is the type of \(\mathcal C\).
+Exactness on \(\mathcal I\) and closure under subquotients give
+the assertion on every object of \(\mathcal I\). Its type can be
+computed in \(V_s\) by the full inclusion and the same naturality,
+or by evaluating on the first factor in the algebra presentation.
+Inverse scalar transport preserves \(\mathcal I\), so the calculation
+for \(D\) gives the answer.
+\end{proof}
+
+\subsubsection{The exact levels form an initial segment}
+Coulembier and Flake \cite[\S4.2.1, p.~17]{f208HF} ask which
+properties of a higher functor detect the existence of a fibre
+functor to a given level. Proposition~4.4.2 on p.~20 gives a
+class of incompressible targets for finite sources. For the
+induced functors considered here a single level suffices, and
+the dimension test finds it.
+
+\begin{corollary}\label{f208:levels}
+Let \(\mathcal W\) have least fibre height \(h\) and put
+\[
+ m=\max\bigl(\{1\}\cup
+ \{\,j:2\le j\le h,\quad
+ d(\Phi_{V_j}(X_j))=2\cos(\pi/p^j)\,\}\bigr).
+\]
+On every finite source \(\mathcal C\), exactness of \(\Phi_{\mathcal C}\) is equivalent to the existence of a fibre functor to \(V_m\). When \(\mathcal W=V_h\), conditions \(\mathrm{(O0)}\), \(\mathrm{(O1)}\) and the finite-source form of \(\mathrm{(OF)}\) of Coulembier and Flake are equivalent. The finite-source form of \(\mathrm{(O2)}\) always holds.
+\end{corollary}
+\begin{proof}
+Each \(V_j\) has least height \(j\). By
+Corollary~\ref{f208:incompressible} a fibre functor to a lower
+level would embed \(V_j\) as a tensor subcategory. This is
+impossible since \(V_j\) has \(p^{j-1}(p-1)\) simple classes
+\cite[Theorem~4.5(ii), p.~34]{f208B}, strictly more than any
+lower level.
+Theorem~\ref{f208:onestep} therefore excludes exactness above
+\(h\) and tests every level from two to \(h\). Height one is
+automatic. Exactness descends to every lower level by naturality
+for the inclusions, and the same theorem now gives the first assertion.
+
+For \(\mathcal W=V_h\), condition \(\mathrm{(O0)}\) is exactness
+on \(V_h\), that is \(m=h\). This is equivalent to detection
+of fibring over \(V_h\) on all finite sources, the stated form of
+\(\mathrm{(OF)}\). For \(p^h>2\), condition \(\mathrm{(O1)}\)
+prescribes \(\mathbf1\boxtimes X_h\) or, at odd primes,
+\(\varepsilon\boxtimes(\varepsilon\otimes X_h)\) for the image
+of \(X_h\). It implies exactness by the dimension test.
+Corollary~\ref{f208:phitype} gives the reverse and selects the
+alternative. At \(p^h=2\) use the convention identifying
+\(\mathrm{(O1)}\) with \(\mathrm{(O0)}\)
+\cite[Remark~4.2.2(2), p.~17]{f208HF}.
+
+Finally, for any linear strong symmetric monoidal
+\(U:\mathcal W\to V_1\) the functor induced by \(U\Theta\)
+is \((\operatorname{Id}\boxtimes U)\Phi\), by composing the
+functors on the underlying representations and their commuting
+algebra actions. The required permutation modules still vanish.
+For this new target the maximum is one. By
+Corollary~\ref{f208:bridge} exactness is therefore equivalent
+to ordinary Frobenius exactness. Taking \(U\) from
+\cite[Example~4.1.5(3), equation (4.1), p.~16]{f208HF}
+is precisely the finite-source assertion \(\mathrm{(O2)}\).
+\end{proof}
+
+The comparison is with \cite[Theorems~4.3.2--4.3.3 and
+Proposition~4.3.4, pp.~17--20]{f208HF}. For the induced class
+and finite sources, the argument uses the finite existence and uniqueness theorem
+and gives the converse to \(\mathrm{(O1)}\Rightarrow\mathrm{(O0)}\).
+For the parameters of Theorem~\ref{f208:support}, this identifies
+the initial segment for each embedding. It does not prescribe
+which embeddings attain the last possible level in
+\cite[Remark~4.10, p.~23]{f208CF}.
+
+\subsection{Which colourings contribute to the rank support?}
+
+The count of cyclic orbits in Proposition~\ref{f208:detect}
+has a higher-rank version. Prescribing the number of occurrences
+of each colour gives a Young permutation module on \(p^r\) positions.
+Hemmer and Nakano \cite[Proposition~3.2.2, p.~428]{f208HN}
+compute its support for the symmetric group as the image of
+the support of the trivial module for the Young subgroup.
+We calculate the rank coordinates after restriction to the
+regular elementary abelian group. We use the fixed-tabloid count
+of Jiang, Lim and Wang \cite[Lemmas~2.7 and 3.1, pp.~7--8]{f208JLW}
+and the rational hyperplanes in the proof of
+\cite[Lemma~2.4, pp.~5--6]{f208CF}.
+
+\begin{proposition}[Colour multiplicities]\label{f208:words}
+Let \(E=E_r\) act by translation on the positions of words with \(m_i\) occurrences of colour \(i\), where \(m_i>0\) and \(\sum_i m_i=p^r\). Let \(W_m\) be the permutation module on these words and put \(h=\min_i v_p(m_i)\). Then
+\[
+ \mathcal R(W_m)=
+ \bigl\{[\alpha]\in\mathbb P^{r-1}(k):
+ \dim_{\mathbb F_p}\langle\alpha_1,\ldots,\alpha_r\rangle_{\mathbb F_p}
+ \le h\bigr\}.
+\]
+Every subgroup \(H\subseteq E\) of dimension \(h\) occurs as the stabilizer of precisely
+\[
+ \frac{1}{p^{r-h}}\binom{p^{r-h}}{m_1/p^h,\ldots,m_s/p^h}
+\]
+orbits, where \(s\) is the number of colours.
+\end{proposition}
+\begin{proof}
+A word fixed by \(H\) is a colouring of the cosets of \(H\),
+so \(|H|\) divides each \(m_i\). When \(|H|=p^h\), the
+multinomial coefficient counts just these colourings. None
+has larger stabilizer, and each orbit has \(p^{r-h}\) elements
+with the same stabilizer because \(E\) is abelian.
+
+For any \(H\) an orbit with stabilizer \(H\) contributes
+\(k[E/H]\) with support \(\mathbb P(k\otimes_{\mathbb F_p}H)\).
+This is the induced-module formula of
+\cite[Theorems~2.25.7 and 2.26.9, pp.~129--131, 137--138]{f208Ben}.
+Indeed choose a basis \(c_1,\ldots,c_d\) of the annihilator of
+\(H\) over \(\mathbb F_p\). The map
+\[
+ E/H\longrightarrow\prod_{j=1}^d E/\ker c_j
+\]
+is an equivariant bijection by injectivity and cardinality.
+The tensor product rule and the hyperplane calculation in
+Proposition~\ref{f208:points} give exactly the intersection of
+their kernels. For \(H=E\) the module is trivial, hence nonfree
+on every line as it has dimension one. For \(H=0\) the support
+is empty.
+
+Take the union of these supports. The \(\mathbb F_p\)-linear map
+\(E^*\to k\), \(c\mapsto\sum_i c(g_i)\alpha_i\), has rank
+equal to the dimension of the span of the coordinates. Its
+kernel contains the annihilator of some \(h\)-dimensional
+subgroup exactly when the rank is at most \(h\). This proves
+the formula, since every smaller subgroup lies in one of
+dimension \(h\).
+\end{proof}
+
+For two colours with \(0<j<p\) occurrences of the second and
+\(r=1\) this gives \(\binom pj/p\) free orbits. At either
+endpoint there is just one fixed word. In general all
+nonconstant words over an alphabet of at least two letters
+together have support the complement of \(U_r\). Indeed their
+stabilizers are proper, and counts \(p^{r-1},(p-1)p^{r-1}\)
+give \(h=r-1\). Consequently tensoring with the span of all
+nonconstant words gives a projective exactly for modules with
+support contained in \(U_r\), by the tensor product rule and
+Dade's test \cite[Corollary~2.25.8, p.~131]{f208Ben}.
+
+For the direct checks of \cite[lesson~7, Exercises~6.1--6.4]{f208Course},
+in rank two \(H=\langle g_1\rangle\) gives multiplication by
+\(\alpha_2 z\) on \(k[z]/(z^p)\), hence support \(\{[1:0]\}\).
+If \(\alpha_1,\alpha_2\) are independent over \(\mathbb F_p\)
+then so are \(\lambda_1=\alpha_2,\ \lambda_2=-\alpha_1\).
+In characteristic two the restricted natural representation
+is the first Steinberg module and
+\[
+ t_\alpha=(\alpha_1\lambda_1+\alpha_2\lambda_2)
+ \begin{pmatrix}0&1\\0&0\end{pmatrix}.
+\]
+It is free exactly when the coefficient is nonzero.
+For every module \(D\) the tensor product and duality rules
+give \(\mathcal R(D\otimes D^*)=\mathcal R(D)\)
+\cite[Theorem~2.26.9(ii),(v), p.~137]{f208Ben}.
+
+\subsection{Equal dimensions before a cycle}
+
+An equality of dimensions in Lemma~\ref{f208:arrows} forces a
+unique next vertex. It need not put the starting vertex on a
+cycle. We give examples of this distinction in the setting of
+\cite[Exercises~9.1--9.4]{f208lesson8}.
+
+First take \(Y=k^m\) with the ordinary symmetry. In \(Y^{\otimes p}\)
+the constant basis words give \(m\) trivial cyclic modules and the
+others give \((m^p-m)/p\) regular modules. On a regular module
+\(\ker D=\operatorname{im}D^{p-1}\), so all \(F_i\), \(1\le i<p\),
+vanish on this part of the calculation. The surviving constant
+words give \(m\) basis vectors for \(F_1(Y)\) alone. Thus the
+congruence of Lemma~\ref{f208:congruence} is \(m^p\equiv m\bmod p\).
+For \(p=3\) set \(b_i=[K_{i-1}/K_i]\) for \(1\le i\le3\).
+The three terms of the integral sum are
+\[
+ [K_0]+[K_1]+[K_2]
+ =(b_1+b_2+b_3)+(b_2+b_3)+b_3=b_1+2b_2+3b_3 .
+\]
+For the algebra \(k[x]/(x^2)\), the only simple is \(k\)
+with zero \(x\)-action, since \(\ker x\) is nonzero on any
+nonzero module. The semisimple modules are thus exactly the
+modules over the quotient by their common annihilator \((x)\),
+as in Proposition~\ref{f208:descent}.
+
+\begin{example}\label{f208:tails}
+For each \(b\ge0\), \(c\ge1\) and prime \(p\), a graph of the ordinary
+exact Frobenius functor can contain a path of \(b\) arrows before
+first entering a cycle of length \(c\), all at constant dimension.
+The vertices may all have dimension two when \(p=3\).
+For an exact \(\Phi\) as in Lemma~\ref{f208:arrows},
+an arrow from dimension three to dimension two
+cannot be the only outgoing arrow at its source.
+\end{example}
+\begin{proof}
+Take vector spaces graded by the cyclic group of order
+\(M=p^b(p^c-1)\), with the ordinary flip. The category is
+semisimple, so the additive Frobenius functor of
+\cite[\S\S3.1--3.2 and Proposition~5.1, pp.~7--8, 15]{f208EO}
+is exact. On a line in degree \(a\), the calculation above gives
+a line in degree \(pa\) in the first factor and the unit in the
+second. Start with \(a=1\bmod M\). For \(j\ge0\), \(h>0\),
+equality of \(p^{j+h}\) and \(p^j\) modulo \(M\) holds exactly
+when \(j\ge b\) and \(c\mid h\). Indeed \(p^h-1\) is prime to
+\(p\), and reducing \(h\) modulo \(c\) proves the second test.
+This also covers \(M=1\).
+
+For \(p=3\) use graded representations of the group of eight
+signed permutation matrices of size two, acting in each degree.
+Averaging a projection in each degree proves semisimplicity.
+The natural plane is simple, since its only candidate invariant
+lines under the diagonal signs are the coordinate lines and the
+interchange swaps these. Place it in degree \(a\) and call the
+result \(S_a\). The basis cubes in \(F_1(S_a)\) transform by the
+same signed permutations because cubing fixes each sign. Hence
+\(F(S_a)=S_{3a}\boxtimes\mathbf1\). Forgetting the grading and
+action preserves dimension. Taking \(b=c=2\) gives \(M=36\)
+and the four vertices
+\[
+ S_1\longrightarrow S_3\longrightarrow S_9
+ \longrightarrow S_{27}\longrightarrow S_9 .
+\]
+The three arrows starting at \(S_3\) enter the cycle after one
+arrow. No path can leave the cycle, exactly as required in the
+proof of Proposition~\ref{f208:descent}.
+
+The abstract graph in the course solution assigns dimensions
+\(3,2,2,2\) in that order. The same path argument works for it.
+For such an exact \(\Phi\) with a unique neighbour \(A\) of \(S\),
+however, \(d(S)/d(A)\) is a sum of the dimensions of the second
+components, counted with multiplicity. It is an algebraic integer
+since each dimension is an eigenvalue of an integral matrix
+\cite[\S2.2.1, p.~6]{f208CF}. It cannot equal \(3/2\).
+\end{proof}
+
+\subsection{Two small dimensions in the proof of incompressibility}
+
+The odd-characteristic input to the classification above deserves a
+check. We work with \cite[Lemma~4.73 and Proposition~4.74,
+pp.~52--53]{f208B} in arXiv version~4. In the induction in
+Lemma~4.73(i) the forbidden dimension can equal one. In part~(ii)
+a difference asserted positive can be negative. Both steps admit
+repairs, so the use of Theorem~4.71 survives.
+
+Throughout this subsection \(p>2\), \(N=p^n\), \(\theta=\pi/N\),
+\(q=\exp(\sqrt{-1}\theta)\) and
+\([j]_q=\sin(j\theta)/\sin\theta\). Write \(T_j\) for the image
+of the indecomposable tilting object of highest weight \(j\) in
+\(V_n\), and \(\mathbf1\) for the unit. We allow a tensor functor
+\(R\) into a tensor category without a specified braiding, as in the
+source. We may work inside the finite subquotient closure of its image
+\cite[Definition~1.8.18 and Proposition~1.8.19, pp.~11--12]{f208EGNO}.
+Frobenius--Perron dimensions are preserved. Every conjugate of
+\(d(Y)\) has modulus at most \(d(Y)\), since it too is an eigenvalue
+of multiplication by \([Y]\) on the Grothendieck group
+\cite[Propositions~3.3.4, 3.3.6 and 4.5.7, pp.~53, 73]{f208EGNO}.
+
+\begin{lemma}[The dimension step in Benson, Etingof and Ostrik]\label{f208:small}
+Each \(R(T_j)\) is simple for \(0\le j\le\min(p-1,N-2)\). If \(n\ge2\) and \(1\le j\le p-1\), no \(R(T_j)\) is isomorphic to the image of an object of \(V_{n-1}\).
+\end{lemma}
+\begin{proof}
+The tensor rule \cite[(3.2), p.~28]{f208B} and \(d(T_1)=2\cos\theta\)
+\cite[proof of Theorem~4.5(iv), p.~35]{f208B} give
+\(d(T_j)=[j+1]_q\). The unit and \(R(T_1)\) are simple by dimension.
+At \(n=1\) the last object \(R(T_{p-2})\) also has dimension one.
+
+Inductively assume \(R(T_i)\) simple and suppose \(R(T_{i+1})\)
+is not. Self-duality gives a nonzero quotient \(Y\) of dimension
+at most \([i+2]_q/2\), by taking the smaller of a proper nonzero
+quotient and the dual of its kernel. The summand \(T_{i+1}\) of
+\(T_1\otimes T_i\) gives a nonzero map and hence a monomorphism
+\(R(T_i)\to R(T_1)\otimes Y\) by rigidity. The dimension of its
+cokernel is at most
+\[
+ [2]_q[i+2]_q/2-[i+1]_q=\cos((i+2)\theta)<1.
+\]
+Thus \(d(Y)=[i+1]_q/[2]_q\).
+
+At \(i=1\) this quotient of quantum integers is one. The assertion
+that it cannot be an object dimension on p.~52 therefore fails.
+Instead take the kernel of \(R(T_2)\to Y\). Its dimension is
+\([3]_q-1=q^2+q^{-2}\). The automorphism taking \(q^2\) to
+\((q^2)^{(N+1)/2}=-q\) sends this number to \(-2\cos\theta\),
+whose modulus exceeds \(2\cos(2\theta)\) for \(N\ge5\).
+This is impossible for a kernel dimension.
+
+For \(i\ge2\), set \(r=i+1\), so the unassigned \(m\) in the
+display on p.~52 should be \(i-1\). Here \(3\le r\le N-3\) since
+the last simple at \(n=1\) was already handled. For the same
+automorphism \(g\) and \(\alpha=[r]_q/[2]_q\) one has
+\[
+ \frac{|g(\alpha)|}{|\alpha|}
+ =\frac{|1+q^2|}{|1+(-q)^r|}>1 .
+\]
+Indeed the denominator divided by two is \(\cos(r\theta/2)\)
+for even \(r\) and \(\sin(r\theta/2)\) for odd \(r\), both
+strictly below \(\cos\theta\). This finishes the induction.
+
+When \(n\ge2\), all lower dimensions lie in \(\mathbb Q(q^p)\)
+by \cite[Theorem~4.5(iv) and Corollary~4.11, pp.~34--36]{f208B}.
+The extension \(\mathbb Q(q)/\mathbb Q(q^p)\) has degree \(p\),
+so powers of \(q\) with distinct exponents modulo \(p\) are
+linearly independent over the smaller field. The exponents in
+\([j+1]_q=\sum_{h=0}^j q^{j-2h}\) are distinct modulo \(p\) and
+include \(j\not\equiv0\bmod p\). Hence this dimension cannot come
+from the lower category.
+\end{proof}
+
+\paragraph{The inductive step.}
+We give the needed version of Lemma~4.73(ii) inside the induction
+of Proposition~4.74. Suppose \(n\ge2\) and \(R\) restricts to a
+fully faithful functor on \(V_{n-1}\). Its essential image
+\(\mathcal A\) is closed under subquotients. Indeed its simple
+objects stay simple by \cite[Proposition~6.3.1, p.~124]{f208EGNO},
+and the subobject induction of
+\cite[Lemma~3.1.1, p.~8]{f208CEO} uses only exactness and fullness
+here. Put \(U=T_1^{[n-1]}\), the generator from the preceding level.
+It is simple, including when that level is \(V_1\).
+
+\begin{lemma}[Maps to the preceding level]\label{f208:lower}
+For \(p-1\le a\le2p-2\) and \(Z\in\mathcal A\), every map \(R(T_a)\to Z\) vanishes if \(a\ne2p-2\). For \(a=2p-2\) composition with the quotient \(R(T_a)\twoheadrightarrow\mathbf1\) induces an isomorphism \(\operatorname{Hom}(\mathbf1,Z)\simeq\operatorname{Hom}(R(T_a),Z)\).
+\end{lemma}
+\begin{proof}
+The case \(a=p-1\) follows from Lemma~\ref{f208:small}.
+For \(p\le a\le 2p-2\) we first justify the filtration in
+\cite[Example~4.47, p.~44]{f208B}. At \(n=2\) the stated projective
+cover of \(U\otimes T_{a-p}\) has the wrong index. The digits of
+the simple are \(1,a-p\), so Theorem~4.42 on p.~43 gives index
+\(p-1+p+(p-1-(a-p))=4p-2-a\), whereas \(2p-2-a\)
+is below the projective range of Theorem~4.5(ii) on p.~34.
+
+Put \(s=a-p\), \(t=p-2-s\), and \(B_s=[T_{p+s}]\) in the
+Grothendieck group. By \cite[Lemma~4.30, Corollary~4.32 and
+Theorem~4.34, pp.~40--42]{f208B},
+\(B_0=2[T_{p-2}]+[U]\). Equation~(3.3) on p.~28 gives
+\[
+ B_1=[T_1]B_0-2[T_{p-1}],\qquad
+ B_{s+1}=[T_1]B_s-B_{s-1}\quad(1\le s\le p-3).
+\]
+Substituting (3.2) first at \(p-2\) and then at \(t,s\) gives
+\(B_s=2[T_t]+[U\otimes T_s]\). The last summand is a simple
+distinct from \(T_t\) by the digit description in Theorem~4.42.
+Moreover
+\[
+ \operatorname{Hom}(T_{p-1}\otimes T_{s+1},T_t)
+ \simeq\operatorname{Hom}(T_{p-1},T_{s+1}\otimes T_t)
+\]
+has dimension one by \cite[Proposition~4.49, p.~45]{f208B}
+when \(t>0\), since \(s+1+t=p-1\). For \(t=0\) this follows
+from the unit law and simplicity of \(T_{p-1}\). On the left the top
+summand of the tensor product is \(T_a\). The others are
+\(T_{p-1}\) or earlier terms \(T_{p+s'}\) with \(s'<s\),
+none having \(T_t\) as a constituent. Thus \(T_t\) is a quotient
+of \(T_a\), and by duality also a subobject. Their composite
+from \(T_t\) to itself must vanish by indecomposability of \(T_a\).
+This proves the claimed filtration with outer factors \(T_t\)
+and middle factor \(U\otimes T_s\).
+
+For \(a>p\), every map from the image of this middle factor into
+\(\mathcal A\) vanishes by rigidity and Lemma~\ref{f208:small}:
+it would otherwise give a simple subobject \(R(T_{a-p})\) of
+an object of \(\mathcal A\). The same vanishing holds for the
+outer factors unless \(a=2p-2\).
+
+At \(a=p\), a nonzero map to a lower simple would have target
+\(R(U)\). Since \(T_p=T_1\otimes T_{p-1}\)
+\cite[(3.3), p.~28]{f208B}, this would embed \(R(T_{p-1})\)
+in \(R(T_1\otimes U)\). For \(p\ge5\),
+\(\sin(p\theta)/\sin\theta\ge p\sin(\pi/p)/(\pi/p)>4\)
+by monotonicity of \(\sin t/t\), whereas \(d(T_1\otimes U)<4\).
+For \(p=3\) the difference is
+\[
+ d(T_1\otimes U)-d(T_2)
+ =4\cos\theta\cos(3\theta)-1-2\cos(2\theta)
+ =2\cos(4\theta)-1.
+\]
+At \(n=2\) this is negative, contrary to the positive lower bound
+on p.~52. At \(n\ge3\) it lies strictly between zero and one.
+Both cases preclude an embedding. Any nonzero map to a lower
+object would give a map onto a simple quotient of its image.
+
+Finally \(R(T_{2p-2})\) has a quotient \(\mathbf1\), and the
+space of maps to \(\mathbf1\) has dimension one, since \(T_{2p-2}\)
+is a summand of \(T_{p-1}^{\otimes2}\)
+\cite[Proposition~4.49, p.~45]{f208B} and \(R(T_{p-1})\) is simple
+and self-dual. The image of any map into \(\mathcal A\) has a
+filtration induced by the three factors above. Its middle quotient
+vanishes by the middle-factor argument. Thus its only possible
+nonzero factors are at most two copies of \(\mathbf1\).
+Extensions of \(\mathbf1\) by itself inside \(\mathcal A\) split by
+\cite[Proposition~4.65(ii), p.~49]{f208B} iterated down to the
+semisimple first level. Two copies would contradict the dimension
+of the space of maps to \(\mathbf1\). This proves the claimed
+factorization even for nonsimple \(Z\).
+\end{proof}
+
+On p.~53 the displayed range for \(a\) omits \(a\) itself.
+For the indices \(p^{n-1}-1\le r\le p^n-2\) of indecomposable
+projectives \cite[Theorem~4.5(ii), p.~34]{f208B},
+divide \(r-(p-1)\) by \(p\)
+to get uniquely
+\[
+ r=a+pb,\quad p-1\le a\le 2p-2,\qquad
+ p^{n-2}-1\le b\le p^{n-1}-2 .
+\]
+Using \cite[(4.7) and Theorem~4.34, pp.~41--42]{f208B} and
+Lemma~\ref{f208:lower}, the maps from \(R(T_r)\) to the unit are
+exactly those from the preceding level with index \(b\) when
+\(a=2p-2\), and zero otherwise. The same holds for the identity
+functor. Thus fullness at the preceding level gives fullness on
+maps from projectives to the unit, and by rigidity on all pairs
+of projectives. For a surjective tensor functor their images are
+projective \cite[Theorem~6.1.16, pp.~121--122]{f208EGNO}.
+Projective presentations then give full faithfulness. Indeed applying
+\(\operatorname{Hom}(P,-)\) to a presentation gives the assertion
+for projective \(P\), and applying \(\operatorname{Hom}(-,Y)\)
+to a presentation of the first variable finishes the argument.
+
+To start this induction for the even part, extend the given functor
+by the identity on super vector spaces using
+\cite[Corollary~4.11, p.~36]{f208B}. On \(V_1\) the images of the
+simples are simple by Lemma~\ref{f208:small} at the first level.
+Equal dimensions at two distinct indices can only pair \(j\)
+with \(p-2-j\), and the opposite parities distinguish those images.
+Indeed the ambient index of the first-level simple is \(jp^{n-1}\)
+by \cite[Theorem~4.42, p.~43]{f208B}, of the same parity as \(j\).
+For a symmetric functor on the full category the first-level
+categorical dimensions \(j+1\) in \(k\) already distinguish them.
+This proves the required base embedding and completes the check.
+
+\paragraph{A convention on duals.}
+The automatic faithfulness used here is
+\cite[Remark~4.3.10, p.~70]{f208EGNO}. The preceding Corollary~4.3.9
+in the cited author PDF reverses the two arrows' properties.
+In the notation of Definition~2.10.1 on p.~40, for \(X\ne0\)
+coevaluation from the simple unit is monic and evaluation to it
+is epic, since the triangle identities make both maps nonzero.
+For \(X=k^2\) in vector spaces the respective maps have dimensions
+\(1\to4\) and \(4\to1\), which exclude the reversed properties.
+The authors' corrections \cite[p.~4, entry for p.~70]{f208EC}
+call for a nonzero condition. The reversal also needs correcting
+in the particular PDF used here. Remark~4.3.10 already uses the
+correct direction.

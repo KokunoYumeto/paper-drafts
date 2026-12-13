@@ -1,0 +1,757 @@
+\section{Small Cohen--Macaulay modules force Anghel's graded Chern bound}\label{f195:sec}
+
+We use elementary modification, the divisor filtration of OpenAI, and the
+Riemann--Roch comparison of Anghel. The key is to compare two contributions to the second Chern character.
+For the integral orders \(e\) of the elementary divisors one has
+\(e^2\ge e\). For the projected slopes \(b\) one can arrange
+\(0\le b<1\), where \(b^2\le b\). Comparing the two inequalities
+removes the error term from bounding the variance of the slopes.
+
+Let \(X\) be a smooth integral complex projective variety of dimension
+\(m\ge2\), let \(H\) be ample and globally generated, and put
+\[
+ d=H^m,\qquad T=\bigoplus_{j\ge0}H^0(X,\mathcal O_X(jH)),\qquad
+ \mathfrak n=T_{>0},\qquad R=\widehat{T_{\mathfrak n}}.
+\]
+A small Cohen--Macaulay module is a nonzero finite module whose depth
+equals the dimension of the local ring. Hochster asked about its existence
+over every complete local domain \cite[\S2, Conjectures 2.1--2.2, p.~3]{f195H}.
+We show that allowing arbitrary modules over the completed ring preserves
+the obstruction that Anghel obtained for graded modules on surfaces
+\cite[Theorems 1.1 and 1.3, pp.~3--4]{f195A2}.
+In particular we complete his reduction
+\cite[Remark~9.2, p.~13 and \S12, item~1, p.~23]{f195A3}.
+For the restriction \(P\) of a normalized reflexive extension to
+the exceptional surface, the missing inequality is \(\chi(P)\ge0\).
+The divisor calculation below gives it for every integral twist.
+
+\begin{theorem}\label{f195:main}
+If \(R\) or \(T_{\mathfrak n}\) has a small Cohen--Macaulay module, then \((K_X^2-2c_2(X))H^{m-2}\le(m+1)d\). In case of numerical equality, for any finite morphism \(f:X\to\mathbb P^m\) with \(f^*\mathcal O(1)=\mathcal O_X(H)\), existence over either ring is equivalent to the existence of a nonzero vector bundle \(P\) on \(X\) with \(f_*P\) trivial.
+\end{theorem}
+
+This answers the numerical questions in \cite[\S12, items 1 and 5,
+pp.~23--24]{f195A3}. For surfaces the bound is \(3d\).
+OpenAI's AI-produced proof \cite[Theorem 1.2, p.~3]{f195O} gave \(6d\).
+Anghel \cite[Theorem 10.3, p.~15]{f195A3} obtained \((m+4)d\) in
+general. The coefficient \(m+1\) already occurs for Ulrich bundles
+in Lopez \cite[Lemma 3.1, pp.~2--3]{f195Lop}. It is best possible
+here since \(X=\mathbb P^m\) with its hyperplane class gives a regular
+ring and \(c(T_X)=(1+H)^{m+1}\).
+Anghel credits ChatGPT and Claude with help drafting the proofs of
+Sections 9 and 10 of \cite{f195A3}. We give the comparison explicitly.
+
+\subsection{The integrality estimate}
+On \(D=\mathbb P^m\) write \(h=c_1(\mathcal O_D(1))\),
+\(\deg F=c_1(F)h^{m-1}\), \(a(F)=2\operatorname{ch}_2(F)h^{m-2}\).
+We strengthen the inequality of \cite[Lemma 4.1, p.~8]{f195O}
+and \cite[Lemma 10.5, p.~17]{f195A3}.
+
+\begin{lemma}\label{f195:lattice}
+Let \(D\simeq\mathbb P^m\), \(m\ge2\), be an effective Cartier divisor in an integral Noetherian scheme \(Z\), with ideal \(I\) satisfying \(I|_D\simeq\mathcal O_D(1)\). Let \(L'\) be coherent torsion-free, trivial of rank \(N>0\) off \(D\). Then \(F=L'|_D\) has rank \(N\) and \(a(F)\ge\deg F\). More precisely, for \(b=\deg F/N\) and \(\rho=b-\lfloor b\rfloor\) we have \(a(F)/N-b^2\ge\rho(1-\rho)\). If \(F\) is torsion-free, equality \(a(F)=\deg F=\ell\) holds exactly when \(F\simeq\mathcal O_D(1)^\ell\oplus\mathcal O_D^{N-\ell}\).
+\end{lemma}
+
+\begin{proof}
+We retain the orders at the generic point of \(D\) in the divisor
+filtration cited above. They determine the degrees of the twists
+generating the successive quotients and therefore give a lower
+bound on their first Chern classes.
+
+Identify \(L'\) and \(L=\mathcal O_Z^N\) off \(D\). Clearing
+denominators on a finite affine cover gives
+\(I^aL\subset L'\subset I^{-q}L\) for some integers \(a,q\ge0\).
+Filter \(Q=I^{-q}L/L'\) by powers of \(I\).
+Its factors \(Q_j=I^jQ/I^{j+1}Q\) are quotients of
+\(\mathcal O_D(j-q)^N\), so
+\(\deg Q_j\ge(j-q)n_j\) for \(n_j=\operatorname{rk}Q_j\).
+Indeed the twist by \(q-j\) is globally generated. Its torsion
+contributes an effective divisor to the first Chern class and its
+torsion-free quotient has effective determinant by taking exterior powers.
+Restriction minus first Tor is additive by the resolution
+\(I\to\mathcal O_Z\) of \(\mathcal O_D\). This works on any Noetherian ambient scheme.
+When \(IQ=0\) the resulting Euler polynomial is
+\(\chi(Q(t))-\chi(Q(t+1))\).
+The Tor vanishes on torsion-free
+sheaves on \(Z\) and gives \(Q_j(1)\) on \(Q_j\). Hence
+\[
+ [F]=N[\mathcal O_D(-q)]+\sum_{j\ge0}([Q_j(1)]-[Q_j]).
+\]
+In particular \(F\) has rank \(N\). At the generic point of \(D\)
+the local ring is a discrete valuation ring \cite[Tag 00PD]{f195St}. Let \(e_i\) be the
+orders of the elementary divisors of \(L'\) relative to \(L\)
+there, so that \(n_j=\#\{i:e_i+q>j\}\). Taking Chern characters gives
+\begin{align*}
+ \deg F&=-qN+\sum_j n_j=\sum_i e_i,\\
+ a(F)&=q^2N+\sum_j(2\deg Q_j+n_j)\\
+ &\ge q^2N+\sum_j(2(j-q)+1)n_j=\sum_i e_i^2.
+\end{align*}
+The final equality telescopes. Each \(e_i(e_i-1)\) is nonnegative.
+More generally, summing \((e_i-k)(e_i-k-1)\ge0\) with
+\(k=\lfloor b\rfloor\) gives the fractional-part bound.
+Direct sums of \(I^k\) and \(I^{k+1}\) show sharpness for every
+possible mean. In particular \(L'=I\) gives \(a(F)=\deg F=1\)
+with nontrivial restriction.
+For \(L'=\mathcal O_Z^n\oplus I^{\oplus(N-n)}\) take \(a=1\) and \(q=0\).
+Then \(F=\mathcal O_D^n\oplus\mathcal O_D(1)^{N-n}\),
+\(n_0=N-n\), and all higher \(n_j=0\). Thus
+\(Na(F)-(\deg F)^2=n(N-n)\)
+\cite[Exercise~6.4]{f195Course2}.
+
+Suppose \(F\) is torsion-free with \(a(F)=\deg F=\ell\).
+Each \(e_i\) is zero or one, with \(\ell\) ones.
+Thus \(L'\subset L\). Indeed, while \(q>0\), its image in
+\(I^{-q}L/I^{-q+1}L\) vanishes generically, hence everywhere
+by local freeness of the target on \(D\). Repeat down to \(L\).
+Put \(U=L/L'\). Its first Tor with \(\mathcal O_D\) injects
+into \(F\), so is torsion-free. Now \(IU\) vanishes generically
+and is killed by a power of \(I\). If it were nonzero, its last
+nonzero power-filtration piece, killed by \(I\), would give torsion
+in this Tor after tensoring by \(I\). Thus \(IU=0\). The Tor is
+\(U(1)\), and \(U\) is torsion-free of rank \(\ell\).
+Repeating the character identity with \(q=0\) and this single
+quotient gives \(a(F)=2\deg U+\ell\). Hence \(\deg U=0\).
+
+A globally generated torsion-free sheaf of degree zero on \(D\)
+is trivial. For positive rank, sections giving a generic basis
+have nonzero constant determinant, so form a basis outside a set
+of codimension at least two. The inverse there extends to a map
+to the trivial sheaf, since functions on the smooth \(D\) extend
+across this set \cite[Tag 0AVT, Lemma 31.13.12]{f195St}. The two composites agree with the identity
+generically, hence everywhere. Thus \(L'\) is the kernel of a
+constant projection \(L\to\mathcal O_D^\ell\), proving the claimed
+splitting. The converse follows by taking characters.
+\end{proof}
+
+Torsion-freeness on restriction matters. The ideal of a closed
+point of \(D\) in \(Z\) restricts with nonzero skyscraper torsion,
+but its restriction has the same class as \(\mathcal O_D\), since
+the two skyscraper terms in the restriction formula cancel.
+
+On a surface this supplies the missing input identified by Anghel
+\cite[Remark 9.2, p.~13, and \S12, item 1, p.~23]{f195A3} in his
+discussion of L.~Chen \cite{f195C}. Indeed on \(\mathbb P^2\),
+for every integer \(t\), Riemann--Roch and the proof give
+\[
+  \chi(F(t))\ge \frac12\sum_i(e_i+t+1)(e_i+t+2)\ge0 .
+\]
+Thus any extension as below has \(\chi(P(tH))\ge0\), by finiteness
+of the projection. No numerical proportionality between \(K_X\)
+and \(H\) is required.
+
+\subsection{From the completed ring to a prescribed interval}
+
+Choose \(m+1\) sections successively avoiding the components of their
+common zero locus. Such tuples form a nonempty open set, since the incidence of a
+common zero has closed projection by properness.
+They give a morphism \(f:X\to D\), finite since it
+is proper and ampleness excludes contracted curves
+\cite[Tags 01PU and 02LS]{f195St}, surjective by
+dimension and of degree \(d\) by intersection. Use any such \(f\).
+Write \(S=\mathbb C[x_0,\ldots,x_m]\), \(A=\mathbb C[[x_0,\ldots,x_m]]\),
+with \(x_i\) acting through the chosen sections.
+
+Here are the model and extension arguments of Chen
+\cite[Proposition 2.1, pp.~3--4]{f195C}, OpenAI
+\cite[\S2, pp.~4--6]{f195O} and Anghel
+\cite[Proposition 10.4, p.~16, and \S10, p.~19]{f195A3}.
+The projection formula writes \(T\) as the nonnegative twisted
+sections of \(f_*\mathcal O_X\). It is finite over \(S\) by Serre
+vanishing \cite[Tag 01XO, Lemma 30.17.1]{f195St} applied to the kernel
+of a surjection from a sum of twists of \(\mathcal O_D\)
+\cite[Tag 01Q3, part~8]{f195St}. The ideal \(S_+T\) is \(\mathfrak n\)-primary
+because its quotient is finite-dimensional and connected graded.
+If the module generators have degrees at most \(c\), then
+\(T_{\ge j+c}\subset S_+^jT\subset T_{\ge j}\).
+Thus \(R=T\otimes_S A=\prod_{j\ge0}T_j\) by
+\cite[Tags 00MA, 00MB]{f195St}. Leading terms multiply without
+cancellation since \(T\) embeds in \(\mathbb C(X)[t]\).
+Both local rings have dimension \(m+1\) by integrality over the
+power series ring for \(R\), then invariance under completion
+\cite[Tags 00OK, 07NV]{f195St}. Their residue field is \(\mathbb C\).
+Faithfully flat completion preserves regular sequences on finite
+modules \cite[Tag 00MC]{f195St}, so it suffices to start with \(M\)
+over \(R\).
+
+Base change the total spaces of \(\mathcal O_X(-H)\) and
+\(\mathcal O_D(-1)\) from \(S\) to \(A\), obtaining \(W\) and \(Z\).
+The second total space is the blowup of the origin and the first
+its pullback along \(f\) over \(D\). Hence \(g:W\to Z\) is finite
+and both spaces are proper over \(A\). Their closed fibres are
+Cartier divisors \(X,D\) with ideals \(J=I\mathcal O_W,I\)
+restricting to \(\mathcal O_X(H),\mathcal O_D(1)\).
+Evaluation gives \(p:W\to\operatorname{Spec}R\), proper by the
+closed graph over \(A\). It is an isomorphism
+off the vertex and its inverse image. Indeed on \(x_i\ne0\)
+both coordinate rings before base change are
+\(\Gamma(X_{x_i},\mathcal O_X)[x_i,x_i^{-1}]\) by clearing poles \cite[Tag 01Q1]{f195St}.
+The spaces are regular along the closed fibres by lifting regular
+parameters and adjoining the Cartier equation. Every point
+specializes to those fibres by properness, giving regularity
+everywhere by localization \cite[Tags 00NU and 0AFS]{f195St}.
+Each space is integral since distinct
+components would be disjoint and each would meet its integral fibre.
+Flat base change for sections \cite[Tag 02KH]{f195St} gives
+\(\Gamma(W,\mathcal O_W)=R\). This domain is normal as the intersection
+of the local rings in the function field. The local ring before
+completion is also normal, since principal ideals contract from
+its faithfully flat completion.
+
+The parameters \(x_i\) are \(M\)-regular and \(M\) is free over \(A\)
+by Auslander--Buchsbaum \cite[Tags 00LK, 00N6, 00O7, 090V]{f195St}.
+It has full support since its depth equals the dimension of a local
+domain. At any nonmaximal prime \(\mathfrak p\), depth is at least
+\(m+1-\dim(R/\mathfrak p)\ge\dim R_{\mathfrak p}\)
+\cite[Tag 0FCC]{f195St}, so \(M\) is locally free on the puncture \cite[Tag 00NT]{f195St}.
+These ranks also give the direct sum calculation in
+\cite[Exercise~7.4]{f195Course1}. The same parameter sequence
+is regular on \(M^{\oplus2}\) by taking the sum at each step.
+Its ranks over \(R,A\) are twice the respective ranks of \(M\).
+Set \(E=(p^*\widetilde M)^{\vee\vee}\), \(P=E|_X\).
+A dual embeds in a free module locally with torsion-free cokernel
+by dualizing a presentation. Reduction modulo the Cartier equation
+therefore embeds its restriction in a free module. Thus \(P\)
+is torsion-free of positive rank \(r\), the rank of \(E\) at the
+generic point of \(X\).
+
+\begin{proof}[Proof of Theorem~\ref{f195:main}]
+The divisor estimate gives a bound for the whole direct image.
+To compare it with the upper bounds for the individual semistable
+factors we need all the projected slopes in the same unit interval.
+The positive conormal twist moves just the last factor up by one.
+
+We use the conormal twist in Chen and Sun's elementary modification
+\cite[Proposition 2.6, p.~7]{f195CS}. For the choice of interval,
+compare L.~Chen \cite[Proposition 3.3, p.~7]{f195C} and Anghel and
+Chindea \cite[Lemma 3.4, p.~14]{f195AC}.
+For a torsion-free \(G\) of positive rank \(u\) put
+\[
+ \mu(G)=\frac{c_1(G)H^{m-1}}{ud},\quad
+ \lambda=\frac{K_X H^{m-1}}{d},\quad
+ b(G)=\mu(G)-\frac{\lambda+m+1}{2}.
+\]
+Order the Harder--Narasimhan factors by decreasing \(\mu\), using
+slope semistability. Indeed slopes of subsheaves of \(P\) are
+bounded above by embedding \(P\) into a sum of sufficiently positive
+line bundles and taking determinants. They lie in \((r!d)^{-1}\mathbb Z\).
+A saturated subsheaf of maximal slope and then maximal rank exists
+since saturation cannot decrease degree. It is semistable and the
+quotient has strictly smaller maximal slope, by taking preimages.
+Iteration gives the filtration.
+
+The following modification works for any such \(X\) in an integral
+Noetherian scheme \(W\) with Cartier ideal \(J\) and conormal
+\(\mathcal O_X(H)\). It needs only ampleness of \(H\).
+Twist \(E\) by a power of \(J\) so the largest \(b\) of the factors
+of \(P\) is strictly below one. While the last quotient \(G\)
+has \(b(G)<0\), replace \(E\) by the kernel \(E'\) of its map
+to \(G\) supported on \(X\). The Cartier resolution gives
+\[
+ 0\longrightarrow G(H)\longrightarrow E'|_X
+   \longrightarrow\ker(P\to G)\longrightarrow 0.
+\]
+This sequence holds for any quotient of the restriction,
+provided the Cartier equation acts injectively on \(E\), since
+\(\operatorname{Tor}_1(i_*G,\mathcal O_X)=G\otimes J|_X\)
+for \(i:X\hookrightarrow W\). Here both end terms are torsion-free,
+so the new restriction is too. Its maximum \(b\) is still
+less than one since \(b(G(H))=b(G)+1<1\). Indeed any subsheaf is
+an extension of its image by its intersection with \(G(H)\).
+The mean slope of \(E^{\prime}|_X\) increases by \(u/r\ge1/r\).
+The fixed upper bound forces termination. Write \(G_i\) for the
+resulting factors. We have \(0\le b_i=b(G_i)<1\).
+If only width at most one is required, omit the initial twist and
+modify whenever the width exceeds one. The largest slope then
+never increases, and the same mean argument gives a subsheaf of
+the original \(E\). For \(\mathcal O_X\oplus\mathcal O_X(-2H)\)
+one step suffices, since the new terms have slopes \(-1,0\).
+Return to the prescribed interval.
+All operations preserved \(E\) off \(X\). Hence \(L'=g_*E\) is
+torsion-free and trivial off \(D\) by freeness over \(A\). Finite
+pushforward gives \(F=L'|_D=f_*P\) of rank \(N=rd\).
+
+For clarity we derive the bound of
+\cite[Proposition 10.6, pp.~18--19]{f195A3}. For one factor \(G\)
+let \(\nu=c_1(G)/u\), \(\beta=\nu-K_X/2\),
+\(\delta=\nu^2-2\operatorname{ch}_2(G)/u\), and
+\(\alpha=\beta-(\beta H^{m-1}/d)H\).
+Finite pushforward identifies the Hilbert polynomials for \(G\)
+and \(f_*G\). In Hirzebruch--Riemann--Roch
+\cite[Tag 02UO]{f195St}, applied to each structure morphism and
+extended by finite locally free resolutions, the top three
+coefficients use \(1,-K_X/2,(K_X^2+c_2(X))/12\) on \(X\), and
+\(1,(m+1)h/2,(m+1)(3m+2)h^2/24\) on \(D\). Comparing the
+coefficients in the basis \(t^j/j!\) gives
+\begin{align*}
+ \frac{\deg f_*G}{ud}+\frac{m+1}{2}&=\frac{\beta H^{m-1}}{d},\\
+ \frac{a(f_*G)}{ud}+(m+1)b(G)+\frac{(m+1)(3m+2)}{12}
+ &=\frac{H^{m-2}}{d}
+ \left(\nu^2-\nu K_X-\delta+\frac{K_X^2+c_2(X)}{6}\right).
+\end{align*}
+In particular \(\deg f_*G/(ud)=b(G)\). Substituting
+\(\nu^2-\nu K_X=\beta^2-K_X^2/4\) and completing the square gives
+\[
+ \frac{a(f_*G)}{ud}-b(G)^2
+ =\frac{m+1}{12}-\frac{(K_X^2-2c_2(X))H^{m-2}}{12d}
+  +\frac{(\alpha^2-\delta)H^{m-2}}d.
+\]
+The last summand is nonpositive by the Hodge index theorem for
+\(\alpha H^{m-1}=0\) and Bogomolov's inequality for the semistable
+factor, both with the repeated ample class \(H\)
+\cite[Lemma 2.1, p.~2, and Theorem 3.13, p.~8]{f195L}.
+Here semistability is part of the cited statement, as clarified
+in the appendix.
+
+Now apply Lemma~\ref{f195:lattice}. With \(w_i=\operatorname{rk}G_i/r\),
+additivity under the exact functor \(f_*\) yields
+\[
+ 0\le\frac{a(F)-\deg F}{N}
+ \le\frac{m+1}{12}-\frac{(K_X^2-2c_2(X))H^{m-2}}{12d}
+     -\sum_i w_i b_i(1-b_i).
+\]
+This proves the inequality. Equality forces all \(b_i=0\) by
+the half-open choice of interval, hence \(\deg F=a(F)=0\).
+The sheaf \(F=f_*P\) is torsion-free because \(f\) is dominant
+and finite, so the lemma gives \(F\simeq\mathcal O_D^N\).
+At each closed point of \(X\), the pullbacks of parameters on \(D\)
+are regular on \(P\) by freeness of \(F\) and localization.
+Regularity of \(X\) now makes \(P\) locally free.
+
+Conversely, if \(f_*P\) is trivial of positive rank \(N\), then
+\(\bigoplus_{j\ge0}H^0(X,P(jH))\simeq S^N\) as graded \(S\)-modules.
+This finite \(T\)-module is maximal Cohen--Macaulay at \(\mathfrak n\)
+since the parameters are regular and their quotient is nonzero
+and supported there. Completion gives the assertion over \(R\).
+\end{proof}
+
+\subsection{A correction determined by the determinant}
+
+Anghel and Chindea \cite[Proposition 2.4, (12), pp.~8--9]{f195AC}
+retain the fractional parts of slopes on the plane in a cohomology
+estimate. For a small module there is a correction visible before
+any choice of modifications.
+
+\begin{corollary}\label{f195:det}
+Let \(M\) be a small Cohen--Macaulay module of rank \(r\) over \(R\). Write \(P_0\) for the restriction of the initial double dual above and let \(\theta\) be the fractional part of \(r b(P_0)\). Then \((K_X^2-2c_2(X))H^{m-2}\le (m+1)d-12d\theta(1-\theta)/r\). If \(\theta\ne0\), equality requires \(r=1\).
+\end{corollary}
+\begin{proof}
+The correction comes from concentrating the fractional part of
+the sum of slopes in a single factor. Equality then singles out
+a line bundle to which we can apply the upper bound again.
+
+The number \(r b(P_0)\) depends only on the determinant and
+the rank. Twisting and each elementary modification change it
+by integers. Repeat each terminal \(b_i\) by the rank of \(G_i\).
+The resulting list has sum congruent to \(\theta\) modulo one.
+For any two entries \(x,y\) strictly between zero and one,
+replace them by their sum and zero if \(x+y\le1\), and by one
+and \(x+y-1\) otherwise. This reduces the sum of \(x(1-x)\)
+by \(2xy\) or \(2(1-x)(1-y)\). Iteration proves
+\(\sum_i w_i b_i(1-b_i)\ge\theta(1-\theta)/r\), as required.
+
+Suppose equality holds and \(\theta\ne0\). The original list
+had no ones, hence contained exactly one positive entry. The first
+factor \(G\subset P\) has rank one and \(b(G)=\theta\).
+Equality also gives \(a(F)=\deg F=\ell=d\theta\), so
+\(F=\mathcal O_D(1)^\ell\oplus\mathcal O_D^{rd-\ell}\)
+by Lemma~\ref{f195:lattice}. Thus \(P\) is locally free by the
+parameter argument above. The saturated \(G\) is a line bundle,
+since its double dual still embeds into \(P\), and rank-one
+reflexive sheaves on a smooth variety are invertible by factoriality and the height-one intersection formula \cite[Tags 0AG0, 0AVC]{f195St}. Therefore
+\(f_*G\) is locally free by the same parameter argument over \(D\).
+
+Use the determinant projection of Anghel
+\cite[Lemma 2.4, p.~6]{f195A2}. Some projection of \(f_*G\)
+onto \(d\) summands of \(F\) has nonzero determinant. Its target
+must contain all \(\ell\) positive summands, since
+\(\deg f_*G=d\theta=\ell<d\). This determinant is therefore a
+nonzero constant. Thus \(a(f_*G)=\deg f_*G=\ell\).
+The Riemann--Roch inequality for \(G\) alone now gives
+\[
+  \theta(1-\theta)\le\frac{m+1}{12}
+   -\frac{(K_X^2-2c_2(X))H^{m-2}}{12d}
+   =\frac{\theta(1-\theta)}r ,
+\]
+so \(r=1\).
+\end{proof}
+
+The correction is sharp on a smooth quadric hypersurface with its
+hyperplane class and the module \(R\) itself, a hypersurface ring.
+Here \(P_0=\mathcal O_X\), \(K_X=-mH\) and \(\theta=1/2\).
+The tangent bundle sequence gives
+\(c(T_X)=(1+H)^{m+2}/(1+2H)\), so the left side equals \((m-2)d\).
+
+\paragraph{Comparison with the variance argument.}
+For a sheaf \(F\) of positive rank \(N\) on \(D\), put
+\(v(F)=a(F)/N-(\deg F/N)^2\). Twisting by \(t\) adds
+\(2t\deg F+Nt^2\) to \(a(F)\) and \(Nt\) to \(\deg F\), leaving
+\(v\) fixed. For any filtration by positive-rank factors \(F_i\)
+with normalized degrees \(b_i\) and rank proportions \(w_i\),
+additivity gives
+\[
+ v(F)=\sum_iw_i v(F_i)+\sum_iw_i(b_i-\bar b)^2,
+ \qquad \bar b=\sum_iw_i b_i .
+\]
+For a sum of lines only the second term remains. If the \(b_i\)
+lie in an interval of length \(l\), centring at its midpoint
+instead of the mean gives the upper bound \(l^2/4\) for this
+term, attained by equal masses at the endpoints. Hence on a
+surface the estimate \(v(F)\ge0\) alone, applied to the factors
+above, would give \(K_X^2-2c_2(X)\le3(1+l^2)d\)
+\cite[pp.~9--10]{f195O}, \cite[Exercises 5.4--5.5]{f195Course3}.
+The use of \(a(F)-\deg F\) avoids this loss. The ideal sheaf
+of a point \emph{on} the plane has rank one, first Chern class
+zero, \(\operatorname{ch}_2=-1\) and \(v=-2\) by subtracting the
+skyscraper from the structure sheaf, so the extension hypothesis
+in Lemma~\ref{f195:lattice} is essential.
+
+For \(m=2\), the same Riemann--Roch comparison for the structure
+sheaf gives
+\[
+ v(f_*\mathcal O_X)=\tfrac14+2\chi(\mathcal O_X)/d
+                 -(K_XH)^2/(4d^2).
+\]
+Substituting \(12\chi(\mathcal O_X)=K_X^2+c_2(X)\) reduces the
+semistable upper bound to \(dK_X^2\le (K_XH)^2\), the Hodge
+index theorem. The plane gives \(1/4+2-9/4=0\). On the
+quadric \(X=\mathbb P^1\times\mathbb P^1\) this variance is \(1/4\).
+Indeed projection from an exterior point exhibits its equation as
+monic quadratic in the eliminated coordinate, so
+\(f_*\mathcal O_X=\mathcal O\oplus\mathcal O(-1)\).
+In the same formula \(d=2\), \(K_XH=-4\), \(\chi(\mathcal O_X)=1\)
+give \(1/4+1-1=1/4\), agreeing with the split calculation.
+The completed Segre cone is the hypersurface \(ad-bc=0\)
+in four formal variables, hence Cohen--Macaulay.
+
+\subsection{The complete quadrangle and its section rings}
+
+The underlying covers are Hirzebruch's
+\cite[pp.~116, 122--125]{f195Hi}. We use Anghel's polarization
+\cite[Lemma 7.3 and Corollary 7.4, p.~20]{f195A1}. Anghel excluded
+graded modules in \cite[Corollary 4.3, p.~15]{f195A2}. L.~Chen
+proposed the exponent-six local example
+\cite[Consequence 1.2, p.~2]{f195C}. OpenAI used exponent seven
+\cite[Theorem 1.1 and Corollary 7.1, pp.~2, 15]{f195O}. For exponent
+six, Anghel and Chindea \cite[Theorem 1.2(a), p.~3]{f195AC} also
+give a quantitative bound on local cohomology. The argument here
+uses only the Chern numbers.
+
+\begin{corollary}\label{f195:quad}
+For every integer \(n\ge2\) the Hirzebruch cover of the complete quadrangle has a very ample class \(H\) with \(H^2=5n^3\) and \(K_X^2-2c_2(X)=n^3(n^2-10)\). For \(n\ge6\) the three-dimensional normal complex local domains \(T_{\mathfrak n}\) and \(R\) of this pair have no small Cohen--Macaulay module. Both have residue field \(\mathbb C\), the first is essentially of finite type and the second is complete.
+\end{corollary}
+
+\begin{proof}
+Hirzebruch's formulas give the Chern numbers. The crucial choice
+is Anghel's polarization, since pulling the anticanonical class
+back from the blown-up plane would give a degree too large for the obstruction.
+The matching quadrics below give the required \(n\)-th root
+and exhibit its very ampleness.
+
+Join four points in the plane, no three collinear, by the six lines
+with forms \(\ell_{ij}\). Embed the plane by these forms in
+\(\mathbb P^5\) and let \(Y\) be its inverse image under the
+coordinate-wise \(n\)-th power map. This map is finite flat of
+degree \(n^5\), as seen from the free monomial basis on each
+coordinate chart. The generic algebra is a field. In fact adjoining
+the \(n\)-th roots of the five ratios of line forms to a fixed sixth
+one yields degree \(n^5\). At each step the valuation along the
+numerator line is unramified in the preceding extension since all
+preceding radicands are units there and the characteristic is zero.
+The next polynomial is Eisenstein at any extension of this valuation.
+Thus the generic algebra has a quotient field of its full dimension.
+Flatness now implies integrality of \(Y\).
+
+Following \cite[Propositions 3.2 and 3.4, pp.~7--9]{f195A1}, work
+on a chart where a nonvanishing line form is the denominator.
+Adjoining roots of the remaining units is étale. At a simple or
+double point of the arrangement the other equations take roots of
+independent coordinates and give a smooth source. At a triple point
+the third vanishing form is a linear combination of the first two
+with nonzero coefficients. Rescaling gives the local cone
+\(z^n=x^n+y^n\). Blowing up its vertex resolves it since the
+projectivized curve is smooth. Let \(X\) be the resulting smooth
+projective surface, \(E\) the reduced exceptional divisor, and \(J\)
+the pullback of the hyperplane class on \(Y\).
+
+In these coordinates the blowup maps to \(B\), the plane blown up
+at the four vertices. For example, on the \(x\)-chart with
+\(y=xs,z=xt\), the base coordinates are \(x^n,s^n\) and
+\(t^n=1+s^n\). The \(y\)-chart completes the cover of the exceptional
+curve. The induced map \(\pi:X\to B\) is finite, since it is proper
+and on every exceptional curve the map \([x:y:z]\mapsto[x^n:y^n]\)
+has finite fibres. This identifies \(X\) with the normalization in
+the above field. These charts also give the local power maps at the
+nodes. For instance at \(t=0\) use \(t\) in place of \(s\) and
+\(1+s^n\) in place of \(s^n\).
+
+More explicitly, on \(B\) the branch divisor \(\Delta\) consists
+of six strict transforms and four exceptional lines. Their sum
+has class \(-2K_B\), since three lines pass through each vertex.
+Label an exceptional line by \(\{i,5\}\) and the transform of line \(ij\)
+by the complementary pair in \(\{1,2,3,4\}\). Intersections
+correspond to disjoint pairs, giving the Petersen graph with
+fifteen edges. For the ratios of the six line forms, the vectors
+of orders modulo \(n\), taken modulo the common diagonal, are the
+single coordinate vectors and sums over the three lines through
+a vertex. At every node the two supports are either disjoint
+singletons or a singleton inside a triple. Thus the two vectors
+extend to a basis, also for composite \(n\), by a minor of
+determinant \(\pm1\) after deleting a coordinate outside both
+supports. The Galois group is \((\mathbb Z/n)^5\) by degree
+and independent multiplication of the roots by roots of unity.
+After adjoining roots of units \'etale locally, the charts at a
+point of \(s\) branches give \(n^{5-s}\) copies of the map taking
+\(n\)-th powers in exactly \(s\) coordinates. Indeed each such
+chart has degree \(n^s\), and the other roots differ only by
+choices of units. The Jacobian gives
+\[
+ K_X=\pi^*K_B+(n-1)(\pi^{-1}\Delta)_{\rm red},
+ \qquad \pi^*\Delta=n(\pi^{-1}\Delta)_{\rm red}.
+\]
+
+The three quadrics \(z_{12}z_{34},z_{13}z_{24},z_{14}z_{23}\)
+generate the ideal of the reduced singular locus twisted by two.
+Away from it at most one matching vanishes. At a singular point
+each product has one unit factor and the other factors are the
+three cone coordinates. Consequently the twisted Rees algebra
+\(\bigoplus_{j\ge0}\mathcal I^j(2j)\) of that ideal is a quotient
+of a polynomial algebra on three degree-one generators. Its relative
+Proj embeds \(X\) in \(Y\times\mathbb P^2\), with second hyperplane
+class \(2J-E\). Thus the Segre embedding gives the very ample
+class \(H=3J-E\) \cite[Lemma 4.1, p.~12]{f195A1}.
+In divisor terms, \(z_{ij}\) cuts out the reduced preimage of
+the total transform of line \(ij\). Each matching product
+contains \(E\) once, leaving the two reduced preimages of the
+strict transforms.
+
+There are \(3\) double points and \(4\) triple points. In
+Hirzebruch's formulas \cite[\S2.2, (5) and (7), pp.~124--125]{f195Hi}
+this gives \(k=6,f_0=7,f_1=18,t_2=3\), hence
+\[
+ c_2(X)=n^3(2n^2-10n+15),\qquad K_X^2=5n^3(n-2)^2.
+\]
+Also \(nJ\) is the pullback of a line and \(nE\) the pullback
+of the four exceptional curves of \(B\), by the local charts.
+Thus \(nH=\pi^*(-K_B)\) in the Picard group.
+The anticanonical class is ample by finite surjective descent
+\cite[Tag 0B5V]{f195St}
+and primitive since it meets an exceptional line in degree one.
+By the projection formula pullback multiplies intersections by
+\(\deg\pi\), so
+\(H^2=n^5(9-4)/n^2=5n^3\). The excess over \(3H^2\) is
+\(n^3(n^2-25)\). Theorem~\ref{f195:main} applies whenever
+\(n\ge6\), including composite exponents.
+\end{proof}
+
+The Euler number also follows by stratification
+\cite[Exercise~7.3]{f195Course4}. The fifteen nodes contribute
+\(15n^3\), the ten lines minus three points each contribute
+\(-10n^4\) in total, and the complement contributes
+\((7-15+10)n^5\), since blowing up the four points gives Euler
+number seven. For the primes of Exercise~7.1 the pairs
+\((H^2,K_X^2-2c_2(X))\) for \(n=3,5,7,11\) are respectively
+\((135,-27),(625,1875),(1715,13377),(6655,147741)\).
+Only the last two exceed the old threshold \(6H^2\), respectively
+\(810,3750,10290,39930\).
+
+For \(n=6\) the obstruction compares \(5616\) with \(3240\).
+The weaker bound \(6H^2=6480\) would admit these numbers.
+The same formulas give
+\(12\chi(\mathcal O_X)=n^3(7n^2-30n+35)\).
+At \(n=5\) one has equality. Theorem~\ref{f195:main} reduces the
+module question there to existence of an Ulrich bundle by the
+projection criterion of Eisenbud and Schreyer
+\cite[Proposition 2.1, p.~9]{f195ES}. It gives no existence claim.
+
+\subsection{A double cover with no positive grading}
+
+Anghel asks for examples beyond completed graded rings
+\cite[\S12, item 8, p.~24]{f195A3}. We take a finite extension and
+detect the loss of the grading by the trace on the cotangent space.
+
+\begin{theorem}\label{f195:ungraded}
+There is a three-dimensional complete normal local domain with residue field \(\mathbb C\), regular on the punctured spectrum and without a small Cohen--Macaulay module, which is not isomorphic even as a ring to the completion at the positive ideal of any nonnegatively graded algebra whose degree-zero part is a field.
+\end{theorem}
+
+\begin{proof}
+A finite cover preserves the obstruction to small modules by
+restriction of scalars. To obstruct a grading we mix consecutive
+degrees in the branch equation. Wahl's sequence will force the
+low-degree components of any invariant derivation to be multiples
+of the Euler derivation, and the two terms in the equation will
+force its constant multiplier to vanish.
+
+Use Corollary~\ref{f195:quad} with \(n=6\), choosing the vertices
+over \(\overline{\mathbb Q}\). Then \(K_X=4H\) by Anghel
+\cite[Proposition 3.6, (11), p.~11]{f195A1}. Choose
+\(a\in T_3\) cutting out a smooth divisor and \(b\in T_4\)
+not in \(aT_1\), both over \(\overline{\mathbb Q}\). Indeed in
+the embedding by \(3H\) the incidence of points and hyperplanes
+containing the tangent plane has dimension one less than the dual
+projective space. For \(b\) take a section nonzero at some point
+of the divisor. Put
+\[
+  B=R[z]/(z^2-a-b).
+\]
+The least nonzero degree is additive on products, so \(a+b\) of
+order three is not a square even in the fraction field. This
+finite free extension is a domain, local since the closed fibre
+has just one point, and complete since the maximal-ideal topologies
+are equivalent. Its dimension is three. A small module over \(B\)
+would be small over \(R\) by taking parameters from \(R\).
+
+Off the vertex the branch divisor is regular. Indeed on \(W\),
+after removing the factor \(t^3\) in a fibre coordinate \(t\), its
+equation is \(a+tb=0\) in local frames. This divisor cuts the closed
+fibre smoothly and transversely, so is regular there. Every point
+of the divisor specializes to that fibre by properness. Away
+from the vertex the double cover is therefore regular, being
+étale off the branch and replacing one regular parameter by its
+square root along it. At the vertex \(B\) has depth at least two
+by freeness over the normal \(R\). Serre's criterion \cite[Tag 031S]{f195St} gives normality.
+
+Write \(\mathcal E\) for the Euler derivation on \(T\), acting by
+\(q\) on \(T_q\). We claim that every homogeneous complex derivation
+of \(T\) of degree \(j\le1\) belongs to \(T_j\mathcal E\), with
+\(T_j=0\) for \(j<0\). We use Wahl's Euler sequence in the form
+of Liao and Schulze \cite[Theorem 1.1 and Remark 1.2(3), p.~2]{f195LS}.
+Indeed a degree \(j\) derivation on a punctured chart with
+invertible coordinate \(x_i\) of degree one, divided by \(x_i^j\),
+acts on degree-zero functions as a vector field. These fields
+give a section of
+\[
+  T_X(jH)=\Omega_X^1(-(4-j)H).
+\]
+There are no such nonzero sections. Otherwise multiplying one
+by sections of \((4-j)H\) would give holomorphic one-forms
+\(\eta\), all closed since the nonnegative density
+\(d\eta\wedge\overline{d\eta}\) integrates to zero by Stokes.
+For one nonzero \(\eta\) the ratios \(v\) of the other sections
+to its multiplier would then satisfy \(dv\wedge\eta=0\)
+generically, contradicting very ampleness on a surface.
+The derivation is thus vertical. Its value on \(x_i\) divided
+by \(x_i\) is independent of \(i\) since the ratios have degree
+zero. These functions give a section of \(jH\), proving the claim.
+
+Let \(\partial\) be any derivation of \(B\) taking values in its
+maximal ideal \(\mathfrak b\). It acts linearly on
+\(\mathfrak b/\mathfrak b^2\). We may make it complex linear
+without changing this action. Indeed the blowup, the hyperplane class and the equation are
+defined over \(\overline{\mathbb Q}\). Flat base change of sections
+\cite[Tag 02KH]{f195St} gives the graded ring from that field,
+where the finite generation argument above also applies.
+Choosing homogeneous generators there and completing therefore
+gives a power series presentation with relations over that field. Extend \(\partial|_{\mathbb C}\) to
+the completed power series presentation by differentiating
+coefficients alone, with values in \(B\). The series converge,
+the defining relations map to zero and the resulting derivation
+acts by zero on the cotangent space since its values lie in
+\(\mathfrak b\) and it kills the variables. Subtract it.
+Averaging with the conjugate by \(z\mapsto-z\) preserves the trace.
+The averaged derivation restricts to a derivation \(D\) of \(R\)
+and sends \(z\) to \(uz/2\) for some \(u\in R\), so
+\[
+  D(a+b)=u(a+b).
+\]
+On \(T\) take the homogeneous components of \(D\), by projecting
+its value on \(T_q\) to \(T_{q+j}\). Each is a derivation.
+The negative components vanish, and the next two are
+\(c\mathcal E\) and \(v\mathcal E\), with \(c\in\mathbb C,v\in T_1\).
+Comparing degrees three and four gives
+\(u_0=3c\) and \(cb=(u_1-3v)a\). Thus \(c=u_0=0\).
+Consequently \(D\) raises degrees strictly, so acts nilpotently
+on the cotangent space of \(R\), which has only finitely many
+degrees. Here continuity follows from preservation of the maximal
+ideal. The invariant part of \(\mathfrak b/\mathfrak b^2\)
+is a quotient of that cotangent space by averaging lifts, so
+the action there is still nilpotent. The other part is generated
+by the class of \(z\), which maps to zero modulo \(\mathfrak b^2\).
+The trace of the original derivation is therefore zero.
+
+Suppose now that \(B\) were the completion of such an algebra
+\(A\) at \(I=A_{>0}\). The projection onto \(A/I^2\) is surjective
+since the transition maps are. It gives a surjection on cotangent
+spaces, so \(I/I^2\) is finite-dimensional over \(A_0\). Homogeneous
+lifts of a basis generate \(A\) by induction on degree, since
+each product contributing to \((I^2)_j\) uses positive degrees
+strictly below \(j\).
+In this graded completion the Euler derivation takes
+values in the maximal ideal and has strictly positive integer
+trace there on the cotangent space. A ring isomorphism transports
+this derivation and fixes that integer on residue fields.
+This contradicts the preceding calculation.
+\end{proof}
+
+\subsection{The scope of the formal result}
+
+OpenAI's formal comparison \cite{f195Lean} uses the target
+in \path{SurfaceConeCandidateSupport.lean}, lines 7--14, and
+the proof in \path{CandidateRing.lean}, lines 16--25. Its precise
+content follows.
+
+\begin{proposition}\label{f195:formal}
+There exists a commutative Noetherian integrally closed local domain \(B\) with a unital \(\mathbb C\)-algebra structure, separated and complete for its maximal ideal, of Krull dimension three, for which the induced map \(\mathbb C\to B/\mathfrak m_B\) is bijective.
+\end{proposition}
+\begin{proof}
+Take \(X=\mathbb P^2\) with its hyperplane class in the cone
+construction above. Then \(B=\mathbb C[[x_0,x_1,x_2]]\).
+\end{proof}
+
+This example has depth three as a module over itself. The assertion
+therefore cannot by itself rule out small modules. OpenAI's proof
+uses a different witness, built by completing a graded normalization
+in a Kummer extension. The formal theorem does not retain the witness
+as prescribed data. The catalogue \emph{Awesome AI Proofs}
+\cite[Result 195]{f195Cat} attributes formal verification of the
+main theorem to this development. The comparison covers only
+Proposition~\ref{f195:formal}, just as the release explains.
+
+The submitted proof has no hypotheses. The release pins Lean
+4.34.1 and Mathlib commit\\
+\path{d13f23b723b8a846827a245b89c10fc7d3f11612}.
+The community's comparator log of 26 October 2026
+\cite[lines 48--80]{f195Log} records kernel acceptance.
+The \texttt{sorry} at line 49 concerns the target template.
+Lines 76--80 record the submitted solution build and kernel check. Its export list includes
+propositional extensionality, quotient soundness and classical choice.
+The configuration permits exactly these three axioms.
+MathVet's check of 10 October at revision \texttt{fd4aeeb2ee4f}
+gives this exact list for the original theorem
+\cite[\path{SurfaceConeCandidateSupport.solution.txt}, line 6]{fAformal}.
+The challenge,
+configuration and eleven solution files match the Git objects of
+revision \texttt{fd4aeeb} identified in the comparator report.
+The accompanying source audit traces the import graph to 10,744
+external modules.
+
+We also checked a version with narrower imports locally. All eleven
+solution modules compiled using these pins. We replaced the whole
+Mathlib import by a list of modules and added individual imports
+in two further files. Every statement and proof was left unchanged.
+For \path{OAI.SmallCM.candidate_ring_properties} the output of
+\texttt{\#print axioms} was
+\texttt{[propext, Classical.choice, Quot.sound]}.
+The types and proofs of the 225 reachable OpenAI declarations
+in this build refer directly to 1,421 external declarations,
+including 668 theorems. The accompanying index gives their
+signatures, callers and pinned sources. Different imports can
+change elaboration, so these counts concern the local build.
+For example, the dimension calculation in
+\path{RingProperties.lean}, lines 209--271, uses Noether
+normalization, contraction of maximal ideals to Jacobson
+coefficient rings, the polynomial height formula and the
+height formula for going down
+\cite[Tags 00OY, 00FV, 00GB(2), 07NB and 00ON]{f195St}.
+For the implementations see Brasca, Sihan Su, Lin and
+Xiaoyang Su \cite[lines 274--294]{f195NN} for normalization,
+Tuma \cite[lines 540--544]{f195JR} for contraction,
+Wang, Su, Song and Merten \cite[lines 80 and 135]{f047wang}
+for polynomial rings, and He, Jiang, Merten, Wang, Yang and
+Zhang \cite[lines 481--490]{f195KH} for going down.
+For each of the 668 directly referenced external theorems,
+the supplement pairs its formal statement and callers with
+a mathematical source or an argument for its use here.
+These comparisons concern the applications in this build,
+which may require less than the full library statements.
+We record file credits separately for the implementations.
+Neither a file credit nor an elementary argument establishes priority.
+The reference graph also traces indirect dependencies, whose
+human mathematical sources have only partly been identified.

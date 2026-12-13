@@ -1,0 +1,1030 @@
+\section{Elementary expansions preserve the homotopy type of Grothendieck groupoids}\label{f312:section}
+
+We use the small object argument, partial cylinders, Henry's
+cylinder categories and covering homotopy lifting.
+For Grothendieck groupoids in the Ara--Henry convention, derived
+realization recovers the homotopy type of the circle. Ordinary realization can send a model of that
+same type to a point.
+
+Henry's conjecture \cite[Conj.~5.3.3, p.~82]{f312Henry} asks whether
+freely adding an arrow from a specified cell to a fresh copy leaves the
+homotopy type unchanged. Collapsing the arrow to a unit supplies a
+retraction. The difficulty is to control the new composites, including
+the coherences between them. OpenAI's manuscript of
+24 September 2026 \cite[Thm.~1.1, pp.~1--2, and \S\S3--4]{f312O}
+solved this problem by descending induction on the
+dimension of the moving cell. We give the proof for arbitrary cellular
+models and their retracts. The induction constructs
+a path model in which cells below the moving dimension remain
+fixed. Extending an entire model map into this path model handles
+a composite cell without first decomposing it.
+
+Grothendieck's proposal \cite[\S\S2, 9, 11, pp.~2--3, 12--13, 15]{f312Groth}
+is to recover the homotopy type of a space from its paths and higher
+homotopies, with coherence operations freely adjoined. We use the
+precise comparison of Ara \cite[Conj.~8.14, p.~57]{f312Ara}.
+Maltsiniotis \cite[\S2.8, p.~13]{f312Mal} also asks about the
+underived realization on \emph{all} models. We distinguish that
+requirement from the derived equivalence below. In fact
+Proposition~\ref{f312:underived} refutes it for every choice
+of topological realization.
+
+\subsection{Which coherators and which equivalences?}
+
+Write \(d_j\) for the representable globular \(j\)-disk and
+\(\partial d_j\) for the result of removing its top cell. A globular
+set has source and target maps \(s,t\) lowering dimension by one,
+with \(ss=st\) and \(ts=tt\). Parallel cells have the same two faces,
+with no restriction in dimension zero. A shape \(S\) is a nonempty
+finite string of globes joined successively along a target face of
+one and a source face of the next, of common dimension strictly less
+than both globe dimensions. Its height is the greatest dimension
+present. The category of these shapes and their globular maps is
+\(\Theta_0\).
+
+Following Ara \cite[\S\S2.1--2.5, 2.9--2.11, pp.~8--11]{f312Ara}, take
+a globular theory \(C\) under \(\Theta_0\), identical on objects and
+preserving these sums. Preservation must be required explicitly
+in \cite[\S1.10, pp.~7--8]{f312Ara}, as the appendix explains.
+A coherator is the colimit of a sequence starting
+at \(\Theta_0\). At each step we freely adjoin fillers \(d_j\to S\)
+for a family of parallel pairs \(d_{j-1}\rightrightarrows S\), where
+\(j>0\) and the height of \(S\) is at most \(j\). In the colimit
+every such pair has a filler. Its two specified faces are the only
+equations imposed on each new generator. We allow distinct generators
+to fill the same pair. The height bound applies to generators. A face
+of a generator can itself have an arity of height greater than its
+output dimension.
+
+Models are presheaves on \(C\) taking the designated sums to limits.
+Thus each generator acts on tuples of shape \(S\) and returns a cell
+with the two prescribed faces. Indeed, for a globular set \(X\) write
+\(X(S)\) for its set of \(S\)-tuples. Shapes with arrows from \(S\)
+to \(T\) given by functions \(X(T)\to X(S)\) form a theory, since
+tuples turn gluings into pullbacks. An interpretation is a map to
+this theory. The universal property at each free stage gives exactly
+the stated choices. A map commuting with the choices commutes with
+every operation by substitution.
+For example a tuple on three successive edges is a composable
+triple. On \(d_2\amalg_{d_0}d_1\) it is a \(2\)-cell followed
+at its target vertex by an edge. Since the values on all shapes
+are such limits, a map is invertible exactly when it is bijective
+on cells in every degree. In particular a model is terminal
+exactly when it has one cell in every degree.
+
+\begin{proposition}[A choice in the free extension]\label{f312:choice}
+The uniqueness assertions in Ara's \S2.9 \cite[p.~10]{f312Ara}, read with only existence of the target fillers, fail already for the pair \((s,s):d_0\rightrightarrows d_1\) in \(\Theta_0\). For the free extension and its globular completion there is a unique extension preserving given choices of target fillers.
+\end{proposition}
+\begin{proof}
+We test uniqueness by an automorphism. Take a globular set \(X\)
+with vertices \(x,y\), one edge \(a:x\to y\), two loops at \(x\),
+one loop at \(y\) and no higher cells. Here \(s:d_0\to d_1\)
+is the source inclusion. In the tuple theory just described a
+filler for \((s,s)\) is a function on edges assigning each edge a
+loop at its source. Such functions exist. Swapping the two loops
+at \(x\) induces, by conjugation on tuple functions, an
+automorphism fixing the functor from \(\Theta_0\), since that
+functor acts by restriction. No filler is fixed. Its value at
+\(a\) would have to be a fixed loop at \(x\). A unique extension
+would be invariant under this automorphism, including on the
+adjoined arrow. This contradicts uniqueness in both formulations,
+since the target already has the designated sums.
+
+With choices specified, a functor out of the freely enlarged
+category is determined on its generators and respects the two
+relations exactly when the chosen faces agree. Globular completion
+then extends it uniquely under \(\Theta_0\) by
+\cite[Prop.~1.11, p.~8]{f312Ara}. This is the choice convention
+of Maltsiniotis \cite[\S1.4, p.~4]{f312Mal}, here applied only to
+Ara's dimension-bounded pairs. It is also the convention of
+\cite[Def.~2.1, p.~4]{f312O}.
+\end{proof}
+
+Let \(F\) be the free model functor and write
+\[
+ D_j=F(d_j),\qquad I_j:\partial D_j=F(\partial d_j)\longrightarrow D_j,
+ \qquad J_j:D_j\longrightarrow D_{j+1}
+\]
+for the boundary and source maps, respectively, with
+\(\partial D_0=\varnothing\). A square against \(I_j\) asks for
+a lift with specified boundary and a square against \(J_j\) for
+a lift of a \((j+1)\)-cell with specified source.
+In particular \(D_0\) already has an edge, the unit of its
+vertex, although \(d_0\) has none. Every \(D_j\) is cellular
+by attaching the cells of the finite globe in increasing dimension.
+Vertex attachment is included in Henry's definition, as the text on
+p.~82 of \cite{f312Henry} confirms, contrary to the report in
+\cite[p.~5, n.~1]{f312O}.
+We call transfinite composites of pushouts of coproducts of the
+\(I_j\) cellular extensions. A cellular model is built this way
+from the initial one. An expansion is a pushout of \(J_j\), hence
+two boundary attachments in order, of dimensions \(j,j+1\).
+
+The finite-limit sketch results of Barr and Wells
+\cite[\S1.10.2, Thms.~4.4.1, 4.4.2, 4.4.4,
+pp.~55--56, 134--135]{f312BW}
+give \(F\) by restriction along the globes, limits and filtered
+colimits on cells, and a reflection of presheaves into models
+by passing from the sketch without designated cones to the sketch
+with them. We use nonempty filtered index categories and
+commutation with finite limits in sets, as qualified in the
+appendix. In particular colimits exist, and \(F(K)\) is finitely
+presentable for \(K\) finite, since a map from it is a finite
+tuple with finitely many matching equations. More explicitly, compute presheaf colimits pointwise.
+Left Kan extension from the globes followed by reflection
+represents the free model adjunction. Both steps preserve
+colimits. For a shape \(S\), Yoneda gives \(F(S)=C(-,S)\).
+Here we use Barr and Wells
+\cite[Lemma~1.5.2, Theorems~1.5.3, 1.9.5(a),
+Proposition~1.9.7, \S1.9.10 and Propositions~1.9.11, 2.1.4,
+pp.~22, 47--48, 50--51, 63]{f312BW}, with the Kan cocone
+typed as in the appendix.
+
+We shall use the small object argument
+\cite[Prop.~3.5, pp.~14--15]{f312Mal} for any subfamily of the
+\(I_j,J_j\). For any set of maps with finitely presentable
+domains, attach solutions to all squares and iterate countably
+often. The resulting cellular map is followed by a map lifting
+against the whole set, since any map from a domain into the
+colimit factors at a finite stage.
+
+\begin{lemma}[Orthogonal reflection]\label{f312:orthog}
+In a presheaf category over a small category, objects orthogonal to a set of maps between finitely presentable objects form a reflective subcategory closed under limits and filtered colimits.
+\end{lemma}
+\begin{proof}
+For the reflection by a calculus of fractions see
+\cite[\S\S II.2--II.4, pp.~55--60]{f312HAR}.
+One can saturate the maps between finitely presentable objects
+against the given class of orthogonal objects. Closure of the
+saturation under pushout and under coequalizing pairs agreeing
+after precomposition with a saturated map gives the required
+calculus. Here is the countable small object argument from
+\cite[lesson 1, Lem.~4.2]{f312Course}.
+
+Orthogonality to \(a:U\to V\) means that restriction on maps
+into the object is bijective, which gives the two closure
+assertions. Existence of extensions against both \(a\) and
+the fold \(V\amalg_U V\to V\) is equivalent to orthogonality,
+since the latter extension forces two extensions of the
+same map to agree. Finite colimits of finitely presentable
+objects remain finitely presentable by commutation of filtered
+colimits with finite limits. Starting at the given presheaf,
+push out all the maps and folds along every map from their
+domains and iterate countably often. Every problem in the
+colimit occurs at a finite stage. Every map into an orthogonal
+object extends uniquely at each stage, including across
+folds since they are epimorphisms. This proves reflectivity.
+For models use the canonical map from the sum of representables
+over each gluing diagram to the representable of its shape.
+These are maps of the required kind by Yoneda.
+\end{proof}
+
+Cells are homotopic if joined by a cell one dimension higher. By
+Ara \cite[Lem.~4.3, Props.~4.5--4.6, \S4.11, pp.~24--27]{f312Ara}
+this is an equivalence relation, and classes of \(j\)-cells
+for \(j>0\) form a groupoid on the \((j-1)\)-cells. Its isotropy
+group at the \((j-1)\)-fold unit of \(x\) is \(\pi_j(X,x)\).
+We write \(W\) for maps bijective on classes of vertices and
+isomorphic on these groups for every source vertex.
+
+\begin{lemma}[Ara's division lemma with the arity bound]\label{f312:division}
+Fix an \(r\)-cell \(\gamma\) and a boundary for an \(r\)-cell \(\alpha\) composable with \(\gamma\) along an \(i\)-face, \(0\le i<r\). Left or right multiplication by \(\gamma\) induces a natural bijection from the classes at this boundary to the classes at the induced boundary, even when either set is empty. In particular the endomorphism classes at an \((r-1)\)-cell are naturally in bijection with \(\pi_r\) at either endpoint vertex.
+\end{lemma}
+\begin{proof}
+For \(i=r-1\) use the groupoid of classes. For \(i<r-1\)
+the method is Ara's successive correction of faces
+\cite[Lem.~4.12, pp.~28--32]{f312Ara}. A correction by a
+\(j\)-cell on a pair of \((r-1)\)-globes there is not directly
+admissible if \(j<r-1\). We give the repair using the smaller
+arities of \cite[Lemmas 2.2--2.3, pp.~6--7]{f312O}. We first
+undo the multiplication up to changes of faces, then correct
+each face in an arity small enough for its filler. This gives
+a left inverse made entirely of translations, so injectivity
+will imply surjectivity as well.
+
+Use the compositions \(*_i\), inverses \(w_i\) and units
+from \cite[\S3.11, pp.~22--23]{f312Ara}. These can be
+chosen recursively on pairs of globes joined in dimension
+\(i\), or on a single globe for inverses. In dimension \(i+1\)
+prescribe the outside faces, reversed for an inverse, and
+thereafter compose or invert the preceding faces. The arity at
+each step has height equal to the output dimension. Composition
+respects homotopies by composing them with units on fixed factors.
+
+Work first on a generic composable pair \((g,a)\) of \(k\)-cells
+for every \(i<k\le r\). Begin with \(z=w_i(g)*_i(g*_i a)\),
+which agrees with \(a\) through the \(i\)-faces. For
+\(h=i+1,\ldots,r-1\) suppose we have agreement below \(h\)
+in every dimension \(k\ge h\), and that the expressions commute
+with taking faces of dimension at least \(h\). In dimension \(h\)
+we now have parallel operations \(a,z\) on a pair of
+\(h\)-globes. Choose \((h+1)\)-cells \(c:a\to z\) and
+\(d:z\to a\) in this arity. In dimensions \(k>h\) replace \(z\)
+by
+\[
+ e^{k-h-1}d(t_hg,t_ha)*_h
+ \bigl(z *_h e^{k-h-1}c(s_hg,s_ha)\bigr),
+\]
+where \(e\) takes a unit and \(s_h,t_h\) are the faces of
+dimension \(h\). The two new \(h\)-faces are exactly those of
+\(a\), and taking faces above \(h\) gives the same formula.
+This proves the induction, including admissibility of all
+choices.
+
+For an actual cell \(\beta\) at the output boundary, start
+instead with \(w_i(\gamma)*_i\beta\). The same corrections
+are defined using only the given boundary of \(\alpha\) and
+the faces of \(\gamma\), since all proper faces of \(\beta\)
+are the prescribed ones. They return a cell at the input
+boundary. On a product \(\beta=\gamma *_i\alpha\) the result
+is the final generic expression evaluated at \((\gamma,\alpha)\).
+That expression is parallel to the second projection on a pair
+of \(r\)-globes, so an admissible filler makes the two equal
+on classes. Thus all left multiplications are injective. The
+same construction with the order reversed proves injectivity
+for right multiplications. The correcting map is itself a
+composite of these injections, including top-dimensional
+translations. Being also a left inverse, it is bijective.
+
+For the last assertion take \(r>1\), an \((r-1)\)-cell \(u\)
+with source vertex \(x\) and \(a=e^{r-1}x\). Multiplying by
+the units on \(a\) and \(u\), respectively, identifies both
+sets with the endomorphism classes at \(u*_0a\). Reverse
+the sides for the target. For change of vertex apply both
+identifications to an iterated unit on a joining edge. When
+\(r=1\) use conjugation along the edge
+\cite[Thm.~4.13, Cor.~4.14, p.~33]{f312Ara}.
+\end{proof}
+
+\begin{lemma}[Ara's boundary criterion]\label{f312:test}
+A map \(p:X\to Y\) lies in \(W\) precisely when, for every \(j\geq0\), boundary \(b:\partial D_j\to X\) and \(j\)-cell \(y\) with boundary \(pb\), there is an \(x\) with boundary \(b\) and a cell \(p(x)\to y\).
+\end{lemma}
+This is \cite[Thm.~4.18(4), pp.~33--34]{f312Ara}, reading the
+codomains there in \(Y\). Degree zero is essential surjectivity,
+degree one fullness, and subsequent degrees give the stated
+surjections on classes with given faces. Applying surjectivity one
+degree higher to a cell joining two images proves injectivity on
+classes. Conversely Ara's division lemma and change of base
+\cite[Lem.~4.12, Thm.~4.13 and Cor.~4.14, pp.~28--33]{f312Ara}
+give bijections on all isotropy groups. A target arrow between
+images forces a source arrow by injectivity on components, or
+inductively on classes one dimension lower. Translation by that
+arrow reduces the bijection on that hom-set to the isotropy case.
+Thus one basepoint per component suffices in the definition
+of \(W\). A weak equivalence reflects homotopy of parallel cells.
+
+\begin{lemma}\label{f312:lifts}
+The class \(W\) is closed under retracts, filtered colimits and transfinite composition, and satisfies two-out-of-three. A map in \(W\) lifting against \(J_j\) lifts against \(I_j\). In particular \(I^\pitchfork=W\cap J^\pitchfork\), where the superscript denotes right lifting against the entire indicated family.
+\end{lemma}
+\begin{proof}
+We use the correction by a single lift in Henry's proof
+\cite[Thm.~5.3.5, pp.~82--83]{f312Henry} at one index at a time,
+as in \cite[Lemmas 2.5 and 2.7, pp.~8--9]{f312O}.
+The witnesses of Lemma~\ref{f312:test} retract even if the maps
+exhibiting the retract are only globular maps.
+In a filtered system the finite data and equations occur at
+a common stage. At a limit
+ordinal apply filtered closure to the maps from the first stage.
+Cancellation of bijections proves two-out-of-three, using transport
+along a joining arrow to reach an intermediate vertex outside the
+image when the first map and composite lie in \(W\)
+\cite[Cor.~4.14, p.~33]{f312Ara}. Lift the joining cell in
+Lemma~\ref{f312:test} with source \(x\) against \(J_j\).
+Its target is a strict lift. Conversely strict lifts imply the test
+by taking units, and each expansion uses just two boundary cells.
+An \(I^\pitchfork\)-map is surjective in every degree, by
+lifting the boundary of a globe cell by cell before its top
+cell. Right lifting passes to retracts by mapping the square
+into the larger arrow and retracting the diagonal.
+\end{proof}
+
+\subsection{From a finite cutoff to trees}
+
+Call a model contractible if its terminal map lies in \(W\).
+By Lemma~\ref{f312:test} this means that every boundary has a
+filler, including the empty boundary in dimension zero. Following
+Henry and Lanari \cite[Defs.~2.9, 2.11 and Props.~2.12--2.13,
+pp.~745--746]{f312HL}, let \(\mathcal A_q\) consist of models with
+unique boundary fillers above \(q\). In what follows we use the
+order of the chosen generators even when their dimensions decrease.
+
+\begin{lemma}[OpenAI, cutoff and spine]\label{f312:cut}
+Reflection \(R_q\) into \(\mathcal A_q\) preserves the cells through degree \(q\). Boundary attachments of index greater than \(m\) preserve all cells through \(m\), also in \(\mathcal A_q\) for \(m\leq q\). Both \(F(S)\) and \(F_q(S)=R_qF(S)\) are contractible for every shape \(S\).
+\end{lemma}
+\begin{proof}
+We use \cite[Lemmas 3.1--3.3 and Prop.~3.4, pp.~10--12]{f312O}.
+The unreflected contractibility statement is Lanari's
+\cite[Prop.~3.8, p.~10]{f312Lanari}. To fill a pair of faces,
+we remove the high cells of its arity until the pair becomes
+admissible. First we need to see why this removal does not
+change the lower cells of the free model.
+
+Keep the cells through \(q\),
+then create one cell per boundary in each higher dimension.
+In the free order, a generator of output at most \(q\) acts as
+before, since every input still comes from the original model.
+For higher output use the unique filler of the faces already
+interpreted. At each step the canonical globular map preserves
+the operation, by equality below and uniqueness above. The same
+argument shows that the unique globular factorization of a map
+to a \(q\)-coskeletal model is a model map. This gives \(R_q\).
+Reflecting into \(\mathcal A_m\) sends \(I_j\), \(j>m\), to
+isomorphisms, and preserves colimits. Since \(R_mR_q\simeq R_m\)
+for \(m\le q\), the assertion on attachments follows.
+
+Split the table of a shape at the zero-dimensional seams and lower
+each remaining block by one. Thus any nonvertex shape is a string
+of suspensions of smaller shapes \cite[Lem.~4.3, p.~13]{f312Lanari}.
+It grows from its first vertex by source attachments, first making
+a string of edges using the first vertex in each block, then
+suspending the recursively chosen attachments in each block.
+Suspension increases the index by one. Perform the attachments
+at each depth in all blocks before passing to the next depth.
+Stop after the edges at
+depth \(m\), counting the outer string at depth zero. The resulting
+shape \(T_mS\) has height at most \(m+1\), retains every cell
+through \(m\), and the omitted attachments all have index \(>m\).
+Consequently a parallel pair of \(m\)-cells in \(F(S)\) lifts
+uniquely to a parallel pair in \(F(T_mS)\). By representability
+this is an admissible pair of operations, hence has a filler there.
+The shape has a vertex. Reflection retains these fillers through
+\(q\) and supplies the higher ones uniquely.
+For example, \(T_0(d_2\amalg_{d_0}d_1)\) consists of the source
+edge followed by the last edge. At depth one we recover the
+whole shape. At \(q=0\) reflection retains exactly the vertices
+as freely specified data. In general the groups in degrees
+above \(q\) vanish by uniqueness of the loop with its boundary.
+\end{proof}
+
+In \(\mathcal A_q\) use the same letters for reflected boundary
+and source maps. Filtered colimits still preserve the unique
+fillers, so the small object argument remains available. We prove
+by descent on \(n\leq q\) that expanding a cellular model at any
+\(n\)-cell gives a map in \(W\). For \(n=q\), the map is unchanged
+below \(q\). In degree \(q\) its retraction, sending the new arrow
+to a unit, gives a lift with the required boundary, and the two
+parallel \(q\)-cells are joined automatically. Higher fillers
+are unique. This includes \(q=0\). Expansions above \(q\) are
+isomorphisms.
+
+For \(n<q\), suppose the assertion known for every index above
+\(n\). Call an index upper if it is strictly above \(n\).
+An upper sequence of expansions with cellular source lies
+in \(W\) by Lemma~\ref{f312:lifts}, since its intermediate
+objects remain cellular.
+
+\begin{lemma}[OpenAI, splitting and trees]\label{f312:tree}
+An upper cellular extension in \(W\) with cellular source splits and remains in \(W\) after pushout to any cellular model. Replace each string of edges at depth \(n\) of a shape of height at most \(n+1\) by any oriented tree on the same vertices, allowing a singleton. The free \(q\)-coskeletal model of the result is contractible. The same holds for any shape of height at most \(q\) with a new leaf joined in either direction to each of its \(n\)-cells.
+\end{lemma}
+\begin{proof}
+The key in \cite[Lem.~3.6 and Props.~3.7--3.8, pp.~13--15]{f312O}
+is to duplicate \emph{edges}. Duplicating vertices directly would
+appeal to the very assertion at index \(n\) that we are proving.
+
+Factor the extension \(i\) as \(pa\), where \(a\) is built from
+upper expansions and \(p\) lifts against every upper \(J_j\).
+Then \(a,p\in W\) and \(p\) lifts against every upper \(I_j\).
+Lifting \(i\) against \(p\) exhibits \(i\) as a retract of \(a\)
+under the source. Unit retractions extend successively to a
+compatible retraction of \(a\), using the colimit at limits.
+Pushing the retract out proves the assertion on pushouts.
+
+Let \(A\) be the free model on the tree diagram and \(L\) that on
+the original strings. Define \(f:A\to L\) and \(g:L\to A\)
+fixing generators through dimension \(n\) and sending each edge
+to the path in the other graph with its specified endpoints,
+using inverses when needed. For a generating edge \(e\),
+\(gf(e)\) and \(e\) coincide in the groupoid of classes.
+Indeed, successive cancellations of immediate reversals in a
+tree leave the unique simple path. Choose a witness
+\(\alpha_e:e\to gf(e)\).
+
+Adjoin to \(A\) duplicates \(e'\) and arrows \(e\to e'\) for
+all those edges. The inclusion \(a_0:A\to Q\) lies in \(W\)
+by the case \(n+1\), even if \(n+1=q\). The assignment
+\(e\mapsto e'\) fixing all lower generators defines a second
+map \(a_1:A\to Q\), since there are no higher generators.
+Both sections have the same unit collapse, so \(a_1\in W\).
+The map \(Q\to A\) fixing \(A\) and using the \(\alpha_e\)
+on new arrows also belongs to \(W\). Its composite with \(a_1\)
+is \(gf\). Thus a weak equivalence of \(A\) with itself factors
+through the contractible \(L\). This forces a single component
+and trivial based groups. For the last assertion first add the
+leaves to \(T_nS\), obtaining trees. Restore the omitted upper
+expansions with their original attaching maps. They add no
+\(n\)-cells, so the universal property gives exactly the desired
+model.
+For instance at depth zero a string \(x_0\to x_1\to x_2\)
+with one leaf \(y_i\) at each \(x_i\) has comparison string
+ordered \(x_0,y_0,x_1,y_1,x_2,y_2\). On the tree
+\(x_0\leftarrow x_1\to x_2\) with the numerical order,
+the first edge is sent to an inverse and back to a double
+inverse, equal to the original on classes. The one-edge case
+is \(D_1\), already contractible by Lemma~\ref{f312:cut}.
+\end{proof}
+
+\subsection{Representing the cylinders}
+
+Lanari's coglobular cylinders \cite[Defs.~5.2--5.3, 6.1 and
+Thm.~6.5, pp.~14--15, 17, 19]{f312Lanari} provide a path
+construction with specified algebraic operations. The essential
+point of OpenAI's modification \cite[\S\S4.1--4.3, pp.~16--21]{f312O}
+is that the partial cylinders admit \emph{every} generating
+operation of \(C\), in the order in which those operations occur.
+
+\begin{proposition}[OpenAI, partial paths]\label{f312:paths}
+Under the induction assumption there is a functor \(P:\mathcal A_q\to\mathcal A_q\) with natural maps \(p_0,p_1:P\to\mathrm{Id}\). Each endpoint lifts against all \(I_j\), and \((p_0,p_1):PY\to Y\times Y\) lifts against \(J_n\) for every \(Y\).
+\end{proposition}
+\begin{proof}
+We construct representing objects for the path cells. With one
+endpoint prescribed, the inclusion of the data will split. With
+both prescribed, the inclusion will be cellular in the moving
+dimensions, so one can extend operations into a contractible
+target.
+
+Set \(P_j=D_j\) with equal identity endpoints below \(n\), and
+\(P_n=D_{n+1}\) with its source and target endpoints. The faces
+here are the common lower faces. Write \(P[S]\) for the colimit
+of \(P_j\) over the cells of the globular set \(S\) and their
+face maps. Denote the two endpoint maps by \(e_\epsilon\).
+At step \(j\) put
+\[
+ A_j^\epsilon=P[\partial d_j]\amalg_{\partial D_j,e_\epsilon}D_j,
+ \qquad
+ A_j^{01}=P[\partial d_j]
+ \amalg_{\partial D_j\amalg\partial D_j}(D_j\amalg D_j),
+\]
+using both endpoints in the second gluing. At \(j=n\) these
+objects are \(D_n\) and \(\partial D_{n+1}\). For \(n<j\le q\)
+factor \(A_j^{01}\to1\) by an upper cellular extension
+\(A_j^{01}\to P_j\) followed by a map lifting all upper boundaries.
+The boundary cocone gives the coglobular identities, and the
+two disks give the endpoints. All these objects are cellular.
+Indeed \(P[\partial d_j]\) is built by adjoining the objects
+for its cells along their boundaries. These earlier maps attach
+one disk below \(n\), two disks and a joining cell at \(n\),
+and two disks followed by the upper extension above \(n\).
+For \(j>n\), the map \(A_j^\epsilon\to P_j\) is upper cellular
+since only the other endpoint and that extension are missing.
+
+To prove contractibility, retain endpoint \(\epsilon\) and form
+\[
+ C_\ell(S)=F_q(S)\amalg_{F_q(\operatorname{sk}_\ell S)}
+                 P[\operatorname{sk}_\ell S].
+\]
+Here \(\operatorname{sk}_\ell S\) consists of the generators of
+\(S\) of dimension at most \(\ell\). From \(C_{\ell-1}\) to
+\(C_\ell\) one pushes out \(A_\ell^\epsilon\to P_\ell\) once
+for each \(\ell\)-cell. Indeed the earlier map prescribes its
+boundary cylinder and its retained endpoint, with shared faces
+already identified. The index is the dimension in \(S\), irrespective
+of cells adjoined in the upper completion. For a shape, \(C_n(S)\)
+is the model with leaves of Lemma~\ref{f312:tree}.
+For the disk \(d_j\), the filtration stops just before the top
+at \(A_j^\epsilon\). Inductively every intervening map is a
+pushout of an earlier upper cellular weak equivalence, hence
+a weak equivalence by Lemma~\ref{f312:tree}. Thus \(A_j^\epsilon\)
+is contractible. Its map to \(P_j\) preserves the cells through
+\(n\), and \(P_j\) fills all higher boundaries by construction.
+Hence \(P_j\) is contractible and the map a weak equivalence.
+At \(j=n+1\) the intervening list is empty. The same filtration
+to the last stage now proves contractibility of \(P[S]\) for
+every shape of height at most \(q\), with the stationary case
+given by Lemma~\ref{f312:cut}.
+
+Define \((PY)_j=\operatorname{Hom}(P_j,Y)\) through \(q\) and
+supply unique higher fillers. Interpret generators in the free
+order. Below \(n\) keep the given operation and above \(q\)
+use uniqueness. For a generating operation \(\theta:d_j\to S\)
+with \(n\le j\le q\), a tuple is represented by \(P[S]\)
+because \(\dim S\le j\). Its two previously interpreted face
+operations give, by Yoneda, a map \(P[\partial d_j]\to P[S]\).
+Since the endpoints preserve the earlier operations, this map
+agrees on both boundary copies with the maps
+\(D_j\xrightarrow{\theta}F_q(S)\xrightarrow{e_\epsilon}P[S]\).
+Thus the data define \(A_j^{01}\to P[S]\). Extend over \(P_j\)
+by cellularity and contractibility, including at \(j=n\) where
+the inclusion is \(I_{n+1}\). Choose this extension once for
+the generator. Precomposition gives the required operation
+naturally in \(Y\). This also ensures preservation by both
+endpoints, including for composites of the generators.
+
+An individual lifting problem prescribes \(A_j^\epsilon\to Y\).
+Its inclusion in \(P_j\) splits by the identity below \(n\),
+a unit at \(n\), and Lemma~\ref{f312:tree} above \(n\).
+Above \(q\) the boundary maps are invertible. A joint problem
+prescribes a cylinder \(x_0\to x_1\) and arrows
+\(x_\epsilon\to y_\epsilon\). The representing shape has a tree
+\(y_0,x_0,x_1,y_1\) in its one depth-\(n\) slot, so its free
+model \(B\) is contractible. Adding \(y_0\to y_1\) gives
+\(A_{n+1}^{01}\). Thus \(B\to P_{n+1}\) is upper cellular
+between contractible objects and splits. This solves the
+joint problem.
+\end{proof}
+
+\begin{theorem}[OpenAI, Henry's pushout conjecture]\label{f312:push}
+For any coherator \(C\) as above, any cellular model \(X\), any \(n\geq0\) and any \(a:D_n\to X\), the map \(i:X\to X\amalg_{D_n,J_n} D_{n+1}\) belongs to \(W\). The same holds for a retract of a cellular model.
+\end{theorem}
+\begin{proof}
+For the remaining descent step in \(\mathcal A_q\), write \(Y\)
+for the pushout and \(r:Y\to X\) for the unit retraction.
+At \(n=0\) this identifies the fresh vertex with the old one.
+Choose \(h:X\to PX\) with \(p_0h=1_X\) by cellularity. Then
+\(u=p_1h\) lies in \(W\) by Lemma~\ref{f312:lifts}.
+The map \(P(i)h\) has endpoints \((i,iu)=(1_Y,iur)i\).
+Proposition~\ref{f312:paths} lifts against the pushout \(i\),
+so we obtain a section of \(p_0:PY\to Y\) with other endpoint
+\(iur\). Thus \(iur\in W\). The maps \(i,r\) on domains
+and identities on codomains exhibit \(iu\) as a retract of
+\(iur\), and cancellation gives \(i\in W\). This completes
+the descent \cite[\S4.4, pp.~21--22]{f312O}.
+
+To test a boundary of dimension \(k\) in the original category,
+reflect at \(q=\max(n+1,k+1)\). Reflection preserves the
+pushout and the cellular presentation. It retains both the
+lift and its joining cell, so Lemma~\ref{f312:test} applies
+before reflection. Finally if \(X\) is a retract of a cellular
+\(Z\), expand \(Z\) at the image of \(a\). The section and
+retraction extend by the identity on the new disk. This proves
+the retract assertion of \cite[Lem.~5.3.4, p.~82]{f312Henry}.
+\end{proof}
+
+\subsection{The comparison with spaces}
+
+Use the disks in \cite[\S\S2.4--2.7, pp.~11--13]{f312Mal} and
+\cite[Ex.~2.7.1, Prop.~2.14 and \S5.2, pp.~9, 11, 35]{f312Ara}.
+For each \(j\) take the closed unit ball \(B^j\), with the source
+and target given by the two hemispheres. A realization
+\(R:C\to\mathrm{Top}\) agrees with these choices on globes and
+preserves the designated sums. Each \(R(S)\) is contractible.
+Indeed each ball retracts by deformation onto a hemisphere by
+moving the last coordinate linearly. Iterating this on the last
+ball retracts it onto its attaching face while fixing that face.
+Induction finishes the contraction. Thus at each free stage a map
+from the boundary sphere to \(R(S)\) extends over the ball.
+This proves existence of \(R\).
+Write
+\[
+  \Pi_R(T)(S)=\mathrm{Top}(R(S),T),\qquad
+  B_R(X)=\int^{S\in C} X(S)\times R(S)
+\]
+with each \(X(S)\) discrete. Giving a map out of this quotient
+means giving a map from each copy of \(R(S)\) compatibly with
+restriction, so \(B_R\dashv\Pi_R\).
+
+\paragraph{The cylinder input for the comparison.}
+Henry reduces the equivalence in
+\cite[Thm.~5.1.2(5), pp.~74--75]{f312Henry} to the case of
+semi-simplicial sets with specified horn fillers. There is a gap
+in his construction of cylinders in that case. The next lemma
+fills it using a prism. Write \(\mathcal C^\Delta\) for the
+pre-cylinder category of \cite[\S\S5.2.1--5, pp.~76--77]{f312Henry}.
+It starts with finite semi-simplicial sets, takes inclusions as
+cofibrations and makes maps between simplices weak equivalences.
+It freely adjoins a retraction of each horn inclusion. We write
+\(|-|\) for its functor to finite CW complexes, extending ordinary
+realization by choices of retractions. Weak equivalences realize
+to homotopy equivalences \cite[\S2.1.3, p.~10]{f312Henry}.
+By Henry's Proposition~5.2.8 on p.~79, given a cofibration
+\(A\to B\), a map \(A\to Y\) and a continuous extension
+\(|B|\to|Y|\), there is an extension \(B\to Y\) realizing
+that relative homotopy class.
+
+\begin{lemma}[Prism construction]\label{f312:prism}
+In \(\mathcal C^\Delta\) a cylinder on \(X\) extends over one cell attachment by adjoining one triangulated prism along its sides. In particular every finite cellular object has a cylinder.
+\end{lemma}
+\begin{proof}
+The point is to choose a map on the sides whose composite with
+the old collapse is homotopic to a stationary map relative to
+the ends. This ensures existence of the new collapse, the step
+left implicit in \cite[Prop.~5.2.9, pp.~79--80]{f312Henry}.
+
+Let \(D=\Delta_n\), \(A=\partial D\), \(a:A\to X\)
+and \(X^+=X\amalg_A D\). A cylinder has a cofibration
+\(X\amalg X\to IX\) with legs \(j_0,j_1\) and a weak
+equivalence \(r:IX\to X\) restricting to the identity twice.
+Let \(P\) be the triangulated prism on \(D\)
+\cite[proof of Thm.~2.10, p.~112]{f321H} and \(Q\)
+its sides over \(A\). Thus with \(i_e=(i,e)\), its maximal
+simplices have vertices
+\[
+ 0_0,\ldots,i_0,i_1,\ldots,n_1,\qquad i=n,n-1,\ldots,0.
+\]
+Write \(D_e\) for the two ends. From \(D_0\cup Q\), adjoin
+these simplices in the indicated order. Each has all its
+faces already present except the one deleting \(i_0\).
+Indeed deleting \(i_1\) gives the preceding interface or the
+bottom end, and all other deletions land on the sides.
+These are horn attachments, hence trivial cofibrations
+\cite[Prop.~3.1.2, p.~40 and Prop.~5.2.3, pp.~76--77]{f312Henry}.
+In the latter proof the final horn is \(X_n\), since a face
+missing one vertex other than the chosen one can have \(n\)
+vertices.
+
+Choose a homotopy \(H\) from \(|j_0|\) to \(|j_1|\), possible
+because \(|r|\) is a homotopy equivalence. Precede it by the
+reverse of \(|j_0r|H\). The composite projects under \(|r|\)
+to the reverse of \(|r|H\) followed by \(|r|H\), homotopic to the
+constant homotopy relative to both ends. Restrict along \(|a|\)
+and apply Proposition~5.2.8 to \(A\amalg A\to Q\). This gives
+\(u:Q\to IX\) extending the two \(j_e a\), with \(|ru|\)
+homotopic relative to the ends to the stationary \(|a|\).
+
+Put \(IX^+=IX\amalg_Q P\). The map \(X^+\amalg X^+\to IX^+\)
+is a cofibration, first using the old cylinder inclusion, then
+\(\partial P\to P\). The first leg alone is a trivial cofibration,
+first using \(j_0\), then \(D_0\cup Q\to P\).
+To define a collapse use \(r\) on \(IX\) and the characteristic
+map of the new cell on both ends. The resulting map on
+\(|\partial P|\) extends over \(|P|\). Indeed the homotopy on
+the sides just constructed deforms it, fixing the ends, to the
+restriction of the characteristic map after projection. Use the
+homotopy in an outer collar and this projection on the inner
+prism. Proposition~5.2.8 applied to \(\partial P\to P\) gives
+an actual extension to \(P\), hence a collapse. It is a weak
+equivalence by its first section. This includes \(n=0\) with
+empty sides. Begin the induction with the empty cylinder.
+\end{proof}
+
+\begin{corollary}[Henry's comparison after OpenAI]\label{f312:compare}
+The category of models admits a left semi-model structure with weak equivalences \(W\), cofibrations the retracts of cellular extensions and fibrations \(J^\pitchfork\). Every model is fibrant. For every such \(R\) the adjunction \(B_R\dashv\Pi_R\) is a Quillen equivalence to spaces with the weak homotopy equivalences. The induced equivalence on localizations uses \(\mathbf L B_R\) and \(\Pi_R\).
+\end{corollary}
+\begin{proof}
+Henry's comparison reduces the problem to finite cellular objects.
+We check
+that their finite cylinders detect precisely \(W\) before
+passing to all models by completion. This avoids assuming that
+the freely generated weak equivalences are closed under retracts.
+The specified realization can then be recognized on the free
+shapes.
+
+First apply \cite[Thm.~5.3.5, pp.~82--83]{f312Henry} as in
+\cite[Cor.~5.1, pp.~23--24]{f312O}.
+The small object argument for \(I\) gives the first factorization
+and the assertion on cofibrations, by Lemma~\ref{f312:lifts}.
+In particular the cofibrant objects are the retracts of cellular
+ones. For the factorization using \(J\), start at a cofibrant
+object. Adjoin the individual cells of each family in a well-order.
+All intermediate objects remain cofibrant, so the first factor
+lies in \(W\) by Theorem~\ref{f312:push} and transfinite closure.
+Conversely, factoring a trivial cofibration with cofibrant domain
+in this way gives a fibration in \(W\), hence in \(I^\pitchfork\).
+A lift exhibits the given map as a retract of the first factor.
+This proves lifting and factorization with precisely the indicated
+domain restriction. Units give fibrancy.
+In particular a trivial cofibration with cofibrant source
+splits by lifting against the map from its source to the
+terminal object. Cofibrations are stable under pushout,
+since a lift for the original square extends over the
+pushout by its universal property.
+
+We give the steps of Henry's cylinder comparison, the input to
+\cite[Cor.~5.2, pp.~24--25]{f312O} and
+\cite[lesson 6]{f312Course}. On a small skeleton \(\mathcal E\)
+of the finite cellular models take finite cellular extensions
+and \(W\). To check the cylinder axioms of
+\cite[Def.~2.1.1, p.~9 and Prop.~5.3.6, pp.~83--84]{f312Henry},
+observe that \(W\) satisfies two-out-of-six. If \(gf,hg\)
+are weak equivalences, \(g\) induces bijections on components
+and on homotopy groups at vertices in the image of \(f\), by
+surjectivity and injectivity. These vertices meet every component,
+so change of base and cancellation finish the argument. Finite
+cellular extensions in \(W\) split by fibrancy. Their pushouts in
+\(\mathcal E\) remain in \(W\) by the retract argument above.
+The relative cylinder of \(I_j\) is
+\[
+ D_j\amalg_{\partial D_j}D_j
+ \xrightarrow{I_{j+1}} D_{j+1}\longrightarrow D_j .
+\]
+The collapse is a weak equivalence by its section \(J_j\).
+
+For a finite cellular extension \(X\to Y\) we construct
+\[
+ Y\amalg_X Y\xrightarrow{(j_0,j_1)} I_XY\longrightarrow Y
+\]
+factoring the fold by a finite cellular extension and a collapse,
+with \(j_0\) a finite composite of expansions. Start with
+\(I_XX=X\). For the next attachment \(a:\partial D_j\to Y\)
+put \(Y^+=Y\amalg_a D_j\) and \(Z=I_XY\amalg_{j_0a} D_j\).
+The collapse \(Z\to Y^+\) belongs to \(W\) since its first
+section is a pushout of \(j_0\). Lemma~\ref{f312:test} gives
+a disk \(b:D_j\to Z\) with boundary \(j_1a\) whose image
+under collapse is joined to the new disk of \(Y^+\).
+Expand \(Z\) at \(b\). The fresh target disk gives the second
+endpoint on \(Y^+\), and the chosen joining cell extends the
+collapse. The endpoint pair is cellular since we can first
+attach the old cylinder to the two copies of \(Y^+\), then
+attach the joining cell. This proves the induction and taking
+\(X\) initial gives the required cylinders.
+
+Henry's Proposition 5.3.7 on p.~84 identifies the completion
+with our semi-model category and gives relative cofibrancy of
+the marking of \(D_0\). The completion consists of presheaves taking the empty
+model to a point and cofibration pushouts to pullbacks.
+Starting with finite globular sets, each freely added operation
+adds exactly one choice of filler in such a presheaf, including
+a separate choice for each repetition in a family. The generators
+in the completion are the boundaries and the cylinder endpoints.
+
+We justify the identification of weak equivalences in that free
+construction. Its generated class \(W'\) contains the globe face
+inclusions and is contained in \(W\) by the cube lemma
+\cite[Prop.~2.2.12 and Def.~3.1.1, pp.~19, 39]{f312Henry}.
+Both endpoints above belong to \(W'\), the first by pushout
+of trivial cofibrations \cite[Prop.~3.1.2, p.~40]{f312Henry}
+and the second by cancellation with the collapse. Suppose
+\(i:X\to Y\) is a finite cellular extension in \(W\), with
+retraction \(r\). The endpoint pair belongs to \(W\) since
+its composite with the first coprojection, a pushout of \(i\),
+is \(j_0\). Thus the pair splits, so \((ir,1_Y)\) extends over
+\(I_XY\). Its extension lies in \(W'\) by cancellation at
+\(j_1\), giving \(ir\in W'\) at \(j_0\). As \(ri=1_X\),
+two-out-of-six gives \(i\in W'\). For any \(f:X\to Y\) in
+\(W\), glue the first end of \(I_{\varnothing}X\) to \(Y\)
+along \(f\). The inclusion of \(Y\) is in \(W'\), hence so is
+the collapse to \(Y\). The other inclusion, of \(X\), is
+cellular and belongs to \(W\) by cancellation, hence belongs
+to \(W'\) by the case just proved. Composing with the collapse gives
+\(f\in W'\).
+
+The marking is homotopically terminal. Maps to \(D_0\) extend
+over finite cellular extensions by Lemma~\ref{f312:cut}.
+In the auxiliary cylinder category over \(D_0\) the projection
+is therefore an acyclic fibration by
+\cite[Prop.~4.4.4, p.~72]{f312Henry}. Relative cofibrancy gives
+a section taking \(D_0\) to its cylinder \((D_0,D_1)\).
+This is the lifting used in Henry's Lemma 5.3.11 on p.~86.
+His Lemma 5.3.9 and Corollary 5.3.12, pp.~85--87, now make
+\(\mathcal E\) a cylinder coherator.
+
+To identify the adjunction for the specified \(R\), note that
+\(B_R\) sends \(I\) to sphere inclusions and \(J\) to hemisphere
+inclusions. These are cofibrations and trivial cofibrations,
+respectively, by the disk cell structures and the retractions
+above. The retract descriptions show that \(B_R\) preserves
+cofibrations and trivial cofibrations with cofibrant source.
+It also preserves weak equivalences between cofibrant objects.
+Indeed factor \((f,1):X\amalg Y\to Y\) for such an equivalence
+as a cofibration followed by a trivial fibration. Both inclusions
+into the intermediate object are trivial cofibrations by
+cancellation. After realization the second has the realized
+fibration as a left inverse, so cancellation again gives the claim.
+
+Thus \(B_R\) on \(\mathcal E\) is a morphism to the cylinder
+category of cofibrant spaces taking \(D_0\) to a point.
+By \cite[Prop.~2.4.15, Thm.~5.1.2(5) and its proof,
+pp.~35, 74--75]{f312Henry}, restriction along such a morphism
+gives the right Quillen equivalence. In the semi-simplicial case
+of that proof use Lemma~\ref{f312:prism} for cylinders.
+Retractions of trivial cofibrations follow by applying Henry's
+Proposition~5.2.8 to the retractions on realization. His
+Theorem~5.2.10 and Proposition~5.2.11 on pp.~80--81 then
+give a cylinder coherator with acyclic realization to finite
+CW complexes, hence the required test case by Proposition~2.4.18
+on p.~37. In that induction \(|\partial\Delta_n|=S^{n-1}\),
+with empty boundary at zero, and it is a fibration that lifts
+the factorizations, as detailed in the appendix.
+
+On representable shapes the right adjoint
+is \(\Pi_R\) by Yoneda. This proves Ara's Conjecture 8.14 and
+agrees with his Corollary 8.11 \cite[p.~57]{f312Ara} on the
+detection of weak equivalences of spaces.
+Two such coherators therefore have Quillen equivalent model
+theories via spaces.
+\end{proof}
+
+Compare the truncated comparison in
+\cite[Thm.~4.8, p.~765]{f312HL}, which assumes a canonical
+semi-model structure on the coskeletal category. The second
+pushout condition for controlled theories in
+\cite[Conj.~5.7 and Thm.~5.8, pp.~23--24]{f312Taylor}
+has additional algebraic structure. Theorem~\ref{f312:push}
+does not address it.
+
+
+\subsection{Changing the realization and omitting the derived functor}
+
+Two points in the formulation of the conjecture deserve separate
+arguments. Both work even with the earlier coherators of
+\cite[\S1.4, p.~4]{f312Mal}, where parallel pairs in the tower
+have no height restriction and every parallel pair in the colimit
+must admit a filler. Our \(C\) satisfies this last requirement by
+Lemma~\ref{f312:cut} and representability.
+
+\begin{proposition}[A comparison by strict maps]\label{f312:span}
+For two realizations \(R_0,R_1\) of the same theory there is a natural span of model maps \(\Pi_{R_0}\leftarrow H\to\Pi_{R_1}\) both of whose legs lift against every \(I_j\), objectwise in spaces.
+\end{proposition}
+\begin{proof}
+We apply the extension argument of Ara
+\cite[Props.~5.11--5.12, pp.~37--38]{f312Ara} relative to
+the ends of a parameter interval.
+After identifying the balls and their sums, vary the chosen
+fillers over \(L=[0,1]\). Work in spaces over \(L\) with globes
+\(B^j\times L\). Their designated sums are \(R_0(S)\times L\)
+by gluing the finitely many closed pieces. At each free stage the
+previous choices and the two given endpoint choices prescribe a
+map to \(R_0(S)\) on
+\[
+ (\partial B^j\times L)\cup (B^j\times\{0,1\}).
+\]
+They agree on the intersections. The displayed boundary is a
+sphere and the target contractible, so extend and pair with
+the projection to \(L\). The free property gives a realization
+over \(L\) with the required restrictions. Take \(H(T)(S)\)
+to be the continuous maps from this total space to \(T\).
+The endpoint restrictions are model maps. A lifting problem
+against \(I_j\) prescribes a map to \(T\) on the same display
+with only one end retained. This subspace is a retract of
+\(B^j\times L\) by projection along rays from a point beyond
+the centre of the missing end, taking the last intersection.
+For \(j=0\) use the constant retraction. This proves the claim.
+\end{proof}
+The lifts give bijections on classes with given faces by lifting
+disks and then joining cells. Hence this span realizes the
+independence discussed in \cite[Rem.~5.6, p.~36]{f312Ara}
+using honest model maps, even when the identity of underlying
+globular sets fails to respect the two choices of operations.
+
+\begin{lemma}[Strict units force collapse]\label{f312:units}
+Suppose in each positive dimension a choice of binary composition along the immediately lower face and of units as in \cite[\S\S1.7.1, 1.7.8--9, pp.~5--6, 8--9]{f312Mal} satisfies both unit laws strictly in a model \(Z\). Then \(B_R Z\) is the discrete space on its set of components.
+\end{lemma}
+\begin{proof}
+Consider a model map \(Z\to\Pi_R(T)\). The path assigned to an
+edge \(a:x\to y\) equals the paths obtained by composing with
+its left and right units. The two expressions use the same map
+\[
+ B^1\longrightarrow B^1\amalg_{B^0}B^1.
+\]
+This map joins the outer endpoints, so it hits the joint. There
+the two expressions take the values assigned to \(x\) and to
+\(y\), respectively. Hence these agree. At every parameter one
+of the expressions evaluates a unit path, so the path is
+constant. Inductively for a \(j\)-cell either expression uses
+the same map of \(B^j\) into two \(j\)-balls joined along
+\(B^{j-1}\). At each parameter one expression evaluates a unit
+on a face, which is constant by induction. Hence all cells
+are constant. Conversely assign a point of \(T\) to each component
+and send cells to the corresponding constant maps. Every
+shape is connected by edges, so a tuple has just one value.
+Induct over the generators. The previously interpreted source
+of a new operation takes this value. Hence so does the cell it
+bounds, and precomposing a constant tuple with the realized
+operation gives that same constant cell. Thus maps from \(Z\)
+correspond naturally to all functions from its components
+to the underlying set of \(T\), proving the claim by adjunction.
+\end{proof}
+
+\begin{proposition}[Failure of underived realization]\label{f312:underived}
+For every coherator in the sense of Ara or of Maltsiniotis and every realization \(R\) as above, there is a map \(p:\Pi_R(S^1)\to X\) lifting against every \(I_j\) such that \(B_R X\) is a point and \(B_R\Pi_R(S^1)\) has \(S^1\) as a retract. In particular \(p\) is a weak equivalence and \(B_Rp\) is not.
+\end{proposition}
+\begin{proof}
+Fix a real representative of each point of the circle. A path
+lifted from the chosen representative ends an integer away from
+the representative at its other end. Retaining just these integer
+differences makes the units strict, so Lemma~\ref{f312:units}
+will apply. The lifting test requires more than the calculation
+on loops. We encode the differences on all vertices of every
+shape at once.
+
+Each map
+\(R(S)\to R(S')\) induced by an arrow of \(C\) takes vertices
+to vertices. To see this, lift \(R\) along the forgetful functor
+from spaces with a distinguished subset, using maps preserving
+that subset. Give each globe its vertices. The sums have the
+unions of the vertex images as distinguished subsets. At each
+free stage a given filling ball has positive dimension, so all
+its vertices are already on its prescribed faces. It preserves
+the subsets. Freeness extends the lift and uniqueness identifies
+its projection with \(R\) throughout the tower.
+
+Let \(V(S)\) be this vertex set and put
+\[
+ X(S)=\mathbb Z^{V(S)}/\mathbb Z
+\]
+where the denominator acts by simultaneous translation. These
+sets with restriction form a model. Across each nonempty seam
+two compatible labelings can be translated to agree exactly,
+in a unique way once the first is fixed. Gluing successively
+leaves just one global translation. Thus \(X\) has one object
+and one integer per positive-dimensional globe, the difference
+of the target and source labels. Above dimension one both faces
+are the identity on integers. Composition of edges adds the two
+differences by its prescribed outer endpoints. The unit edge is
+zero and every higher cell is a unit.
+
+Write \(S^1=\mathbb R/\mathbb Z\) and denote the chosen
+representatives by \(b(z)\) for \(z\in S^1\).
+For \(a:R(S)\to S^1\) lift \(a\) to \(\widetilde a:R(S)\to
+\mathbb R\) by contractibility and covering homotopy lifting
+\cite[Prop.~1.30, p.~60]{f321H}. Set
+\[
+ p(a)=\bigl[\bigl(\widetilde a(v)-b(a(v))\bigr)_{v\in V(S)}\bigr].
+\]
+The domain is connected, so changing the lift adds a single
+integer. Restricting a lift is a lift, giving naturality.
+In degree zero a vertex lifts by any point of the circle.
+For two prescribed endpoints lift an edge with label \(k\)
+by projecting the line segment from \(b(z_0)\) to
+\(b(z_1)+k\). In degree \(j\ge2\) a boundary consists of two
+hemispheres. Lift them separately, translating to agree at a
+common vertex. For \(j=2\) the two given integer differences
+agree, so the lifts also agree at the second vertex. For \(j>2\)
+the common equator is connected, so they agree on it. Cone
+the resulting real function over the ball and project to the
+circle. Its label is forced by its faces. This proves all the
+lifting assertions. Surjectivity on classes follows by lifting
+each disk with its fixed boundary, and injectivity by lifting
+a joining cell, as required by \cite[\S2.2, p.~11]{f312Mal}.
+
+In \(X\) the equations \(k+0=k=0+k\) give the strict unit laws
+for edges. Above dimension one each cell is determined by its
+source, so the laws hold there too. Lemma~\ref{f312:units}
+gives \(B_R X\cong *\).
+
+Finally evaluation \(B_R\Pi_R(S^1)\to S^1\) has a section.
+The copy of \(B^1\) labeled by the loop traversing the circle
+once has its endpoints identified by their common vertex in
+the coend. It therefore factors through \(S^1\), where evaluation
+is the identity. Since \(\pi_1(S^1)\cong\mathbb Z\)
+\cite[Thm.~1.7, pp.~29--31]{f321H}, collapse to a point
+cannot be a weak homotopy equivalence.
+\end{proof}
+
+This disproves the assertion about \(B\) in
+\cite[\S2.8, p.~13]{f312Mal}. Accordingly the reference to that
+whole conjecture in \cite[Cor.~5.3.13, p.~87]{f312Henry} must
+be restricted to the derived comparison. For the height-bounded
+coherators of this section the conclusion of
+\cite[Cor.~5.2, pp.~24--25]{f312O} stands as stated. Neither the expansion
+theorem nor that corollary asserts preservation by \(B_R\)
+on arbitrary models.
+
+
+\subsection{The two formal statements}
+
+The target \texttt{OAI.Grothendieck.elementary\_expansion}
+of \cite{f312O} is the cellular part of Theorem~\ref{f312:push}.
+In one arbitrary universe take small hom-sets, generator
+families, cell sets and well-order of attachment. The shapes
+are finite tables as above, with maps of the resulting globular
+sets. The category on these objects must preserve the designated
+gluing pushouts under the structure functor. Its tower starts at
+an initial such theory, has one free extension with prescribed
+images of fillers per natural-number stage, and has the given
+category as its colimit. All admissible pairs in it must have
+fillers. A model is a set-valued presheaf carrying the gluings
+to pullbacks, and maps are natural transformations.
+A cellular presentation starts at an initial model, is continuous
+at limits and has the given model as colimit. Each nonfinal
+stage freely adjoins a family of cells with specified boundaries.
+For any \(n\), any \(a:D_n\to X\) and \emph{any} pushout square
+with other leg \(J_n\) and induced arrow \(i:X\to Y\), the
+following maps are bijective. The first is on vertex classes
+modulo joining edges. The others, for each vertex \(x\) of \(X\)
+and \(m\ge0\), are on \((m+1)\)-cells from the \(m\)-fold unit
+of \(x\) to itself, modulo joining \((m+2)\)-cells, with target
+based at \(i(x)\). The units come from chosen fillers. The
+comparator asks for bijections of sets. The accompanying
+\texttt{HomotopyGroups.lean} supplies the group structures and
+the induced group isomorphisms. The formal scope explicitly
+ends before Corollary~\ref{f312:compare}.
+
+Xu \cite{f312Xu}, using AI coding assistants and the OpenAI
+expansion library, gives a separate formal comparison.
+For every such \(C\) a realization exists and for every
+realization the functor \(\Pi_R\) carries weak homotopy
+equivalences to \(W\). Composed with localization at \(W\)
+it presents the localization of spaces at the weak homotopy
+equivalences. The statement specifies an isomorphism on globes
+to the unit balls with positive last coordinate for the source
+hemisphere and negative for the target, allowing zero in both.
+The signs in \cite[\S2.4]{f312Mal} are reversed, related by
+\(-1\) on every coordinate. The test on spaces uses bijections
+on path components and on all positive-dimensional based cube
+classes modulo homotopy relative to the boundary, at each source
+basepoint. This is a localization assertion. The Quillen
+comparison in Corollary~\ref{f312:compare} is proved above.
+
+Both developments use Lean 4.34.1 and Mathlib revision
+\nolinkurl{d13f23b723b8a846827a245b89c10fc7d3f11612}.
+The only external import name in OpenAI's 58 solution modules
+is Mathlib. The three axioms permitted by the comparator,
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound},
+are exactly the dependencies printed for the expansion theorem
+in \cite[solution log, line~7]{f312MV}. All 58 modules and both
+challenge files agree with those of that run.
+Xu's verification record gives the same three dependencies for
+\texttt{HomotopyHypothesis.Blueprint.main} in release 1.0.0.
+Only documentation differs from that release in the cited revision.
+We also compiled the 58 OpenAI modules with the single import
+of Mathlib replaced by 84 of its modules, leaving every definition
+and proof unchanged. The expansion and the induced group isomorphism
+each report precisely the three axioms above. We then checked a variant of
+Xu's localization proof using those modules. In the 625 further
+modules we replaced seven imports of Mathlib by 378 named imports
+each and added six imports in five other files. In two local
+equalities we used \texttt{OrderHom.id} without the trailing
+placeholder. In two local definitions we made the universe of
+the standard simplex explicit. All theorem statements were
+unchanged. The localization again reports exactly those three
+axioms.

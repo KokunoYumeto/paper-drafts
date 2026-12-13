@@ -1,0 +1,1001 @@
+\section{A smaller presentation for a non-sofic hyperbolic group}\label{f252:sec}
+
+We use the incidence graph of Lazebnik and Ustimenko, polynomial
+interpolation on its lines and rank comparison for local permutations.
+The question recorded by Bestvina \cite[Q.~1.15, p.~4]{f252Best}
+asks if all word-hyperbolic groups are residually finite.
+OpenAI \cite[Theorem~1.1, p.~1]{f252O} gave a negative answer.
+Douglas and Mghirbi \cite[Theorem~1.1, p.~2]{f252DM} then proved
+non-soficity for that very example. Sandhu and Thom
+\cite[Theorem~A and the ensuing counts, pp.~1--2]{f252ST}
+gave an explicit variant with fewer than \(4\cdot10^{132}\) generators
+and \(6\cdot10^{149}\) relations. Both follow-ups report AI assistance.
+We reduce those presentation bounds by exploiting which quadrics
+are affine on the lines, testing long words on a tree and eliminating
+generators from four successive layers of points.
+
+\begin{theorem}[A finite construction]\label{f252:main}
+There is an explicitly specified torsion-free word-hyperbolic group with fewer than \(10^{18}\) generators and \(15\cdot10^{41}\) defining relations admitting no faithful map to a sofic group. On more than \(7\cdot10^{23}\) marked lines a nontrivial loop of length at most \(8194\) is killed by all maps to sofic groups and by all finite-dimensional linear representations over commutative fields.
+\end{theorem}
+
+\subsection{Quadrics on the incidence graph}
+
+Write a point as \((t,y,z,w,v)\) and a line as \([a,b,c,e,f]\)
+over a prime field \(\mathbb F_q\). The incidences are
+\[
+ b-y=at,\qquad c-z=bt,\qquad e-w=ay,\qquad f-v=az .
+\]
+This is \(D(5,q)\) of Lazebnik and Ustimenko
+\cite[(2.1), Proposition~2.1 and Theorem~3.3, author's pp.~4--5, 8]{f252LU}.
+In particular the graph has girth at least ten. Each point has
+one incident line of each slope \(a\), and each line meets every
+level \(t\) once. We match each line to its point with \(t=a\),
+as in \cite[\S2]{f252ST}. Retain slopes in \(A\subseteq\mathbb F_q\).
+
+\begin{lemma}[Interpolation along the retained lines]\label{f252:quad}
+Let \(0\le d<|A|\) and \(2d<q-1\). There is a set \(I\) of at least \(5\binom{d+2}{5}\) matched points of retained lines admitting polynomials \(F_i\), \(i\in I\), with \(F_i(j)=\delta_{ij}\) for \(j\in I\) and degree at most \(d\) on every line of \(D(5,q)\).
+\end{lemma}
+\begin{proof}
+The direction vector is \((1,-a,-b,a^2,ab)\). Thus the five
+coordinates and each of
+\[
+ tw-y^2,\qquad tv-yz,\qquad yv-wz
+\]
+are affine on these lines. Use products of at most \(d\) of
+the eight functions. Each has degree at most \(d\) in \(t\)
+and at most \(2d\) in every other variable, so evaluation on
+\(A\times\mathbb F_q^4\) is injective on their span by the
+univariate root bound applied successively.
+
+Order monomials lexicographically with \(t,y\) first. The three
+leading pairs are \(tw,tv,yv\). To form the leading monomial
+\(t^T y^Y w^W v^V\) costs
+\[
+ \max(T+Y,W+Y,W+V)
+\]
+factors. Each sum gives a lower bound since no available leading
+pair contains both variables counted in it. First pair \(t,w\)
+as often as possible, then \(y,v\), then the remaining \(t,v\).
+The number of factors used equals the stated maximum, by subtracting
+\(\min(T,W)+\min(Y,V)+\min((T-W)_+,(V-Y)_+)\) from \(T+Y+W+V\).
+After reserving \(d-L\) copies of \(z\), the budget condition is
+\[
+  0\le T,Y,W,V\le L,\qquad T\le L-Y\ge W\le L-V.
+\]
+Even with all four displayed entries distinct, five orderings
+are possible for each four-element subset of \(\{0,\dots,L\}\).
+Summing \(5\binom{L+1}4\) over \(0\le L\le d\) gives the bound.
+Choose one product per counted leading monomial. These are independent,
+so their evaluations have an invertible square minor of full column
+rank. Take its rows as \(I\) and invert the minor to obtain the
+polynomials. For definiteness use the first independent rows in
+lexicographic order of least nonnegative residues.
+\end{proof}
+
+Puncture just the lines matched to \(I\), removing only their
+own marks. Put \(F=(F_i)_{i\in I}\) and \(H_x=F(x)F(x)^{\mathsf T}\).
+The sum of \(H_x\) over a full line is zero. Indeed each entry has
+degree below \(q-1\) on the line. Constants sum to zero and for
+\(1\le j<q-1\) there is a nonzero scalar whose \(j\)-th power differs
+from one, so scaling shows the \(j\)-th powers sum to zero.
+Thus the retained incidences on a punctured line sum to
+\(-E_{ii}\) in these weights. This gives the identity of
+\cite[(2.13)--(2.14), p.~9]{f252O} in the partially punctured
+setting of \cite[Lemma~2.1]{f252ST}.
+
+
+\subsection{Separation by edge paths}
+
+For an angular link use one vertex per edge direction and one
+edge per corner, of length its angle. We measure distances between
+components as infinite. A cyclically reduced walk never immediately
+retraces an edge, including across its seam.
+
+\begin{lemma}[Two metrics on the same complex]\label{f252:metric}
+Let \(K\) be a connected finite Euclidean triangle complex with embedded closed cells glued along whole faces, allowing intersections that are unions of faces. Suppose every nonempty cyclically reduced closed walk in every link has angular length strictly greater than \(2\pi\). Then \(K\) has contractible universal cover and torsion-free word-hyperbolic fundamental group. A nonempty closed edge path with every turn of link distance at least \(\pi\) in the original metric is essential.
+\end{lemma}
+\begin{proof}
+Use Gromov's link condition, as stated by McCammond
+\cite[Definition~1.13 and Theorem~1.14, pp.~5--6]{f252Mc}.
+For comparison, Bridson and Haefliger's treatment
+\cite[Ch.~II.5]{f252BH} is not inspected (paywalled).
+A barycentric subdivision makes the cells meet simplicially.
+It subdivides the old links isometrically, introducing as new
+links circles of length \(2\pi\) or collections of paths of
+length \(\pi\) joining the two directions of an edge. Isolated
+directions cause no difficulty. Thus \(K\) is locally
+\(\mathrm{CAT}(0)\), meaning in particular that small geodesic
+triangles satisfy Euclidean comparison from above.
+
+The lifted length metric is proper and geodesic. Indeed in this
+locally finite subdivision a bounded length path traverses only
+a bounded number of successive closed vertex stars, in the sense
+that it can be partitioned into that many subpaths each contained
+in one star. Take a Lebesgue number for the open stars downstairs
+and lift the subpaths. Only finitely many stars are reachable
+in a fixed number of steps. On each finite neighbourhood the
+length topology is the complex topology, as is seen by comparing
+each simplex bi-Lipschitzly with a standard simplex and using
+barycentric coordinates. Thus closed balls are compact, and taking
+a uniform limit of parametrized paths approaching the distance
+gives a shortest path. The same argument applies to the second
+metric below.
+
+By Cartan--Hadamard \cite[Theorem~1.5, p.~3]{f252Mc} the cover
+is globally \(\mathrm{CAT}(0)\). Comparison implies uniqueness
+and continuous dependence of segments, hence contractibility.
+A finite orbit has a unique centre minimizing the largest distance
+to it. Existence follows by properness and uniqueness from the
+Euclidean midpoint inequality, which improves the squared radius
+by a quarter of the squared distance between distinct minimizers.
+Thus no nonidentity deck transformation has finite order. A turn
+of distance at least \(\pi\) gives a local geodesic. Its lift
+minimizes globally. Indeed compare its equally spaced points to
+the corresponding points on the segment between its endpoints.
+For sufficiently fine spacing the interior samples on both curves
+are midpoints of their neighbours. The distances between corresponding
+samples are convex by midpoint comparison, applied twice through
+a common endpoint, and vanish at both ends. Hence all vanish.
+This rules out a positive-length closed lift.
+
+Finally multiply all original lengths by a common small positive
+number and use hyperbolic triangles of curvature \(-1\). Their angles
+tend to the Euclidean ones by the cosine law
+\[
+ \cos A=\frac{\cosh b\cosh c-\cosh a}{\sinh b\sinh c}
+\]
+and expansion at zero. Here \(a,b,c\) are the scaled lengths and
+\(a\) faces \(A\). Since there are only finitely many simple link
+circuits, all keep length above \(2\pi\). The link condition and
+Cartan--Hadamard now give a \(\mathrm{CAT}(-1)\) universal cover.
+It is hyperbolic by comparison with the hyperbolic plane, and
+the free proper cocompact deck action gives word-hyperbolicity
+\cite[Lemma~1.6 and text before Theorem~1.7, p.~4]{f252Mc}.
+Using the original metric first preserves even the equality case
+of the turn condition in \cite[Theorem~2.1, p.~4]{f252O}.
+\end{proof}
+
+Set
+\[
+ q=1052693,\quad r=1025,\quad h=r+1,\quad
+ d=(q-3)/2,\quad A=\mathbb F_q\setminus\{0,\ldots,16\}.
+\]
+The number \(q\) is prime by trial division up to \(1026\).
+Then \(|A|=h^2\). Use \(N=5\binom{d+2}5\) marks from
+Lemma~\ref{f252:quad}. Let \(J(x)\) be the labels incident to
+\(x\) after puncturing. Set \((s_x,t_x)=(h,h)\) off \(I\) and
+\((h-1,h+1)\) on \(I\), so \(|J(x)|=s_xt_x\).
+Choose a bijection \(i\mapsto(\alpha_x(i),\beta_x(i))\)
+from \(J(x)\) to the product of cyclic groups of these two orders,
+with the few prescriptions given below.
+
+Use the shifts of \cite[(2.3)--(2.5), pp.~6--7]{f252O}, with a
+separate apex \(O_x\) at each point, using just the apex part of the splitting argument
+of \cite[Proposition~6.4, p.~13]{f252DM}. The other vertices are \(V,W\).
+Write \([r]=\{0,\dots,r-1\}\). For every retained line \(i\)
+take \(r^2\) edges \(X_{iuv}:V\to W\), \(u,v\in[r]\).
+Take \(L_{x,u,j}:O_x\to V\), \(R_{x,v,k}:O_x\to W\) with
+\(j,k\) in the respective cyclic groups. For each incidence and
+each \(u,v\), attach one triangle along
+\[
+ L_{x,u,\alpha_x(i)+v}\ X_{iuv}\ R_{x,v,\beta_x(i)+u}^{-1}.
+\]
+Give it Euclidean angles \(5\pi/9,2\pi/9,2\pi/9\) at the apex,
+\(V,W\) respectively, all triangles congruent.
+
+The apex link is complete bipartite since the two shifts determine
+a unique label given the pair of directions. At \(V\) and \(W\)
+project to the incidence graph by forgetting all indices except
+\(i,x\). This is locally injective. For a fixed \(X\) there is
+one corner per incidence. At a fixed \(L\) or \(R\) the label
+determines the missing index since both moduli are at least \(r\).
+Thus all reduced circuits have angular length at least
+\(20\pi/9\). Even a reduced path between distinct \(X\)-directions
+of the same line projects to a nonempty closed walk without
+internal backtracking, hence contains a circuit. So every nonempty
+reduced loop in the graph of any one line is essential, by
+Lemma~\ref{f252:metric} after cyclic reduction. This uses all
+turns on one line, extending the rectangle test of
+\cite[Lemmas~4.1 and 4.3, p.~7]{f252ST} as in \cite[Lemma~6.2, p.~12]{f252DM}.
+
+\subsection{Rank from tree neighbourhoods}
+
+\begin{lemma}[Finite radius test]\label{f252:tree}
+Let \(Y\) be an \(r\)-by-\(r\) array of permutation matrices of order \(n\), \(r\ge2\). Make it the biadjacency matrix of a graph. If at least a fraction \(p\) of its vertices have tree balls of radius \(2k\), \(k\ge1\), then for every prime \(q\)
+\[
+ \operatorname{rank}_{\mathbb F_q}Y\ \ge\
+ rn\,p\,\frac{kr}{r-1+kr}
+ \left(1-\frac{\log r}{2\log q}\right).
+\]
+\end{lemma}
+\begin{proof}
+For a vector in the real kernel of the symmetric adjacency
+matrix, with central value \(c\) at such a vertex, the sum on
+the sphere of radius \(2j\) is
+\((-1)^j r(r-1)^{j-1}c\) for \(1\le j\le k\).
+Sum the kernel equation over the preceding odd sphere. The centre
+occurs \(r\) times in the first step, each later predecessor
+\(r-1\) times. There are \(r(r-1)^{2j-1}\) vertices in that
+even sphere, so Cauchy--Schwarz contributes at least
+\(r|c|^2/(r-1)\) to the squared norm each time.
+Thus evaluation at the centre on the kernel has squared norm
+at most \(1/(1+kr/(r-1))\). This is the corresponding diagonal
+of the orthogonal kernel projection. Its other diagonals are
+at most one. Taking the trace and halving the adjacency rank
+gives the real bound without the logarithmic factor.
+
+For real rank \(b\), choose a nonsingular minor of order \(b\).
+Its absolute determinant is at most \(r^{b/2}\) by orthogonalizing
+the rows. If the reduced minor has rank \(a\), subtract lifts
+of row combinations of \(a\) independent rows to make the other
+rows divisible by \(q\). Thus \(q^{b-a}\le r^{b/2}\), proving
+the formula, with the full loss term of the argument in
+\cite[Lemma~2.4, p.~7]{f252O}.
+\end{proof}
+
+
+The qualitative real-rank limit is a consequence of
+Ab\'ert, Glasner and Vir\'ag
+\cite[\S1.2 and Proposition~14, pp.~3, 11]{f252AGV}.
+When almost all fixed-radius balls are trees at each radius,
+the distribution of normalized adjacency eigenvalues converges
+to the atomless tree measure. Indeed the moments count returns
+of walks and depend on finite balls. The projection argument
+above quantifies the resulting absence of mass at zero.
+The integral step is the square-minor case of Gabber's bound
+as recorded by Soul\'e and stated in Sauer
+\cite[Lemma~3.1, p.~7]{f252S}.
+
+Here and below a sofic model on a finite list assigns permutations
+to the letters so that products hold outside arbitrarily small
+fractions of the domain, and each prescribed nonidentity word
+fixes an arbitrarily small fraction. Equivalently, test pairs of
+group elements and individual nonidentity elements as in
+\cite[Definition~4.2, p.~5]{f252ES}. That definition permits general self-maps.
+Test inverses too. Where a left inverse works, outside a fraction
+at most twice the error tolerance, the map is injective. Complete
+this partial injection to a permutation. For a product of two
+maps change the second one first, then compare the first on the
+corrected permutation. Including correction of the product map
+itself adds at most six tolerances in total.
+To pass to words include the
+identity, the letters and inverses, and all prefixes. Each inverse
+step costs at most the errors for multiplication by the inverse
+and for the identity. Each concatenation adds at most one more
+product error by invariance of normalized Hamming distance.
+See also \cite[Lemma~4.1, p.~7]{f252DM}.
+We use the convention that permutation matrices act on columns,
+with inverses on reversed edges. A \emph{sofic image} test means
+a homomorphism to a sofic group.
+
+\begin{proof}[Proof of Theorem~\ref{f252:main}]
+Let \(G\) be the fundamental group of the complex above, with
+path-order multiplication. It has the stated geometry by
+Lemma~\ref{f252:metric}. Use paths along a maximal tree to regard
+each edge as a group element, so \(LX=R\) on every triangle.
+This is the usual presentation by nontree edges and face relators
+\cite[Propositions~1A.2 and 1.26, pp.~84 and 50]{f252H}.
+
+Fix \(k\ge1\). Call a marked line separated if every nonempty
+reduced closed walk in its graph of length at most \(4k+2\)
+survives some sofic image test, possibly depending on the walk.
+All these tests can be imposed simultaneously. Indeed take
+the product of finitely many homomorphisms, and for permutation
+models use the Cartesian product of their underlying sets.
+Product errors are bounded by the sum of errors, and a word
+nonidentity in one factor moves at least the fraction it moves
+in that factor. Thus there are models on \(n\) points with every
+triangle error and every tested fixed point fraction tending
+to zero. Here \(k\) and the entire complex stay fixed. Disjoint
+copies may be used to let \(n\) grow.
+
+For each line \(i\) form \(Y_i=(P(X_{iuv}))_{u,v\in[r]}\)
+from the assigned permutations. The graph of this matrix is
+a cover of the complete bipartite graph on two copies of \([r]\).
+A path followed from a column uses the permutation, and from
+a row its inverse. Reading the lifted steps in reverse order
+therefore gives an alternating product of the edge labels and
+their inverses, in path order, with the same fixed point count
+as the return permutation. More explicitly, a closed walk starting
+at a row gives the product
+\(P(X_{2j})P(X_{2j-1})^{-1}\cdots P(X_2)P(X_1)^{-1}\),
+where steps are numbered in traversal order. Adjacent projected
+steps share their row or column alternately, so this is a closed
+word in the parallel edges. A nonbacktracking walk projects to
+one without adjacent repetitions, since the maps on each edge
+are bijections. On a separated line all but \(o(n)\) vertices
+have tree balls of radius \(2k\). Otherwise a failed tree ball
+supplies a reduced closed walk based at its centre of length
+at most \(4k+1\), by a breadth-first tree and one extra edge.
+There are only finitely many possible projected words, each
+with \(o(n)\) fixed points.
+
+All further ranks are over \(\mathbb F_q\). The rank comparison
+of Sandhu and Thom \cite[Theorem~3.1, pp.~5--6]{f252ST}
+and Douglas and Mghirbi \cite[Theorem~3.1, p.~6]{f252DM} applies to
+any assignment. Namely, set \(Z_x=\sum_{i\in J(x)}Y_i\).
+Replacing \(P(X)\) by \(P(L)^{-1}P(R)\) costs at most \(n\)
+times the corresponding triangle error in rank, by counting
+disagreeing columns. After all replacements the sum at \(x\)
+is a block column times a block row,
+\[
+ \left(\sum_j P(L_{x,u,j})^{-1}\right)_u
+ \left(\sum_l P(R_{x,v,l})\right)_v,
+\]
+because for fixed \(u,v\) the shifted pairs exhaust the product.
+Hence \(\operatorname{rank}Z_x\le n+o(n)\). The line sums proved
+above give
+\[
+ -\bigoplus_{i\in I}Y_i=\sum_x H_x\otimes Z_x .
+\]
+Each summand has rank at most \(\operatorname{rank}Z_x\) by the
+rank-one form of \(H_x\). If \(B_k\) counts the separated lines,
+Lemma~\ref{f252:tree}, \(q>r^2\), division by \(n\) and passage
+to the limit give
+\[
+ B_k\,\frac{3r}{4}\frac{kr}{r-1+kr}\le q^5.
+\]
+At \(k=2048\) it follows that \(N-B_k>7\cdot10^{23}\).
+On each of these lines there is one loop of length at most
+\(8194\) killed by every sofic image test. It is nontrivial in
+\(G\) by the turn argument. This counts lines, with no assertion
+of distinct conjugacy classes. In particular \(G\) is non-sofic.
+Finite groups are sofic by their regular actions. A finitely
+generated linear group over a commutative field is residually
+finite by Malcev's theorem \cite[p.~1 and \S3, pp.~7--9]{f252Nica}.
+Thus if the chosen loop survived any finite-dimensional linear
+representation, it would survive a finite quotient.
+
+It remains to arrange the generating set. The choices below
+complete the specification of the complex. Take one \(L\) per
+apex and one \(R\) at the origin as spanning tree, with indices
+zero. At selected seed points retain all nontree \(L,R\). Their
+relations express all \(X\)'s on the lines there.
+
+Say a point on one of the levels \(t=1,2,3\) is reached if at
+least three of its lines come from seeds or reached points on
+the immediately preceding level. None of the four levels under
+consideration contains a puncture. At each reached point give
+the first three incoming labels the pairs
+\((0,0),(1,0),(0,1)\) in order, and complete all other bijections
+in lexicographic order. The corresponding corners connect the
+entire apex link. For fixed \(u\) the first two pairings join
+consecutive left positions through the right positions \((v,u)\),
+since \(v=0,\dots,h-2\). The last pairing joins consecutive rows
+through \((v,u+1)\), and also reaches the final right positions.
+Thus starting with the trivial tree edge, solve \(LX=R\) along
+a spanning tree of these corners for all \(L,R\) at the point,
+and then solve for every remaining \(X\) there.
+
+To reach the whole third level put \(P=v-w/2+y^2/2\).
+A step from \(t\) to \(t+1\) along slope \(a\) gives
+\[
+ y'=y-a,\quad z'=z-y-ta,\quad w'=w+a^2,\quad v'=v+a(y+ta),
+ \quad P'=P+ta^2 .
+\]
+Choose a set \(M\subseteq\mathbb F_q^2\) of at most \(150000\)
+pairs as specified below. Take seeds at \(t=0\) with
+\[
+ y_0\in\{0,64,128\},\qquad
+ (u,U)=(z_0-y_0,P_0+(z_0-y_0)^2/4)\in M,
+\]
+and \(w_0\) arbitrary. At \(t=1\) all points with
+\((z_1,P_1+z_1^2/4)\in M\) are reached except possibly for
+\(51\) values of \(y_1\), since each \(y_0\) requires the
+slope \(y_0-y_1\) to be allowed. For a level-two point put
+\(s=z_2+y_2\). Along an incoming line of slope \(b\) the pair
+required at level one is
+\[
+ u=s+2b,\qquad U=su/2+P_2-s^2/4.
+\]
+At most \(17+51\) choices of \(u\) are excluded by the forbidden
+slopes and the exceptions for \(y_1=y_2+b\). Three distinct
+allowed pairs on this affine line in \(M\) suffice.
+
+Now fix a target triple \(y_3,z_3,P_3\) at level three.
+For an incoming slope \(c\) the line of required pairs is given by
+\[
+ s=z_3+2y_3+4c,\qquad P_2=P_3-2c^2 .
+\]
+The excluded values depend only on this triple and \(c\). Use
+the first \(n_0=1052001\) allowed slopes. The lines have distinct
+slopes and no three concur, since their intercept as a function
+of \(s\) has quadratic coefficient \(-3/8\). Number them cyclically
+and assign each line its intersections with the next
+\((n_0-1)/2\) lines. Keep only the intersections assigned to it
+and its points on no other selected line. Even after exclusions
+this gives at least
+\[
+ q-(n_0-1)/2-17-51\ge m_0=526000
+\]
+allowed points per line, disjoint between lines. Keep the first
+\(m_0\) per line.
+
+Sample all pairs independently with probability \(p=1/7600000\).
+The events of obtaining at least three hits on the kept points
+of a line are independent for this triple, each with probability
+at least \(\binom{m_0}3 p^3(1-m_0p)>1/19500\) by the exactly-three
+term. Thus the chance that fewer than three lines succeed is at
+most the binomial lower tail with parameters \(n_0,1/19500\),
+by coupling each indicator with a uniform variable. This is at most
+\[
+ (1+54+54^2/2)e^{-(n_0-2)/19500}
+ <1513(10/27)^{53}.
+\]
+The probability of any failed triple or too many pairs is at most
+\[
+ q^3\,1513(10/27)^{53}+\frac{q^2p}{150000}<1,
+\]
+by summing over triples and bounding the size tail by the mean
+divided by the threshold. Take the first successful \(M\) of the
+required size in lexicographic order of indicator vectors. This
+finite prescription need not be computationally practical.
+
+Every line now has known \(X\)'s, since every line meets level
+three. The other apex links are complete bipartite, so the same
+elimination finishes with any spanning trees. Each eliminated
+variable is uniquely specified by a single relation with known
+other entries, hence substitution preserves the presented group.
+The generator count is at most \(3q\cdot150000(2rh-1)<10^{18}\).
+The number of relations is at most
+\(r^2(h^2q^5-N)<15\cdot10^{41}-2\).
+All numerical inequalities use integer arithmetic, reproduced in
+\texttt{check252.py}.
+\end{proof}
+
+
+\subsection{Forcing every sofic image to be trivial}
+
+Sandhu and Thom \cite[Corollary~B, p.~2]{f252ST} deduced existence
+of a nontrivial torsion-free hyperbolic group without nontrivial
+sofic quotients. The next refinement keeps the given group as a
+subgroup and bounds the numbers of generators and relations.
+
+\begin{corollary}[Two generators]\label{f252:radical}
+The group in Theorem~\ref{f252:main} embeds in a torsion-free word-hyperbolic group on two generators with fewer than \(15\cdot10^{41}\) relations in which every homomorphism to a sofic group, and every finite-dimensional linear representation over a commutative field, is trivial.
+\end{corollary}
+\begin{proof}
+Use Osin's relative small cancellation theorem
+\cite[Theorem~2.4, p.~4, proof pp.~28--29]{f252Os}.
+Choose a nonidentity \(\sigma\in G\) killed by all sofic image tests.
+Start with \(P=G*F(x,y)\), hyperbolic relative to \(G\), as in
+the initial step of \cite[Theorem~2.6, pp.~4--5]{f252Os}.
+Indeed the relative presentation on \(x,y\) has no relators.
+Free product normal forms also give torsion-freeness by taking
+powers after cyclic reduction.
+
+Apply Osin with the subgroup
+\[
+ H=\langle [\sigma,x],[\sigma,y]\rangle .
+\]
+Both generators have infinite order and are nonparabolic. Their
+positive powers have cyclically reduced syllable length growing
+linearly, whereas powers of a fixed conjugate of an element of
+\(G\) have bounded syllable length. Retraction killing \(x\)
+shows the two are noncommensurable since no nonzero powers can
+be conjugate. Their maximal virtually cyclic subgroups thus
+intersect trivially. Indeed an element of infinite order in both
+would have a nontrivial power in each of the two generating cyclic
+groups by finite index. This checks suitability
+\cite[Theorem~2.1 and Definition~2.2, pp.~3--4]{f252Os}.
+
+Take the finite list consisting of all old generators and \(x,y\).
+In the resulting quotient \(K\), the subgroup \(G\) embeds, the
+image of \(H\) generates, torsion-freeness persists, and \(K\) is
+hyperbolic relative to the embedded \(G\). Since \(G\) itself
+is word-hyperbolic, Osin's Lemma~8.2 on p.~28 gives ordinary
+hyperbolicity. Every map of \(K\) to a sofic group kills \(\sigma\)
+and therefore both generators. The same proof applies to linear
+representations.
+
+For the count, first name the two commutators with two defining
+relations. Osin's proof imposes one relation per list entry \(t\),
+of the form \(tW=1\) where \(W\) is a word in the image of \(H\).
+Choose representatives using only the two new names, including
+at later stages. Each such relation now eliminates its list entry.
+This adds at most two to the original triangle count, still below
+the stated bound. This application of the existence theorem gives
+no numerical bound on the resulting word lengths.
+\end{proof}
+
+\subsection{Which theorem does the formal comparison test?}
+
+The release \cite[Model, lines 9--34 and Main, lines 7--16]{f252Lean}
+asserts existence of a torsion-free word-hyperbolic group failing
+residual finiteness. It uses positive natural powers and a connected
+Cayley graph on a finite set of generators. The Mathlib definitions
+at revision \nolinkurl{d13f23b723b8} use undirected right steps
+without loops, lengths of shortest walks on connected graphs,
+all vertices of each walk including its endpoints, and intersection
+of finite-index normal subgroups. The last condition is equivalent
+to finite quotient separation by taking kernels and quotient maps.
+The code and its named authors are indexed by file in the accompanying
+source register.
+
+The vertex version of thinness used there suffices for the unit-edge
+metric. On geodesics joining vertices one can move to a vertex
+within one, so a vertex bound \(\delta\) gives \(\delta+1\) on
+whole sides. Trim each side of an arbitrary triangle to its segment
+between first and last vertices. For a side with no vertex choose
+a common endpoint of its containing edge as the degenerate segment.
+Join successive segments by shortest paths of length at most two.
+The resulting geodesic hexagon with vertex corners is
+\(4(\delta+1)\)-thin by drawing diagonals. A point close to a
+joining side is within an additional two of a shared corner,
+using the nearer endpoint, hence of one of the other sides. Trimmed tails themselves are within one of a corner.
+Conversely a metric bound gives a vertex bound by rounding up
+and adding one.
+
+The published MathVet logs \cite[\texttt{TorsionFreeHyperbolic},
+comparator lines 1--21 and solution lines 1--23]{fBformal}
+record kernel acceptance with Lean 4.34.1 and the axioms
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+The admission is in the challenge statement. The archived and
+inspected upstream revisions have the same Git tree for the
+29 solution files. Our independent comparison of these files is
+static. Neither the separate linear consequence nor the sofic,
+size or embedding results here are conclusions of the tested
+theorem.
+
+\subsection{Many independent rectangles in the original group}
+
+Return now to the actual data of OpenAI
+\cite[Lemmas~2.2--2.4 and (2.6), pp.~4--7]{f252O}.
+Use new parameters \(h=20\), \(c=100^{-h}\), \(cr\ge100\)
+with \(r\) a fixed positive integer. Put \(m=q^h\) as the prime
+\(q\) tends to infinity, and take \(S\subset\mathbb F_q\) of
+cardinality \(\lfloor q/100\rfloor\). For each point of \(S^h\)
+take an affine line through it, punctured at this mark. Retain
+\(N=(c+o(1))m\) labels with incidence girth at least fourteen
+and degrees at least \(4r^2\) outside \(E\), where \(|E|=o(m)\).
+
+For existence, independently choose each direction uniformly
+from \(J=(q^h-1)/(q-1)\) possibilities. The mean degree at \(z\)
+is \((|S|^h-\mathbf1_{z\in S^h})/J\sim cq\) uniformly.
+Variance is bounded by the mean, so the probability of degree
+below \(4r^2\) is \(O(1/q)\), by bounding the second moment
+of deviation from the mean. For \(2\le s\le6\) the expected
+number of simple \(2s\)-cycles is at most
+\(m^s q^s/J^s\le q^{2s}\). Choose ordered points, then one
+distinct mark per consecutive pair on its forced line. All
+required directions are prescribed independently. With probability
+tending to one the low-degree count is at most \(mq^{-1/2}\)
+and the short cycle count at most \(q^{13}\), by the mean bounds.
+Following the alteration method of Erd\H os
+\cite[pp.~35--37]{f252Er}, remove the labels on the short cycles.
+This costs at most \(6q^{13}\) labels and adding all points of
+those lines to the original exceptional set costs at most
+\(6q^{14}\) points. Fix the data before any image test.
+
+At a regular point of degree \(D\) use the two blocks
+\((r,n_1),(r+1,n_2)\), with \(r\le n_2<2r\),
+\(n_2\equiv D\bmod r\) and \(rn_1=D-(r+1)n_2\).
+Then \(n_1\ge r\). Use one common apex and separate sets of
+\(L,R\) per block with the earlier shifts. At \(E\) use no
+blocks. Each block gives a complete bipartite graph in the
+apex link, with \(rs_b,rt_b\) vertices on the two sides for
+shape \((s_b,t_b)\). Its \(r^2s_bt_b\) corners are distinct
+since directions specify the two shifts. The other links project
+locally injectively to the incidence graph as before. Thus angles
+\(3\pi/5,\pi/5,\pi/5\) give link circuits of length at least
+\(12\pi/5\), even if girth were only twelve. At the actual
+girth, distinct directions with label \(i\) at \(V\) or \(W\)
+have distance at least \(14\pi/5\) if connected. Hence
+Lemma~\ref{f252:metric} proves torsion-freeness and word-hyperbolicity
+and embeds the graph group of each label, as in
+\cite[Lemma~6.2, p.~12]{f252DM}.
+
+\begin{proposition}[Rectangles in the common kernel]\label{f252:rect}
+Put \(B=2(m-|E|)+r|E|\). For any positive integer \(d\), at all but at most \(2B(2r-1+d)/r^2\) labels one can find \(d\) freely generating rectangular words killed by every homomorphism to a sofic group and every finite-dimensional linear representation over any commutative field. For sufficiently large \(q\), one can take \(d=r\) on more than \(88\%\) of the labels and \(d=23r\) on at least one.
+\end{proposition}
+\begin{proof}
+Following Douglas and Mghirbi
+\cite[Theorem~3.1, pp.~6--7, Corollary~1.3, pp.~2, 8]{f252DM},
+test all rectangles at once, keeping the count of failures at
+each label. Fix \(q>r\). Suppress \(i\) on its parallel edges
+and let \(C_i\) count the ordered choices \(u\ne t,\ v\ne w\)
+for which
+\[
+ X_{uv}X_{tv}^{-1} X_{tw} X_{uw}^{-1}
+\]
+dies in every sofic image. The word is understood as an edge
+loop transported to the base point. Take a product of finitely
+many sofic images detecting all other nondegenerate rectangles
+and use models on \(n\) points as above. Write \(A_i=Y_iY_i^{\mathsf T}\).
+The four-cycle estimate of Alon, Hall, Knauer, Pinchasi and Yuster
+\cite[Theorem~6, pp.~8--9]{f252Ah} here reads
+\[
+ \operatorname{tr}A_i=r^2n,\qquad
+ \operatorname{tr}(A_i^2)\le(2r^3-r^2+C_i)n+o(n).
+\]
+Indeed expanding the second trace counts fixed points of the
+displayed words. If \(u=t\) or \(v=w\) they cancel, giving
+\(r^3+r^3-r^2\) identity terms. The \(C_i\) remaining possible
+failures contribute at most \(n\) each. Apply Cauchy--Schwarz
+to the nonzero eigenvalues, then the minor argument of
+Lemma~\ref{f252:tree}, which for \(q>r\) keeps at least half the
+real rank.
+
+For the upper bound use product interpolation as in Schauz
+\cite[Lemma~1.3 and Theorem~2.3, pp.~6, 9]{f252Sch}. At mark
+\(a_i\) take the product over coordinates \(j\) and
+\(s\in S\setminus\{a_{ij}\}\) of
+\((X_j-s)/(a_{ij}-s)\). It has value one there and zero at
+every other mark. Twice its degree is below \(q-1\).
+Thus the same tensor identity applies. At regular points both
+blocks together cost at most \(2n+o(n)\). At exceptional points
+all incidences still enter the sum, costing at most \(rn\).
+Dividing by \(n\) and taking limits gives
+\[
+ \sum_i \frac{r^2}{2(2r-1+C_i/r^2)}\le B .
+\]
+
+Fix a row \(u\). For each \(t\ne u\) partition the columns by
+equality of \(b_{tv}=X_{uv}X_{tv}^{-1}\) in every sofic image.
+In each class choose a root \(w\) and take all
+\(b_{tv}b_{tw}^{-1}\) for its other members \(v\).
+These elements form part of a free basis. In the parallel-edge
+graph use \(X_{u0}\) as tree edge, with basis
+\(a_{tv}=X_{tv}X_{u0}^{-1}\) except \(a_{u0}=1\).
+Retain the anchor row, and replace every other basis element
+by \(a_{uv}a_{tv}^{-1}\). The change is invertible by solving
+for each old element. Taking differences against retained roots
+is another invertible change. The graph group embeds, so freeness
+holds in the full group. A class of size \(j\) contributes
+\(j(j-1)\le r(j-1)\) ordered coincidences. Summing over the \(r\)
+anchor rows gives some row with at least \(C_i/r^2\) free
+generators of the required kind. The rank sum bounds the number
+of labels with \(C_i/r^2<d\), as claimed. The linear conclusion
+again follows from Malcev's theorem. Finally \(B/m\to2\) and
+\(N/m\to c\), and the limiting fractions of exceptional labels
+are bounded by \(4(3r-1)/(cr^2)<0.12\) and
+\(4(25r-1)/(cr^2)<1\), respectively.
+\end{proof}
+
+\subsection{Planar fillings and quantitative checks}
+
+The metric proof above bypasses the auxiliary filling results.
+We give details here to compare OpenAI
+\cite[Lemma~3.2 and \S4, pp.~11--13, 15--19]{f252O} with
+the seven lessons of Claude Opus 5.5 (Anthropic) at effort max \cite{f252Course}.
+There is a problem at the tip of a slit in Lesson 2,
+Definition~3.2 and Proposition~3.3. In a disk with one pendant
+segment drawn from the boundary, the two sides at its tip project
+to the same segment. No model of this face is locally injective
+at the tip. Use the disk cut open along the graph, distinguishing
+the two incident sides even there.
+
+\begin{lemma}[Face disks and prescribed exterior walks]\label{f252:disk}
+Each face of a finite connected polygonal graph in the sphere with at least one edge is the interior of a disk with a boundary map traversing its incident edge sides once apiece in sector order. In a simplicial subdivision of the triangle complex, each nonempty nullhomotopic edge word bounds a connected planar diagram with that exact exterior walk, triangular bounded faces mapped isometrically, and interior corner cycles reduced in the target links.
+\end{lemma}
+\begin{proof}
+Use Jordan--Schoenflies \cite[p.~860]{f256Cairns}.
+A simple polygon separates the plane. Its index is the change in
+argument divided by \(2\pi\), hence integral and constant on
+each component. It vanishes far away. At a transverse crossing
+of an oriented side the change is one in magnitude, since
+the argument increment on a short subsegment has one-sided limits
+\(\pi,-\pi\), while all remaining contributions vary continuously.
+Thus tracing a cross-cut in opposite directions and adding indices
+shows that its two polygons partition the interior off the cut.
+
+For the polygon statements in Lesson 2, include every specified
+vertex, including collinear ones, in a triangulation by diagonals.
+Choose a convex vertex \(v\) by minimizing a generic linear
+functional. If its triangle with its neighbours has no further
+vertices in the closed triangle, its opposite side is a diagonal.
+Otherwise join \(v\) to a further vertex maximally far from the
+opposite line on \(v\)'s side. The open segment cannot be met by
+another side. Such a side cannot cross either adjacent edge, so
+to enter the part closer to \(v\) than the parallel line through
+the chosen point it would need an endpoint there. This is
+excluded by maximality. Both diagonal tests use at least four
+vertices. Splitting inductively gives \(n-2\) triangles and \(n-3\)
+diagonals for \(n\) vertices. Every triangulation using precisely
+these vertices satisfies the same count by splitting along a
+shared edge. Its triangle adjacency graph is a tree by the same
+split, so its leaves give ears. The same diagonals on a regular
+\(n\)-gon triangulate it by the same induction. Matching affine
+pieces gives the required homeomorphism, also for the union of
+two convex polygons along a side. For the nonconvex example take
+the cyclic list
+\((0,0),(3,0),(3,3),(1,1),(0,3)\).
+The top horizontal chord runs outside, whereas the segment from
+the origin to the reflex vertex is a diagonal.
+
+To cut open a face, take tiny disjoint disks at vertices
+and disjoint narrow strips along edges, dividing at bends as
+necessary. Their union is a connected subsurface of the sphere.
+Each of its boundary circles bounds a complementary disk on
+the side missing this connected surface by Jordan--Schoenflies.
+These disks have disjoint interiors and exhaust the complement
+up to their boundaries. Extend each disk across its half-strips
+and the corner sectors, retaining one copy of each incidence on
+its boundary. More explicitly each half-strip adds a rectangle
+along one interval, and each intervening sector then adds a disk
+along one interval consisting of a circular arc and the two
+adjacent short sides. Cut a full sector at a leaf along its
+radius, keeping both copies. Each attachment preserves the disk
+type by straightening the common interval on two half-disks.
+The new boundary consists of marked arcs, possibly only two,
+and only these boundary points need identification to project
+back to the graph. The interior maps homeomorphically to the face.
+The vertex disks contribute \(V\) and strips subtract \(E\)
+from Euler characteristic, so \(V-E+F=2\) on filling the \(F\)
+complementary disks. In particular a diagonal of an \(n\)-gon
+gives \(n-(n+1)+3=2\). A pendant path of two edges adds an
+out-and-back traversal at its foot to the inner boundary walk.
+Each pendant edge occurs twice and each polygon edge once.
+
+For the diagram assertion compare McCammond and Wise
+\cite[Lemmas~2.16--2.17, pp.~10--12]{f252MW}.
+Fill by a disk with marked boundary arcs, allowing two arcs.
+Subdivide the domain finely enough that the target barycentric
+coordinates vary by less than \(1/4\) on each triangle, keeping
+the boundary marks. Label each vertex by a largest coordinate,
+which is at least \(1/3\). All three chosen labels then have
+positive coordinates throughout that triangle, giving a simplicial
+map by interpolation. On an original boundary arc the winning
+endpoint changes exactly once by monotonicity. The interval
+version gives based edge representatives by interpolating to
+the initial map within common simplices.
+
+Draw the ties for the largest coordinate of the simplicial map.
+They form a trivalent node with three arms on a noncollapsed
+triangle, a separating arc on a triangle mapping to an edge,
+and nothing on a constant triangle. The unique largest label
+off this picture is locally constant, hence constant per region.
+Arcs separate labels spanning an edge. At a node three distinct
+labels span a triangle. Minimize node count among polygonal
+pictures with these properties and fixed boundary data, permitting
+circular components. An arc cannot return to its node since the
+three pairs of labels there are distinct. If a pair of nodes
+joined along labels \(a,b\) has the same third label \(d\),
+take a thin disk around this edge and its ends. Reconnect the
+two remaining \(a,d\) ends on their side and the two \(b,d\)
+ends on theirs, putting \(d\) between the new arcs. This saves
+two nodes even if some outside ends reconnect.
+
+Discard components missing the boundary. The remainder together
+with the boundary is connected. Each face has a single collar
+circuit in its cut-open disk following every incidence, which
+can be taken close enough to avoid all deleted components.
+Thus every prescribed label on that face is the same. In each
+disk draw radii from its centre to the middle of every incident
+picture side, pairing across arcs. The resulting dual is connected
+by transverse paths. Triangles around nodes have three distinct
+vertices by the labels, and their interiors are disjoint by
+sector order. If there are \(e\) arcs and \(t\) nodes, adjoining
+the boundary gives \(e-t+1\) inner faces by Euler, since its
+leaves add equally many edges and vertices. Thus the dual has
+exactly \(t\) bounded faces and the triangles fill them all.
+Transfer lengths and angles from their targets. The exterior
+walk passes through the consecutive boundary sectors in order.
+An interior link reversal would give the forbidden pair of nodes.
+Each simple circuit bounds a filled disk and repeated vertices
+split walks into circuits and backtracks. In particular every
+closed edge walk contracts. For a single filled triangle the
+three arms give exactly its own dual triangle. For an edge and
+its reverse a single arc is minimal and dualizes to one edge
+traversed twice.
+\end{proof}
+
+Here are metric details for Lessons 1 and 4. In a sufficiently
+small star of a point \(x\), cut its incident sectors at common
+radius \(\rho\) strictly below all distances to opposite faces.
+The radial coordinate is nonexpanding on polygonal paths and
+leaving the star costs at least \(\rho\). Hence distance from
+\(x\) in the star equals radius. On each closed subinterval of
+a straight piece away from its endpoints the radii can be taken
+uniformly positive, after splitting at face changes. Indeed the
+interval lies in the relative interior of one simplex, and
+distances to faces not containing that simplex have a positive
+minimum. Fine partitions there give the Euclidean length sum,
+and passage to the endpoints gives the lower bound on partition
+length. Straight segments give the reverse bound. This also
+avoids assuming that a Lebesgue number for stars centred at other
+points controls the star centred at a partition point.
+
+The compactness argument of Lemma~\ref{f252:metric} works for
+finite diagrams too, using constant-speed minimizing sequences,
+a diagonal subsequence on rational times and the common Lipschitz
+bound. Every fixed partition sum passes to the limit. A short
+unit-speed minimizing arc from \(x\) thus has radius equal to
+time and must have constant direction. Otherwise in the finite
+link it changes direction within some open sector, where a chord
+between two such points is longer than their radial difference.
+A locally shortest arc is therefore straight on each side of
+every parameter in a neighbourhood of it, and finitely many
+neighbourhoods suffice. A link turn below \(\pi\) permits a
+shortcut by unfolding the intervening sectors. In particular a
+closed local geodesic and all its repetitions satisfy the turn
+test upon inserting their straight pieces into a subdivision.
+For a nontrivial free class such a geodesic exists. In the compact
+base choose \(\epsilon>0\) so every \(6\epsilon\)-ball contracts
+in the complex. Any two loops within \(\epsilon\) pointwise are
+freely homotopic by connecting corresponding fine partition points
+by shortest arcs and filling the small quadrilaterals. Thus
+nontrivial loops have length at least \(\epsilon\), and the same
+compactness argument minimizes length in the class. Replacing a
+short subarc by a shorter segment would preserve the class.
+For arbitrary loops the triangle boundary already shows failure
+of the turn condition, despite all its links being trees.
+
+For a diagram with \(v,e,t\) vertices, edges and triangles,
+\(v-e+t=1\) and its exterior length is \(2e-3t\).
+If \(n_y\) counts exterior visits at \(y\) and \(\theta_y\) is
+its incident angle sum, then
+\[
+ \sum_y\big((2-n_y)\pi-\theta_y\big)
+ =(2v-2e+3t-t)\pi=2\pi,
+\]
+the planar case of McCammond and Wise
+\cite[Definition~4.4 and Theorem~4.6, pp.~17--18]{f252MW}.
+Interior links with angular lower bound \(2\pi\) contribute
+nonpositively, as do repeated visits even at zero angle.
+At a single visit the inner sectors concatenate to a link path
+between the boundary directions, possibly constant at a spur.
+Thus turns of distance at least \(\pi\) preclude a filling,
+recovering the nontriviality assertion directly. This proves it
+also in subdivisions. New links have the weak bound and along
+an old edge with an incident face the two straight directions
+have distance exactly \(\pi\).
+
+\begin{lemma}[From inradius to thinness]\label{f252:thin}
+In reduced diagrams over the fixed barycentric subdivision, suppose original link circuits have length at least \(2\pi+\eta\), \(\eta>0\). For any common strict upper bound \(M\) on model diameters and edge lengths, all geodesic triangles are \(3A\)-thin, where \(A=M(1+2\pi/\eta)\).
+\end{lemma}
+\begin{proof}
+We sharpen the level-arc estimate in
+\cite[Lemma~4.1, pp.~15--17]{f252O}.
+For a point \(p\) on one side off the other two, take the component
+of that side off their union, with endpoints \(a,b\).
+Join \(a,b\) simply on the other two sides by a path \(Q\)
+of at most two geodesic pieces. When both sides are needed,
+stop the first subarc at its first meeting with the remaining
+subarc to \(b\). The resulting simple polygon bounds a filled
+disk, since the diagram has no holes. Insert its pieces and
+triangulate. At an interior vertex over an original vertex all
+sectors occur, so the angle excess is at least \(\eta\).
+Other interior excesses are nonnegative. Noncorner boundary
+angles are at least \(\pi\) by local minimality. The curvature
+sum gives \(2\pi\le3\pi-n\eta\) for the number \(n\) of those
+original interior vertices.
+
+Measure all distances in the full diagram. For a disk point
+of boundary distance greater than \(M\), join it in its original
+small triangle to a vertex over an original vertex. This stays
+inside and has length less than \(M\). The boundary-distance
+function on the disk therefore takes its values above \(M\)
+in at most \(n\) intervals of length \(2M\), by the Lipschitz
+bound on those balls. Its range is an interval containing zero,
+so its maximum is at most \(A\).
+
+If \(R=d(p,Q)>3A\), choose \(2A<t<R-A\).
+Interpolate \(d(p,\cdot)\) on a fine triangulation containing
+\(p\), to error below both strict margins. Vary \(t\) slightly
+if necessary to avoid all vertex values. On \([a,b]\) interpolation
+is exact and on \(Q\) all values exceed \(t\).
+The level consists of line segments joined in pairs at interior
+edges. Its only boundary points are on opposite sides of \(p\),
+hence an arc joins them. Every arc point has distance greater
+than \(2A\) from \(p\) and greater than \(A\) from \(Q\).
+Some arc point \(y\) has \(d(a,y)=d(a,p)\) by continuity.
+It lies within \(A\) of a point \(z\) on \([a,b]\).
+Then \(d(z,p)=|d(a,z)-d(a,y)|\le A\), a contradiction.
+\end{proof}
+
+\begin{lemma}[Stability and transfer]\label{f252:transfer}
+In a geodesic metric space suppose geodesic triangles are \(\delta\)-thin and every subarc of a rectifiable path has length at most \(\lambda\) times its endpoint distance plus \(C\), with \(\lambda\ge1\), \(C\ge0\). Put \(R=1+32\lambda\delta\), \(D=R+\lambda(2R+8\delta)+C\). The path is within \(D\) of any geodesic with its endpoints and that geodesic within \(2D\) of the path. This yields a word-metric bound for the diagram construction.
+\end{lemma}
+\begin{proof}
+For the general Morse lemma compare Gou\"ezel and Shchur
+\cite[Theorem~1.1, p.~1259]{f252GS}, who use the Gromov-product
+convention. We verify the constants in
+\cite[Lemma~4.2 and Proposition~4.3, pp.~17--19]{f252O}.
+Project to a fixed geodesic \(J\), using any nearest point.
+If \(x,y\) are at distance at least \(R\) from \(J\) and
+\(d(x,y)\le R/2\), their projections have distance at most
+\(8\delta\). Indeed the geodesic quadrilateral is \(2\delta\)-thin
+by a diagonal. The intervening projection segment cannot come
+within \(2\delta\) of \([x,y]\), since \(R/2>2\delta\).
+A point there within \(2\delta\) of a point of the projecting
+leg from \(x\) is within \(4\delta\) of the projection of \(x\),
+since that leg point has at most \(2\delta\) left by minimality.
+Similarly for \(y\). Use the segment midpoint.
+
+Each excursion of length \(H\) beyond distance \(R\) has endpoints
+at that distance and splits into at most \(1+2H/R\) pieces of
+length at most \(R/2\). Hence
+\(H\le\lambda(2R+8\delta)+16\lambda\delta H/R+C\).
+The coefficient of \(H\) on the right is below one half.
+Using the nearer excursion endpoint gives the bound \(D\).
+For \(q\in J\), continuity provides a path point with the same
+distance to the common start. Its projection differs from \(q\)
+by at most \(D\) along \(J\), giving the converse. Replacing
+three paths in turn gives \(T=3D+\delta\) for their triangle.
+
+For transfer let \(\ell_*\) be the shortest model edge and
+\(\omega_*\) the smallest face angle, or \(\pi\) without faces.
+Between diagram vertices there is a graph walk of at most
+\(B_1=1/(\ell_*\sin(\omega_*/2))\) times their metric distance
+in edges. Replace straight passages on sides meeting at
+angle \(\omega\) by the two radial pieces of lengths \(a,b\).
+The chord has squared length
+\((a+b)^2\sin^2(\omega/2)+(a-b)^2\cos^2(\omega/2)\).
+Use the side segment on a common side and cancel partial reversals.
+
+Generate by nonidentity based edge loops via a spanning tree,
+omitting the trivial group case. Let \(B_2\) bound the lengths
+of chosen representatives with reverse paths for inverses.
+Expand a Cayley triangle into these loops and fill by
+Lemma~\ref{f252:disk} unless empty. At marks between letters
+the group distance is at most \(B_1\) times diagram distance,
+since any diagram walk between marks gives the same displacement
+by contractibility of edge loops. Thus different marks along
+a Cayley side are distinct in the diagram. A subarc of one
+expanded side between marks has length at most \(B_2\) times
+group distance since the Cayley side is shortest. Extending
+an arbitrary subarc to enclosing marks costs at most \(B_2\)
+at each end. Apply the lemma with \(\lambda=\max(1,B_1B_2)\),
+\(C=2\lambda B_2\) and \(\delta=3A\). Each mark is within
+\(T+B_2\) of a mark on another side. Hence the vertex bound
+is \(B_1(T+B_2)\).
+\end{proof}
+
+\paragraph{Small tests for the seven lessons.}
+For Lesson 1, every \(n\ne0\) in \(\mathbb Z\) survives modulo
+\(|n|+1\), and any intersection of finite-quotient kernels is
+normal since conjugation preserves each one. The two equilateral
+fans of six and five faces have central link lengths \(2\pi\)
+and \(5\pi/3\), neither strictly above \(2\pi\). The single-triangle,
+edge subdivision and length tests are in the metric calculation.
+The polygon and slit examples and the two minimal pictures treat
+Lessons 2 and 3. Two triangles sharing an edge give
+\((v,e,t)=(4,5,2)\) and exterior length four.
+
+For Lesson 4 a single triangle has curvature sum \(3\pi-\pi\),
+a segment has two contributions \(\pi\), and when \(n_y\ge2\)
+the sign requires no angle assumption. A simplicial loop of one
+edge is impossible, and an immediate reversal would have turn
+zero. In the unit grid modulo \(4\mathbb Z^2\), split each square
+by a diagonal of the same slope. A straight horizontal row has
+four turns of distance \(\pi\) and ends four units from its start
+when lifted, so is essential. The local geodesic requirement above
+ensures the same turns survive repetition.
+
+For Lesson 5 the midpoint in an equilateral triangle of side
+\(L\) is at distance \((L/2)\sin(\pi/3)=\sqrt3 L/4\)
+from the other sides, unbounded when no positive excess controls
+\(n\). The radial estimate in Lemma~\ref{f252:transfer} is sharp
+at \(a=b\). Two shortest paths are \(\delta\)-close by taking
+a constant third side. The quadrilateral and mark assertions
+were proved in the transfer.
+
+In Lesson 6 the two-block test \(r=2,\ D=16\) gives
+\(n_2=2,\ n_1=5\), hence shapes \((2,5),(3,2)\).
+The mean is uniform to leading order since deleting the point
+itself changes the number of eligible marks by at most one.
+The inequality \(a\mathbf1_{\{X\ge a\}}\le X\) for nonnegative
+\(X\) and \(a>0\) gives the tail bound used above.
+For the variance estimate
+apply this to the squared deviation. The link counts, girth
+threshold and degenerate words were checked above.
+
+For Lesson 7 left translation fixing any point forces the
+identity, so regular traces are zero except at the identity,
+where the trace is the group order. For a rank loss with \(q>r\) take
+\[
+ \begin{pmatrix}
+ -1&-1&0&1\\0&1&1&1\\1&-1&-1&0\\1&0&1&-1
+ \end{pmatrix}.
+\]
+Each row has squared norm three. The determinant has magnitude
+five, and the leading three-row principal minor has magnitude one.
+Thus at \(q=5\) rank drops from four to three, retaining more
+than half.
+The power-sum bound is strict, since at exponent \(q-1\)
+each nonzero scalar contributes one, by multiplying all nonzero
+residues by it and comparing products. Thus the sum is \(-1\).
+The trace count \(2r^3-r^2\) above uses inclusion and exclusion.
+Fixing the field first ensures that the same finite presentation
+faces every prospective quotient.

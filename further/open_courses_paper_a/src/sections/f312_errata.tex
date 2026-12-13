@@ -1,0 +1,273 @@
+\subsection{Globular compositions and expansions}
+The following checks are by the section's writer.
+In \cite[\S2, p.~3]{f312Groth}, the pair \((u,v)\) for \(v*_\ell u\)
+must satisfy \(t_\ell^i(u)=s_\ell^i(v)\). The printed two sources
+exclude even a path through three distinct vertices. For
+\(\ell\ge2\) read \(t_1^i(v)*_{\ell-1}t_1^i(u)\) on the target
+side. Indeed, take \(u:f\Rightarrow g\) with \(f\ne g\) and
+horizontally compose with the identity 2-cell on an identity arrow.
+The printed expression returns \(f\) instead of \(g\) in a strict
+2-category.
+
+In \cite[Thm.~4.18(2)--(4), pp.~33--34]{f312Ara}, the groups
+and sets at the images under \(f:G\to H\) are in \(H\).
+In the proof of (2) implying (3) delete an extra closing parenthesis
+in the lower left. Both horizontal maps are bijections by translation,
+the left vertical map is bijective by hypothesis, and hence the right
+vertical map is bijective. The theorem stands.
+
+In \cite[p.~5, n.~1]{f312O} the proposed correction of
+\cite[Def.~5.3.2, p.~82]{f312Henry} is unnecessary.
+Both the source and page already give \(n\geq0\).
+The correction in \cite[p.~25, n.~2]{f312O} is needed:
+the projection in the proof of \cite[Lem.~5.3.11, p.~86]{f312Henry}
+is an acyclic fibration by Proposition 4.4.4 on p.~72.
+This is the right lifting property used to obtain the section.
+
+Proposition~\ref{f312:choice} gives the counterexample to both
+unqualified uniqueness assertions in \cite[\S2.9, p.~10]{f312Ara}.
+With the image of each generator prescribed as in
+\cite[\S1.4, p.~4]{f312Mal}, the free extension has exactly the
+universal property needed in the proof.
+
+There is a preceding preservation issue in
+\cite[\S1.10, pp.~7--8]{f312Ara}. Having sums after restriction
+to globes does not force \(\Theta_0\to C\) to preserve them.
+Map \(S\) to \(S_0\times S_0\) in finite sets. All sums exist,
+but on two edges joined at a vertex the image has nine elements
+and the pushout of the images has \(4+4-1=7\). The structure
+map is itself under \(\Theta_0\), starting with the identity
+structure. Require preservation, after which a functor under
+\(\Theta_0\) does preserve the sums. The writer of the section
+on Wall's problem found this example and also checked the
+two preceding uniqueness tests.
+
+In \cite[Lem.~4.3, p.~24]{f312Ara}, the two ends of the last
+displayed homotopy compose \(n\)-cells by \(*^n_{n-1}\).
+In Proposition 4.5 on pp.~24--25 the associator likewise acts
+on three \(n\)-cells. In its last display the first comparison
+ends at \(k_{n-1}(x)\), and the second compares
+\(u*^n_{n-1}w_n(u)\) to \(k_{n-1}(y)\). This follows by
+evaluating the preceding equations for \(\gamma_n,\delta_n\).
+In the proof of Proposition 5.5 on p.~36, the lower triangle
+is Proposition 4.10 on p.~27. In Remark 5.6 read that the
+identity \emph{need not} preserve operations, as it does preserve
+them for equal functors.
+
+In \cite[Prop.~7.9, p.~52]{f312Ara} the first expression should
+be \((l',l)\nabla_1\) as in the next display. It is the second
+summand that supplies the initial endpoint. In \S8.1 on
+pp.~52--53 the globular functor must be \emph{cofibrant}
+and weakly contractible as in \S5.8. The constant point diagram
+of spaces is objectwise fibrant but the fold from two points
+to one is not a cofibration. Use the displayed two-summand
+formula for \(j_{n+1}\) only for \(n>0\), using the empty
+domain for \(j_1\). Units go from \(G_n\) to \(G_{n+1}\).
+These corrections leave the cited results for disks intact.
+
+For transitivity in \cite[\S1.7.8(3), p.~33]{f312BW}
+use \((x,y),(y,z)\). The printed \((y,x)\) as second pair
+would force the total relation by taking \(y=x\).
+For Exercise b see ER and TRAN on p.~38.
+In TRAN the pullback gives \(up_1=vp_2\), so require
+\((up_2,vp_1)\in R\), by composing the second pair with the first.
+Every composable pair factors through that pullback.
+The reversed conclusion fails for \(0\le1\le2\).
+In Proposition~1.7.10 on p.~34 read \(\alpha\) and its codomain
+in the product construction as \(D\alpha,D(\mathrm{cod}\,\alpha)\).
+The equalizer then imposes precisely the cone equations.
+
+In \cite[p.~37]{f312BW}, connlim(b) concerns shapes for which
+\emph{all} diagrams of fields have limits. Compatible tuples
+on a nonempty connected graph form a field since a zero
+coordinate propagates. Distinct prime characteristics on two
+components prevent any cone, and there is no terminal field.
+Individual disconnected diagrams can have limits, since
+\(\mathbb F_p\) is its own square in fields.
+For CCD, reading \((\mathcal C,F)\) with first functor the
+identity, assume finite limits also in \(\mathcal C\).
+Then take both limits componentwise, using preservation by \(F\).
+Otherwise take \(F\) from the terminal category to the top of
+the poset \(a<c>b\). This preserves finite limits as defined
+on p.~35, yet the comma category is the poset, lacking
+\(a\times b\). For LIMISO use Proposition~1.7.12 on p.~35,
+whose INFSET reference belongs on p.~38. In REPLIM use SETC
+and LFC, since both sides identify with cones from the
+representing object.
+
+The density exercise in \cite[Exercise FCR, pp.~44--45]{f312BW}
+uses the diagram of representables in
+\(\mathrm{Func}(\mathcal C^{\mathrm{op}},\mathrm{Set})\).
+The opposite is missing in the hint. A cocone to a presheaf
+\(G\) chooses, by Yoneda, a value in \(G(C)\) for every
+\(c\in F(C)\), compatible with restriction. This gives
+exactly a natural transformation \(F\to G\), proving the claim.
+In (1.14) on p.~45 use \(f:B\to A\), both vertical arrows
+down and both horizontal arrows to the right. Then applying
+\(g\) after a homomorphism and precomposing by \(Ff\) corresponds
+to applying \(Ug\) after its transpose and precomposing by \(f\).
+
+In Barr and Wells \cite[\S\S1.9.4--7, pp.~47--48]{f312BW},
+representing \(\mathrm{Hom}(L(-),B)\) gives a \emph{right}
+adjoint to \(L\) with counit \(\epsilon_B\).
+Theorem~1.9.5(b) says left. The functor from the terminal
+category to the chain \(0<1\) choosing \(0\) satisfies the
+hypothesis but admits no left adjoint, since \(1\) has no arrow to
+\(0\). In Theorem~1.9.6(a) form the first hom-set in
+\(\mathcal A\), and in (b) take domain \(\mathcal A^{\mathrm{op}}\)
+for the represented functor. In both parts the object choices
+and representing bijections must be fixed for literal uniqueness.
+For a terminal parameter category the indiscrete groupoid on two
+objects admits two distinct constant functors, each adjoint on
+either side to the identity. With representing choices fixed,
+Yoneda gives the arrow action as in (1.15), with composite
+\(L(f',g')\circ L(f,g)=L(f'\circ f,g\circ g')\).
+In the proof of Proposition~1.9.7 the last two arrows in prose
+have targets \(B,RB\) as in the following display. The proof
+and the application of Theorem~1.9.5(a) stand.
+
+In \cite[\S1.9.10, p.~51]{f312BW}, for \(g:FD\to C\)
+read \(Gg\circ\mu_D:TD\to GC\), since \(GFD\) is only the
+intermediate object. The next line has the correct codomain.
+The writer of the section on Wall's problem found this slip.
+On p.~47 replace the five references to Exercise~1.9.11 by
+references to the named exercises on free objects on pp.~51--52.
+In Exercise ADJCAT(ii) on p.~52 a zigzag from \(x_0\) to \(x_n\)
+needs arrows indexed from \(0\) through \(n-1\).
+These index corrections do not affect the results used here.
+
+In \cite[Exercise REFL(c), p.~54]{f312BW}, for a reflective
+inclusion \(I\) with reflector \(L\), the printed test omits the
+object \(C\) and confuses the counit \(LI\to1\) with a map out of
+\(IL\). The counit is always invertible, even for abelianization
+with \(C=S_3\) outside the image. Instead test bijectivity of
+\(\mathrm{Hom}(ILA,C)\to\mathrm{Hom}(A,C)\) by precomposition
+with each unit \(\eta_A\). Necessity is adjunction. At \(A=C\)
+write \(r\eta_C=1\). Then \(\eta_C r=1\) by uniqueness of the
+factorization through \(\eta_C\) into \(ILC\).
+
+In \cite[\S1.10.2, pp.~55--56, Thm.~4.4.4, p.~135
+and Exercise FILT, p.~143]{f312BW}, require a nonempty index,
+use paths as on p.~55 for the diagram criterion, and take
+\emph{finite} limits in the commutation assertion. An empty
+colimit fails to preserve the terminal set. Even for
+\(A_j=\{0,\dots,j\}\) under inclusions, the sequence \(i\mapsto i\)
+in \((\operatorname{colim} A_j)^{\mathbb N}\) lies in no
+\(A_j^{\mathbb N}\).
+
+The writer of the section on Wall's problem also supplied the
+following check on the arrow criterion of p.~135. Use an index
+graph as in \cite[\S1.7.2, p.~30]{f312BW} on \(A,B,T\)
+with arrows \(A\to B\to T\), \(A\to T\), and identity loops.
+Take singletons at \(A,B\) and \(\{0,1\}\) at \(T\), with
+the direct arrow selecting zero and the arrow out of \(B\)
+selecting one. Both printed arrow tests hold. The colimit has
+one element, whereas squaring the diagram gives three colimit
+elements, since only the diagonal entries at \(T\) are identified.
+The arrow relation of FILT(i) even fails transitivity, as the
+element at \(A\) is related to that at \(B\) and the latter
+to one, but the first is not related to one. The path test
+rejects this triangle. The proof here uses ordinary nonempty
+filtered categories, where the finite-limit argument holds.
+
+In \cite[\S3.2, p.~14]{f312Mal} the equivalence between the conjunction of (a) and (b)
+and the pair of lifting-class equalities is read with
+the factorization condition (c) in force. Indeed, factoring a
+map with the left lifting property and lifting against its
+right factor exhibits the map as a retract of the left factor.
+The dual argument works on the right, and the converse follows
+from retract closure of lifting classes. Without (c), taking
+both classes to consist of isomorphisms in sets satisfies
+(a) and (b), although every map lifts against every isomorphism.
+Proposition~3.5 supplies (c) here.
+
+In \cite[Prop.~5.2.3, p.~76]{f312Henry} the filtration reaches
+\(\Lambda^n_k\) at \(X_n\). The printed \(X_{n-1}\) misses
+the allowed facets. At \(n=2\), for example, it gives one vertex
+instead of two edges.
+
+In Henry's Proposition~5.2.9 on p.~80 use
+\(a:\partial\Delta_n\to X\) for the attaching map. The proof
+then uses a relative cylinder on \(\Delta_n\) under its boundary
+before giving that cylinder. Moreover the filler
+\(b:\Delta_n\to Z\) must project to the relative homotopy
+class of the newly attached cell for the collapse of \(IX^+\)
+to exist. Existence of a filler alone does not ensure this.
+Take \(X=\Delta_0\), \(IX=\Delta_1\), and attach a loop to \(X\).
+Then \(Z\) realizes to an interval with a loop on its second end.
+A constant edge at the first end supplies a filler, using a horn
+retraction in dimension one. It projects to a constant loop.
+The attached edge projects to a loop of degree one. They cannot
+be joined by the required relative homotopy
+\cite[Thm.~1.7, p.~29]{f321H}.
+Lemma~\ref{f312:prism} supplies the cylinder and chooses the
+relative class together. The conclusion stands.
+
+In \cite[Thm.~5.2.10, p.~81]{f312Henry} the boundary of the
+ordinary \(n\)-simplex realizes to \(S^{n-1}\) for \(n>0\),
+as seen by projecting radially from the barycentre. In the proof
+of Proposition~5.2.11 on that page, lifting through trivial
+fibrations alone would be insufficient. The given map is a
+fibration and lifts the required factorizations by
+Definition~4.1.1 and Proposition~4.1.4(3) on pp.~54--55.
+Both conclusions stand.
+
+In \cite[Lem.~5.2.7, p.~79]{f312Henry} the passage to a
+semi-simplicial set forgets degeneracies and retains the faces.
+More substantially, Proposition~\ref{f312:underived} refutes
+the underived clause of \cite[\S2.8, p.~13]{f312Mal}. It
+also limits the identification in \cite[Cor.~5.3.13,
+p.~87]{f312Henry} to the derived assertion. The writer of
+the section on Wall's problem checked the circle counterexample
+separately by computing its homotopy groups and gave the
+generalization in Lemma~\ref{f312:units}.
+
+For the six lesson source lists in \cite{f312Course}, the
+corresponding sections in \cite{f312O} are respectively
+\S2.1, \S\S2.2--2.3, \S\S3.1--3.3, \S\S3.4--3.5,
+\S4 and \S5. The printed first section numbers are one too
+small throughout.
+
+
+The arity issue in \cite[Lem.~4.12, pp.~29--30]{f312Ara}
+occurs already at \(n=4,i=0,j=2\). A parallel pair of
+one-dimensional operations on two 3-globes has arity of
+height three, too large for a 2-cell filler by \S2.3.
+Lemma~\ref{f312:division} uses pairs of 1-globes at that
+step. In \(D_j^-\) project \(T_j\) onto its target face
+so the correction is composable. In the definition of \(L\)
+on p.~28 drop the extra argument \(G\) inside the hom-set.
+In step 3 read \(S_j(u',u)\) and start the recursion after
+the base case, at \(j>i+2\). In step 5 the last two factors
+also require top-level translation in the groupoid. The equation
+\(\overline L\,\overline K=1\) initially makes \(\overline K\)
+a right inverse. In Corollary 4.14 on p.~33 use conjugation
+for \(n=1\), where \(k_1^{n-1}\) is undefined.
+
+
+In the proof of \cite[Prop.~5.3.7, p.~84]{f312Henry} the generated
+weak equivalences are those of a pre-cylinder category.
+Closure under retracts is absent from the axioms in Definition~3.1.1
+on p.~39. The writer of the section on affine spaces pointed
+this out and supplied the argument in
+Corollary~\ref{f312:compare}. The finite relative cylinders
+of Proposition~5.3.6 suffice. Both legs belong to the generated
+class, allowing cancellation at the two ends of a homotopy
+from a split idempotent to the identity.
+
+After Theorem~4.3 of \cite[lesson 1]{f312Course} the assertion
+on colimits needs the qualification \emph{in general}. Coproducts
+are computed on cells. In a tuple in a pointwise disjoint union
+the matching faces force the same summand along the whole
+string, so that union is already a model. The extra unit on
+the vertex of \(F(d_0)\) illustrates the free functor but
+does not test a colimit of models. For an actual failure, glue
+two copies of \(D_1\) at the target of the first and the source of
+the second by a pushout over \(D_0\). Free models retain precisely
+the given vertices. Indeed maps from \(F(K)\) into the model with
+vertex set \(A\) and a unique filler on every positive-dimensional
+boundary are arbitrary maps \(K_0\to A\), and also arbitrary
+maps \(F(K)_0\to A\), naturally in \(A\). Thus the pointwise
+pushout has three vertices and no edge between the outer two.
+The model pushout contains a composite of the two generating
+edges between those vertices.

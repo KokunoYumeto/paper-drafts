@@ -18,6 +18,8 @@ Texts of 1 December 2026 that are not prepared for posting yet.
 |---|---|
 | [A leakage inequality for Hankel transforms (note)](further/a_leakage_inequality_for_hankel_transforms_note) | 5 |
 | [Linearization (note)](further/linearization_note) | 3 |
+| [Open mathematics courses, paper A: small Cohen-Macaulay modules and Anghel's bound, Lipman's question, affine modifications, Griffiths positivity, and four more studies](further/open_courses_paper_a) | 170 |
+| [Open mathematics courses, paper B: a two-generator torsion-free hyperbolic group with no nontrivial sofic images, and eight more studies](further/open_courses_paper_b) | 184 |
 
 ## Posted on Hexagon
 

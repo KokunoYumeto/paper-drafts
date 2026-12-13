@@ -1,0 +1,1195 @@
+\section{Donaldson's question and the two symplectic cones}
+
+We use the Hodge decomposition of Dr\u{a}ghici, Li and Zhang,
+separation by positive currents and an estimate on pairs of complex lines.
+Let \(X\) be a closed smooth four-manifold and \(J\) a smooth
+almost complex structure. A closed two-form tames \(J\) if
+\(\omega(v,Jv)>0\) for \(v\ne0\), which implies nondegeneracy.
+It is compatible if also \(J^*\omega=\omega\), where \(J^*\) acts
+on both slots. Donaldson \cite[\S5.2, Question~2, p.~12]{f342don}
+asked whether the existence of a tamer implies that of a compatible
+form. The question concerns the same \(J\) throughout.
+His Conjecture~1 on the same page asks for estimates in a
+prescribed-volume problem.
+
+Give \(X\) its complex orientation. Let \(\mathcal K^t_J,\mathcal K^c_J\)
+be the two cones of represented classes, following Li and Zhang
+\cite[Definition~1.1, p.~1]{f342lza}. Put
+\[
+ H^-_J=\{[\beta]:d\beta=0,\ J^*\beta=-\beta\},\qquad
+ V=(H^-_J)^\perp,\qquad C=\mathcal K^t_J\cap V,
+\]
+with orthogonality for the intersection pairing on \(H^2(X;\mathbb R)\).
+By Dr\u{a}ghici, Li and Zhang
+\cite[Theorem~2.3 and Lemma~2.6, pp.~3--6]{f342dlz},
+\(H^-_J\) is positive definite, and the invariant classes
+are precisely \(V\). Indeed, invariant and anti-invariant forms
+wedge to zero, and their classes span cohomology. A compatible
+form wedges strictly positively with any tamer, as is seen in a
+unitary frame for the compatible form by adding the two positive
+diagonal entries of the tamer.
+
+For complex surfaces the existence equivalence appears in
+Li and Zhang \cite[Theorem~1.5, p.~4]{f342lza}. For tamed
+structures on the product of two spheres and the one-point blowup
+of the projective plane, and for further blowups with disjoint
+exceptional curves, see their
+\cite[Theorems~1.2--1.3, p.~2]{f342rational}.
+Tan, Wang, Zhou and Zhu \cite[Theorem~1.1 and Corollary~1.3,
+p.~3]{f342twzz} state existence under
+\(\dim H^-_J=b^+-1\) and class preservation for \(b^+=1\).
+Wang, Wang and Zhu \cite[Theorem~4.3, p.~3]{f342wwz}
+work modulo the image of their operator. Lin and Zhou
+\cite[Theorem~1.1, p.~1]{f342lin} concern the range of an
+operator on functions. In Wang, Zhang, Zheng and Zhu
+\cite[Theorem~1.1, p.~1 and Corollary~1.3, p.~3]{f342wzzz}
+the main equation starts from an almost K\"ahler structure.
+The proposed choice of a compatible form in their corollary
+needs a correction, given in the appendix. Our argument uses
+none of those special-case proofs.
+\subsection{Separation and a Hodge lift}
+
+We prove the following results of OpenAI
+\cite[Theorems~1.1--1.2 and Corollary~1.3, pp.~1--2]{f342oai}.
+The proof below uses a finite-rank correction of the ordinary
+Hodge splitting, and obtains the transverse estimate directly from
+a radial identity at every centre. We include the tangent-plane
+description separately.
+
+Fix a Hermitian metric \(g\) with fundamental form \(F=g(J\cdot,\cdot)\).
+Use the metric to identify forms and multivectors. If
+\(\ell=v\wedge Jv\) with \(|v|=1\), write \(L_\ell\) for the corresponding
+oriented plane and call \(\ell\) a line. In a unitary frame
+\[
+ |\ell|=1,\quad \ell^+=F/2,\quad
+ R=(1-J^*)/2,\qquad
+ \Lambda^+_g=\mathbb R F\oplus\operatorname{im}R .
+\]
+Here \(+\) denotes self-duality, and \(R\) is orthogonal projection
+onto the anti-invariant forms. A two-current \(T\) acts on smooth
+two-forms. Closedness means \(T(d\eta)=0\), equivalently \(d(*T)=0\)
+in distributions using the \(L^2\) convention. Its class \(c(T)\)
+is represented by the harmonic part of \(*T\), so
+\(T(\alpha)=c(T)\cdot[\alpha]\) on closed forms. Positivity means
+\(P(\alpha)\ge0\) whenever \(\alpha(\ell)\ge0\) on all lines.
+In particular \(RP=0\).
+
+\begin{lemma}[Lift and separation]\label{f342:lift}
+There is a linear order-zero pseudodifferential lift \(B\) from anti-invariant forms to closed forms with \(RB=1\). It fixes harmonic anti-invariant forms and \(1-BR\) preserves exactness. If a class \(a\in V\) has no compatible representative, there is a nonzero positive \(P\) such that \(T=P+Q\) is closed, \(Q=-PBR\) is anti-invariant in \(H^{-3}\), \(c(T)\in V\) and \(a\cdot c(T)\le0\). In particular one may take \(a=0\), and if there is no compatible form anywhere one may impose \(c(T)=0\). A class \(b\) is taming if and only if \(b\cdot c(N)>0\) for every nonzero closed positive \(N\).
+\end{lemma}
+\begin{proof}
+Use harmonic projection \(H\) and the Green inverse \(G\) of
+\(\Delta=dd^*+d^*d\), zero on the kernel. We use Melrose
+\cite[Proposition~6.4 and Theorems~6.3--6.4, pp.~162--168]{f342mel}
+for elliptic inverses and Hodge theory. The Hodge observation
+in \cite[Lemma~2.4, p.~4]{f342dlz} is that for self-dual \(u\)
+the exact and coexact parts are interchanged by the star, so
+\((2dd^*G+H)u\) is closed with self-dual part \(u\).
+Take a basis \(h_i\) of the harmonic self-dual space orthogonal
+to the harmonic anti-invariant subspace, meaning its complement
+within the harmonic self-dual space. The functions
+\(f_i=\langle h_i,F\rangle\) are independent since a vanishing
+combination makes the corresponding combination of \(h_i\)
+anti-invariant. This is the finite-dimensional space used in
+\cite[Proposition~2.1, pp.~3--4]{f342dz}. Given \(R\beta=\beta\),
+solve by its Gram matrix for \(f\in\operatorname{span}\{f_i\}\)
+making \(u=\beta+fF\) orthogonal to the \(h_i\). Then
+\[
+ B\beta=(2dd^*G+H)u.
+\]
+The correction is smoothing, \(Hu\) is the harmonic anti-invariant
+projection of \(\beta\), and the asserted lift properties follow.
+In particular \(HR\alpha\) need not vanish for exact \(\alpha\),
+but the harmonic anti-invariant projection of \(R\alpha\) vanishes.
+For comparison, one can take \(B=dd^*G_L+H_L\) with \(L=Rdd^*\) on
+\(\operatorname{im}R\), as in \cite[Lemma~2.1, p.~4]{f342oai}.
+For this operator of Lejmi \cite[proof of Theorem~1, p.~760]{f342lej},
+the positive symbol is \(|\xi|^2/2\) times the identity, by projecting
+\(\xi\wedge\iota_\xi\) to self-dual forms. Its kernel is the same
+harmonic anti-invariant space since \(d^*\beta=0\) suffices on
+self-dual forms.
+
+For the cone of lines this is Sullivan’s approach by transverse forms and structure cycles \cite[Theorem~I.7 and Proposition~I.8, pp.~4--5]{f342sul}.
+In the uniform norm on smooth invariant forms, separate the affine
+space representing \(a\) from the open positive cone by
+\cite[Theorem~7.6, p.~51]{f342hb}. The space is nonempty by the
+type decomposition. The separating functional \(P\), oriented
+nonnegative on the cone by scaling, annihilates exact invariant
+forms and is nonpositive on the affine space. Extend by \(1-R\).
+It is positive by adding \(\varepsilon F\) and passing to the limit.
+Normalize \(P(F)=1\), possible since \(F\) is interior. Thus
+\[
+ P(\alpha)=\int\alpha_x(\ell)\,d\lambda(x,\ell),
+ \qquad \mu=\pi_*\lambda ,
+\]
+where \(\lambda\) is a positive measure on the compact bundle of
+lines with projection \(\pi\). Indeed, \(P\) induces a functional
+on line evaluations with norm one, by comparison with constants.
+A norm-preserving extension to the continuous functions
+\cite[Theorem~6.6, p.~46]{f342hb} is positive because it takes
+one to one. Apply Riesz representation in charts with a partition
+of unity \cite[Theorem~5.9, p.~129]{f342kin}. The representation
+works with the corresponding mass for every positive current.
+
+Now \(P(1-BR)\) annihilates exact forms, agrees with \(P\) on
+invariant forms and annihilates harmonic anti-invariant forms.
+The \(H^{-3}\) assertion follows by duality from boundedness of
+\(BR\) on \(H^3\) and the embedding into \(C^0\)
+\cite[Propositions~6.7--6.9, pp.~169--171]{f342mel}, the latter
+also immediate in charts by Fourier inversion and integrability of
+\((1+|\xi|^2)^{-3}\).
+Separating instead the whole linear space of closed invariant
+forms gives \(c(T)=0\), since \(1-BR\) sends closed forms there.
+Finally, separating the affine space representing \(b\) in
+\emph{all} forms proves the last assertion directly. Its direction
+space is the full exact space, and the converse follows by integration
+on lines.
+\end{proof}
+\subsection{Quadratic mass and the anti-invariant term}
+
+For the next estimates assume only
+\[
+ P\text{ positive},\qquad RQ=Q\in H^{-3},\qquad
+ T=P+Q\text{ closed}.
+\]
+Thus \(P\) vanishes on exact invariant forms. Write \(\mu,\lambda\)
+for its measures as above. Constants in estimates can depend on
+these data. Distance is denoted by \(d(x,y)\), and \(\tau\) denotes
+parallel transport from \(y\) to \(x\) on a fixed normal neighbourhood.
+The estimates in this subsection correspond to
+\cite[Sections~3--4 and Proposition~8.4]{f342oai}.
+
+\begin{lemma}[Quadratic mass]\label{f342:growth}
+One has \(\mu(B_s(x))\le C s^2\) uniformly in \(x,s\).
+\end{lemma}
+\begin{proof}
+Set \(d^c_Ju=-du\circ J\) and \(D=(1-BR)dd^c_J\).
+The Hessian terms in \(dd^c_J\) are invariant by symmetry of
+second derivatives, so \(Rdd^c_J\) is first order.
+Use geodesic normal coordinates \(z\) centred at \(x\), let
+\(t=|z|\), and take \(u_s=\log\sqrt{s^2+t^2}\),
+\(h_s=\sqrt{s^2+t^2}\), multiplied by the same fixed smooth cutoff
+equal to one near zero and supported inside the chart. With
+\(a=s+t\) small,
+\[
+ |BRdd^c_Ju_s|\le C/a,\qquad
+ |BRdd^c_Jh_s|\le C(1+|\log a|).
+\]
+Here are details. In coordinates an order-zero operator has smooth
+off-diagonal kernel, locally a symbol formula up to a smooth term
+\cite[Definition~6.2 and Proposition~6.1, pp.~157--159]{f342mel}.
+On a smooth dyadic frequency annulus \(|\xi|\sim 2^k\), \(k\ge0\),
+rescale \(\xi\) by \(2^k\). Symbol bounds make the rescaled amplitude
+uniformly smooth, so integration by parts gives kernel bounded by
+\(C2^{4k}(1+2^k d)^{-6}\). Summation gives \(C d^{-4}\), including
+the smooth low frequencies on a bounded patch. Also, a bump
+supported in a ball of radius \(a\le1\) with derivatives through
+six of size \(C_j Ma^{-j}\) contributes at most \(CM\).
+Its Fourier transform is bounded by
+\(CM a^4(1+a|\xi|)^{-6}\), integrable with norm \(O(M)\).
+These local arguments apply in fixed charts from a finite cover.
+
+Derivatives of order \(j\) of the two inputs to \(B\) are bounded
+respectively by \(C_j a^{-1-j}\) and \(C_j a^{-j}\).
+Cut off to a ball of radius \(a/4\) about the evaluation point,
+using a scaled bump equal to one on the half ball. This gives
+contributions \(O(a^{-1})\) and \(O(1)\). On the rest within \(4a\)
+of \(x\), multiply the \(O(a^{-4})\) kernel bound by the respective
+\(L^1\) bounds \(O(a^3),O(a^4)\). Each further dyadic shell of
+radius \(\rho\) contributes \(O(1/\rho),O(1)\). This proves both
+estimates and uniform boundedness outside any fixed inner ball.
+
+Freeze \(J\) at the origin. On a Euclidean unit complex line
+the Hessian traces are bounded below by
+\(2s^2/(s^2+t^2)^2\) and \(1/\sqrt{s^2+t^2}\), respectively,
+by summing the radial and tangential eigenvalues. Restoring \(J\)
+and a metric unit vector costs \(O(1/a)\) and \(O(1)\), by the
+\(O(t)\) change in the Hessian coefficients and bounded first
+derivatives of \(J\) multiplying the gradient. Hence for a fixed
+large \(A\), near zero the positive \(A/a\) term absorbs the
+first error and the logarithmic loss. Uniformly on lines,
+\[
+ D(u_s+A h_s)(\ell)\ge c s^{-2}\mathbf 1_{B_s(x)}-C.
+\]
+Integrating the exact invariant left side against \(P\) proves
+the lemma.
+\end{proof}
+
+Set \(S_r=(1+r^2\Delta)^{-3}\) for \(0<r<1\). We use the elementary
+spectral calculus of the Hodge Laplacian. Indeed, the inverse of
+\(1+\Delta\) is compact by ellipticity and compactness of the positive
+Sobolev embedding into \(L^2\) (truncate the Fourier series of
+localized sections on coordinate cubes extended periodically).
+Its orthonormal eigenbasis \cite[Theorem~3.4, pp.~89--90]{f342mels}
+consists of smooth sections by elliptic regularity.
+The graph norms of \((1+\Delta)^m\) are equivalent to \(H^{2m}\)
+norms by elliptic inversion. For \(H^3\) use the \(H^1\) norm of
+\((1+\Delta)u\), since
+\(\|w\|^2+\|dw\|^2+\|d^*w\|^2\) is equivalent to the squared \(H^1\)
+norm by ellipticity of \(d+d^*\). We write \(\|\ \|\) for \(L^2\).
+Consequently \(S_r:H^{-3}\to H^3\), and \(S_r\) commutes with
+\(d,d^*,*\) by their intertwining of eigenspaces. For closed
+distributions \(D_1,D_2\) with \(S_rD_i\in L^2\),
+\[
+ \langle S_rD_1,*S_rD_2\rangle=c(D_1)\cdot c(D_2).
+\]
+Indeed \(*S_rD_i\) is closed with unchanged harmonic part and the
+positive-eigenvalue components are exact.
+
+\begin{lemma}[Resolvent estimates]\label{f342:kernel}
+For every fixed \(N\) the kernel of \(S_r^2\) is \(p_r\tau+E_r\), where \(p_r\ge0\) vanishes off the normal neighbourhood,
+\[
+ p_r\ge c r^{-4}\ (d<r),\qquad p_r+r^{-2}|E_r|\le C_N r^{-4}(1+d/r)^{-N}
+\]
+for small \(r\). For any smooth orthogonal projection \(\Pi\) and a distribution \(W\) with \(S_r W\in L^2\) and \(\Pi W=0\), \(\|\Pi S_r W\|\le Cr\|S_r W\|\).
+\end{lemma}
+\begin{proof}
+Use the heat operator \(K_t=e^{-t\Delta}\).
+In a normal frame \(d+d^*=\sum_i(e^i\wedge-\iota_{e_i})\nabla_{e_i}\).
+The Clifford relations leave the connection Laplacian plus
+commutators of covariant derivatives of order zero upon squaring.
+Thus the local heat construction of Driver
+\cite[Theorem~61.4 and Corollary~61.6, p.~1151]{f342dr}
+applies with heat time \(2t\). Explicitly the approximate kernel is
+\[
+ \chi(d)(4\pi t)^{-2} e^{-d^2/(4t)}
+ \left(j^{-1/2}\tau+\sum_{i=1}^m t^i a_i(x,y)\right),
+\]
+with smooth coefficients, \(j\) the normal volume density,
+\(0\le\chi\le1\) a normal cutoff equal to one near zero.
+For clarity, the transport recursion along the geodesic
+\(\gamma\) from \(y\) to \(x\) sets \(a_0=j^{-1/2}\tau\) and
+\[
+ a_i(x,y)=-a_0(x,y)\int_0^1 v^{i-1}
+  (a_0^{-1}\Delta_x a_{i-1})(\gamma(v),y)\,dv .
+\]
+Applying \(\partial_t+\Delta_x\), the Gaussian derivatives leave
+\(i+\nabla_{t_0\partial_{t_0}}+\tfrac12 t_0\partial_{t_0}\log j\)
+on \(a_i\) at order \(t^{i-1}\) inside the Gaussian factor,
+with \(t_0=d(x,y)\). Thus only \(t^m\Delta_x a_m\) and exponentially
+small cutoff errors remain. The residual is \(O(t^{m-2-k/2})\)
+in \(C^k\). Initial data are correct by Gaussian scaling.
+Integrate the residual at time \(s\) against \(K_{t-s}\) in the
+first variable for \(0<s<t\), by variation of constants on each
+eigenspace. The resulting difference from \(K_t\) is \(O(t^M)\)
+in any fixed \(C^k\) norm for arbitrary \(M\) by taking \(m\)
+large, since \(K_{t-s}\) is uniformly bounded in even Sobolev
+norms and \(H^b\hookrightarrow C^k\) for \(b>k+2\) by Fourier
+inversion. At \(t\ge1\) fixed derivatives are uniformly bounded
+by placing \(K_{1/2}\) on both sides of the \(L^2\) contraction.
+
+Integrate this expansion at \(t=r^2u\) against \(u^5e^{-u}/5!\),
+which gives \(S_r^2\) on eigenvectors. The leading term defines
+\(p_r\tau\), with lower bound from \(1\le u\le2\). The next
+terms gain \(r^2\). Polynomial decay in \(d/r\) to every order
+follows by absorbing powers of \(d/(r\sqrt u)\) into the Gaussian
+and powers of \(\sqrt u\) into the weight. Arbitrarily high-order
+errors and the tail \(u\ge r^{-2}\) satisfy the same bounds by
+compactness.
+
+For \(S_r\) instead use \(u^2 e^{-u}/2\). The heat kernel
+derivatives of order \(k\) have absolute integrals in either
+variable \(O(1+t^{-k/2})\), by Gaussian scaling. Weighted
+Cauchy--Schwarz followed by integration therefore gives
+\(\|\nabla^k S_r\|_{2\to2}\le C r^{-k}\) through \(k=5\).
+For \(U=S_rW\),
+\[
+ \Pi U=S_r[(1+r^2\Delta)^3,\Pi]U .
+\]
+The adjoint operator on the right is a sum of differential
+operators of order at most \(2i-1\) applied to \(S_r\), multiplied
+by \(r^{2i}\), \(1\le i\le3\), since the top symbol is scalar.
+This gives the claimed factor \(r\), including for distributional
+input by duality.
+\end{proof}
+\begin{proposition}[Angular and residual estimates]\label{f342:angle}
+The anti-invariant term \(Q\) belongs to \(L^2\), and
+\[
+ I_r=\int_{d<r}|\ell-\tau m|^2\,d\lambda(x,\ell)d\lambda(y,m)=O(r^4).
+\]
+For positive currents \(A,A'\) with quadratically bounded
+trace measures \(\nu,\nu'\), \(\langle S_r A,*S_rQ\rangle\)
+tends to zero. If \(s^{-2}\nu'(B_s(x))\to0\) at \(\nu'\)-almost
+every \(x\), then \(\liminf_{r\downarrow0}\langle S_r A,*S_r A'\rangle\ge0\).
+\end{proposition}
+\begin{proof}
+For lines at \(x,y\), respectively, self-dual projection gives
+\[
+ \langle\ell,*\tau m\rangle=
+ \tfrac12|\ell-\tau m|^2-\tfrac14|F_x-\tau F_y|^2 .
+\]
+The second term is \(O(d^2)\). With \(\lambda_A,\lambda_{A'}\)
+the lift measures, set
+\(J_r(\nu,\nu')=r^{-2}\int(1+d/r)^{-6}\,d\nu\,d\nu'\).
+By Lemma~\ref{f342:kernel} and self-adjointness,
+\[
+ \langle S_r A,*S_r A'\rangle\ge
+ c r^{-4}\int_{d<r}|\ell-\tau m|^2\,d\lambda_A d\lambda_{A'}
+ -C J_r(\nu,\nu').
+\]
+Here the kernel bound with \(N=8\) absorbs \(d^2\), and the
+continuous kernel acts directly on measures.
+The inner ball and dyadic shells \(d\sim 2^j r\) give \(J_r=O(1)\),
+with shell bounds \(C2^{-4j}\). Taking absolute kernel values for
+the unstarred self-pair gives \(\|S_r A\|\le C/r\).
+Since star preserves both type summands, Lemma~\ref{f342:kernel}
+applied to \(A,W\) with \(RW=W\) gives
+\[
+ |\langle S_r A,*S_r W\rangle|\le
+ Cr\|S_r A\|\|S_r W\|\le C\|S_r W\|.
+\]
+Apply these bounds to the regularized square of \(T\), using
+\(*Q=Q\). Thus
+\[
+ c(T)^2\ge c r^{-4}I_r+\|S_rQ\|^2-C\|S_rQ\|-C.
+\]
+Both asserted bounds follow, taking \(r\downarrow0\) on finite
+sets of Fourier coefficients of \(Q\). For smooth anti-invariant
+\(W\), \(A(S_r^2W)\to A(W)=0\) by smooth convergence. Approximate
+\(Q\) in \(L^2\) by such \(W\) and use the preceding cross-term
+bound and contraction.
+
+Finally, under the zero-density hypothesis on \(\nu'\),
+\(\int\nu'(B_{2s}(x))\,d\nu'(x)=o(s^2)\) by domination.
+Cover by radius-\(s\) balls \(B_i\) centred at a maximal
+\(s\)-separated set. The \(2B_i\) have bounded overlap by disjointness
+of the half balls and volume comparison in local charts. Hence
+\(\sum\nu'(B_i)^2=o(s^2)\) by the integral just estimated, and
+\(\sum\nu(2B_i)^2=O(s^2)\) by quadratic growth. Cauchy--Schwarz
+gives
+\[
+ (\nu'\times\nu)\{d<s\}\le\sum_i\nu'(B_i)\nu(2B_i)=o(s^2).
+\]
+The summable shell bounds imply \(J_r(\nu,\nu')\to0\), as required.
+\end{proof}
+\subsection{Restriction by the density}
+
+This step concerns \(P+Q\), with no separate closedness assumed on
+either summand. Elkhadhra and Khemiri Mimouni
+\cite[Proposition~1 and Corollary~2, p.~755]{f342ekm}
+use radial comparison for positive plurisubharmonic currents.
+We keep the positive term in the radial identity of OpenAI
+\cite[Lemma~5.2, pp.~11--12]{f342oai}. It gives a summable estimate
+for the transverse moment of \cite[Lemma~5.3]{f342oai}.
+For nearby points write \(z_x(y)=\exp_x^{-1}(y)\).
+
+\begin{lemma}[Integrated transverse bound]\label{f342:radial}
+At each \(p\) the density \(\theta(p)=\lim_{s\downarrow0}s^{-2}\mu(B_s(p))\) exists and is finite. For sufficiently small fixed \(\rho\),
+\[
+ \sup_{p\in X}\int_{0<d(x,p)<\rho}
+ \frac{|\operatorname{pr}_{L_\ell^\perp}z_x(p)|^2}{d(x,p)^4}\,
+ d\lambda(x,\ell)<\infty .
+\]
+In particular, setting
+\[
+ N_r=\int_{d(x,y)<r}
+ \frac{|\operatorname{pr}_{L_\ell^\perp} z_x(y)|^2}{r^2}\,
+ d\lambda(x,\ell)d\mu(y),
+\]
+one has \(N_r=o(r^2)\) and \(\int_0^\rho N_r\,dr/r^3<\infty\).
+\end{lemma}
+\begin{proof}
+The measure \(\sigma=\mu+|Q|dV_g\) has quadratic growth by
+Cauchy--Schwarz and Proposition~\ref{f342:angle}. In normal
+coordinates at \(p\), freeze \(J_0=J(p), F_0=F(p)\) as constant
+tensors and write \(t=d(x,p)\). At radii whose spheres are
+\(\sigma\)-null put \(b(s)=s^{-2}T(\mathbf 1_{B_s} F_0)\), so
+\(b(s)=s^{-2}\mu(B_s)+O(s)\) since \(Q(F)=0\) pointwise almost
+everywhere. For two such radii \(r<s\) one has
+\[
+ b(s)-b(r)=\tfrac12 T(\mathbf 1_{r<t<s} dd^c_{J_0}\log t).
+\]
+Indeed replace \(\log t\) inside \(t<a\) by
+\(\log a+(t^2-a^2)/(2a^2)\), first at \(a=r\) and then at \(a=s\).
+The difference is compactly supported and \(C^{1,1}\).
+Mollify and use closure, passing to the limit by the uniform
+Hessian bound for fixed \(r,s\) and convergence off the two spheres.
+Since \(dd^c_{J_0}(t^2/2)=2F_0\), this gives the stated identity.
+
+The Hessian of \(\log t\) is \(t^{-2}I-2t^{-4}zz^{\mathsf T}\)
+for \(z=z_p(x)\). Its trace on a constant complex line is twice
+the squared normal displacement divided by \(t^4\).
+The fixed form \(dd^c_{J_0}\log t\) has size \(O(t^{-2})\)
+and is invariant for \(J_0\). At \(x\) on an actual line \(\ell\)
+its value is therefore
+\[
+ 2t^{-4}|\operatorname{pr}_{L_\ell^\perp} z_x(p)|^2+O(t^{-1}).
+\]
+Indeed one can transport a generating unit vector back to \(p\)
+and replace the transported \(J(x)\) by \(J_0\) at cost \(O(t)\)
+in the bivector. Parallel and coordinate frames differ by \(O(t^2)\)
+by the normal-coordinate connection estimate, and transport takes
+\(z\) to \(-z_x(p)\). The anti-invariant part of the test form
+is \(O(t^{-1})\) for the same reason. Integrating all errors costs
+\(O(s)\) since \(\int_{0<t<s}t^{-1}d\sigma=O(s)\) by inward
+dyadic summation.
+
+The nonnegative integral over \(r<t<s\) in the lemma thus differs
+from \(b(s)-b(r)\) by \(O(s)\). Boundedness of \(b\) proves the
+uniform integral bound by taking \(s>\rho\) and decreasing \(r\)
+to zero. Also \(b(r)\le b(s)+Cs\) shows that the upper and lower
+limits at zero coincide. Arbitrary radii are squeezed between
+admissible ones of arbitrarily close relative size, since there
+are only countably many excluded radii at each centre.
+Finally \(r^{-2}N_r\) is bounded by the integral of the same
+nonnegative integrand over \(0<t<r\), averaged in \(p\) against
+\(\mu\), which tends to zero by integrability. For the integrated
+bound use \(\int_t^\rho r^{-5}dr\le1/(4t^4)\) and Tonelli.
+\end{proof}
+
+\begin{corollary}[Planar blowups]\label{f342:plane}
+At \(\mu\)-almost every \(p\) with \(\theta(p)>0\), the measures \(r^{-2}(z_p/r)_*\mu\) in a normal chart converge locally weakly to \(\theta(p)/\pi\) times area on a single complex line through zero.
+\end{corollary}
+\begin{proof}
+Write \(P=A\mu\) in a smooth frame. The coefficient density
+\(A\) exists since \(|P|\le\mu\), and it belongs almost everywhere
+to the convex hull of unit complex lines. Indeed its pairings with
+all constant covectors in a countable dense set are bounded by the
+pointwise support functions of these hulls. Use differentiation
+and local weak compactness \cite[Theorem~4.23, p.~103, Corollary~4.34,
+p.~110, and Theorem~5.15, p.~133]{f342kin}. At almost every \(p\),
+for fixed \(D>0\),
+\[
+ r^{-2}\int_{B_{Dr}(p)}|A(x)-A(p)|\,d\mu(x)\to0,
+\]
+by comparison with a containing coordinate ball and quadratic
+growth. Along any sequence tending to zero there is a subsequence
+with locally weak limit \(\nu\) of the stated rescalings, by
+the same growth. It has \(\nu(B_D)=\theta(p)D^2\) by squeezing
+between slightly smaller and larger balls with null boundary.
+
+In the same coordinates \(T\) rescales to the closed current
+\(A(p)\nu\), since
+\[ r^{-2}\int_{B_{Dr}}|Q|dV_g\le
+C_D\|Q\|_{L^2(B_{Dr})}\to0. \]
+Here pushing forward two-vectors
+by dilation already gives the factor \(r^{-2}\).
+Testing on functions times constant one-forms shows that \(\nu\)
+has zero distributional derivative in every direction in the image
+of the skew matrix \(A(p)\), hence is translation invariant there
+by differentiating translates. Rank four is impossible by the
+ball growth, since a translation-invariant measure on the full
+space is constant times volume (convolve with mollifiers).
+Rank zero is excluded by \(F_p(A(p))=1\). Diagonalizing the
+nonnegative Hermitian matrix of trace one therefore gives a
+unit line \(\ell_0=A(p)\).
+
+In local orthonormal frames the average of
+\(|\ell-\ell_0|^2=2-2\langle\ell,\ell_0\rangle\) on \(B_{Dr}\)
+with respect to \(r^{-2}\lambda\) now tends to zero.
+Thus in Lemma~\ref{f342:radial} on shrinking annuli with radii
+fixed multiples of \(r\), after scaling one may replace the line
+by \(\ell_0\), by uniform continuity there and this mean-square
+bound. The integrals tend to zero by integrability. Testing with
+compact cutoffs in the scaled annuli proves that \(\nu\) is supported
+on \(L_{\ell_0}\). Translation invariance on that plane gives
+the stated multiple of area. Every subsequential limit is the same.
+\end{proof}
+\begin{theorem}[Restriction to density levels]\label{f342:cut}
+For every bounded Borel function \(b:[0,\infty)\to\mathbb R\) with \(b(0)=0\), the current \(b(\theta)P\) is closed. In particular \(P_E=\mathbf 1_E P\) is closed for \(E=\{\theta>0\}\).
+\end{theorem}
+\begin{proof}
+Use the two derivative estimates of
+\cite[Theorem~5.1 and Section~6, pp.~10--16]{f342oai}.
+Take \(h\) smooth, nonnegative and decreasing on \([0,\infty)\),
+supported in \([0,1)\) with integral one. For small \(r\) put
+\[
+ f_r(x)=r^{-2}\int h(d(x,y)^2/r^2)\,d\mu(y),\qquad
+ M_r(x)=\mu(B_r(x)).
+\]
+Then \(f_r\) is smooth and bounded uniformly. Writing
+\(h(u)=\int_u^1-h'(v)\,dv\) for \(0\le u\le1\) gives \(f_r\to\theta\)
+everywhere by domination since \(-\int_0^1 vh'(v)\,dv=1\).
+Also \(\int M_r dV_g=O(r^4)\) by Fubini, so \(\theta=0\)
+volume-almost everywhere by Fatou. We have
+\[
+ \int |Q|r^{-3}M_r\,dV_g
+ \le \left(\int |Q|^2 r^{-2}M_r\,dV_g\right)^{1/2}
+      \left(\int r^{-4}M_r\,dV_g\right)^{1/2}=o(1).
+\]
+This handles \(Q\) against \(df_r\) since
+\(|df_r|\le Cr^{-3}M_r\).
+
+To show \(\int |df_r|_{L_\ell}\,d\lambda(x,\ell)\to0\), where
+the subscript denotes restriction of the covector to the plane,
+fix \((x,\ell)\) and choose normal coordinates \(z=z_x(y)\)
+with \(\ell=e_1\wedge e_2\). Set
+\(h_r(z)=h(|z|^2/r^2)\), \(\delta=|\ell-\tau m|\).
+First variation of geodesic energy
+\cite[Remark~61.2, p.~1150]{f342dr} gives the derivative of
+\(d(x,y)^2\) in the \(e_i\) direction as \(-2z_i\). Hence for
+\(i=1,2\),
+\[
+ df_r(x)e_i=-r^{-2}\int\partial_i h_r\,d\mu(y).
+\]
+Replace the integral by \(T((\partial_i h_r)\,dz_1\wedge dz_2)\),
+in the \(y\) variable. Indeed
+\((dz_1\wedge dz_2)(m)=1-\delta^2/2+O(r^2)\) inside \(B_r(x)\)
+by the frame estimate above. Thus after multiplication by \(r^{-2}\)
+and integration in \(\lambda(x,\ell)\) the absolute error is at most
+\[
+ Cr^{-3}(I_r+r^2\textstyle\int M_r d\mu)
+   +Cr^{-3}\int |Q|M_r\,dV_g=o(1).
+\]
+These estimates use only the plane and distances and are uniform
+in the adapted frame.
+
+Apply closure to \(d(h_r dz_{3-i})\). Up to signs this replaces
+the tangential term by a sum of
+\(T((\partial_a h_r)\,dz_a\wedge dz_{3-i})\), \(a=3,4\).
+The derivative is bounded by
+\(Cr^{-1}|\operatorname{pr}_{L_\ell^\perp}z|/r\), and the mixed
+two-form on \(m\) by \(C(\delta+r^2)\). The \(Q\) and \(r^2\)
+errors are as before. After integration, the rest is at most
+\[
+ Cr^{-3} I_r^{1/2} N_r^{1/2}=o(1)
+\]
+by Proposition~\ref{f342:angle} and Lemma~\ref{f342:radial}.
+
+For smooth \(b\) vanishing at zero the bounds give
+\(T(d(b(f_r))\wedge\eta)\to0\) on each smooth one-form \(\eta\).
+By closure and bounded convergence it follows that
+\(P(b(\theta)d\eta)=0\), since the volume term vanishes.
+The pushforward by \(\theta\) of the signed coefficient measure
+\(d\eta(P)\) thus vanishes off zero by uniqueness against smooth
+tests. This proves the Borel statement.
+\end{proof}
+\subsection{Existence and the attainable anti-invariant parts}
+
+Continue to assume \(X\) closed, and suppose \(\mathcal K^t_J\ne
+\varnothing\). Subtracting a harmonic anti-invariant form leaves
+line evaluations unchanged. Orthogonal decomposition therefore
+gives \(C\ne\varnothing\) and \(\mathcal K^t_J=C+H^-_J\).
+
+\begin{theorem}[Donaldson's question]\label{f342:donaldson}
+There exists a compatible form for \(J\).
+\end{theorem}
+\begin{proof}
+Suppose otherwise. Take the separator of Lemma~\ref{f342:lift}
+with \(c(T)=0\), and set
+\[
+ P'=P-P_E,\qquad T'=T-P_E=P'+Q.
+\]
+Both \(P_E,T'\) are closed by Theorem~\ref{f342:cut}. The trace
+of \(P'\) has zero two-density almost everywhere for that trace,
+since it is bounded by \(\mu\) and carried by \(\{\theta=0\}\).
+In the product \(0=c(T)\cdot c(T')\), use the regularized pairing
+and Proposition~\ref{f342:angle}. The \(P,P'\) term has nonnegative
+lower limit, both mixed terms vanish in the limit, and the last
+term tends to \(\|Q\|^2\). Thus \(Q=0\). But a nonzero closed
+positive \(P=T\) cannot have zero class, by integration on a tamer.
+This is the argument of \cite[Section~7, p.~17]{f342oai}.
+\end{proof}
+
+Dr\u{a}ghici and Zhang \cite[Theorem~1.2, p.~2]{f342dz} prove that compatibility is equivalent to realizing
+every anti-invariant part with the class left free.
+Indeed, for any smooth anti-invariant \(q\), add a large positive
+multiple of a compatible form to \(Bq\). We now fix the class as
+well and determine the \(L^2\) error of the best approximation.
+We first work in \(V\). For general classes subtract the harmonic
+anti-invariant component from both the representative and the
+prescribed part. Their harmonic anti-invariant projections must
+agree, since \(\langle R\omega,h\rangle=[\omega]\cdot[h]\) for
+closed \(\omega\) and harmonic anti-invariant \(h\).
+
+Let \(\mathcal W\) consist of \(L^2\) anti-invariant forms
+orthogonal to harmonic anti-invariant forms, and set
+\[
+ \begin{aligned}
+ \mathcal A_b&=\{R\omega:\omega\text{ tames }J,\ d\omega=0,\ 
+                       [\omega]=b\}\quad(b\in C),\\
+ \Gamma&=\overline{\{(b,w):b\in C,\ w\in\mathcal A_b\}}
+       \ \subset V\times\mathcal W .
+ \end{aligned}
+\]
+Use norm closure and the bilinear pairing
+\[
+ [(a,q),(b,w)]=a\cdot b-\langle q,w\rangle .
+\]
+On pairs arising from tamers it is the integral of the wedge
+of the invariant parts, hence strictly positive. In particular
+\(\|w\|^2\le b^2\) on \(\Gamma\), so no nonzero pair has \(b=0\).
+The projection of \(\Gamma\) equals \(\overline C\). To see this,
+for a sequence \(b_i\) tending to any point of \(\overline C\)
+pick \(w_i\in\mathcal A_{b_i}\). They are bounded, so a subsequence
+converges weakly by diagonal extraction on an orthonormal basis.
+The limit pair lies in the closed convex cone \(\Gamma\) by
+Hahn--Banach separation.
+
+\begin{lemma}[Residual pairs]\label{f342:residual}
+Let \(P\) be positive and \(T=P+Q\) closed with \(Q\in\mathcal W\) and \(c(T)\in V\). Then
+\[
+ c(T)=c(P_E)+y,\qquad (y,Q)\in\Gamma,\qquad
+ y=c(P-P_E+Q).
+\]
+If \(P-P_E\ne0\), then \(y\ne0\).
+\end{lemma}
+\begin{proof}
+We first characterize the nonnegative dual of \(\Gamma\) for the
+displayed pairing. It consists precisely of
+\((c(D),W)\in V\times\mathcal W\) with \(D=A+W\) closed,
+\(A\) positive. In fact, a dual pair \((b,W)\) defines on all
+closed smooth forms the functional
+\[
+ L(\omega)= b\cdot[\omega]-\langle W,R\omega\rangle.
+\]
+It is nonnegative on tamers by subtracting the harmonic
+anti-invariant component. Fix a closed tamer \(\omega_0\).
+In the norm of the line-evaluation functions
+\(\omega(\ell)/\omega_0(\ell)\) the functional is bounded by
+\(L(\omega_0)\), by comparison with multiples of \(\omega_0\)
+and a limit. It thus factors through these functions and attains
+this norm on the constant one. Extend preserving the norm as
+in Lemma~\ref{f342:lift} and evaluate on all smooth forms to get
+a positive current \(A\). Then \(A+W\) is closed of class \(b\).
+Conversely such a current gives a dual pair by positivity.
+
+Since \(P_E\) is closed and invariant, \(y\in V\).
+Pair \(T'=P-P_E+Q\) with any \(D=A+W\) as above.
+The trace of \(A\) has quadratic growth by Lemma~\ref{f342:growth}.
+The two cross terms tend to zero by Proposition~\ref{f342:angle},
+applied in both directions. The positive terms have nonnegative
+lower limit by the zero density of the residual trace. Consequently
+\[
+ y\cdot c(D)\ge\langle Q,W\rangle .
+\]
+This holds against the entire dual cone, proving membership in
+\(\Gamma\) by separation. Here the displayed pairing identifies
+the product with its continuous dual by nondegeneracy on \(V\)
+and the Hilbert space representation of functionals on \(\mathcal W\)
+(expand on an orthonormal basis, where finite coefficient norms
+are bounded by the functional norm). If \(y=0\), the norm bound
+on \(\Gamma\) implies \(Q=0\), so integration on a tamer gives
+\(P-P_E=0\).
+\end{proof}
+
+\begin{theorem}[Fixed class and fixed anti-invariant part]\label{f342:prescribed}
+For \(a\in C\) and smooth \(q\in\mathcal W\),
+\[
+ q\in\mathcal A_a
+ \quad\Longleftrightarrow\quad
+ a\cdot b>\langle q,w\rangle
+ \quad\text{for all }(b,w)\in\Gamma\setminus\{0\}.
+\]
+For every \(q\in\mathcal W\) one has the exact distance formula
+\[
+ \operatorname{dist}_{L^2}(q,\mathcal A_a)=
+ \sup_{\substack{b\in C,\ w\in\mathcal A_b\\ w\ne0}}
+ \frac{(\langle q,w\rangle-a\cdot b)_+}{\|w\|},
+ \qquad s_+=\max(s,0),
+\]
+with value zero for an empty supremum.
+\end{theorem}
+\begin{proof}
+If \(q\in\mathcal A_a\), one may vary \(a\) in a neighbourhood
+in \(V\) keeping \(q\) fixed, by adding small linear combinations
+of closed invariant representatives of a basis. Nonnegativity on
+\(\Gamma\) therefore gives strict positivity on every nonzero
+pair by \(b\ne0\) and nondegeneracy of \(V\).
+
+Conversely \(Bq\) is exact since \(q\in\mathcal W\), by the
+Gram construction in Lemma~\ref{f342:lift}. The invariant parts
+of closed representatives of \(a\) with anti-invariant part \(q\)
+thus form a nonempty affine space with directions the exact
+invariant forms. If there is no solution, separate this space
+from the open positive cone as in that lemma. Its proof gives
+a nonzero positive \(P\) and closed \(T=P+Q\), \(c(T)\in V\),
+with \(Q\) anti-invariant, and \(Q\in L^2\) by
+Proposition~\ref{f342:angle}. Pairing with harmonic anti-invariant
+forms gives \(Q\in\mathcal W\). On any representative in the
+specified affine problem, separation reads
+\[
+ 0\ge a\cdot c(T)-\langle q,Q\rangle
+   =a\cdot c(P_E)+a\cdot y-\langle q,Q\rangle .
+\]
+The first term is nonnegative, strictly positive if \(P_E\ne0\)
+by taming. The remainder is nonnegative by Lemma~\ref{f342:residual}
+and the hypothesis, strictly positive if \(P-P_E\ne0\).
+This is a contradiction.
+
+For the distance, any \(u\in\mathcal A_a\) satisfies
+\(a\cdot b\ge\langle u,w\rangle\) on \(\Gamma\). Cauchy--Schwarz
+gives the lower bound. If \(0<s<\operatorname{dist}(q,\mathcal A_a)\),
+in the product of smooth forms with the uniform norm and
+\(\mathcal W\) with its Hilbert norm separate the affine space
+\[
+ \{(\omega,R\omega):d\omega=0,\ [\omega]=a\}
+\]
+from the product of the open cone of forms positive on lines and
+the open ball of radius \(s\) about \(q\). Orient the nonzero
+separator so it is bounded below on this open product.
+Its first component \(P\) is positive by scaling, its second
+component is represented by \(Q\in\mathcal W\), and constancy on
+the affine space makes \(T=P+Q\) closed. Also \(c(T)\in V\) by
+orthogonality to harmonic anti-invariant forms. Taking the infimum
+on the open product gives
+\[
+ a\cdot c(T)\le\langle q,Q\rangle-s\|Q\|.
+\]
+Here \(Q\ne0\), since otherwise the nonzero \(P\) is closed and
+\(a\) is taming. Subtract the nonnegative \(a\cdot c(P_E)\).
+The residual pair \((y,Q)\in\Gamma\) now gives a quotient at least
+\(s\), and is approximated by actual pairs with nonzero second
+component. Taking the supremum and increasing \(s\) proves equality.
+\end{proof}
+
+\begin{corollary}[Cone description]\label{f342:cones}
+One has
+\[
+ \mathcal K^t_J=C+H^-_J,\qquad
+ \mathcal K^c_J=\{a\in C:a\cdot b>0
+                \text{ for all }0\ne b\in\overline C\}.
+\]
+The equality \(\mathcal K^t_J=\mathcal K^c_J+H^-_J\) holds exactly when no two classes of \(C\) pair negatively. It holds if \(\dim H^-_J=b^+-1\), in particular \(\mathcal K^t_J=\mathcal K^c_J\) if \(b^+=1\). For \(a\in C\), the infimum of the anti-invariant norms of tamers in \(a\) vanishes exactly when \(a\in\overline{\mathcal K^c_J}\).
+\end{corollary}
+\begin{proof}
+Set \(q=0\) in Theorem~\ref{f342:prescribed} and use the projection
+of \(\Gamma\). If \(C\) pairs nonnegatively with itself then it
+pairs nonnegatively with \(\overline C\). Openness in \(V\) and
+nondegeneracy make this strict against nonzero elements, proving
+the equality criterion. Since tamers have positive square,
+\(\dim H^-_J\le b^+-1\). In the equality case \(V\) has signature
+\((1,b^-)\), and \(C\) lies in one positive component by convexity,
+so its pairings are positive by Cauchy--Schwarz. Finally the
+distance formula at zero says precisely that \(a\) pairs
+nonnegatively with \(C\). Pairs with \(w=0\) omitted from the supremum give a compatible \(b\) and therefore pair positively with the tamer \(a\). In that case adding any positive
+multiple of a compatible class gives a compatible class by the
+strict criterion, proving the last equivalence by continuity.
+\end{proof}
+\subsection{The cones on a four-torus}
+
+Li and Zhang \cite[pp.~654--655]{f342lz} proposed that having a
+compatible form suffices for the identity
+\(\mathcal K^t_J=\mathcal K^c_J+H^-_J\) in real dimension four.
+The 23 September manuscript of OpenAI
+\cite[Corollary~1.2, p.~1]{f342sept} deduces this identity from
+that comparison. Its 6 October successor
+\cite[Theorem~1.2, Corollary~1.3, pp.~1--2, and Example~8.6, p.~22]{f342oai}
+replaces the general equality by the intersection test of
+Corollary~\ref{f342:cones} and gives a torus counterexample.
+We determine both cones for a family depending on an arbitrary
+spherical curve. In particular failure occurs on an open set,
+even with no symmetry assumed on nearby structures.
+
+On the flat torus \(\mathbb R^4/\mathbb Z^4\), let \(s=x_1\) and
+\[
+ e=(dx_1\wedge dx_2,dx_1\wedge dx_3,dx_1\wedge dx_4).
+\]
+Use the standard orientation. For a smooth loop \(n:S^1\to S^2\)
+let \(J\) have fundamental form \(n(s)\cdot(e+*e)\).
+Indeed the three associated skew maps square to minus the identity
+and anticommute. Set \(W=\operatorname{span}n(S^1)\).
+Write a class as \((M,v)\) when its constant representative is
+\((2M-v)\cdot e+v\cdot *e\). Integrate in \(s\) over one period.
+
+\begin{theorem}[Two explicit cones]\label{f342:torus}
+Taming and compatibility are possible exactly when \(n\) lies in an open hemisphere. In either cone a class \((M,v)\) must have \(d=v\cdot n>0\) everywhere. With this condition, put \(B(v)=\int |v|^2n/(2d)\). The class is compatible precisely when \(M-B(v)\in W\) and \(q\cdot(M-B(v))>0\) for every nonzero \(q\in W\) with \(q\cdot n\ge0\). It is taming precisely when
+\[
+ q\cdot(M-v)+\int\frac{|q|^2d}{2q\cdot n}>0
+ \qquad(q\in\mathbb R^3,\ q\cdot n>0).
+\]
+For a tamed structure in this family, \(\mathcal K^t_J=\mathcal K^c_J+H^-_J\) holds exactly for constant \(n\).
+\end{theorem}
+\begin{proof}
+Average in the last three coordinates. Each translation preserves
+\(J\), hence positivity and invariance, and acts trivially on
+cohomology by the translation isotopy. The averaged closed forms are
+\[
+ (2m(s)-v)\cdot e+v\cdot *e,\qquad v\text{ constant},\quad
+ \int m=M.
+\]
+Indeed closedness forces the second coefficient to be constant,
+and the mean-zero first coefficient has a periodic primitive.
+The self-dual and anti-self-dual coefficients are \(m,m-v\).
+Thus the two Hermitian eigenvalues of the invariant part are
+\(m\cdot n\pm|m-v|\), by diagonalizing the trace-free part.
+Strict positivity requires \(d>0\), since \(m\cdot n\le d+|m-v|\).
+Compatibility further requires \(m=\rho n\), and then positivity
+is exactly \(\rho>|v|^2/(2d)\). This proves the hemisphere assertion.
+
+We must therefore characterize the moments \(\int h n\) of smooth
+\(h>0\). They form an open convex cone in \(W\). The moment map is
+onto for unrestricted \(h\), since the matrix
+\(\int nn^{\mathsf T}\) is positive definite on \(W\), giving
+a continuous right inverse. The nonnegative dual consists exactly
+of the \(q\in W\) with \(q\cdot n\ge0\), by testing positive bumps
+plus arbitrarily small constants. Hahn--Banach separation \cite[Theorem~7.6, p.~51]{f342hb} gives the stated test.
+
+For taming, the attainable \(M\) form a nonempty open convex set
+when \(d>0\), since constant shifts of \(m\) realize all small
+changes. Write \(m=v+z+tn\), \(z\perp n\). The pointwise constraint
+is the paraboloid inequality
+\[
+ t>(|z|^2-d^2)/(2d).
+\]
+When \(r=q\cdot n>0\), completing the square gives the infimum
+of \(q\cdot m\) as \(q\cdot v-|q|^2d/(2r)\).
+The smooth sections
+\[
+ m_{v,q}=v-\frac d r q+\frac{d|q|^2}{2r^2}n,\qquad
+ m=m_{v,q}+\varepsilon n,\quad\varepsilon>0,
+\]
+approach it everywhere. If \(r\) is negative somewhere, adding
+arbitrarily large positive multiples of \(n\) supported there gives
+infimum minus infinity after integration. If \(q\ne0\) and \(r\ge0\)
+has a zero, use \(q+\delta v\) instead. The integrals of
+\(d/(r+\delta d)\) diverge as \(\delta\downarrow0\), since near
+a zero the smooth nonnegative \(r\) is bounded by a constant times
+the squared distance. Also \(2v\cdot m>|v|^2\), by
+\(|m|^2>|m-v|^2\). Thus the infimum for \(q\) is again minus
+infinity. Separation now proves the taming test.
+
+By Dr\u{a}ghici, Li and Zhang \cite[Lemma~2.6, p.~5]{f342dlz},
+closed anti-invariant forms are harmonic and self-dual. Here they
+are constant, so \(H^-_J=\{(w,w):w\perp W\}\).
+For constant \(n\), averaging in all four directions and splitting
+the constant representative gives the asserted equality.
+Otherwise choose linearly independent \(v,q\in W\) positive on
+the loop, possible by openness since \(\dim W\ge2\).
+Use \(m_{v,q}+\varepsilon n\) and \(m_{q,v}+\varepsilon n\)
+with second coefficients \(v,q\) respectively. Both classes lie in
+\(V=(H^-_J)^\perp\), since the pairing of \((M,v),(N,q)\) is
+\(2(M\cdot q+N\cdot v-v\cdot q)\).
+Their pairing tends to
+\[
+ -\int\left|\sqrt{r/d}\,v-\sqrt{d/r}\,q\right|^2<0.
+\]
+A compatible form wedges positively with every tamer, and adding
+an anti-invariant class leaves the pairing with \(V\) unchanged.
+This proves strict inclusion.
+\end{proof}
+
+\begin{corollary}[Open failure]\label{f342:open}
+A nonempty \(C^0\)-open set of smooth almost complex structures on the four-torus satisfies \(H^-_J=0\) and \(\varnothing\ne\mathcal K^c_J\subsetneq\mathcal K^t_J\).
+\end{corollary}
+\begin{proof}
+Take \(n\) proportional to \((1,\cos 2\pi s,\sin 2\pi s)\).
+The two negatively paired tamers persist under small perturbations. Compatibility persists by Theorem~\ref{f342:donaldson}.
+To check persistence of \(H^-_J=0\), suppose \(J_i\to J\) uniformly
+and take closed \(J_i\)-anti-invariant forms \(\beta_i\) of flat
+\(L^2\) norm one. Their flat anti-self-dual parts tend to zero in
+\(L^2\), since the limiting anti-invariant planes are self-dual.
+Subtract the constant harmonic parts. The exact remainders have
+equal self-dual and anti-self-dual norms by Stokes, and the latter
+tend to zero by orthogonality to constants. A subsequence therefore
+converges in \(L^2\) to a nonzero constant \(J\)-anti-invariant
+form, impossible since \(W=\mathbb R^3\).
+\end{proof}
+This rules out even density in the speculation following
+\cite[Corollary~1.1, p.~655]{f342lz}.
+\subsection{The dimension restriction}
+
+Donaldson \cite[\S5.2, pp.~12--13]{f342don} notes the generic
+failure of local compatibility in higher dimension. For a specific
+obstruction in dimension six see Lejmi
+\cite[Theorem~2, p.~761]{f342lej}. Here is a uniform finite-jet
+form of the generic assertion, including on the open set tamed
+by a fixed form.
+
+\begin{proposition}[A jet bound]\label{f342:jets}
+On a closed manifold of real dimension \(m=2n\ge6\), a \(C^{22}\)-open, \(C^\infty\)-dense set of smooth almost complex structures has the following property at every point. The jet through order \(22\) is not the jet of any structure locally compatible with a symplectic form.
+\end{proposition}
+\begin{proof}
+Use coordinates on the base, and represent a complex structure
+near a constant \(J_0\) by
+\[
+ M=-J_0 J,\qquad A=(M-I)(M+I)^{-1}.
+\]
+Conjugation by \(J_0\) sends \(M\) to \(M^{-1}\), hence \(A\)
+to \(-A\). Conversely \(M=(I+A)(I-A)^{-1}\) and \(J=J_0M\)
+work for any small anti-commuting \(A\). Such \(A\) have real
+dimension \(2n^2\), being complex antilinear. With \(J_0\)
+standard and the symplectic form standard, compatibility means
+\(M\) is symmetric positive definite since it represents
+\(\omega(\cdot,J\cdot)\). The chart therefore covers every
+compatible structure in this frame, and \(A\) is then symmetric,
+a space of dimension \(n(n+1)\) by the complex symmetric matrix
+description of symmetric antilinear maps.
+
+Let \(k=22\), \(F_j=\binom{m+j}{m}\). There are
+\(D=2n^2F_k\) jet coordinates for a general structure.
+A closed two-form jet uses
+\(mF_{k+1}-F_{k+2}+1\) parameters. Indeed closed polynomials of
+degree at most \(k\) are differentials of polynomial one-forms
+of degree at most \(k+1\), whose kernel consists of gradients,
+modulo constants in the potential. On each closed homogeneous
+form of coefficient degree \(a\) and positive form degree \(b\),
+contract with the radial vector field and divide by \(a+b\) to
+get a primitive, by differentiation of the dilation formula.
+A nondegenerate two-form admits a symplectic frame rational in
+its coefficients on finitely many patches. Choose successively
+two basis vectors with nonzero pairing, divide one by the pairing
+and subtract their symplectic projections from the remaining
+vectors. Every step has finitely many pivot choices. Passing to
+jets keeps these functions rational. Applying the symmetric chart
+in this frame and returning to the original chart gives finitely
+many rational parametrizations of the potentially compatible jets
+using at most \(D-d\) variables, where
+\[
+ d=n(n-1)F_k-mF_{k+1}+F_{k+2}-1>m.
+\]
+Indeed \(d=4094\) for \(n=3\). For \(n\ge4\), dividing \(d+1\)
+by \(F_k\) gives a lower bound
+\(n(n-1)-2n(1+2n/23)+1\), already greater than one.
+
+For every set of \(D-d+1\) output coordinates there is a nonzero
+polynomial in those coordinates vanishing on all these jets.
+For each rational map, clear a common denominator to power \(h\)
+in all monomials through degree \(h\). Their number grows as
+\(h^{D-d+1}\) while the space of resulting polynomials has dimension
+\(O(h^{D-d})\). Multiply the resulting relations over the finite
+patches. The common zero set \(Z\) is closed and is covered by
+countably many smooth parametrizations of dimension at most \(D-d\).
+Indeed, at any zero of one nonzero polynomial, a derivative of
+some order, possibly zero, vanishes there with nonzero gradient,
+by the first nonvanishing Taylor order. Locally solve that equation
+for one coordinate. For each choice of derivative use countably
+many implicit-function charts covering the regular locus. The
+remaining coordinates still satisfy all relations involving only
+them, so repeat until \(D-d\) coordinates remain.
+
+On a compact coordinate ball, perturb the chart coefficients
+of the given structure by a polynomial through degree \(k\)
+times a smooth cutoff equal to one on a neighbourhood of the ball.
+At each point its jet is an invertible linear function of the
+\(D\) parameters, smoothly depending on the point, by translation
+of polynomials. Thus parameters causing a hit on \(Z\) anywhere
+in the ball lie in countably many smooth images of dimension
+at most \(D-d+m<D\), by solving for the parameters given a point
+and an element of \(Z\). These have measure zero by covering
+compact parameter cubes with small cubes and using a Lipschitz
+bound. Avoidance on the ball is open by compactness. Cover the
+manifold by finitely many such balls for the starting structure
+and perturb successively, retaining earlier avoidances and staying
+in any prescribed smooth neighbourhood. The resulting structures
+have open neighbourhoods with the asserted property.
+\end{proof}
+\subsection{Pointwise and quantitative consequences}
+
+The following details include the supplementary assertions of
+\cite[Lessons~1--5]{f342course}. The heat hypothesis of Lesson~3
+is established in the proof of Lemma~\ref{f342:kernel}. The second
+radial test in Lemma~\ref{f342:growth} can be dispensed with.
+
+\begin{lemma}[One radial test]\label{f342:log}
+For any finite positive measure on a compact metric space,
+\[
+ s^{-2}\mu(B_s(x))\le C\int(s+d(x,y))^{-1}\,d\mu(y)
+\]
+uniformly for small \(s>0\) implies uniform quadratic growth. Thus \(u_s\) alone suffices above.
+\end{lemma}
+\begin{proof}
+First bound the integral by \(\mu(X)/s\). The resulting linear
+growth gives a bounded contribution from the inner ball and from
+each dyadic shell of radius between \(s\) and a fixed small radius.
+The more distant part is bounded by finiteness. Thus
+\(\mu(B_s(x))\le C' s^2\log(2/s)\le C''s^{3/2}\).
+The same shells now contribute at most \(C\rho^{1/2}\) each,
+where \(\rho\) is the shell radius, a geometric sum bounded
+independently of \(s\). This proves the claim. In Lemma~\ref{f342:growth}
+the estimate on \(Du_s\) gives precisely this hypothesis, absorbing
+the bounded outer error by compactness. In particular any set
+covered with arbitrarily small sum of squared ball radii has zero
+trace mass, including each singleton.
+\end{proof}
+
+\paragraph{The line measures.}
+For a unitary frame write \(e_{ij}=e_i\wedge e_j\). Substituting
+\(Je_1=e_2,\ Je_3=e_4\) gives
+\[
+ R(e_{13})=(e_{13}-e_{24})/2,\quad
+ R(e_{14})=(e_{14}+e_{23})/2,\quad R(e_{12})=0.
+\]
+The remaining invariant coordinates are represented by
+\[
+ a e_{12}+b e_{34}+u(e_{14}-e_{23})+v(e_{13}+e_{24})
+ \longleftrightarrow
+ \begin{pmatrix}a&u+iv\\u-iv&b\end{pmatrix}.
+\]
+Expansion gives the trace product as the real inner product,
+and \(z\wedge Jz\) corresponds to \(zz^*\) for a vector in
+complex coordinates. Thus line positivity is matrix positivity.
+The convex hull consists exactly of nonnegative matrices of trace
+one. Diagonalize to get
+\(A=t_1\ell_1+t_2\ell_2\), \(t_1\ge t_2\ge0\), \(t_1+t_2=1\),
+\(\ell_1+\ell_2=F\), and \(|A|^2=t_1^2+t_2^2\).
+A Borel probability kernel with mean \(A\) is obtained from
+weights \(t_i\) on those lines. Indeed for distinct weights,
+\(t_1-t_2=\sqrt{2|A|^2-1}\) and
+\(\ell_1=(A-t_2F)/(t_1-t_2)\). At \(A=F/2\) take the image
+of uniform sphere measure. Its mean is \(F/2\) by coordinate
+exchange and independent phases, which give means \(1/2,0\)
+for \(|z_1|^2,z_1\bar z_2\). This choice is frame independent
+and locally continuous on the equal-weight locus. In particular
+the coefficient density from Corollary~\ref{f342:plane}, extended
+by \(F/2\) on an exceptional Borel null set, gives another line
+representation. A compatible closed form precludes a separating
+pair of zero class as it evaluates positively on \(P\) of mass
+one and vanishes on \(Q\).
+
+\paragraph{Operator checks.}
+For constant \(J\) and flat coefficients, the symbol calculation
+of Lemma~\ref{f342:lift} gives \(L(fa_0)=
+-\tfrac12\sum_i(\partial_i^2 f)a_0\) for constant anti-invariant
+\(a_0\), since there are no lower terms. For constant \(J_0\) the
+Hessian \(H\) of a function gives
+\(dd^c_{J_0}u(a,b)=H(J_0a,b)-H(J_0b,a)\), yielding \(2F_0\)
+for \(|z|^2/2\) and zero trace on radial complex lines for
+\(\log|z|\). The symbol estimate in Lemma~\ref{f342:growth}
+works in dimension \(n\ge1\) with exponent \(2N>n\), since
+\[
+ \sum_{j\ge0}2^{jn}\min(1,(2^jd)^{-2N})\le C_{n,N}d^{-n}
+\]
+by the two geometric sums on either side of \(2^jd=1\).
+Convergence to the kernel off the diagonal follows by uniform
+convergence there on \(d\ge\varepsilon\) and distributional
+convergence, testing the symbol sum against rapidly decreasing
+Fourier transforms.
+
+For fixed \(r\), \((1+r^2\Delta)^3:H^s\to H^{s-6}\) is invertible
+for every real \(s\) by ellipticity and absence of either kernel
+or adjoint kernel \cite[Proposition~6.4 and Theorem~6.3]{f342mel}.
+This includes the \(H^{-4}\to H^2\) inverse used in Lesson~3.
+The estimate \(\|S_r\|_{L^2\to H^k}\le C_k r^{-k}\)
+holds through \(k=6\) by the graph norm estimate at even indices
+and interpolation. In fact Cauchy--Schwarz on the localized Fourier
+transforms gives
+\(\|v\|_{H^s}^2\le C_s\|v\|_{H^{s-1}}\|v\|_{H^{s+1}}\).
+For \(0\le j\le3\), the multiplier
+\(\lambda^j/(1+r^2\lambda)^3\) is bounded by \(r^{-2j}\).
+At \(j=1,2\) differentiation gives the sharper factor
+\(j^j(3-j)^{3-j}/27\) at \(r^2\lambda=j/(3-j)\).
+All strong convergence assertions for heat and resolvent powers
+follow by domination in the eigenbasis. On Euclidean functions the
+Gaussian integral for \(S_r^2\) gives \(r^{-4}\Phi(d/r)\) with
+\[
+ \Phi(s)=\frac{1}{5!(4\pi)^2}\int_0^\infty
+ u^3 e^{-u-s^2/(4u)}\,du>0.
+\]
+On a flat torus every constant projection commutes with the
+scalar Fourier multipliers. For square-integrable two-forms the
+star pairing integrates their wedge by the defining identity and
+\(*^2=1\). On the unit four-torus \(dx^{12},dx^{34}\) are closed
+and coclosed, unchanged by \(S_r\), and have pairing one.
+Thus the zero-class condition in the vanishing pairing is essential.
+
+\paragraph{Tangents and cutoffs.}
+For constant bivector \(A\) in any Euclidean dimension, the
+current \(A\nu\) is closed exactly when \(\nu\) is translation
+invariant along its image \(L\). The reverse direction follows by
+differentiating translates against each coefficient of the test
+one-form. Moreover \(\nu\) is Lebesgue measure along \(L\) times
+a positive Radon measure on \(L^\perp\). Indeed, test in the second
+factor against any nonnegative compactly supported continuous
+function. The induced measure on \(L\) is invariant, hence constant
+times Lebesgue measure by mollification. Its constant is the integral
+against the transverse measure obtained by weighting \(\nu\)
+by a fixed nonnegative continuous compactly supported function of
+integral one on \(L\) and projecting to \(L^\perp\). Products of
+tests determine the measure by uniform approximation on boxes.
+Vague convergence gives convergence on relatively compact balls
+of null boundary by continuous upper and lower cutoffs.
+
+On a compact smooth embedded surface without boundary the area
+measure has density \(\pi\) at its points and zero elsewhere.
+Indeed after dilation the local graph over the tangent space
+converges on compact sets in \(C^1\) to the plane. The area
+integrals of continuous compactly supported tests therefore
+converge to plane integrals, and the unit circle is area-null.
+A bounded volume density in dimension four instead gives zero
+two-density everywhere. For an oriented surface its integration
+current is closed by Stokes. Restricting to a ball with smooth
+boundary meeting the surface transversely and nontrivially leaves
+a boundary integral, nonzero for a one-form positive along a short
+oriented boundary arc and supported near it. This restriction
+differs from taking the whole positive-density locus.
+
+For \(H(\tau)=h(\tau^2)\), integration by parts gives
+\(\int_0^1-H'(\tau)\tau^2 d\tau=\int_0^1 h(u)du\), explaining
+the cutoff normalization. A mixed unit covector such as
+\(e^3\wedge e^1\) vanishes on \(e_{12}\), so on \(m\) its norm
+bound is \(|m-e_{12}|\) by subtraction. In the contradiction in
+Theorem~\ref{f342:donaldson}, closedness of the tamer permits
+evaluation through the class, and taming makes the value positive.
+The bound for the unmodified self-pair leaves a genuine error term
+in the estimate. Indeed layer integration and quadratic growth give
+\[
+ \lim_{r\downarrow0} J_r(\mu,\mu)=
+ \left(\int_0^\infty \frac{6u^2}{(1+u)^7}\,du\right)
+ \int\theta\,d\mu=\tfrac1{10}\int\theta\,d\mu .
+\]
+This is positive, for instance, for the area measure of a complex
+subtorus. Its role is to test the estimate, without assuming
+the zero-class separator in that example.
+\subsection{The scope of the formal theorem}
+
+The endpoint of the 6 October release
+\cite[Main, lines 30--50, Model, lines 10--56]{f342formal}
+is the existence assertion of Theorem~\ref{f342:donaldson}
+on a nonempty connected compact Hausdorff second countable
+smooth manifold charted on \(\mathbb R^4\), with the identity
+model and hence without boundary. The given \(J\) is fibrewise
+continuous linear, squares to minus the identity, and induces a
+smooth self-map of the tangent bundle over the identity. This
+last condition is equivalent to smooth local matrix entries,
+by testing on the coordinate vector fields. A two-form is a
+family of continuous alternating bilinear forms on the tangent
+spaces. For every map \(f:\mathbb R^4\to X\) smooth on an open
+\(U\), its pullback by \(df\) must have smooth coefficients on
+\(U\) and vanishing exterior derivative there. These are precisely
+the ordinary smoothness and closedness conditions. Take inverse
+charts extended arbitrarily off their domains for necessity.
+For sufficiency differentiate the coordinate pullback, where
+second derivatives of \(f\) cancel in pairs by alternation.
+The exterior derivative uses the signed sum of the three directional
+derivatives of the remaining two slots. Nondegeneracy means zero
+left kernel in each fibre. Given such a form positive on
+\((v,Jv)\) whenever \(v\ne0\), the theorem gives one satisfying
+all the same conditions and invariant under \(J\) in both slots.
+No equality of classes is required. The cone, distance and
+prescription statements are outside this endpoint.
+
+The proof uses a probability on metric unit vectors, which maps
+to lines by \(v\mapsto v\wedge Jv\). Its metric comes from the
+invariant part of the hypothesized tamer \(\alpha\), giving
+\(P(\alpha)=1\) and \(\langle Q,\alpha\rangle=-1\). The source
+uses a sequence of scales and smooth logarithmic cutoffs
+\cite[ConcentrationActivations, lines 28--84]{f342formal}.
+Here is the corresponding argument with our density averages.
+Set \(\varepsilon_n=2^{-n}\),
+\(\delta_n=\varepsilon_n\exp(-1/\varepsilon_n)\).
+By Theorem~\ref{f342:cut} and its proof choose \(r_n\downarrow0\)
+so that
+\[
+ \int f_{r_n}\,dV_g+
+ \int|df_{r_n}|_{L_\ell}\,d\lambda+
+ \int |Q|\,|df_{r_n}|\,dV_g\le\delta_n .
+\]
+For \(c_n=\varepsilon_n\log(1+f_{r_n}/\delta_n)\)
+the same three integrals with \(c_n\) in place of \(f_{r_n}\)
+sum to at most \(\varepsilon_n\) by the derivative bound.
+Hence \(Z=\{\sum c_n=\infty\}\) is volume-null. Outside \(Z\)
+one has \(f_{r_n}\to0\), since a subsequence bounded below by
+a positive number would give \(\limsup c_n\ge1\).
+Test closure using
+\(\exp(-\sum_{n=N}^M c_n)\eta\). The integrated derivative error
+is bounded by \(C_\eta\sum_{n\ge N}\varepsilon_n\).
+Let \(M\to\infty\) and then \(N\to\infty\) by bounded convergence.
+This proves closedness of \(\mathbf 1_{X\setminus Z}P+Q\);
+its positive part has zero density almost everywhere for its
+trace. The pairing argument of Theorem~\ref{f342:donaldson}
+forces \(Q=0\), contradicting the normalization. This explains
+why the formal route can use a null exceptional set without
+identifying it with the entire positive-density locus.
+
+MathVet \cite[solution lines 1--104 and comparator lines 5--21]{fBformal}
+reports a successful comparison on 8 October 2026 for
+\texttt{adc7f1241b42} with Lean 4.34.1. The axiom report lists
+\texttt{propext}, \texttt{Classical.choice} and \texttt{Quot.sound}.
+The placeholder is in the challenge. The accepted solution uses
+582 source modules importing Mathlib at \texttt{d13f23b723b8}.
+We checked the target definitions, the source imports and the
+recorded result. The source index identifies mathematical
+counterparts for the main steps and the target vocabulary.
+We did not rebuild the solution or obtain a term-level list of
+every imported lemma used after elaboration.
