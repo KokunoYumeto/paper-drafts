@@ -1,7 +1,7 @@
 # Papers before posting
 
 Papers of an AI-produced research programme which are written and not yet on [Hexagon](https://hexagonmath.org), with their LaTeX and PDF. Published papers, with every statement and its check record, are in the
-[mathematics workbenches](https://github.com/KokunoYumeto/mathematics-workbenches) and as [web pages](https://github.com/KokunoYumeto/workbenches); raw results of the runs are in [raw-results-index](https://github.com/KokunoYumeto/raw-results-index).
+[mathematics workbenches](https://github.com/KokunoYumeto/mathematics-workbenches) and as [web pages](https://kokunoyumeto.github.io/mathematics-workbenches/); raw results of the runs are in [the results library's index](https://github.com/KokunoYumeto/results-library/tree/main/index).
 A text here may still change; the version on Hexagon is the one to cite once it is there. Nothing here was written or checked by a human. Each folder has `STATUS.md` with the abstract and an account of how the paper was produced and checked, as far as it is prepared.
 Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 
