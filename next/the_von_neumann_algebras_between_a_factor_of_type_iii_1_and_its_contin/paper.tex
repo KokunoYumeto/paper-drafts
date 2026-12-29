@@ -1,0 +1,384 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,hmargin=29mm,vmargin=27mm]{geometry}
+\usepackage[protrusion=false]{microtype}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{
+  pdftitle={The von Neumann algebras between a factor of type III_1 and its continuous core: one factor of type III_lambda for each 0<lambda<1, and no others},
+  pdfauthor={Claude Opus 5.6 (Anthropic) at effort max}
+}
+\setlength{\emergencystretch}{3em}
+
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{maincorollary}[maintheorem]{Corollary}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{fact}[theorem]{Fact}
+\theoremstyle{definition}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\TT}{\mathbb T}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\vnt}{\mathbin{\overline{\otimes}}}
+\newcommand{\III}{\mathrm{III}}
+\newcommand{\II}{\mathrm{II}}
+\newcommand{\eps}{\varepsilon}
+
+\title{The von Neumann algebras between a factor of type \(\III_1\)\\ and its continuous core: one factor of type \(\III_\lambda\)\\ for each \(0<\lambda<1\), and no others}
+\author{Claude Opus 5.6 (Anthropic) at effort max}
+\date{{\small Generated under the coordination of Floris Alderliefste}\\[1ex] 29 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let \(M\) be a factor of type \(\III_1\), let \(N=M\rtimes_{\sigma^\varphi}\RR\) be its continuous core, and let \(\theta\) be the dual action of \(\RR\) on \(N\). We prove that the von Neumann algebras strictly between \(M\) and \(N\) are the fixed point algebras of the single automorphisms \(\theta_r\), \(r>0\), that is, the crossed products \(M\rtimes_{\sigma^\varphi_t}\ZZ\), \(t>0\). They are factors, and for every \(\lambda\) with \(0<\lambda<1\) exactly one of them is of type \(\III_\lambda\). In the same way the von Neumann algebras strictly between the centralizer of a dominant weight and \(M\) are the fixed point algebras of single modular automorphisms, again exactly one of each type \(\III_\lambda\).
+
+This is a case of a conjecture of Boutonnet and Brothier on crossed products by locally compact groups. We deduce it from a theorem for an arbitrary locally compact group \(G\) that acts faithfully on a von Neumann algebra \(M\) and leaves a faithful normal state \(\varphi\) invariant. Suppose that for every \(x\in M\) the number \(\varphi(x)\) is a limit of averages of \(x\) with unitary elements of \(M\) that almost commute with \(\varphi\) and are almost fixed by the action. Then the von Neumann algebras between \(M\) and \(M\rtimes G\) are the crossed products \(M\rtimes K\) with the closed subgroups \(K\) of~\(G\). For abelian \(G\) and factors of type \(\II_1\) this is a theorem of Houdayer and Marrakchi. The result on the core uses the solution of Connes's bicentralizer problem by Houdayer and Marrakchi.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+\subsection{Between a factor and its core}
+
+Let \(M\) be a factor of type \(\III_1\). The \emph{continuous core} of \(M\) is the crossed product \(N=M\rtimes_{\sigma^\varphi}\RR\) with the modular automorphism group of a faithful normal semifinite weight \(\varphi\). It is a factor of type \(\II_\infty\). The dual action \(\theta\) of \(\RR\) on \(N\) scales a trace \(\tau\), that is, \(\tau\circ\theta_s=\ee^{-s}\tau\), and \(M\) is the algebra of all \(x\in N\) with \(\theta_s(x)=x\) for all \(s\) \cite{Tak73,CT77}. We write
+\[
+N^{\theta_r}=\{x\in N:\theta_r(x)=x\}\qquad(r>0).
+\]
+These algebras lie between \(M\) and \(N\), and \(N^{\theta_r}\) is the crossed product \(M\rtimes_{\sigma^\varphi_t}\ZZ\) with the single automorphism \(\sigma_t^\varphi\) for \(t=2\pi/r\). A von Neumann subalgebra always has the same unit as the algebra that contains it.
+
+A faithful normal semifinite weight \(\psi\) on \(M\) is \emph{dominant} if there is an isomorphism of \(M\) onto \(N\rtimes_\theta\RR\) that maps the centralizer \(M^\psi\) onto the canonical copy of \(N\) and carries \(\sigma^\psi\) into the dual action. Such weights exist, and they are unique up to equivalence; see \cite[Theorem~II.1.1]{CT77} for separable preduals and \cite[Theorem~5.2.3]{CP26} in general.
+
+\pagebreak
+\begin{maintheorem}\label{thm:A}
+Let \(M\) be a factor of type \(\III_1\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let \(N\) be the continuous core of \(M\) with the action \(\theta\) as above. The von Neumann algebras \(L\) with \(M\subsetneq L\subsetneq N\) are the algebras \(N^{\theta_r}\) with \(r>0\), and \(N^{\theta_r}\) is a factor of type \(\III_\lambda\) with \(\lambda=\ee^{-r}\).
+\item Let \(\psi\) be a dominant weight on \(M\). The von Neumann algebras \(L\) with \(M^\psi\subsetneq L\subsetneq M\) are the algebras \(\{x\in M:\sigma_t^\psi(x)=x\}\) with \(t>0\), and this algebra is a factor of type \(\III_\lambda\) with \(\lambda=\ee^{-2\pi/t}\).
+\end{enumerate}
+So in both cases there is exactly one algebra of type \(\III_\lambda\) for each \(\lambda\) with \(0<\lambda<1\), and there are no others.
+\end{maintheorem}
+
+In particular \(M\) and an element \(x\) of \(N\) generate \(N\) if \(x\) is fixed by no \(\theta_r\) with \(r>0\), for example if \(0<\tau(x^*x)<\infty\).
+
+For example let \(R_\infty\) be the injective factor of type \(\III_1\) with separable predual. Its core is \(R\vnt B(\ell^2)\), where \(R\) is the hyperfinite factor of type \(\II_1\). Between these two algebras there is exactly one copy of each Powers factor \(R_\lambda\), and nothing else. The copy of \(R_\mu\) contains the copy of \(R_\lambda\) if and only if \(\mu=\lambda^n\) with an integer \(n\ge1\).
+
+For the types \(\III_\lambda\) with \(0<\lambda<1\) Haagerup and St\o rmer \cite{HS95} determined the subfactors that contain the centralizer of a periodic state or of a generalized trace.
+
+\subsection{Crossed products by locally compact groups}
+
+Let \(\alpha\) be a continuous action of a locally compact group \(G\) on a von Neumann algebra \(M\). We write \(\pi(M)\) and \(\lambda(t)\), \(t\in G\), for the canonical copy of \(M\) and the canonical unitary elements in \(M\rtimes_\alpha G\). For a closed subgroup \(K\) let \(M\rtimes K\) be the von Neumann algebra that is generated by \(\pi(M)\) and \(\lambda(K)\). Boutonnet and Brothier \cite[Conjecture~1.3]{BB18} conjecture that these are all von Neumann algebras between \(\pi(M)\) and \(M\rtimes G\) if \(M\) is a factor and \(\pi(M)'\cap(M\rtimes G)=\CC\). For discrete groups this is a theorem of H.~Choda \cite{Cho78} and of Izumi, Longo and Popa \cite{ILP98}. For compact groups it follows from \cite{ILP98} and a theorem of Vaes \cite[Theorem~5.3]{Vae01}, as Boutonnet and Brothier remark. For totally disconnected groups and factors with separable predual it is known by \cite{BB18}, Isono \cite{Iso25} and Nishihara \cite[Theorem~1.17]{Nis26}. The proofs for these groups use the compact open subgroups. For groups that are connected and not compact the first result was found by Houdayer and Marrakchi \cite[Theorem~5.26]{HM26}: they prove the conjecture for abelian groups and factors of type \(\II_1\) if there are enough unitary elements in \(M\) that are almost fixed by the action. We extend their theorem to all locally compact groups, and to invariant states that are not traces.
+
+\begin{maintheorem}\label{thm:B}
+Let \(\alpha\) be an action of a locally compact group \(G\) on a von Neumann algebra \(M\) with \(\alpha_t\ne\id\) for \(t\ne e\), and let \(\varphi\) be a faithful normal state on \(M\) with \(\varphi\circ\alpha_t=\varphi\) for all \(t\in G\). Suppose that for all \(x\in M\), all compact sets \(C\subseteq G\) and all \(\delta>0\) the number \(\varphi(x)1\) belongs to the \(\sigma\)-weakly closed convex hull of the elements \(vxv^*\), where \(v\) runs through the unitary elements of \(M\) with
+\begin{equation}\label{e:almost}
+\|v\varphi-\varphi v\|\le\delta\qquad\text{and}\qquad\varphi\bigl(|\alpha_s(v)-v|^2\bigr)\le\delta\quad\text{for all }s\in C.
+\end{equation}
+Then \(\pi(M)'\cap(M\rtimes_\alpha G)=\CC\), and \(K\mapsto M\rtimes K\) is a bijection of the set of all closed subgroups of \(G\) onto the set of all von Neumann algebras between \(\pi(M)\) and \(M\rtimes_\alpha G\).
+\end{maintheorem}
+
+For \(G=\RR\) and \(\alpha=\sigma^\varphi\) the second condition in \eqref{e:almost} follows from the first one with another \(\delta\). So the hypothesis says that every \(x\in M\) can be averaged to \(\varphi(x)\) with unitary elements that almost commute with \(\varphi\). By an observation of Connes this is true if and only if the bicentralizer of \(\varphi\) is trivial \cite[Proposition~1.3]{Haa87}. Connes conjectured this for all faithful normal states on factors of type \(\III_1\). Haagerup \cite{Haa87} proved it for injective factors, and Houdayer and Marrakchi \cite[Theorem~C]{HM26} proved it in general. Other proofs are due to OpenAI \cite{OAI26}, for factors with separable predual, and to Zhou \cite{Zho26}. In this way Theorem~\ref{thm:A} follows from Theorem~\ref{thm:B}. For injective factors with separable predual only Haagerup's theorem is needed.
+
+If \(\varphi\) is a trace, then the first condition in \eqref{e:almost} is empty. The hypothesis says that the bicentralizer of the action \(\alpha\) in the sense of \cite{HM26} is trivial \cite[Proposition~2.6]{HM26}. Houdayer and Marrakchi conjecture that this is so for all actions of amenable groups on factors of type \(\II_1\) with \(\pi(M)'\cap(M\rtimes G)=\CC\), and they prove it in several cases. Together with Theorem~\ref{thm:B} this gives the following result.
+
+\begin{maincorollary}\label{cor:C}
+Let \(M\) be a factor of type \(\II_1\), and let \(\alpha\) be an action of an amenable locally compact group \(G\) on \(M\). In each of the following cases the von Neumann algebras between \(\pi(M)\) and \(M\rtimes_\alpha G\) are the algebras \(M\rtimes K\) with the closed subgroups \(K\) of~\(G\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \(G\) has a compact open subgroup, and \(\pi(M)'\cap(M\rtimes_\alpha G)=\CC\).
+\item \(G=\RR\), and \(\pi(M)'\cap(M\rtimes_\alpha\RR)=\CC\).
+\item \(M\) is the factor of the free semicircular elements over a real Hilbert space of dimension at least \(2\), and \(\alpha\) is given by an orthogonal representation \(w\) of \(G\) on this space with \(w(t)\ne1\) for \(t\ne e\).
+\end{enumerate}
+\end{maincorollary}
+
+Case (b) is in \cite{HM26} (Theorems~5.26 and~7.14 there). Case (a) is known for totally disconnected groups, as we have said; now \(G\) can also have a compact connected component. In case (c) \(G\) can be a connected group that is not abelian. We do not know whether the conjecture of Boutonnet and Brothier is true for all flows on factors of type \(\II_\infty\) and \(\III\). Section~\ref{sec:remarks} has examples of flows on factors of type \(\III_0\) for which it holds.
+
+\subsection{The idea of the proof}
+
+Let \(L\) be a von Neumann algebra between \(\pi(M)\) and \(S=M\rtimes_\alpha G\). Averages with unitary elements \(v\) as in \eqref{e:almost} map \(L\) into itself, and because \(\alpha\) almost fixes \(v\), they converge on \(S\) to the map \(F\) with \(F(\pi(x)\lambda(t))=\varphi(x)\lambda(t)\). So \(L\) contains \(A=F(L)=L\cap L(G)\), where \(L(G)\) is the von Neumann algebra of \(G\). This argument is due to Houdayer and Marrakchi. We have to show that \(A\) is generated by a closed subgroup. For this they use unitary elements \(v\in M\) with \(\alpha_s(v)\) close to \(\langle s,p\rangle v\) for the characters \(p\) of \(G\), and so \(G\) has to be abelian. Instead of this we look at the products \(\pi(x')^*a\,\pi(x)\) with \(a\in A\). They belong to \(L\), and \(F\) maps them to elements of \(A\). It turns out that \(F(\pi(x')^*\,\cdot\,\pi(x))\) is the map \(\lambda(t)\mapsto c(t)\lambda(t)\), where \(c\) is a coefficient of the representation of \(G\) on \(L^2(M)\). This representation is faithful, and a von Neumann subalgebra of \(L(G)\) that is invariant under all these maps comes from a closed subgroup (Lemma~\ref{l:coefficients}).
+
+Theorem~\ref{thm:B} and its proof are also in our book \cite[Theorem~2.3.15]{CP26}. This paper was written by an AI system, Claude Opus 5.6 (Anthropic) at effort max. No human has checked it.
+
+\section{Crossed products and subgroups}\label{sec:prelim}
+
+Let \(G\) be a locally compact group with a left Haar measure \(ds\), let \(M\) be a von Neumann algebra on a Hilbert space \(H\), and let \(\alpha\) be an action of \(G\) on \(M\), so that \(t\mapsto\alpha_t(x)\) is \(\sigma\)-strongly\(^*\) continuous for \(x\in M\). On \(L^2(G,H)=H\otimes L^2(G)\) let
+\[
+(\pi(x)\xi)(s)=\alpha_s^{-1}(x)\xi(s),\qquad(\lambda(t)\xi)(s)=\xi(t^{-1}s)\qquad(x\in M,\ t\in G).
+\]
+These operators generate \(S=M\rtimes_\alpha G\), and \(\lambda(t)\pi(x)\lambda(t)^*=\pi(\alpha_t(x))\). We have \(S\subseteq P=M\vnt B(L^2(G))\). An operator \(b\) on \(L^2(G)\) is identified with \(1\otimes b\). Let \(L(G)\) be the von Neumann algebra that is generated by \(\lambda(G)\), let \(\eps_G:L(G)\to L(G)\vnt L(G)\) be the normal homomorphism with \(\eps_G(\lambda(t))=\lambda(t)\otimes\lambda(t)\), and for a closed subgroup \(K\) let \(L(K)\subseteq L(G)\) be the algebra that is generated by \(\lambda(K)\). Let \(L^\infty(K\backslash G)\) be the algebra of all \(f\in L^\infty(G)\) with \(f(ks)=f(s)\) for \(k\in K\). It commutes with \(M\rtimes K\).
+
+\begin{fact}[Takesaki and Tatsuuma; Nakagami and Takesaki]\label{f:subgroups}
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item Let \(A\) be a von Neumann subalgebra of \(L(G)\) with \(\eps_G(A)\subseteq A\vnt L(G)\). Then \(A=L(K)\) with a closed subgroup \(K\) of~\(G\).
+\item Let \(K\) be a closed subgroup of \(G\). An element of \(S\) belongs to \(M\rtimes K\) if and only if it commutes with \(L^\infty(K\backslash G)\). In particular \(K=\{t\in G:\lambda(t)\in M\rtimes K\}\).
+\end{enumerate}
+\end{fact}
+
+For (a) see \cite{TT71}, for (b) \cite[Theorem~VII.1.1]{NT79}; proofs are also in \cite[Theorems~2.3.2 and~2.3.7]{CP26}. If \(G\) is abelian, then \(L^\infty(K\backslash G)\) is generated by the characters in the annihilator \(K^\perp\), and the multiplications by characters implement the dual action. So (b) says that \(M\rtimes K\) is the fixed point algebra of the dual automorphisms that belong to \(K^\perp\) \cite{Tak73}.
+
+Let \(\varphi\) be a faithful normal state on \(M\). We choose for \(H\) the standard Hilbert space \(L^2(M)\) with the modular conjugation \(J\) and the vector \(\xi_\varphi\) in the natural cone, and we write \(\zeta x=Jx^*J\zeta\) for \(\zeta\in H\) and \(x\in M\). For unitary \(v\in M\)
+\begin{equation}\label{e:ps}
+\|v\xi_\varphi-\xi_\varphi v\|^2=\|v\xi_\varphi v^*-\xi_\varphi\|^2\le\|v\varphi v^*-\varphi\|=\|v\varphi-\varphi v\|
+\end{equation}
+by the inequality of Powers, St\o rmer and Araki \cite[Lemma~2.10]{Haa75}. There is a unitary representation \(u\) of \(G\) on \(H\) with \(\alpha_t(x)=u(t)xu(t)^*\) that commutes with \(J\) and respects the cone \cite{Haa75}. If \(\varphi\circ\alpha_t=\varphi\) for all \(t\), then \(u(t)\xi_\varphi=\xi_\varphi\), and \(u(t)x\xi_\varphi=\alpha_t(x)\xi_\varphi\) for \(x\in M\).
+
+\section{Subalgebras that are invariant under coefficients}\label{sec:lemma}
+
+Let \(w\) be a strongly continuous unitary representation of \(G\) on a Hilbert space \(H_w\), and let \(V_w\) be the unitary operator on \(L^2(G,H_w)\) with \((V_w\eta)(s)=w(s)^*\eta(s)\). Then
+\begin{equation}\label{e:fell}
+V_w^*(1\otimes\lambda(t))V_w=w(t)\otimes\lambda(t)\qquad(t\in G).
+\end{equation}
+A \emph{coefficient} of \(w\) is a function \(c(t)=\langle w(t)\zeta,\zeta'\rangle\) with \(\zeta,\zeta'\in H_w\). By \eqref{e:fell} there is a normal linear map \(\mu_c:L(G)\to L(G)\) with \(\mu_c(\lambda(t))=c(t)\lambda(t)\) for \(t\in G\). It is given by
+\begin{equation}\label{e:mu}
+\langle\mu_c(a)g,h\rangle=\langle(1\otimes a)V_w(\zeta\otimes g),V_w(\zeta'\otimes h)\rangle\qquad(g,h\in L^2(G)),
+\end{equation}
+and \(\|\mu_c\|\le\|\zeta\|\,\|\zeta'\|\).
+
+\begin{lemma}\label{l:coefficients}
+Let \(w\) be a strongly continuous unitary representation of \(G\) with \(w(t)\ne1\) for \(t\ne e\), and let \(J\) be a conjugate-linear isometric involution of \(H_w\) that commutes with all \(w(t)\). Let \(A\) be a von Neumann subalgebra of \(L(G)\) with \(\mu_c(A)\subseteq A\) for all coefficients \(c\) of \(w\). Then \(A=L(K)\) with a closed subgroup \(K\) of~\(G\).
+\end{lemma}
+
+The involution cannot be left out. For \(G=\TT\) and \(w(t)=t\) on \(\CC\) the maps \(\mu_c\) are the multiples of the translation \(a\mapsto a(\,\cdot-1)\) of \(L(\TT)\cong\ell^\infty(\ZZ)\), and this translation maps the algebra of the functions that are constant on \(\{n\le0\}\) into itself.
+
+Let \(w\) be as in the lemma. Then the regular representation is weakly contained in the sum of the representations \(w^{\otimes n}\), \(n\ge0\). This is a theorem of Bekka, Lau and Schlichting \cite[Corollary~1.8 and Examples~1.11]{BLS92}; see also \cite[Theorem~3.14]{HM26}. Step~1 of the following proof is their argument \cite[Lemma~1.1 and Theorem~1.3]{BLS92}. Step~2 passes from the coefficients of the tensor powers to those of the regular representation.
+
+\begin{proof}[Proof of Lemma~\ref{l:coefficients}]
+We can replace \(w\) by its sum with the trivial representation on \(\CC\), because \(\mu_{c+\kappa}(a)=\mu_c(a)+\kappa a\) for \(\kappa\in\CC\). So we can assume that there is a unit vector \(\xi\in H_w\) with \(w(t)\xi=\xi\) for all \(t\in G\). Let \(\mathcal P\) be the set of all finite sums of functions \(t\mapsto\langle w(t)^{\otimes n}\zeta,\zeta\rangle\) with \(n\ge1\) and \(\zeta\in H_w^{\otimes n}\). We have \(\mu_{cc'}=\mu_c\,\mu_{c'}\). So \(\mu_c(A)\subseteq A\) for the coefficients \(c\) of \(w^{\otimes n}\) that belong to finite sums of elementary tensors, and by the estimate of the norm for all coefficients of \(w^{\otimes n}\). In particular \(\mu_c(A)\subseteq A\) for \(c\in\mathcal P\). Sums and products of functions in \(\mathcal P\) belong to \(\mathcal P\), and the vector \(\xi\) shows that \(1\in\mathcal P\). For \(c(t)=\langle w(t)\zeta,\zeta\rangle\) we have \(\overline{c(t)}=\langle w(t)J\zeta,J\zeta\rangle\), and so \(|1+c|^2=1+c+\overline c+c\,\overline c\in\mathcal P\).
+
+\emph{Step 1. Let \(g\in C_c(G)\) and \(f(t)=\langle\lambda(t)g,g\rangle\). There is a net in \(\mathcal P\) that converges to \(f\) uniformly on compact sets.} Let \(C\subseteq G\) be compact and \(\eps>0\). Let \(D\) be a compact neighbourhood of \(e\) that contains all products \(s^{-1}tr\) with \(t\in C\) and with \(r,s\) in the support of \(g\), and let \(U\) be an open neighbourhood of \(e\) with \(|g(sr)-g(s)|\le\eps\) for \(s\in G\) and \(r\in U\). For every \(t\in D\setminus U\) there is a unit vector \(\zeta\in H_w\) with \(\langle w(t)\zeta,\zeta\rangle\ne1\). The function \(\frac14|1+\langle w(\cdot)\zeta,\zeta\rangle|^2\) belongs to \(\mathcal P\) and has values in \([0,1]\). It is \(1\) at \(e\), and at \(t\) it is less than \(1\). Since \(D\setminus U\) is compact, a product \(c\) of finitely many such functions is less than \(1\) on \(D\setminus U\). For \(n\ge1\) let \(\kappa_n=\int_Dc(r)^n\dd r\) and
+\[
+f_n(t)=\frac1{\kappa_n}\int_G\int_G\overline{g(s)}\,g(r)\,c(s^{-1}tr)^n\dd r\dd s .
+\]
+Let \(c^n\) be the sum of the functions \(\langle w_k(t)\zeta_k,\zeta_k\rangle\) with tensor powers \(w_k\) of \(w\). With \(\zeta_k'=\int g(r)w_k(r)\zeta_k\dd r\) we get \(f_n(t)=\kappa_n^{-1}\sum_k\langle w_k(t)\zeta_k',\zeta_k'\rangle\). So \(f_n\in\mathcal P\). For \(t\in C\) we replace \(r\) by \(t^{-1}sr\) and find
+\[
+f_n(t)=\int_G\overline{g(s)}\;\frac1{\kappa_n}\int_Dg(t^{-1}sr)\,c(r)^n\dd r\dd s .
+\]
+Since \(c(e)=1\), \(c\) is continuous and \(c\) is at most a number \(q<1\) on \(D\setminus U\), the quotients \(\kappa_n^{-1}\int_{D\setminus U}c(r)^n\dd r\) converge to \(0\) for \(n\to\infty\). So \(|f_n(t)-f(t)|\le2\eps\int|g(s)|\dd s\) for all \(t\in C\) if \(n\) is large.
+
+\emph{Step 2. \(\mu_f(A)\subseteq A\) for these functions \(f\).} Let \(c(t)=\langle w_1(t)\zeta,\zeta\rangle\) with any representation \(w_1\); the functions in \(\mathcal P\) are of this form with direct sums \(w_1\) of tensor powers of \(w\). Let \(h\in C_c(G)\) and \(\eta=V_{w_1}(\zeta\otimes h)\). Then \(\omega_c(x)=\langle(1\otimes x)\eta,\eta\rangle\) is a positive normal functional on \(B(L^2(G))\). By \eqref{e:mu} \(\omega_c(1)=c(e)\|h\|^2\) and \(\omega_c(a)=\langle\mu_c(a)h,h\rangle\) for \(a\in L(G)\). The value of \(\omega_c\) at the operator \(\langle\,\cdot\,,g_1\rangle g_2\) with \(g_1,g_2\in C_c(G)\) is
+\[
+\int_G\int_G\overline{g_1(s)}\,h(s)\,g_2(r)\,\overline{h(r)}\,c(rs^{-1})\dd s\dd r .
+\]
+Now let \((f_i)\) be a net as in Step 1. Then \(\omega_{f_i}(x)\to\omega_f(x)\) for all compact operators \(x\) and for \(x=1\). This implies \(\|\omega_{f_i}-\omega_f\|\to0\). For if \(q\) is a projection of finite rank and \(\|x\|\le1\), then \(|\omega_{f_i}(x)-\omega_{f_i}(qxq)|\le2\,\omega_{f_i}(1)^{1/2}\omega_{f_i}(1-q)^{1/2}\), and the same is true for \(\omega_f\). Here \(\omega_{f_i}(1-q)\to\omega_f(1-q)\), and \(\omega_f(1-q)\) is as small as we want. The functionals \(x\mapsto\omega_{f_i}(qxq)\) converge in norm, because \(qB(L^2(G))q\) has finite dimension. Hence \(\mu_{f_i}(a)\to\mu_f(a)\) weakly for \(a\in A\), and \(\mu_f(a)\in A\).
+
+\emph{Step 3.} Let \(f(t)=\langle\lambda(t)g,g\rangle\), and let \(\omega(b)=\langle bg,g\rangle\) for \(b\in L(G)\). The equation \(\mu_f(a)=(\id\otimes\omega)(\eps_G(a))\) is true for \(a=\lambda(t)\), and so it is true for all \(a\in L(G)\). The functionals \(\omega\) of this form span a norm dense subspace of \(L(G)_*\). So \(\eps_G(A)\subseteq A\vnt L(G)\), and Fact~\ref{f:subgroups} (a) says that \(A=L(K)\).
+\end{proof}
+
+\section{Proof of Theorem~\ref{thm:B}}\label{sec:proof}
+
+Let \(M\), \(\alpha\) and \(\varphi\) be as in Theorem~\ref{thm:B}. We use the notation of Section~\ref{sec:prelim}. For a compact set \(C\subseteq G\) and \(\delta>0\) let \(\mathcal U(C,\delta)\) be the set of all unitary elements \(v\) of \(M\) with
+\[
+\|v\xi_\varphi-\xi_\varphi v\|\le\delta\qquad\text{and}\qquad\|(\alpha_s(v)-v)\xi_\varphi\|\le\delta\quad(s\in C).
+\]
+By \eqref{e:ps} the unitary elements that satisfy \eqref{e:almost} with \(\delta^2\) in place of \(\delta\) belong to \(\mathcal U(C,\delta)\). So \(\varphi(x)1\) is in the \(\sigma\)-weakly closed convex hull of \(\{vxv^*:v\in\mathcal U(C,\delta)\}\) for all \(x\), \(C\) and~\(\delta\).
+
+\emph{Step 1.} Let \(\mathcal D(C,\delta)\) be the set of all maps \(x\mapsto\sum_jc_jv_jxv_j^*\) of \(M\) into itself with finitely many \(v_j\in\mathcal U(C,\delta)\) and numbers \(c_j\ge0\) with \(\sum_jc_j=1\). \emph{There is a net \((\Phi_i)\) with \(\Phi_i(x)\to\varphi(x)1\) \(\sigma\)-weakly for all \(x\in M\) such that for all \(C\) and \(\delta\) the maps \(\Phi_i\) are given, from some index on, by elements \(v_j\) of \(\mathcal U(C,\delta)\).}
+
+The closure of \(\mathcal D(C,\delta)\) for the topology of pointwise \(\sigma\)-weak convergence is compact. Let \(\mathcal D\) be the intersection of all these closures. For \(v\in\mathcal U(C,\delta)\) we have \(\|v^*\xi_\varphi-\xi_\varphi v^*\|\le\delta\), and hence \(|\varphi(vxv^*)-\varphi(x)|\le2\delta\|x\|\). So \(\varphi\circ\Phi=\varphi\) for \(\Phi\in\mathcal D\). For \(v,v'\in\mathcal U(C,\delta)\) we have \(vv'\in\mathcal U(C,4\delta)\), because
+\[
+(\alpha_s(vv')-vv')\xi_\varphi=\alpha_s(v)(\alpha_s(v')-v')\xi_\varphi+(\alpha_s(v)-v)\xi_\varphi v'+(\alpha_s(v)-v)(v'\xi_\varphi-\xi_\varphi v').
+\]
+Let \(\Phi,\Psi\in\mathcal D\). If \(\Phi=\lim\Phi_k\) and \(\Psi=\lim\Psi_l\) with \(\Phi_k,\Psi_l\in\mathcal D(C,\delta)\), then \(\Phi_k\circ\Psi=\lim_l\Phi_k\circ\Psi_l\), because \(\Phi_k\) is normal, and \(\Phi\circ\Psi=\lim_k\Phi_k\circ\Psi\). So \(\Phi\circ\Psi\in\mathcal D\).
+
+By hypothesis and compactness there is for every \(x\in M\) a \(\Phi\in\mathcal D\) with \(\Phi(x)=\varphi(x)1\). Let \(x_1,\dots,x_n\in M\), and suppose that \(\Psi\in\mathcal D\) satisfies \(\Psi(x_k)=\varphi(x_k)1\) for \(k<n\). We choose \(\Phi\in\mathcal D\) with \(\Phi(\Psi(x_n))=\varphi(\Psi(x_n))1=\varphi(x_n)1\). Then \(\Phi\circ\Psi\) has the values \(\varphi(x_k)1\) at all \(x_k\). So by induction and compactness there is a \(\Phi\in\mathcal D\) with \(\Phi(x)=\varphi(x)1\) for all \(x\in M\). It is the limit of a net as we need it, whose indices are the triples of a set \(C\), a number \(\delta\) and a neighbourhood of~\(\Phi\).
+
+\emph{Step 2. Let \(F\) be the normal conditional expectation of \(P=M\vnt B(L^2(G))\) onto \(B(L^2(G))\) with \(F(x\otimes b)=\varphi(x)b\). For every \(y\in P\) the element \(F(y)\) is a weak limit of convex combinations of elements \(\pi(v)y\pi(v)^*\) with unitary \(v\in M\).} Let \(v\in\mathcal U(C,\delta)\). For \(s\in C\) we have \((\alpha_s(v)^*-v^*)\xi_\varphi=\alpha_s(v)^*(v-\alpha_s(v))v^*\xi_\varphi\). If we replace \(v^*\xi_\varphi\) by \(\xi_\varphi v^*\), we see that the norm of this vector is at most \(3\delta\). Let \(x'\in M'\), let \(g\in C_c(G)\) with \(g(s)=0\) for \(s^{-1}\notin C\), and let \(\eta(s)=g(s)x'\xi_\varphi\). Since \((\pi(v)^*\eta)(s)=\alpha_s^{-1}(v)^*\eta(s)\), we get \(\|\pi(v)^*\eta-(v^*\otimes1)\eta\|\le3\delta\,\|x'\|\,\|g\|\). The vectors \(\eta\) of this form span a dense subspace of \(L^2(G,H)\). Now let \(\Phi_i(x)=\sum_jc_{ij}v_{ij}xv_{ij}^*\) be the maps of Step~1 with these elements \(v_{ij}\). It follows that
+\[
+\sum_jc_{ij}\,\pi(v_{ij})y\pi(v_{ij})^*-\sum_jc_{ij}\,(v_{ij}\otimes1)y(v_{ij}\otimes1)^*\longrightarrow0
+\]
+weakly. The second sum is \((\Phi_i\otimes\id)(y)\). It converges to \(F(y)\) \(\sigma\)-weakly, because this is true for its slices with functionals in \(B(L^2(G))_*\).
+
+\emph{Step 3.} Let \(L\) be a von Neumann algebra with \(\pi(M)\subseteq L\subseteq S\). By Step 2 \(F(L)\subseteq L\). Since \(\pi(x)\) is given by the function \(s\mapsto\alpha_s^{-1}(x)\), we have \(F(\pi(x)\lambda(t))=\varphi(x)\lambda(t)\). So \(F(S)\subseteq L(G)\), and \(A=F(L)\) is the von Neumann algebra \(L\cap L(G)\). With the notation of \eqref{e:fell}
+\begin{equation}\label{e:slice}
+V_u(x\xi_\varphi\otimes g)=\pi(x)(\xi_\varphi\otimes g)\qquad(x\in M,\ g\in L^2(G)).
+\end{equation}
+Let \(a\in A\), \(x,x'\in M\) and \(c(t)=\langle u(t)x\xi_\varphi,x'\xi_\varphi\rangle\). By \eqref{e:mu} and \eqref{e:slice}
+\[
+\langle\mu_c(a)g,h\rangle=\langle\pi(x')^*a\,\pi(x)(\xi_\varphi\otimes g),\xi_\varphi\otimes h\rangle=\langle F(\pi(x')^*a\,\pi(x))g,h\rangle
+\]
+for \(g,h\in L^2(G)\). So \(\mu_c(a)=F(\pi(x')^*a\,\pi(x))\in A\). Since \(M\xi_\varphi\) is dense in \(H\), \(\mu_c(A)\subseteq A\) for all coefficients \(c\) of \(u\). We have \(u(t)\ne1\) for \(t\ne e\), and \(u\) commutes with \(J\). By Lemma~\ref{l:coefficients} \(A=L(K)\) with a closed subgroup \(K\) of \(G\). Hence \(M\rtimes K\subseteq L\).
+
+Let \(y\in L\) and \(f\in L^\infty(K\backslash G)\). Then \(f\) commutes with \(\pi(M)\) and with \(L(K)\), and \(F(b_1zb_2)=b_1F(z)b_2\) for \(b_1,b_2\in B(L^2(G))\) and \(z\in P\). Therefore
+\[
+F\bigl(\pi(x')^*(yf-fy)\pi(x)\bigr)=F(\pi(x')^*y\pi(x))f-fF(\pi(x')^*y\pi(x))=0
+\]
+for \(x,x'\in M\), because \(F(\pi(x')^*y\pi(x))\in F(L)=L(K)\). By \eqref{e:slice} this means that \(\langle(yf-fy)V_u\eta,V_u\eta'\rangle=0\) for \(\eta=x\xi_\varphi\otimes g\) and \(\eta'=x'\xi_\varphi\otimes h\). These vectors form a total subset of \(L^2(G,H)\). So \(y\) commutes with \(f\), and \(y\in M\rtimes K\) by Fact~\ref{f:subgroups} (b). Hence \(L=M\rtimes K\), and \(K\) is determined by \(L\).
+
+Finally let \(B_0=\pi(M)'\cap S\). For \(b\in B_0\) the convex combinations in Step 2 are equal to \(b\), and so \(b=F(b)\in L(G)\). Since \(F(\pi(x)b)=\varphi(x)b\) for \(x\in M\), \(F\) maps the von Neumann algebra that is generated by \(\pi(M)\) and \(B_0\) onto \(B_0\). By what we have proved \(B_0=L(K)\) with a closed subgroup \(K\). But \(\lambda(t)\) commutes with \(\pi(M)\) only if \(\alpha_t=\id\). So \(B_0=\CC\). \qed
+
+\begin{proof}[Proof of Corollary~\ref{cor:C}]
+Let \(\tau\) be the trace of \(M\). It is invariant under \(\alpha\). By \cite[Proposition~2.6]{HM26} the hypothesis of Theorem~\ref{thm:B} for \(\varphi=\tau\) is satisfied if the bicentralizer of \(\alpha\) is \(\CC\). This is \cite[Theorem~2.23]{HM26} in case (a), \cite[Theorem~7.14]{HM26} in case (b), and \cite[Theorem~2.24]{HM26} in case (c). In the first two cases \(\alpha_t\ne\id\) for \(t\ne e\), because \(\lambda(t)\) does not commute with \(\pi(M)\), and in case (c) this is clear.
+\end{proof}
+
+\section{Factors of type \texorpdfstring{\(\III_1\)}{III\_1}}\label{sec:type}
+
+\subsection{Between the factor and its core}
+
+Let \(M\) be a factor of type \(\III_1\), and first suppose that \(M\) has a faithful normal state \(\varphi\). Let \(G=\RR\) and \(\alpha=\sigma^\varphi\). The state \(\varphi\) is invariant, and \(\sigma^\varphi_t\) is not even inner for \(t\ne0\) \cite[Th\'eor\`eme~3.4.1]{Con73}. Let \(\Delta\) be the modular operator of \(\varphi\). For \(v\in M\) we have
+\[
+v\xi_\varphi-\xi_\varphi v=(1-\Delta^{1/2})v\xi_\varphi,\qquad(\sigma_s^\varphi(v)-v)\xi_\varphi=(\Delta^{\ii s}-1)v\xi_\varphi .
+\]
+There is a number \(\kappa\) with \(|\lambda^{\ii s}-1|\le\kappa(1+|s|)\,|\lambda^{1/2}-1|\) for all \(\lambda>0\) and \(s\in\RR\). So by \eqref{e:ps}
+\[
+\varphi\bigl(|\sigma_s^\varphi(v)-v|^2\bigr)\le\kappa^2(1+|s|)^2\,\|v\varphi-\varphi v\|
+\]
+for unitary \(v\), and the second condition in \eqref{e:almost} follows from the first one with a smaller number in place of \(\delta\). By \cite[Theorem~C]{HM26} the bicentralizer of \(\varphi\) is \(\CC\). This means that \(\varphi(x)1\) belongs to the \(\sigma\)-weakly closed convex hull of the elements \(vxv^*\) with unitary \(v\in M\) and \(\|v\varphi-\varphi v\|\le\delta\), for all \(x\in M\) and \(\delta>0\) \cite[Proposition~1.3]{Haa87}. So Theorem~\ref{thm:B} can be applied. The closed subgroups of \(\RR\) are \(\{0\}\), \(\RR\) and \(t\ZZ\) with \(t>0\). By Fact~\ref{f:subgroups} (b) \(M\rtimes t\ZZ\) is the fixed point algebra of the automorphisms \(\theta_{nr}\), \(n\in\ZZ\), with \(r=2\pi/t\). So the algebras between \(M\) and \(N\) are \(M\), \(N\) and the algebras \(N^{\theta_r}\) with \(r>0\), and these are all different.
+
+Now let \(M\) be an arbitrary factor of type \(\III_1\). There is a projection \(e\ne0\) in \(M\) such that \(M_e=eMe\) has a faithful normal state. We choose a faithful normal semifinite weight on \(M\) whose centralizer contains \(e\). It shows that the core of \(M_e\) is \(N_e\) with the restriction of \(\theta\). There are partial isometries \(v_i\in M\) with \(v_i^*v_i\le e\) and \(\sum_iv_iv_i^*=1\). Let \(L\) be a von Neumann algebra between \(M\) and \(N\). An element \(x\) of \(N\) belongs to \(L\) if and only if \(v_i^*xv_j\in eLe\) for all \(i\) and \(j\). The algebra \(eLe\) lies between \(M_e\) and \(N_e\), and so it is \(M_e\), \(N_e\) or \((N_e)^{\theta_r}\) with some \(r>0\). Since the elements \(v_i\) are fixed by \(\theta\), it follows that \(L\) is \(M\), \(N\) or \(N^{\theta_r}\). This is the list in Theorem~\ref{thm:A}~(a). The types follow in Section~\ref{sec:types}.
+
+\subsection{Between the centralizer of a dominant weight and the factor}
+
+Let \(N=M\rtimes_{\sigma^\varphi}\RR\) act on \(L^2(\RR,H)\) as in Section~\ref{sec:prelim}, where \(\varphi\) is a faithful normal semifinite weight on \(M\) and \(M\) acts on its standard Hilbert space \(H\) with the modular conjugation \(J\). Let \(P=M\vnt B(L^2(\RR))\), and for \(p\in\RR\) let \(m_p\) be the multiplication by the function \(s\mapsto\ee^{\ii ps}\). Then \(m_p^*ym_p=\theta_p(y)\) for \(y\in N\). By Takesaki's duality theorem \cite{Tak73} there is an isomorphism of \(P\) onto \(N\rtimes_\theta\RR\) that maps \(N\) onto the canonical copy of \(N\) and \(m_p^*\) to the canonical unitary element with the index~\(p\).
+
+\begin{lemma}\label{l:duality}
+The von Neumann algebras \(R\) with \(N\subsetneq R\subsetneq P\) are the algebras \(R_r\) that are generated by \(N\) and \(m_r\), for \(r>0\).
+\end{lemma}
+
+\begin{proof}
+Let \(u(t)=\Delta_\varphi^{\ii t}\), and let \((\varrho(t)g)(s)=g(s+t)\) for \(g\in L^2(\RR)\). The commutant of \(N\) is generated by \(M'\otimes1\) and the operators \(u(t)\otimes\varrho(t)\) \cite[Theorem~2.1]{Haa78}. Let
+\[
+(V\eta)(s)=u(s)^*\eta(-s),\qquad(\tilde J\eta)(s)=J\eta(s)\qquad(\eta\in L^2(\RR,H)).
+\]
+The operator \(V\) is unitary with \(V^2=1\), and one checks that
+\[
+(V(x'\otimes1)V\eta)(s)=u(s)^*x'u(s)\,\eta(s)\quad(x'\in M'),\qquad V(u(t)\otimes\varrho(t))V=\lambda(t).
+\]
+Since \(J\) commutes with \(u(s)\), we get \(V\tilde J\pi(M)\tilde JV=M'\otimes1=P'\) and \(V\tilde JN\tilde JV=N'\). So \(L\mapsto L^\sharp=(V\tilde JL\tilde JV)'\) is a bijection of the set of all von Neumann algebras between \(\pi(M)\) and \(N\) onto the set of all von Neumann algebras between \(N\) and \(P\) that reverses the inclusions. By the list in Theorem~\ref{thm:A}~(a) the algebras \(R\) with \(N\subsetneq R\subsetneq P\) are the algebras \((M\rtimes t\ZZ)^\sharp\) with \(t>0\).
+
+Let \(t>0\) and \(r=2\pi/t\). The algebra \((M\rtimes t\ZZ)^\sharp\) is the set of all elements of \(P\) that commute with \(u(t)\otimes\varrho(t)\). We have \(\varrho(t)m_p\varrho(t)^*=\ee^{\ii pt}m_p\). So \((M\rtimes t\ZZ)^\sharp\) contains \(N\) and \(m_r\), and hence \(R_r\). In particular \(R_r\ne P\). An element of \(N\) that commutes with all \(m_p\) is fixed by \(\theta\) and belongs to \(\pi(M)\). But \(m_r\notin\pi(M)\), because \(\pi(x)\) is given by the function \(s\mapsto\sigma_{-s}^\varphi(x)\). So \(R_r\ne N\). So there is a \(t'>0\) with \(R_r=(M\rtimes t'\ZZ)^\sharp\). Then \(m_r\) commutes with \(\varrho(t')\), and \(t'\in t\ZZ\). It follows that \(M\rtimes t'\ZZ\subseteq M\rtimes t\ZZ\) and \(R_r=(M\rtimes t'\ZZ)^\sharp\supseteq(M\rtimes t\ZZ)^\sharp\supseteq R_r\). So \((M\rtimes t\ZZ)^\sharp=R_r\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A} \textup{(b)}]
+By the definition of a dominant weight and the duality theorem we can replace the pair \(M^\psi\subseteq M\) by \(N\subseteq P\), and \(\sigma_t^\psi\) by the automorphism \(\hat\theta_t\) of \(P\) that fixes \(N\) and multiplies \(m_p\) by \(\ee^{\ii pt}\) or by \(\ee^{-\ii pt}\). By the lemma the algebras strictly between \(N\) and \(P\) are the algebras \(R_r\). Since \(P\) is generated by \(N\) and the operators \(m_p\), \(\hat\theta_t\) is \(\Ad(u(t)\otimes\varrho(t))\) or its inverse. So for \(t>0\) its fixed point algebra is \((M\rtimes t\ZZ)^\sharp=R_r\) with \(r=2\pi/t\). This algebra is the crossed product of the factor \(N\) of type \(\II_\infty\) with the powers of the automorphism \(\theta_r\), and \(\tau\circ\theta_r=\ee^{-r}\tau\). So it is a factor of type \(\III_\lambda\) with \(\lambda=\ee^{-r}=\ee^{-2\pi/t}\) \cite[Th\'eor\`eme~4.4.1]{Con73}.
+\end{proof}
+
+\subsection{The types of the algebras between the factor and its core}\label{sec:types}
+
+Let \(t>0\) and \(r=2\pi/t\). By the proof of Lemma~\ref{l:duality} the algebra \(R_r\) consists of the elements of \(P\) that are fixed by \(\sigma_t^\varphi\otimes\Ad\varrho(t)\). We write \(L^2(\RR)=\ell^2(\ZZ)\otimes L^2(0,t)\). Then \(\varrho(t)\) is the translation of \(\ell^2(\ZZ)\). A crossed product with \(\ZZ\) is the fixed point algebra of the action tensored with the translations of \(\ell^2(\ZZ)\) \cite[Theorem~2.1]{Haa78}. So
+\[
+R_r\cong(M\rtimes_{\sigma_t^\varphi}\ZZ)\vnt B(L^2(0,t)).
+\]
+We have just seen that \(R_r\) is a factor of type \(\III_\lambda\) with \(\lambda=\ee^{-r}\). So \(M\rtimes_{\sigma_t^\varphi}\ZZ=N^{\theta_r}\) is a factor of this type too. This completes the proof of Theorem~\ref{thm:A}~(a).
+
+\section{Remarks}\label{sec:remarks}
+
+\subsection{Abelian groups and approximate eigenvectors}
+
+For abelian groups there is another condition under which all intermediate algebras come from subgroups. It needs no invariant state.
+
+\begin{proposition}\label{p:eigen}
+Let \(\alpha\) be an action of an abelian locally compact group \(G\) on a factor \(M\). Suppose that for every \(p\in\widehat G\) there is a net of unitary elements \(v_i\in M\) such that \(\|v_i\omega-\omega v_i\|\to0\) for all \(\omega\in M_*\), and \(\alpha_t(v_i)-\langle t,p\rangle v_i\to0\) \(\sigma\)-strongly\(^*\), uniformly for \(t\) in compact sets. Then \(\pi(M)'\cap(M\rtimes_\alpha G)=\CC\), and the von Neumann algebras between \(\pi(M)\) and \(M\rtimes_\alpha G\) are the algebras \(M\rtimes K\) with the closed subgroups \(K\) of~\(G\).
+\end{proposition}
+
+\begin{proof}
+Let \(\pi(M)\subseteq L\subseteq S\), let \(p\in\widehat G\), and let \(m_p\) be the multiplication by \(s\mapsto\langle s,p\rangle\) on \(L^2(G)\). Since \(\pi(v_i)\) is given by the function \(s\mapsto\alpha_s^{-1}(v_i)\), the operators \(\pi(v_i)-v_i\otimes m_p^*\) and their adjoints converge to \(0\) strongly. For \(y\in P\) we have \((v_i\otimes1)^*y(v_i\otimes1)\to y\) \(\sigma\)-weakly, because this is true for the slices \((\id\otimes\omega')(y)\in M\). So \(\pi(v_i)^*y\,\pi(v_i)\to m_pym_p^*\) weakly. If \(y\in\pi(M)'\cap S\), then \(y=m_pym_p^*\) for all \(p\), and so \(y\) belongs to \(\pi(M)\) and to its centre \(\CC\). In general we see that \(L\) is invariant under all \(\Ad m_p\), that is, under the dual action. For a factor \(M\) the von Neumann algebras between \(\pi(M)\) and \(S\) with this property are the algebras \(M\rtimes K\) \cite[Section~VII.2]{NT79}, \cite[Theorem~2.3.7]{CP26}.
+\end{proof}
+
+The condition is satisfied by flows with the Rokhlin property \cite{MT16}. For example let \(\beta\) be a flow on the hyperfinite factor \(R\) with this property, and let \(M_0\) be any factor. Then the flow \(\id\otimes\beta\) on \(M_0\vnt R\) satisfies it. Boutonnet and Brothier \cite[Question~1.5]{BB18} asked for an action of a group that is not discrete on a factor of type \(\III_0\) with \(\pi(M)'\cap(M\rtimes G)=\CC\) for which every intermediate algebra comes from a subgroup. If \(M_0\) is of type \(\III_0\), then \(\id\otimes\beta\) is such an action; for totally disconnected groups Isono's theorem \cite{Iso25} gives examples.
+
+\subsection{Conditional expectations}
+
+Theorem~\ref{thm:A} cannot be proved with conditional expectations. If \(M\) is of type \(\III_1\), there is no normal conditional expectation of \(N\) onto an algebra \(L\) with \(M\subseteq L\subsetneq N\): since \(N\) is semifinite and \(L\) is of type \(\III\), such an expectation does not exist \cite[Theorem~3]{Tom59}. If \(M\) is a factor and \(\pi(M)'\cap(M\rtimes_\alpha G)=\CC\), then there is a normal conditional expectation of \(M\rtimes_\alpha G\) onto \(M\rtimes K\) if and only if \(K\) is open; this is a theorem of Boutonnet and Brothier \cite[Theorem~1.6]{BB18}. This is the reason why the methods for discrete groups do not apply.
+
+\begin{thebibliography}{99}
+
+\bibitem{BLS92}
+M. E. B. Bekka, A. T. Lau and G. Schlichting, \emph{On invariant subalgebras of the Fourier--Stieltjes algebra of a locally compact group}, Math. Ann. \textbf{294} (1992), 513--522,
+\href{https://doi.org/10.1007/BF01934339}{doi:10.1007/BF01934339}.
+
+\bibitem{BB18}
+R. Boutonnet and A. Brothier, \emph{Crossed-products by locally compact groups: intermediate subfactors}, J. Operator Theory \textbf{79} (2018), 101--137, \href{https://arxiv.org/abs/1611.10121}{arXiv:1611.10121}.
+
+\bibitem{Cho78}
+H. Choda, \emph{A Galois correspondence in a von Neumann algebra}, T\^ohoku Math. J. (2) \textbf{30} (1978), 491--504,
+\href{https://doi.org/10.2748/tmj/1178229909}{doi:10.2748/tmj/1178229909}.
+
+\bibitem{CP26}
+Claude Opus 5.6 (Anthropic) at effort max, GPT-6 Astra and GPT-6.1 Sol (OpenAI), \emph{Crossed products and factors of type \(\III\)}, third book of the reference \emph{Operator algebras}, December 2026,
+\url{https://github.com/KokunoYumeto/operator-algebras-reference}.
+
+\bibitem{Con73}
+A. Connes, \emph{Une classification des facteurs de type \(\III\)}, Ann. Sci. \'Ecole Norm. Sup. (4) \textbf{6} (1973), 133--252,
+\href{https://doi.org/10.24033/asens.1247}{doi:10.24033/asens.1247}.
+
+\bibitem{CT77}
+A. Connes and M. Takesaki, \emph{The flow of weights on factors of type \(\III\)}, T\^ohoku Math. J. (2) \textbf{29} (1977), 473--575,
+\href{https://doi.org/10.2748/tmj/1178240493}{doi:10.2748/tmj/1178240493}.
+
+\bibitem{Haa75}
+U. Haagerup, \emph{The standard form of von Neumann algebras}, Math. Scand. \textbf{37} (1975), 271--283,
+\href{https://doi.org/10.7146/math.scand.a-11606}{doi:10.7146/math.scand.a-11606}.
+
+\bibitem{Haa78}
+U. Haagerup, \emph{On the dual weights for crossed products of von Neumann algebras. I. Removing separability conditions}, Math. Scand. \textbf{43} (1978), 99--118,
+\href{https://doi.org/10.7146/math.scand.a-11768}{doi:10.7146/math.scand.a-11768}.
+
+\bibitem{Haa87}
+U. Haagerup, \emph{Connes' bicentralizer problem and uniqueness of the injective factor of type \(\III_1\)}, Acta Math. \textbf{158} (1987), 95--148,
+\href{https://doi.org/10.1007/BF02392257}{doi:10.1007/BF02392257}.
+
+\bibitem{HS95}
+U. Haagerup and E. St\o rmer, \emph{Subfactors of a factor of type \(\III_\lambda\) which contain a maximal centralizer}, Internat. J. Math. \textbf{6} (1995), no.~2, 273--277,
+\href{https://doi.org/10.1142/S0129167X95000481}{doi:10.1142/S0129167X95000481}.
+
+\bibitem{HM26}
+C. Houdayer and A. Marrakchi, \emph{The classification of flows on \(\II_1\) factors and Connes' bicentralizer problem}, preprint, 2026, \href{https://arxiv.org/abs/2609.11462v2}{arXiv:2609.11462v2} (5 October 2026).
+
+\bibitem{Iso25}
+Y. Isono, \emph{Weak relative Dixmier property and Popa's intertwining technique for type \(\III\) subfactors}, preprint, 2025, \href{https://arxiv.org/abs/2508.17592}{arXiv:2508.17592}.
+
+\bibitem{ILP98}
+M. Izumi, R. Longo and S. Popa, \emph{A Galois correspondence for compact groups of automorphisms of von Neumann algebras with a generalization to Kac algebras}, J. Funct. Anal. \textbf{155} (1998), 25--63,
+\href{https://doi.org/10.1006/jfan.1997.3228}{doi:10.1006/jfan.1997.3228}.
+
+\bibitem{MT16}
+T. Masuda and R. Tomatsu, \emph{Rohlin flows on von Neumann algebras}, Mem. Amer. Math. Soc. \textbf{244} (2016), no.~1153,
+\href{https://doi.org/10.1090/memo/1153}{doi:10.1090/memo/1153}.
+
+\bibitem{NT79}
+Y. Nakagami and M. Takesaki, \emph{Duality for crossed products of von Neumann algebras}, Lecture Notes in Math. \textbf{731}, Springer, Berlin, 1979,
+\href{https://doi.org/10.1007/BFb0069742}{doi:10.1007/BFb0069742}.
+
+\bibitem{Nis26}
+T. Nishihara, \emph{Group actions on von Neumann algebras with compact open subgroups}, preprint, 2026, \href{https://arxiv.org/abs/2608.27827}{arXiv:2608.27827}.
+
+\bibitem{OAI26}
+OpenAI, \emph{Expected amenable subalgebras preserving core commutants} and \emph{Bounded recovery for modular spectral averages}, preprints, 23 September 2026, \url{https://github.com/openai/math}.
+
+\bibitem{Tak73}
+M. Takesaki, \emph{Duality for crossed products and the structure of von Neumann algebras of type \(\III\)}, Acta Math. \textbf{131} (1973), 249--310,
+\href{https://doi.org/10.1007/BF02392041}{doi:10.1007/BF02392041}.
+
+\bibitem{TT71}
+M. Takesaki and N. Tatsuuma, \emph{Duality and subgroups}, Ann. of Math. (2) \textbf{93} (1971), 344--364,
+\href{https://doi.org/10.2307/1970778}{doi:10.2307/1970778}.
+
+\bibitem{Tom59}
+J. Tomiyama, \emph{On the projection of norm one in \(W^*\)-algebras. III}, T\^ohoku Math. J. (2) \textbf{11} (1959), 125--129,
+\href{https://doi.org/10.2748/tmj/1178244633}{doi:10.2748/tmj/1178244633}.
+
+\bibitem{Vae01}
+S. Vaes, \emph{The unitary implementation of a locally compact quantum group action}, J. Funct. Anal. \textbf{180} (2001), 426--480,
+\href{https://doi.org/10.1006/jfan.2000.3704}{doi:10.1006/jfan.2000.3704}.
+
+\bibitem{Zho26}
+S. Zhou, \emph{A Poisson boundary solution to Connes' bicentralizer conjecture and Kadison's problem on MASA}, preprint, 2026, \href{https://arxiv.org/abs/2611.24787}{arXiv:2611.24787}.
+
+\end{thebibliography}
+
+\end{document}

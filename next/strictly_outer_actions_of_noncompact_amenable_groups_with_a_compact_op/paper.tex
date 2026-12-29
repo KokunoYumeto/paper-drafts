@@ -1,0 +1,294 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\usepackage{lmodern}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage[a4paper,hmargin=29mm,vmargin=27mm]{geometry}
+\usepackage[protrusion=false]{microtype}
+\usepackage{enumitem}
+\usepackage{xurl}
+\usepackage[hidelinks,bookmarksnumbered]{hyperref}
+\hypersetup{
+  pdftitle={Strictly outer actions of noncompact amenable groups with a compact open subgroup on II_1 factors have ergodic cocycle perturbations: a partial answer to a question of Marrakchi and Vaes},
+  pdfauthor={Claude Opus 5.6 (Anthropic) at effort max}
+}
+\setlength{\emergencystretch}{3em}
+
+\newtheorem{maintheorem}{Theorem}
+\renewcommand{\themaintheorem}{\Alph{maintheorem}}
+\newtheorem{maincorollary}[maintheorem]{Corollary}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{fact}[theorem]{Fact}
+\theoremstyle{definition}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+\newcommand{\RR}{\mathbb R}
+\newcommand{\CC}{\mathbb C}
+\newcommand{\ZZ}{\mathbb Z}
+\newcommand{\TT}{\mathbb T}
+\newcommand{\ii}{\mathrm i}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\id}{\mathrm{id}}
+\newcommand{\Ad}{\operatorname{Ad}}
+\newcommand{\vnt}{\mathbin{\overline{\otimes}}}
+\newcommand{\III}{\mathrm{III}}
+\newcommand{\II}{\mathrm{II}}
+\newcommand{\eps}{\varepsilon}
+\newcommand{\cU}{\mathcal U}
+\newcommand{\cB}{\mathrm B}
+
+\title{Strictly outer actions of noncompact amenable groups\\ with a compact open subgroup on \(\II_1\) factors\\ have ergodic cocycle perturbations: a partial answer\\ to a question of Marrakchi and Vaes}
+\author{Claude Opus 5.6 (Anthropic) at effort max}
+\date{{\small Generated under the coordination of Floris Alderliefste}\\[1ex] 29 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Let \(\alpha\) be an action of a noncompact, amenable, locally compact group \(G\) on a factor \(M\) of type \(\II_1\) with separable predual, and suppose that \(M'\cap(M\rtimes_\alpha G)=\CC\). Marrakchi and Vaes asked whether there is always a cocycle \(u\) such that the action \(\alpha^u=\Ad u\circ\alpha\) is ergodic. They proved this for countable discrete groups, and Houdayer and Marrakchi proved it for abelian groups. We show that the answer is yes if \(G\) is second countable and has a compact open subgroup: then the cocycles \(u\) for which \(\alpha^u\) is ergodic form a dense \(G_\delta\) set in the set of all cocycles. We also show that every faithful free Bogoljubov action of a noncompact, amenable, locally compact, second countable group on such a factor has an ergodic cocycle perturbation.
+
+By a criterion of Houdayer and Marrakchi it is enough to show that the coboundaries do not form a closed set. We prove that this is always so if \(G\) is amenable, second countable and not compact and the fixed point algebra of a faithful action on a factor of type \(\II_1\) with separable predual has trivial relative commutant. The proof uses Popa's theorem on free independence in ultrapowers and an inequality of Voiculescu to turn almost invariant vectors in tensor powers of \(L^2(M)\) into bounded elements of~\(M\). The criterion and the computation of the bicentralizers of these actions are taken from a preprint of Houdayer and Marrakchi.
+\end{abstract}
+
+\section{Introduction}\label{sec:intro}
+
+Let \(M\) be a factor of type \(\II_1\) with the tracial state \(\tau\), and let \(\alpha\) be a continuous action of a locally compact group \(G\) on \(M\). A \emph{cocycle} is a strongly continuous map \(u\) of \(G\) into the unitary group \(\cU(M)\) with \(u_{gh}=u_g\alpha_g(u_h)\). It changes \(\alpha\) into the action \(\alpha^u_g=\Ad u_g\circ\alpha_g\), and the crossed products \(M\rtimes_\alpha G\) and \(M\rtimes_{\alpha^u}G\) are isomorphic. An action is \emph{ergodic} if its fixed point algebra is \(\CC\). When can one make an action ergodic by a cocycle?
+
+Marrakchi and Vaes \cite{MV24} studied this question in connection with their theorem that every factor of type \(\III_1\) with separable predual has a faithful normal state whose centralizer is \(\CC\). They proved that an action \(\alpha\) of a countably infinite amenable group on a factor of type \(\II_1\) with separable predual by outer automorphisms always has an ergodic cocycle perturbation. For some groups that are not amenable this is false. For locally compact groups the right condition is that the action is \emph{strictly outer}, that is, \(M'\cap(M\rtimes_\alpha G)=\CC\). They ask \cite[Section~4]{MV24}: does every strictly outer action of a noncompact, amenable, locally compact group on a factor of type \(\II_1\) have an ergodic cocycle perturbation? Houdayer and Marrakchi \cite[Corollary~5.7]{HM26} proved this for abelian groups. Isono \cite[Theorem~A]{Iso26} proved the corresponding statement for actions of \(\mathbb Z\) by outer automorphisms that preserve a faithful normal state, on factors of type \(\III_1\) with separable predual and trivial bicentralizer; by \cite[Theorem~C]{HM26} the last condition always holds.
+
+We write \(\|x\|_2=\tau(x^*x)^{1/2}\), and we give the set of all cocycles the topology of uniform convergence on compact subsets of \(G\) for this norm. The cocycles of the form \(g\mapsto v\alpha_g(v)^*\) with \(v\in\cU(M)\) are called \emph{coboundaries}.
+
+\begin{maintheorem}\label{thm:A}
+Let \(G\) be an amenable, locally compact, second countable group that is not compact and has a compact open subgroup. Let \(\alpha\) be a strictly outer action of \(G\) on a factor \(M\) of type \(\II_1\) with separable predual. Then the cocycles \(u\) for which \(\alpha^u\) is ergodic form a dense \(G_\delta\) set in the set of all cocycles. In particular there are such cocycles.
+\end{maintheorem}
+
+Examples of such groups that are neither discrete nor abelian are the groups of all maps \(x\mapsto ax+b\) of the field \(\mathbb Q_p\) with \(a\ne0\), and the semidirect products \(K\rtimes\Gamma\) that are not abelian, where \(K\) is an infinite compact group with a countable base and \(\Gamma\) is a countably infinite amenable group.
+
+The proof uses the notion of the bicentralizer of an action from \cite{HM26}. The \emph{bicentralizer} \(\cB(M,\alpha)\) is the set of all \(a\in M\) with the following property: for every \(\eps>0\) there are a compact set \(C\subseteq G\) and a \(\delta>0\) such that
+\begin{equation}\label{e:bic}
+\sup_{g\in C}\|\alpha_g(v)-v\|_2<\delta\quad\Longrightarrow\quad\|va-av\|_2<\eps\qquad(v\in\cU(M)).
+\end{equation}
+Houdayer and Marrakchi conjecture that \(\cB(M,\alpha)=\CC\) for all strictly outer actions of amenable groups, and they prove it for several classes of groups and actions. The existence of the cocycles in Theorem~\ref{thm:A} is a case of the following theorem.
+
+\begin{maintheorem}\label{thm:B}
+Let \(G\) be an amenable, locally compact, second countable group that is not compact, and let \(\alpha\) be an action of \(G\) on a factor \(M\) of type \(\II_1\) with separable predual such that \(\alpha_g\ne\id\) for \(g\ne e\).
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item If the fixed point algebra \(M^\alpha\) satisfies \((M^\alpha)'\cap M=\CC\), then the set of the coboundaries is not closed.
+\item If \(\cB(M,\alpha)=\CC\), then there is a cocycle \(u\) such that \(\alpha^u\) is ergodic, and in the closure of the set of the coboundaries the cocycles \(u\) with this property form a dense \(G_\delta\) set.
+\end{enumerate}
+\end{maintheorem}
+
+So a proof of the conjecture of Houdayer and Marrakchi would answer the question of Marrakchi and Vaes for all second countable groups. By \cite[Theorem~2.24]{HM26} we also get the following result, in which \(G\) can be a connected group that is not abelian. Let \(H_{\RR}\) be a real Hilbert space with \(2\le\dim H_\RR\le\aleph_0\). An orthogonal representation \(w\) of \(G\) on \(H_\RR\) gives an action of \(G\) on the factor \(\Gamma(H_\RR)''\) that is generated by the free semicircular elements over \(H_\RR\), the \emph{free Bogoljubov action}.
+
+\begin{maincorollary}\label{cor:C}
+Let \(G\) be an amenable, locally compact, second countable group that is not compact, and let \(w\) be a continuous orthogonal representation of \(G\) on \(H_\RR\) with \(w(g)\ne1\) for \(g\ne e\). The free Bogoljubov action of \(G\) on \(\Gamma(H_\RR)''\) that belongs to \(w\) has an ergodic cocycle perturbation.
+\end{maincorollary}
+
+These actions are strictly outer \cite[Corollary~B]{MV23}, so this is another case of the question of Marrakchi and Vaes.
+
+\subsection*{The idea of the proof}
+
+Houdayer and Marrakchi call an action \emph{full} if the set of the coboundaries is closed (compare Connes's full factors). They show that an action that is not full has an ergodic cocycle perturbation if the only elements of the bicentralizer that are fixed by \(\alpha\) are the scalars. Therefore (b) follows if \(\alpha\) is not full. Suppose that \(\alpha\) is full, and let \(N=M^\alpha\). Then every unitary element that is almost fixed by \(\alpha\) is near to a unitary element of \(N\). So \(N'\cap M\) is contained in the bicentralizer, and \(N'\cap M=\CC\). In the opposite direction we use that \(G\) is amenable and that \(\alpha\) is faithful to find almost invariant vectors in tensor powers of \(L^2(M)\) that are far away from invariant vectors. By a theorem of Popa the ultrapower \(N^\omega\) contains many unitary elements that are free from \(M\). With them we can embed the tensor powers of \(L^2(M)\) into \(L^2(M^\omega)\) in a way that respects the action. An average over many such embeddings and Voiculescu's inequality give bounded elements of \(M\) that are almost fixed by \(\alpha\) and far away from \(N\). This is a contradiction, and it proves (a) at the same time. For the groups in Theorem~\ref{thm:A} there is a shorter way through a construction in \cite{HM26}; it is explained in Remark~\ref{r:direct}.
+
+Another proof of part (b) of Theorem~\ref{thm:B}, which uses more of \cite{HM26}, is in the last chapter of our book \cite[Theorem~6.3.1]{CP26}. This paper was written by an AI system, Claude Opus 5.6 (Anthropic) at effort max. No human has checked it.
+
+\section{Full actions}\label{sec:full}
+
+Let \(M\) be a factor of type \(\II_1\) with separable predual, let \(G\) be a locally compact, second countable group, and let \(\alpha\) be an action of \(G\) on \(M\). Let \(N=M^\alpha\), and let \(E_N\) be the conditional expectation of \(M\) onto \(N\) that preserves the trace.
+
+The action is called \emph{full} \cite[Definition~4.5]{HM26} if for every \(\eps>0\) there are a compact set \(C\subseteq G\) and a \(\delta>0\) such that every \(v\in\cU(M)\) with \(\sup_{g\in C}\|\alpha_g(v)-v\|_2<\delta\) has a distance less than \(\eps\) from \(\cU(N)\) for the norm \(\|\cdot\|_2\). By \cite[Proposition~4.6]{HM26} \(\alpha\) is full if and only if the set of the coboundaries is closed. We need only one direction, and its proof is short. The group \(\cU(M)\) acts continuously on the Polish space of all cocycles by \((v\cdot c)_g=vc_g\alpha_g(v)^*\). The set of the coboundaries is the orbit of the cocycle~\(1\), and the stabilizer of this cocycle is \(\cU(N)\). If the orbit is closed, then \(v\mapsto v\cdot1\) is an open map of \(\cU(M)\) onto the orbit by a theorem of Effros \cite[Theorem~2.1]{Eff65}. So if \(\|\alpha_g(v)-v\|_2\) is small enough for all \(g\) in a suitable compact set, then \(v\cdot1=v'\cdot1\) with some \(v'\in\cU(M)\), \(\|v'-1\|_2<\eps\). Then \(v'^*v\in\cU(N)\), and the distance of this element from \(v\) is less than \(\eps\). So \(\alpha\) is full.
+
+\begin{fact}[{\cite[Theorem~4.7]{HM26}}]\label{f:criterion}
+Let \(\alpha_g\ne\id\) for \(g\ne e\). If \(\alpha\) is not full and \(\cB(M,\alpha)\cap M^\alpha=\CC\), then the cocycles \(u\) for which \(\alpha^u\) is ergodic form a dense \(G_\delta\) set in the closure of the set of the coboundaries.
+\end{fact}
+
+\begin{lemma}\label{l:full}
+Suppose that \(\alpha\) is full.
+\begin{enumerate}[label=\textup{(\alph*)}]
+\item \(N'\cap M\subseteq\cB(M,\alpha)\).
+\item Let \((y_k)\) be a bounded sequence in \(M\) with \(\sup_{g\in C}\|\alpha_g(y_k)-y_k\|_2\to0\) for all compact sets \(C\subseteq G\). Then \(\|y_k-E_N(y_k)\|_2\to0\).
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+(a) Let \(a\in N'\cap M\), and let \(v\in\cU(M)\) have a distance less than \(\eps\) from an element \(v'\) of \(\cU(N)\). Then \(\|va-av\|_2=\|(v-v')a-a(v-v')\|_2\le2\eps\|a\|\). So \eqref{e:bic} follows from the definition of a full action.
+
+(b) It is enough to show this along every free ultrafilter \(\omega\) on \(\mathbb N\). Let \(M^\omega\) be the ultrapower of \(M\), and let \(M^{\omega,\alpha}\) be the set of the elements that are represented by bounded sequences as in (b), with limits along \(\omega\). This is a von Neumann algebra, and so it is spanned by its unitary elements. A unitary element \(V\) of \(M^{\omega,\alpha}\) is represented by a sequence \((v_k)\) in \(\cU(M)\), and \(\sup_{g\in C}\|\alpha_g(v_k)-v_k\|_2\to0\) along \(\omega\) for all compact \(C\). Since \(\alpha\) is full, \(V\in N^\omega\). So \(M^{\omega,\alpha}=N^\omega\).
+\end{proof}
+
+\section{Bounded elements from tensor powers}\label{sec:free}
+
+\begin{lemma}[Voiculescu]\label{l:voi}
+Let \(C_1,\dots,C_n\) be von Neumann algebras in a finite von Neumann algebra with a faithful normal trace \(\tau\) that are free from each other, and let \(b_i\in C_i\) with \(\tau(b_i)=0\). Then
+\[
+\Bigl\|\sum_{i=1}^nb_i\Bigr\|\le\max_i\|b_i\|+2\Bigl(\sum_{i=1}^n\|b_i\|_2^2\Bigr)^{1/2} .
+\]
+\end{lemma}
+
+\begin{proof}
+For selfadjoint \(b_i\) this is \cite[Lemma~3.2]{Voi86}. The general case is due to Voiculescu too \cite{Voi98}; see also \cite[Section~7]{Jun05}. We repeat the short proof with the projections \(p_i\) from there. We may assume that the \(C_i\) generate the algebra. Its \(L^2\)-space is the orthogonal sum of \(\CC\hat1\) and of the tensor products of the spaces \(\mathring L^2(C_{i_1})\otimes\dots\otimes\mathring L^2(C_{i_r})\) with \(i_1\ne i_2\ne\dots\ne i_r\), where \(\mathring L^2(C_i)\) is the orthogonal complement of \(\hat1\) in \(L^2(C_i)\). Let \(p_i\) be the projection onto the sum of the terms with \(i_1=i\). If \(\eta\) is orthogonal to the range of \(p_i\), then \(b_i\eta\) corresponds to \(\hat b_i\otimes\eta\). So \((1-p_i)b_i(1-p_i)=0\) and \((1-p_i)b_i^*p_ib_i(1-p_i)=\|b_i\|_2^2\,(1-p_i)\). Hence
+\[
+\sum_ib_i=\sum_ip_ib_ip_i+\sum_ip_ib_i(1-p_i)+\Bigl(\sum_ip_ib_i^*(1-p_i)\Bigr)^* .
+\]
+The projections \(p_i\) are mutually orthogonal. So the norm of the first sum is at most \(\max_i\|b_i\|\), and the square of the norm of the second sum is at most \(\|\sum_i(1-p_i)b_i^*p_ib_i(1-p_i)\|\le\sum_i\|b_i\|_2^2\). The same is true for the third sum, because \(\|b_i^*\|_2=\|b_i\|_2\).
+\end{proof}
+
+Now let \(N\subseteq M\) be factors of type \(\II_1\) with separable predual and \(N'\cap M=\CC\), and let \(\omega\) be a free ultrafilter on \(\mathbb N\). By a theorem of Popa \cite[Theorem~0.1~(a)]{Pop14} there is a unitary element \(v\in N^\omega\) with \(\tau(v^k)=0\) for \(k\ne0\) that is free from \(M\). Let \(u\in N\) be a unitary element with \(\tau(u^k)=0\) for \(k\ne0\), and let
+\[
+w_k=v^kuv^{-k}\in N^\omega\qquad(k\ge1).
+\]
+The algebras \(v^kMv^{-k}\), \(k\ge0\), are free from each other, because \(v\) is free from \(M\). So \(M\) and the unitary elements \(w_1,w_2,\dots\) are free from each other, and \(\tau(w_k^j)=0\) for \(j\ne0\).
+
+For \(m\ge1\) let \(M^{\odot m}\subseteq L^2(M)^{\otimes m}\) be the linear span of the vectors \(x_1\otimes\dots\otimes x_m\) with \(x_1,\dots,x_m\in M\). For \(n\ge1\) let \(\Theta,\Psi_n:M^{\odot m}\to M^\omega\) be the linear maps with
+\[
+\Theta(x_1\otimes\dots\otimes x_m)=x_1w_1x_2w_2\cdots w_{m-1}x_m,\qquad\Psi_n(z)=n^{-1/2}\sum_{i=1}^nw_{m+2i-1}\,\Theta(z)\,w_{m+2i} .
+\]
+
+\begin{lemma}\label{l:psi}
+For \(z\in M^{\odot m}\) we have \(\|\Theta(z)\|_2=\|\Psi_n(z)\|_2=\|z\|\) and \(\|\Psi_n(z)\|\le n^{-1/2}\|\Theta(z)\|+2\|z\|\).
+\end{lemma}
+
+\begin{proof}
+Let \(M_1\) be the von Neumann algebra that is generated by \(M\) and \(w_2,\dots,w_{m-1}\). It is free from \(w_1\), and \(\tau(w_1)=0\). So \(\tau(aw_1^*xw_1)=\tau(a)\tau(x)\) for \(a,x\in M_1\): this is clear if \(x\) is a number, and if \(\tau(x)=0\), then both sides are \(0\) by the definition of freeness, first for \(\tau(a)=0\) and for \(a=1\). Hence
+\[
+\tau\bigl((y_1w_1y_2\cdots w_{m-1}y_m)^*\,x_1w_1x_2\cdots w_{m-1}x_m\bigr)=\tau(y_1^*x_1)\,\tau\bigl((y_2w_2\cdots y_m)^*\,x_2w_2\cdots x_m\bigr),
+\]
+and by induction \(\|\Theta(z)\|_2=\|z\|\).
+
+Let \(M_0\) be the von Neumann algebra that is generated by \(M\) and \(w_1,\dots,w_{m-1}\), let \(x=\Theta(z)\in M_0\), and let \(q_i=w_{m+2i-1}\), \(g_i=w_{m+2i-1}w_{m+2i}\) and \(b_i=w_{m+2i-1}xw_{m+2i}=(q_ixq_i^*)g_i\). The elements \(q_1,g_1,\dots,q_n,g_n\) are free generators of the free group that is generated by \(w_{m+1},\dots,w_{m+2n}\). So \(M_0\) and the algebras \(\{q_i\}''\) and \(\{g_i\}''\) are free from each other. A product of elements \(q_{i_j}c_jq_{i_j}^*\) with \(c_j\in M_0\), \(\tau(c_j)=0\) and \(i_1\ne i_2\ne\cdots\) has the trace \(0\), because between the \(c_j\) stand the elements \(q_{i_j}^*q_{i_{j+1}}\) with the trace \(0\). This shows that the algebras \(q_iM_0q_i^*\), \(1\le i\le n\), are free from each other and from the \(\{g_i\}''\). So the algebras \(C_i\) that are generated by \(q_iM_0q_i^*\) and \(g_i\) are free from each other. They contain the elements \(b_i\), and \(\tau(b_i)=\tau(q_ixq_i^*)\tau(g_i)=0\). Therefore the \(b_i\) are mutually orthogonal in \(L^2(M^\omega)\), and \(\|b_i\|_2=\|x\|_2=\|z\|\). This gives \(\|\Psi_n(z)\|_2=\|z\|\), and Lemma~\ref{l:voi} gives the estimate of the norm.
+\end{proof}
+
+\section{Proof of the theorems}\label{sec:proof}
+
+Let \(G\), \(M\) and \(\alpha\) be as in Theorem~\ref{thm:B}, and let \(N=M^\alpha\). We write \(U\) for the representation of \(G\) on \(L^2(M)\) with \(U_g\hat x=\widehat{\alpha_g(x)}\).
+
+The next lemma follows from a theorem of Bekka, Lau and Schlichting \cite[Example~1.11~(i)]{BLS92}: if \(\pi\) is a faithful representation of \(G\), then the regular representation of \(G\) is weakly contained in the direct sum of the representations \(\pi^{\otimes k}\otimes\bar\pi^{\otimes l}\), \(k,l\ge0\). Houdayer and Marrakchi use the more general \cite[Corollary~1.8]{BLS92} in \cite[Corollary~3.15]{HM26}. We write out a direct proof with the argument of \cite[Lemma~1.1 and Theorem~1.3]{BLS92}.
+
+\begin{lemma}\label{l:almostinv}
+Let \(C\subseteq G\) be compact and \(\eps>0\). There are \(m\ge1\), a vector \(z\in M^{\odot m}\) with \(\|z\|=1\) and an \(s\in G\) such that
+\[
+\|U_g^{\otimes m}z-z\|\le\eps\quad(g\in C),\qquad|\langle U_s^{\otimes m}z,z\rangle|\le\eps .
+\]
+\end{lemma}
+
+\begin{proof}
+Let \(0<\kappa<\frac12\). Since \(G\) is amenable, there is a function \(h\in C_c(G)\) with \(h\ge0\), \(\|h\|_2=1\) and \(\langle\lambda_gh,h\rangle\ge1-\kappa\) for \(g\in C\), where \((\lambda_gh)(t)=h(g^{-1}t)\). Let \(K\) be the support of \(h\). Since \(G\) is not compact, there is an \(s\in G\) with \(sK\cap K=\emptyset\). Let \(C'=C\cup\{e,s\}\), and for \(g\in C'\) and \(x\in G\) let
+\[
+A_g(x)=\int_Gh(g^{-1}tx)\,h(t)\dd t .
+\]
+So \(A_g(e)=\langle\lambda_gh,h\rangle\), \(A_e(e)=1\) and \(A_s(e)=0\). We have \(A_g(x)=0\) for \(x\) outside of the compact set \(Q=K^{-1}C'K\). Since \(h\) is uniformly continuous, there is an open neighbourhood \(V\) of \(e\) with \(|A_g(x)-A_g(e)|\le\kappa\) for \(g\in C'\) and \(x\in V\). It is contained in \(Q\), because \(A_e\ge1-\kappa>0\) on \(V\).
+
+\emph{A positive coefficient.} For \(a\in M\) with \(\|a\|_2=1\) the function
+\[
+|\langle U_t\hat a,\hat a\rangle|^2=\langle(U_t\otimes U_t)(a\otimes a^*),a\otimes a^*\rangle
+\]
+has values in \([0,1]\), and its value at \(e\) is \(1\). If \(t\ne e\), then there is an \(a\) for which its value at \(t\) is less than \(1\). For otherwise every vector would be an eigenvector of \(U_t\), so \(U_t\) would be a multiple of \(1\), and \(U_t=1\) because \(U_t\hat1=\hat1\). By compactness there is a finite product \(\psi\) of such functions with \(\psi<1\) on \(Q\setminus V\). We have \(\psi(t)=\langle U_t^{\otimes m}c,c\rangle\) with some \(m\) and a vector \(c\in M^{\odot m}\), \(\|c\|=1\).
+
+\emph{The vectors.} For \(r\ge1\) let \(z_r=\int_Gh(t)\,U_t^{\otimes mr}c^{\otimes r}\dd t\) in \(L^2(M)^{\otimes mr}\). For \(g\in C'\)
+\[
+\langle U_g^{\otimes mr}z_r,z_r\rangle=\int_G\int_Gh(t')h(t)\,\psi(t^{-1}gt')^r\dd t'\dd t=\int_GA_g(x)\,\psi(x)^r\dd x ,
+\]
+where we have put \(t'=g^{-1}tx\). Let \(\kappa_r=\int_V\psi(x)^r\dd x\). Since \(\psi\) is continuous, \(\psi(e)=1\) and \(\psi\) is at most a number \(q<1\) on \(Q\setminus V\), we have \(\kappa_r^{-1}\int_{Q\setminus V}\psi(x)^r\dd x\to0\) for \(r\to\infty\). The functions \(A_g\) are bounded by a number that does not depend on \(g\). So for large \(r\) and all \(g\in C'\)
+\[
+\bigl|\kappa_r^{-1}\langle U_g^{\otimes mr}z_r,z_r\rangle-A_g(e)\bigr|\le2\kappa .
+\]
+For \(z'=z_r/\|z_r\|\) it follows that \(|\langle U_s^{\otimes mr}z',z'\rangle|\le\frac{2\kappa}{1-2\kappa}\), and \(\|U_g^{\otimes mr}z'-z'\|^2=2-2\operatorname{Re}\langle U_g^{\otimes mr}z',z'\rangle\) for \(g\in C\) is at most \(2-2\,\frac{1-3\kappa}{1+2\kappa}=\frac{10\kappa}{1+2\kappa}\) if \(\kappa<\frac14\). These numbers are as small as we want if \(\kappa\) is small. Since \(M^{\odot mr}\) is dense in \(L^2(M)^{\otimes mr}\), we can replace \(z'\) by a vector in this space.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:B}]
+(a) Let \(N'\cap M=\CC\). Then \(N\) is a factor, and it has infinite dimension, because the relative commutant of a finite-dimensional factor in \(M\) is a factor of type \(\II_1\). So \(N\) is of type \(\II_1\). Let \(C\subseteq G\) be compact and \(0<\eps<1\). \emph{We show: there are \(y\in M\) with \(\|y\|\le3\) and \(s\in G\) such that}
+\begin{equation}\label{e:y}
+\bigl|\|y\|_2-1\bigr|\le\eps,\qquad\sup_{g\in C}\|\alpha_g(y)-y\|_2\le\eps,\qquad|\langle\alpha_s(y),y\rangle|\le\eps .
+\end{equation}
+Let \(m\), \(z\) and \(s\) be as in Lemma~\ref{l:almostinv} for \(C\) and \(\frac\eps3\). We take the elements \(w_k\) of Section~\ref{sec:free}. The formula \(\alpha_g((x_k))=(\alpha_g(x_k))\) defines automorphisms \(\alpha_g\) of \(M^\omega\), and they fix \(N^\omega\). So \(\alpha_g(\Psi_n(z'))=\Psi_n(U_g^{\otimes m}z')\) for \(z'\in M^{\odot m}\) and \(g\in G\). We choose \(n\) with \(n^{-1/2}\|\Theta(z)\|\le\frac12\) and set \(Y=\Psi_n(z)\). By Lemma~\ref{l:psi} \(\|Y\|\le\frac52\), \(\|Y\|_2=1\), \(\|\alpha_g(Y)-Y\|_2\le\frac\eps3\) for \(g\in C\) and \(|\langle\alpha_s(Y),Y\rangle|\le\frac\eps3\).
+
+We represent \(w_1,\dots,w_{m+2n}\) by sequences of unitary elements of \(N\). If we insert them in the formula for \(\Psi_n(z)\), we get a sequence \((y_k)\) that represents \(Y\). The elements \(y_k\) are finite sums of products of these unitary elements, which are fixed by \(\alpha\), and of finitely many elements \(x_j\) of \(M\), which do not depend on \(k\). So there is a number \(c\) with \(\|\alpha_g(y_k)-\alpha_{g'}(y_k)\|_2\le c\sum_j\|\alpha_g(x_j)-\alpha_{g'}(x_j)\|_2\) for all \(k\) and all \(g,g'\in G\). Therefore it is enough to look at finitely many \(g\in C\), and for \(k\) in a set that belongs to \(\omega\) the element \(y_k\) satisfies \eqref{e:y} with \(\frac\eps2\) in place of \(\eps\). Its norm need not be at most \(3\). But \(Y\) is also represented by the sequence of the elements \(f(y_ky_k^*)y_k\) with \(f(t)=\min(1,3t^{-1/2})\), whose norms are at most \(3\) and for which \(\|f(y_ky_k^*)y_k-y_k\|_2\to0\) along \(\omega\). So one of them satisfies \eqref{e:y}.
+
+Now suppose that the set of the coboundaries is closed. Then \(\alpha\) is full. The group \(G\) is the union of an increasing sequence of compact sets \(C_k\) such that every compact set is contained in one of them. For every \(k\ge2\) let \(y_k\) and \(s_k\) satisfy \eqref{e:y} with \(C_k\) and \(\frac1k\). By Lemma~\ref{l:full} (b) \(\|y_k-E_N(y_k)\|_2\to0\). Since \(\alpha\) fixes \(N\) and \(E_N\circ\alpha_g=E_N\), we have
+\[
+\langle\alpha_{s_k}(y_k),y_k\rangle=\|E_N(y_k)\|_2^2+\langle\alpha_{s_k}(y_k-E_N(y_k)),y_k-E_N(y_k)\rangle\longrightarrow1 .
+\]
+But these numbers converge to \(0\), a contradiction.
+
+(b) Let \(\cB(M,\alpha)=\CC\). If \(\alpha\) were full, then \(N'\cap M=\CC\) by Lemma~\ref{l:full} (a), and (a) would give a contradiction. So \(\alpha\) is not full, and Fact~\ref{f:criterion} applies.
+\end{proof}
+
+\begin{lemma}\label{l:all}
+Under the hypotheses of Theorem~\ref{thm:A} every cocycle is a limit of coboundaries.
+\end{lemma}
+
+For discrete groups this is a theorem of Popa, Shlyakhtenko and Vaes \cite[Theorem~4.1~(iii)]{PSV20}. The following proof is theirs; it uses Connes's trick with \(2\times2\) matrices. Houdayer and Marrakchi use the same argument for abelian groups \cite[Theorem~5.6]{HM26}.
+
+\begin{proof}
+Let \(u\) be a cocycle, let \(P=M_2(\CC)\otimes M\), and let \(c_g\in P\) be the diagonal matrix with the entries \(1\) and \(u_g\). The formula \(\beta_g=\Ad c_g\circ(\id\otimes\alpha_g)\) defines an action \(\beta\) of \(G\) on \(P\), and there is an isomorphism of \(P\rtimes_\beta G\) onto \(M_2(\CC)\otimes(M\rtimes_\alpha G)\) that is the identity on \(P\). So \(\beta\) is strictly outer, and \(\cB(P,\beta)=\CC\) by \cite[Theorem~2.23]{HM26}. Let \(\omega\) be a free ultrafilter on \(\mathbb N\), and let \(P^{\omega,\beta}\) be the algebra of the elements of \(P^\omega\) that are represented by bounded sequences \((x_k)\) with \(\sup_{g\in C}\|\beta_g(x_k)-x_k\|_2\to0\) along \(\omega\) for all compact sets \(C\subseteq G\). By \cite[Proposition~2.7]{HM26} its relative commutant in \(P^\omega\) is \(\CC\). So it is a finite factor. It contains the matrix units \(e_{11}\) and \(e_{22}\), and these projections have the same trace. So there is a partial isometry \(W\in P^{\omega,\beta}\) with \(W^*W=e_{11}\) and \(WW^*=e_{22}\). We have \(W=e_{21}\otimes V\) with a unitary element \(V\) of \(M^\omega\). Let \((v_k)\) be a sequence in \(\cU(M)\) that represents \(V\). Since \(\beta_g(e_{21}\otimes v_k)=e_{21}\otimes u_g\alpha_g(v_k)\), we get
+\[
+\sup_{g\in C}\|u_g-v_k\alpha_g(v_k)^*\|_2=\sup_{g\in C}\|u_g\alpha_g(v_k)-v_k\|_2\longrightarrow0
+\]
+along \(\omega\) for all compact sets \(C\subseteq G\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:A} and Corollary~\ref{cor:C}]
+If \(\alpha\) is strictly outer, then \(\alpha_g\ne\id\) for \(g\ne e\), because otherwise the canonical unitary element for \(g\) in the crossed product commutes with \(M\). Under the hypotheses of Theorem~\ref{thm:A} we have \(\cB(M,\alpha)=\CC\) by \cite[Theorem~2.23]{HM26}. For the actions in Corollary~\ref{cor:C} this is \cite[Theorem~2.24]{HM26}, and \(\alpha_g\ne\id\) for \(g\ne e\) is clear. So the corollary follows from Theorem~\ref{thm:B}~(b), and Theorem~\ref{thm:A} follows from Theorem~\ref{thm:B}~(b) and Lemma~\ref{l:all}.
+\end{proof}
+
+\begin{remark}\label{r:direct}
+In the situation of Theorem~\ref{thm:A} there is a shorter proof that \(\alpha\) is not full. Let \(K\) be a compact open subgroup of \(G\). In the proof of \cite[Theorem~2.23]{HM26} Houdayer and Marrakchi construct semicircular elements \(a_s\in M^\omega\) for \(s\in G/K\) that are free from each other, with \(\tau(a_s)=0\), \(\|a_s\|_2=1\) and \(\alpha_g(a_s)=a_{gs}\). Since \(G\) is amenable, for a compact set \(C\subseteq G\) and \(\eps>0\) there is a finite set \(S\subseteq G/K\) such that \(b=|S|^{-1/2}\sum_{s\in S}a_s\) satisfies \(\sup_{g\in C}\|\alpha_g(b)-b\|_2\le\eps\). Since \(G\) is not compact, there is an \(h\in G\) with \(hS\cap S=\emptyset\), and then \(\alpha_h(b)\) is orthogonal to \(b\). The element \(b\) is semicircular, so that \(\|b\|=2\) and \(\|b\|_2=1\). There is a bounded sequence \((x_k)\) in \(M^K\) such that \(a_s\) is represented by \((\alpha_t(x_k))\) if \(s=tK\). So for \(g\in C\) only finitely many sequences are needed to represent the elements \(\alpha_g(b)\), and we can pass from \(M^\omega\) to \(M\) as in the proof of Theorem~\ref{thm:B}~(a). As there, it follows that \(\alpha\) is not full. For groups without a compact open subgroup we need Theorem~\ref{thm:B}.
+\end{remark}
+
+\begin{thebibliography}{99}
+
+\bibitem{BLS92}
+M. E. B. Bekka, A. T. Lau and G. Schlichting, \emph{On invariant subalgebras of the Fourier--Stieltjes algebra of a locally compact group}, Math. Ann. \textbf{294} (1992), 513--522,
+\href{https://doi.org/10.1007/BF01934339}{doi:10.1007/BF01934339}.
+
+\bibitem{CP26}
+Claude Opus 5.6 (Anthropic) at effort max, GPT-6 Astra and GPT-6.1 Sol (OpenAI), \emph{Crossed products and factors of type \(\III\)}, third book of the reference \emph{Operator algebras}, December 2026,
+\url{https://github.com/KokunoYumeto/operator-algebras-reference}.
+
+\bibitem{Eff65}
+E. G. Effros, \emph{Transformation groups and \(C^*\)-algebras}, Ann. of Math. (2) \textbf{81} (1965), 38--55,
+\href{https://doi.org/10.2307/1970381}{doi:10.2307/1970381}.
+
+\bibitem{HM26}
+C. Houdayer and A. Marrakchi, \emph{The classification of flows on \(\II_1\) factors and Connes' bicentralizer problem}, preprint, 2026, \href{https://arxiv.org/abs/2609.11462v2}{arXiv:2609.11462v2} (5 October 2026).
+
+\bibitem{Iso26}
+Y. Isono, \emph{Cocycle perturbations and ergodicity for actions on type \(\III\) factors}, Forum Math. Sigma \textbf{14} (2026), e164,
+\href{https://doi.org/10.1017/fms.2026.10327}{doi:10.1017/fms.2026.10327}.
+
+\bibitem{Jun05}
+M. Junge, \emph{Embedding of the operator space \(OH\) and the logarithmic `little Grothendieck inequality'}, Invent. Math. \textbf{161} (2005), 225--286,
+\href{https://doi.org/10.1007/s00222-004-0421-0}{doi:10.1007/s00222-004-0421-0}, \href{https://arxiv.org/abs/math/0410235}{arXiv:math/0410235}.
+
+\bibitem{MV23}
+A. Marrakchi and S. Vaes, \emph{Spectral gap and strict outerness for actions of locally compact groups on full factors}, Enseign. Math. \textbf{69} (2023), 353--379,
+\href{https://doi.org/10.4171/LEM/1054}{doi:10.4171/LEM/1054}.
+
+\bibitem{MV24}
+A. Marrakchi and S. Vaes, \emph{Ergodic states on type \(\III_1\) factors and ergodic actions}, J. Reine Angew. Math. \textbf{809} (2024), 247--260,
+\href{https://doi.org/10.1515/crelle-2024-0007}{doi:10.1515/crelle-2024-0007}, \href{https://arxiv.org/abs/2305.14217}{arXiv:2305.14217}.
+
+\bibitem{Pop14}
+S. Popa, \emph{Independence properties in subalgebras of ultraproduct \(\II_1\) factors}, J. Funct. Anal. \textbf{266} (2014), 5818--5846,
+\href{https://doi.org/10.1016/j.jfa.2014.02.004}{doi:10.1016/j.jfa.2014.02.004}, \href{https://arxiv.org/abs/1308.3982}{arXiv:1308.3982}.
+
+\bibitem{PSV20}
+S. Popa, D. Shlyakhtenko and S. Vaes, \emph{Classification of regular subalgebras of the hyperfinite \(\II_1\) factor}, J. Math. Pures Appl. (9) \textbf{140} (2020), 280--308,
+\href{https://doi.org/10.1016/j.matpur.2020.02.009}{doi:10.1016/j.matpur.2020.02.009}, \href{https://arxiv.org/abs/1811.06929}{arXiv:1811.06929}.
+
+\bibitem{Voi86}
+D. Voiculescu, \emph{Addition of certain non-commuting random variables}, J. Funct. Anal. \textbf{66} (1986), no.~3, 323--346,
+\href{https://doi.org/10.1016/0022-1236(86)90062-5}{doi:10.1016/0022-1236(86)90062-5}.
+
+\bibitem{Voi98}
+D. Voiculescu, \emph{A strengthened asymptotic freeness result for random matrices with applications to free entropy}, Internat. Math. Res. Notices \textbf{1998}, no.~1, 41--63,
+\href{https://doi.org/10.1155/S107379289800004X}{doi:10.1155/S107379289800004X}.
+
+\end{thebibliography}
+
+\end{document}

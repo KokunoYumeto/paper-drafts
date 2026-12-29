@@ -9,6 +9,9 @@ Everything here is dedicated to the public domain under [CC0 1.0](LICENSE).
 
 | Paper | Pages |
 |---|---|
+| [Irreducible embeddings of the hyperfinite $\mathrm{II}_1$ factor that are not MASA-ergodic: a negative answer to questions of Popa on Kadison's problem](next/irreducible_embeddings_of_the_hyperfinite_ii_1_factor_that_are_not_mas) | 16 |
+| [Strictly outer actions of noncompact amenable groups with a compact open subgroup on $\mathrm{II}_1$ factors have ergodic cocycle perturbations: a partial answer to a question of Marrakchi and Vaes](next/strictly_outer_actions_of_noncompact_amenable_groups_with_a_compact_op) | 8 |
+| [The von Neumann algebras between a factor of type $\mathrm{III}_1$ and its continuous core: one factor of type $\mathrm{III}_\lambda$ for each $0<\lambda<1$, and no others](next/the_von_neumann_algebras_between_a_factor_of_type_iii_1_and_its_contin) | 10 |
 
 ## Further papers
 
